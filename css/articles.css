@@ -1584,3 +1584,24 @@
   gap: 1.2rem;
   margin-top: 2.8rem;
 }
+
+/* ── Lluvia observada (lluvia-observada.html y bloque en las salas) ── */
+.obs-app { margin-top: 2.4rem; outline: none; }
+.obs-controls { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; }
+.obs-group { display: flex; flex-wrap: wrap; gap: .6rem; }
+.obs-days { margin-top: 1.2rem; overflow-x: auto; flex-wrap: nowrap; padding-bottom: .4rem; scrollbar-width: thin; }
+.obs-pill { font: inherit; font-size: 1.4rem; white-space: nowrap; cursor: pointer; color: #dfe8f5; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.18); border-radius: 999px; padding: .6rem 1.4rem; transition: border-color .15s, background .15s; }
+.obs-pill:hover { border-color: #f4c542; }
+.obs-pill.is-active { background: #f4c542; border-color: #f4c542; color: #000b33; font-weight: 700; }
+.obs-pill:focus-visible { outline: 2px solid #f4c542; outline-offset: 2px; }
+.obs-status { margin: 1.6rem 0 1rem; color: #b9c7dc; font-size: 1.5rem; }
+.obs-figure { margin: 0; }
+.obs-figure__img { display: block; width: 100%; height: auto; border-radius: 1.2rem; background: #dbe7ee; box-shadow: 0 1.2rem 3rem rgba(0,0,0,.35); }
+.obs-figure__caption { margin-top: 1rem; color: #b9c7dc; font-size: 1.4rem; display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: center; }
+.obs-figure__caption a { color: #f4c542; }
+.sala-obs { margin-top: 3.2rem; }
+@media (max-width: 600px) { .obs-pill { font-size: 1.3rem; padding: .5rem 1.1rem; } }
+.obs-figure--sala { margin-top: 1.2rem; max-width: 72rem; }
+.sala-obs .obs-controls { justify-content: flex-start; margin-top: 1.2rem; }
+.obs-update { margin: .4rem 0 0; color: #8fa1ba; font-size: 1.3rem; }
+.obs-update--pie { margin-top: 1.2rem; }

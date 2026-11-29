@@ -266,6 +266,12 @@
           <div class="sala-forecast__grid" id="sala-forecast-grid"></div>
         </section>
 
+        <!-- Lluvia observada: último mapa de 24 h del Laboratorio meteorológico (se muestra si hay datos). -->
+        <section class="sala-obs" data-obs-region="mexico" data-obs-salas="mexico" aria-labelledby="sala-obs-title" hidden>
+          <h2 class="region-list__title" id="sala-obs-title">Lluvia observada</h2>
+          <div data-obs-slot></div>
+        </section>
+
         <!-- Guía breve de la región. -->
         <article class="post sala-guide">
           <div class="post__body">
@@ -308,5 +314,6 @@
         </div>
       </div>
     </footer>
+      <script defer src="js/lluvia-observada.js"></script>
   </body>
 </html>
