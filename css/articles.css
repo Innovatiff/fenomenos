@@ -1605,6 +1605,5 @@
 .sala-obs .obs-controls { justify-content: flex-start; margin-top: 1.2rem; }
 .obs-update { margin: .4rem 0 0; color: #8fa1ba; font-size: 1.3rem; }
 .obs-update--pie { margin-top: 1.2rem; }
-/* Imágenes 4:5 (web y redes): se limitan en ancho para que no ocupen toda la pantalla en escritorio. */
-.obs-app .obs-figure__img, .obs-figure--sala .obs-figure__img { max-width: 64rem; margin-inline: auto; }
-.obs-figure--sala { max-width: 64rem; }
+/* Imágenes apaisadas con el estilo del Laboratorio: ocupan el ancho del contenido. */
+.obs-figure--sala { max-width: none; }
