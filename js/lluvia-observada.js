@@ -111,7 +111,7 @@
       figure.replaceChildren(
         el("img", { src, alt: `Mapa de lluvia observada en ${state.period} h, ${REGIONS[state.region]}, hasta el ${fecha(item.valid_end)} a las 12Z`, class: "obs-figure__img", decoding: "async" }),
         el("figcaption", { class: "obs-figure__caption" },
-          el("a", { href: src, download: `lluvia-observada-${state.region}-${state.period}h-${item.date}.webp`, class: "btn btn--ghost" }, "Descargar imagen")));
+          el("a", { href: src, download: `lluvia-observada-${state.region}-${state.period}h-${item.date}.jpg`, class: "btn btn--ghost" }, "Descargar imagen")));
       // Precarga del día anterior para que el cambio sea inmediato.
       if (items[state.i + 1]) { const pre = new Image(); pre.src = imageUrl(items[state.i + 1]); }
     }
