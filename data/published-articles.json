@@ -1,5 +1,104 @@
 [
   {
+    "title": "Corrientes de resaca: cómo reconocerlas y salir de una",
+    "titleHtml": "Corrientes de resaca: cómo reconocerlas y salir de una",
+    "tag": "Caribe",
+    "excerpt": "Son el peligro número uno en las playas del Caribe y no se ven a simple vista. Así se reconoce una corriente de resaca desde la orilla, y esto es exactamente lo que hay que hacer si una te atrapa.",
+    "excerptHtml": "Son el peligro número uno en las playas del Caribe y no se ven a simple vista. Así se reconoce una corriente de resaca desde la orilla, y esto es exactamente lo que hay que hacer si una te atrapa.",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Servicio Nacional de Meteorología (NWS) — guía de seguridad ante corrientes de resaca",
+      "NOAA",
+      "Asociación de Salvavidas de Estados Unidos (USLA)"
+    ],
+    "createdAt": "2026-11-29T23:27:53.882Z",
+    "publishedAt": "2026-11-29T23:36:10.972Z",
+    "categories": [
+      "Prevención"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Una corriente de resaca no te hunde. Te aleja de la orilla, rápido y en silencio, y mata por agotamiento: la mayoría de las víctimas muere tratando de nadar en contra, hasta quedarse sin fuerzas. En Estados Unidos, estas corrientes causan unas 100 muertes al año y más del 80 % de los rescates de salvavidas, según la NOAA y la Asociación de Salvavidas (USLA). En el Caribe — Puerto Rico incluido — son el peligro más frecuente de cualquier día de playa, haya tormenta o no."
+      },
+      {
+        "type": "text",
+        "html": "<b>Qué es.</b> Es un canal estrecho de agua que fluye desde la playa hacia mar abierto, a veces a más de 2 metros por segundo: más rápido que un nadador olímpico. Ninguna persona puede ganarle nadando de frente. La buena noticia es que el canal es estrecho — suele medir entre 10 y 30 metros de ancho — y pierde fuerza más allá de donde rompen las olas."
+      },
+      {
+        "type": "text",
+        "html": "<b>Cómo reconocerla desde la orilla</b>. Antes de entrar al agua, mira el mar un minuto. Una corriente de resaca se delata por:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Un tramo de agua más oscura o de otro color que el agua de los lados.",
+          "Una franja de espuma, algas o escombros que se aleja de la orilla.",
+          "Agua agitada y revuelta en un canal definido.",
+          "Un hueco en la línea de olas que rompen: el tramo que se ve «tranquilo» suele ser justamente la corriente. Es la trampa clásica."
+        ],
+        "itemsHtml": [
+          "Un tramo de agua más oscura o de otro color que el agua de los lados.",
+          "Una franja de espuma, algas o escombros que se aleja de la orilla.",
+          "Agua agitada y revuelta en un canal definido.",
+          "Un hueco en la línea de olas que rompen: el tramo que se ve «tranquilo» suele ser justamente la corriente. Es la trampa clásica."
+        ]
+      },
+      {
+        "type": "text",
+        "html": "<b>Si te atrapa, haz esto, en orden:</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "1. No luches. Nadar hacia la orilla contra la corriente solo te agota.",
+          "2. Flota y respira. La corriente no te hunde; déjala llevarte mientras recuperas el aire. Pierde fuerza mar adentro.",
+          "3. Nada en paralelo a la playa. De lado, siguiendo la línea de la costa, hasta salir del canal. Son pocos metros.",
+          "4. Ya fuera, entra en diagonal. Nada hacia la orilla alejándote del canal, dejando que las olas te ayuden.",
+          "5. Si no puedes salir, pide ayuda. Flota, mira hacia la orilla y agita los brazos. No gastes la fuerza que te mantiene a flote."
+        ],
+        "itemsHtml": [
+          "1. <b>No luches.</b> Nadar hacia la orilla contra la corriente solo te agota.",
+          "2. <b>Flota y respira.</b> La corriente no te hunde; déjala llevarte mientras recuperas el aire. Pierde fuerza mar adentro.",
+          "3. <b>Nada en paralelo a la playa.</b> De lado, siguiendo la línea de la costa, hasta salir del canal. Son pocos metros.",
+          "4. <b>Ya fuera, entra en diagonal.</b> Nada hacia la orilla alejándote del canal, dejando que las olas te ayuden.",
+          "5. <b>Si no puedes salir, pide ayuda.</b> Flota, mira hacia la orilla y agita los brazos. No gastes la fuerza que te mantiene a flote."
+        ]
+      },
+      {
+        "type": "text",
+        "html": "<b>Si ves a alguien atrapado:</b> no te lances sin algo que flote. Avisa a un salvavidas o llama al 911, y lánzale cualquier objeto flotante — una nevera, una tabla, un salvavidas. Una parte importante de las muertes por resaca son de personas que entraron a rescatar a otra."
+      },
+      {
+        "type": "text",
+        "html": "<b>Antes de ir a la playa:</b> revisa el pronóstico de resaca del Servicio Nacional de Meteorología para tu costa. Cuando el riesgo es alto, la recomendación es simple: no entrar al agua, ni siquiera «hasta la cintura», porque la corriente actúa justo en la zona donde se hace pie a medias."
+      },
+      {
+        "type": "text",
+        "html": "Seguimos vigilando."
+      },
+      {
+        "type": "text",
+        "html": "Fuentes: National Weather Service (weather.gov) — Rip Current Safety; NOAA — «Beware of rip currents»; United States Lifesaving Association (USLA), estimaciones de muertes y rescates por corrientes de resaca en EE. UU."
+      }
+    ],
+    "tags": [
+      "Caribe",
+      "corrientes de resaca",
+      "seguridad en playas",
+      "Puerto Rico",
+      "NWS",
+      "NOAA"
+    ],
+    "status": "published",
+    "cover": "/img/articulos/7e6164e0d2944e85221e.jpg",
+    "updatedAt": "2026-11-29T23:45:09.527Z",
+    "id": "TsFLfYp4ci9a7jqXBTHv",
+    "slug": "corrientes-de-resaca-como-reconocerlas-y-salir-de-una"
+  },
+  {
     "title": "Cambio climático y el Caribe: lo que está cambiando",
     "titleHtml": "Cambio climático y el Caribe: lo que está cambiando",
     "tags": [
