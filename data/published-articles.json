@@ -1,5 +1,641 @@
 [
   {
+    "title": "Nieve mayor de montaña en Nevada: 14 a 20 pulgadas hoy en las Spring Mountains y hasta 35 en las Ruby Mountains",
+    "titleHtml": "Nieve mayor de montaña en Nevada: 14 a 20 pulgadas hoy en las Spring Mountains y hasta 35 en las Ruby Mountains",
+    "tags": [],
+    "categories": [
+      "Actualidad"
+    ],
+    "tag": "",
+    "excerpt": "Las Spring Mountains de Nevada esperan 14 a 20 pulgadas de nieve hoy y las Ruby Mountains podrían acumular 25 a 35 entre el jueves y el sábado.",
+    "excerptHtml": "Las Spring Mountains de Nevada esperan 14 a 20 pulgadas de nieve hoy y las Ruby Mountains podrían acumular 25 a 35 entre el jueves y el sábado.",
+    "cover": "/img/articulos/568d8134a81b869a458e.jpg",
+    "footer": "Invierno en las montañas de Nevada: acumulados esperados hoy en las Spring Mountains y entre el jueves y el sábado en las Ruby Mountains. Crédito: Fenómenos Media, sobre los datos del NWS verificados esta mañana.",
+    "footerHtml": "Invierno en las montañas de Nevada: acumulados esperados hoy en las Spring Mountains y entre el jueves y el sábado en las Ruby Mountains. Crédito: Fenómenos Media, sobre los datos del NWS verificados esta mañana.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Servicio Meteorológico Nacional (NWS)"
+    ],
+    "status": "published",
+    "createdAt": "2026-12-02T16:11:20.195Z",
+    "publishedAt": "2026-12-02T16:11:20.195Z",
+    "sections": [
+      {
+        "html": "Lo que está firmado hoy para las montañas de Nevada",
+        "text": "Lo que está firmado hoy para las montañas de Nevada",
+        "type": "heading",
+        "size": "md"
+      },
+      {
+        "html": "Mientras el desierto bajo del Suroeste se ocupa del agua líquida, las montañas de Nevada reciben el mismo patrón en su versión de invierno. La verificación de esta mañana firma 14 a 20 pulgadas de nieve hoy en las Spring Mountains —la cordillera que se levanta al oeste de Las Vegas— y un evento mayor en camino para el noreste del estado: las Ruby Mountains podrían acumular de 25 a 35 pulgadas entre el jueves y el sábado. Son los dos acumulados de nieve más importantes del día en el país, y ocurren en el mismo estado que, en sus valles, mantiene hoy vigilancias de inundación por lluvia.",
+        "type": "text"
+      },
+      {
+        "html": "Ese contraste —lluvia que inunda abajo, nieve que se apila arriba— es la firma de un sistema invernal del Pacífico trabajando sobre un relieve extremo. Nevada pasa de valles desérticos a cordilleras de más de 3.000 metros en distancias cortas, y la misma masa de aire húmedo que en el valle cae como lluvia intensa, en la altura se encuentra con aire frío suficiente para caer como nieve pesada. Por eso un mismo día puede producir un aviso de inundación repentina con amenaza a la vida en un cauce de Arizona, vigilancias de inundación en el área de Las Vegas y un pie y medio de nieve a menos de una hora en automóvil de esa misma ciudad.",
+        "type": "text"
+      },
+      {
+        "html": "El evento de las Ruby Mountains merece atención propia por su duración. Lectura de los datos de hoy: no es una nevada de una noche, es un episodio de tres días, del jueves al sábado, con acumulados totales de 25 a 35 pulgadas en las cotas altas. Los eventos largos de montaña acumulan sus efectos: cada día suma peso sobre techos y árboles, cierra pasos que el día anterior estaban abiertos y agota la capacidad de las máquinas quitanieves de mantener las rutas en el mismo estándar.",
+        "type": "text"
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/5ac17ecbb42ece8d3972.jpg",
+        "caption": "Vigilancias vigentes en California y Nevada bajo el mismo sistema que deja la nieve de montaña. Crédito: Fenómenos Media, sobre las vigilancias del NWS.",
+        "captionHtml": "Vigilancias vigentes en California y Nevada bajo el mismo sistema que deja la nieve de montaña. Crédito: Fenómenos Media, sobre las vigilancias del NWS."
+      },
+      {
+        "type": "heading",
+        "html": "Por qué la nieve de montaña no es «la misma nieve» que la de la ciudad",
+        "text": "Por qué la nieve de montaña no es «la misma nieve» que la de la ciudad",
+        "size": "md"
+      },
+      {
+        "html": "Contexto general: 14 a 20 pulgadas en una cordillera no equivalen a esa misma cifra en una llanura. En montaña, el viento redistribuye la nieve sin descanso: vacía las laderas expuestas y rellena las hondonadas y los cortes de carretera con ventisqueros que pueden duplicar la profundidad media. La visibilidad cae a cero en las ventiscas aunque la tasa de nevada no sea extraordinaria, porque el viento levanta la nieve ya caída. Y las carreteras de montaña combinan pendiente, curvas y precipicio: un tramo que en un valle sería «difícil» en un paso de montaña es directamente intransitable.",
+        "type": "text"
+      },
+      {
+        "html": "Las Spring Mountains añaden un factor humano concreto: son el escape de fin de semana de Las Vegas, con áreas recreativas como Mount Charleston y Lee Canyon que reciben visitantes que salen de una ciudad desértica —hoy bajo vigilancia de inundación por lluvia— y en menos de una hora están en un ambiente de nevada mayor. Ese cambio brusco de escenario es un riesgo en sí mismo: vehículos sin equipo invernal, ropa de ciudad y planes hechos para el clima del valle.",
+        "type": "text"
+      },
+      {
+        "size": "md",
+        "type": "heading",
+        "text": "El viento, el tercer frente del día en el oeste y el sur",
+        "html": "El viento, el tercer frente del día en el oeste y el sur"
+      },
+      {
+        "html": "El invierno de hoy no viene solo. El mismo patrón mantiene viento fuerte en las montañas de Guadalupe, entre Texas y Nuevo México, con ráfagas del orden de 60 millas por hora hoy y una vigilancia de viento que se extiende hacia el jueves. Contexto general: en terreno montañoso, ráfagas de esa magnitud complican la conducción de vehículos altos, levantan polvo y escombros en los valles secos y, combinadas con nieve en las cotas donde la haya, producen las ventiscas que cierran carreteras sin que la nevada por sí sola lo hubiera hecho. Nieve arriba, viento en las sierras del sur y agua en los desiertos: el oeste completo está hoy bajo alguna versión del mismo sistema.",
+        "type": "text"
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/7b6121f5a0c8cad6c50f.jpg",
+        "caption": "Viento fuerte en las montañas de Guadalupe, entre Texas y Nuevo México: ráfagas del orden de 60 millas por hora hoy. Crédito: Fenómenos Media, sobre los datos del NWS.",
+        "captionHtml": "Viento fuerte en las montañas de Guadalupe, entre Texas y Nuevo México: ráfagas del orden de 60 millas por hora hoy. Crédito: Fenómenos Media, sobre los datos del NWS."
+      },
+      {
+        "size": "md",
+        "html": "Qué hacer si tienes que moverte por las montañas de Nevada",
+        "text": "Qué hacer si tienes que moverte por las montañas de Nevada",
+        "type": "heading"
+      },
+      {
+        "html": "Recomendaciones generales de seguridad del NWS y de las autoridades viales: si no es indispensable, no subas a las Spring Mountains hoy ni a las Ruby Mountains entre el jueves y el sábado: la regla de oro de la nieve mayor de montaña es no estar ahí cuando cae. Si el viaje es inevitable, lleva cadenas y sabe instalarlas antes de salir, tanque lleno, agua, comida, mantas y teléfono cargado, y avisa a alguien de tu ruta y tu hora esperada. Consulta el estado de las carreteras antes de salir y también durante el trayecto, porque los cierres de pasos se deciden con la nevada en curso. Y si te quedas detenido, permanece en el vehículo: en una ventisca de montaña, el automóvil es el refugio y alejarse a pie es como se pierden las personas.",
+        "type": "text"
+      },
+      {
+        "html": "Para quienes viven en las faldas de estas cordilleras, el trabajo es hoy: asegurar leña y suministros para un posible aislamiento de fin de semana en el noreste del estado, revisar techos y estructuras ligeras antes de que el peso se acumule durante tres días, y tener presente que la nieve que hoy cae en la altura es el agua que en los próximos días alimentará los cauces de la región —la misma región que hoy ya lidia con crecidas en otros ríos del oeste—.",
+        "type": "text"
+      },
+      {
+        "html": "Lo que seguimos vigilando",
+        "type": "heading",
+        "text": "Lo que seguimos vigilando",
+        "size": "md"
+      },
+      {
+        "html": "Hoy el frente es la nevada de las Spring Mountains; a partir del jueves, el evento largo de las Ruby Mountains toma el protagonismo hasta el sábado. En los barridos del mediodía, de la noche y de mañana seguiremos los acumulados observados, los avisos de tormenta invernal que el NWS mantenga o amplíe y el estado de los pasos de montaña, y actualizaremos esta cobertura con cada dato verificado. El jueves, además, el foco nacional se comparte con el riesgo Leve de tormentas severas del SPC del este de Texas al valle bajo del Misisipi: invierno en el oeste y severo en el sur, el mismo jueves.",
+        "type": "text"
+      },
+      {
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media y de Fenómenos USA.",
+        "type": "text"
+      }
+    ],
+    "updatedAt": "2026-12-02T16:24:00.305Z",
+    "id": "ERK97r0kMkYtI3mEwSjx",
+    "slug": "nieve-mayor-de-montana-en-nevada-14-a-20-pulgadas-hoy-en-las-spring-mountains-y-hasta-35-en-las-ruby-mountains"
+  },
+  {
+    "title": "Texas se prepara para el jueves: riesgo Leve de tormentas severas del este de Texas al valle bajo del Misisipi",
+    "titleHtml": "Texas se prepara para el jueves: riesgo Leve de tormentas severas del este de Texas al valle bajo del Misisipi",
+    "tags": [],
+    "categories": [
+      "Actualidad"
+    ],
+    "tag": "",
+    "excerpt": "El SPC pone riesgo Leve de tormentas severas el jueves del este de Texas al valle bajo del Misisipi. Hoy miércoles no hay riesgo severo en el Día 1.",
+    "excerptHtml": "El SPC pone riesgo Leve de tormentas severas el jueves del este de Texas al valle bajo del Misisipi. Hoy miércoles no hay riesgo severo en el Día 1.",
+    "cover": "/img/articulos/31998c3dc2aae871cebe.jpg",
+    "footer": "Perspectiva de tormentas severas del Día 2 del SPC para el jueves. Crédito: Fenómenos Media, sobre el área oficial del SPC del 2 de diciembre.",
+    "footerHtml": "Perspectiva de tormentas severas del Día 2 del SPC para el jueves. Crédito: Fenómenos Media, sobre el área oficial del SPC del 2 de diciembre.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Servicio Meteorológico Nacional (NWS); Centro de Predicción de Tormentas (SPC)"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo que dice hoy el Centro de Predicción de Tormentas",
+        "size": "md",
+        "html": "Lo que dice hoy el Centro de Predicción de Tormentas"
+      },
+      {
+        "type": "text",
+        "html": "El evento nuevo del día no es para hoy: es para mañana. El Centro de Predicción de Tormentas (SPC), en su perspectiva del Día 2 emitida esta mañana (ciclo 0646Z), coloca riesgo Leve (Slight) de tormentas severas el jueves desde el este de Texas hasta el valle bajo del Misisipi. Es un evento en su primer día de seguimiento: hoy miércoles aparece en el mapa del Día 2, mañana pasará al Día 1 con el detalle de horarios y amenazas concretas, y el jueves será el día de impacto."
+      },
+      {
+        "type": "text",
+        "html": "El contraste con hoy es parte de la noticia. La perspectiva del Día 1 de esta mañana (ciclo 0526Z) no marca riesgo de tormentas severas en ninguna parte del país para este miércoles. Es decir: el país tiene hoy un día sin severo organizado, mientras el sistema que traerá las tormentas del jueves todavía se está organizando. Ese es exactamente el momento en el que una perspectiva del Día 2 cumple su función: dar un día completo de anticipación a millones de personas en el este de Texas, Luisiana y el valle bajo del Misisipi para que el jueves no las tome por sorpresa."
+      },
+      {
+        "type": "text",
+        "html": "Este riesgo no aparece de la nada. En el seguimiento de esta semana, el SPC ya había marcado riesgo Leve para el jueves entre Texas y Luisiana en su perspectiva del Día 3, y la señal se mantiene ahora que el evento entra en la ventana del Día 2. Cuando una señal sobrevive el paso de Día 3 a Día 2 sin caerse del mapa, los pronosticadores la tratan como una señal en consolidación, no como un destello de un solo modelo."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/f11295a774b66a874e39.jpg",
+        "caption": "Perspectiva del Día 2 del SPC, ciclo 0700Z, con el este de Texas y el valle bajo del Misisipi en riesgo Leve. Crédito: Fenómenos Media, sobre el área oficial del SPC.",
+        "captionHtml": "Perspectiva del Día 2 del SPC, ciclo 0700Z, con el este de Texas y el valle bajo del Misisipi en riesgo Leve. Crédito: Fenómenos Media, sobre el área oficial del SPC."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa «riesgo Leve» y qué no significa",
+        "size": "md",
+        "html": "Qué significa «riesgo Leve» y qué no significa"
+      },
+      {
+        "type": "text",
+        "html": "Contexto general, con la escala del SPC: la perspectiva de tormentas severas tiene cinco escalones —Marginal, Leve, Aumentado, Moderado y Alto—. El riesgo Leve es el segundo escalón: significa que se esperan tormentas severas aisladas a dispersas, de cobertura limitada, pero capaces de producir daño real donde ocurran: ráfagas de viento dañinas, granizo grande y, según la configuración del día, la posibilidad de tornados aislados. No es el escalón de los brotes grandes, y tampoco es un trámite: la mayoría de los días con daño por tormentas en Estados Unidos ocurren precisamente en días de riesgo Leve y Aumentado, porque son mucho más frecuentes que los días Moderados o Altos."
+      },
+      {
+        "type": "text",
+        "html": "También conviene entender qué es una tormenta «severa» para el SPC. Contexto general: una tormenta se clasifica severa cuando produce vientos de al menos 58 millas por hora, granizo de al menos una pulgada de diámetro o un tornado. La perspectiva del Día 2 no dice todavía cuál de esas amenazas mandará el jueves en Texas: ese desglose —los porcentajes por viento, granizo y tornado— llega con las actualizaciones del Día 1, entre esta noche y mañana. Publicar hoy porcentajes que el SPC aún no ha emitido sería inventar el pronóstico, y en esta casa eso no se hace: lo que hoy está firmado es el área, el día y el escalón."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué el este de Texas y el valle bajo del Misisipi",
+        "size": "md",
+        "html": "Por qué el este de Texas y el valle bajo del Misisipi"
+      },
+      {
+        "type": "text",
+        "html": "Contexto general: el corredor del este de Texas al valle bajo del Misisipi es uno de los escenarios clásicos del tiempo severo de otoño e invierno en Estados Unidos. La receta que los pronosticadores vigilan en esta región combina el retorno de aire húmedo del golfo de México hacia el interior, el paso de un sistema de baja presión con su frente y la cizalladura del viento —el cambio del viento con la altura— que ayuda a que las tormentas se organicen y roten. Cuando esos ingredientes coinciden un jueves de diciembre, el resultado típico es una línea o un conjunto de celdas capaces de ráfagas dañinas y tornados breves, a veces dentro de lluvia intensa que reduce la visibilidad y la anticipación."
+      },
+      {
+        "type": "text",
+        "html": "Diciembre, además, es un mes traicionero en el sur del país: las tormentas llegan con días cortos, a veces de noche, y con una población que asocia «temporada de tornados» solo con la primavera. La temporada severa del sur tiene un segundo pulso en otoño e invierno, y este jueves es un recordatorio de ese calendario real."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/9c49728641983f65d517.jpg",
+        "caption": "Perspectiva del Día 3 del SPC, ciclo 0830Z: la señal del jueves ya venía marcada desde la ventana del Día 3. Crédito: Fenómenos Media, sobre el área oficial del SPC.",
+        "captionHtml": "Perspectiva del Día 3 del SPC, ciclo 0830Z: la señal del jueves ya venía marcada desde la ventana del Día 3. Crédito: Fenómenos Media, sobre el área oficial del SPC."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer entre hoy y el jueves",
+        "size": "md",
+        "html": "Qué hacer entre hoy y el jueves"
+      },
+      {
+        "type": "text",
+        "html": "Recomendaciones generales de seguridad del NWS: el día de anticipación es el recurso más valioso de este pronóstico, y se usa hoy, no el jueves con la tormenta encima. Identifica desde ahora tu refugio: una habitación interior en la planta baja, lejos de ventanas, o el refugio comunitario de tu zona si vives en una casa móvil. Carga el teléfono y ten una forma de recibir avisos que te despierte de noche, porque las tormentas del sur en diciembre no respetan horarios. Asegura objetos sueltos del patio que una ráfaga de 58 millas por hora pueda mover. Y define con tu familia dónde se encuentran si las tormentas llegan con cada quien en un lugar distinto."
+      },
+      {
+        "type": "text",
+        "html": "Mañana, con la perspectiva del Día 1, publicaremos el desglose oficial de amenazas del SPC en cuanto exista. Si el jueves se emiten vigilancias de tormenta severa o de tornado para tu condado, esas vigilancias saldrán como piezas directas en Fenómenos USA el mismo día."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que seguimos vigilando",
+        "size": "md",
+        "html": "Lo que seguimos vigilando"
+      },
+      {
+        "type": "text",
+        "html": "El evento entra mañana en su Día 1 y el jueves en su día de impacto. En los barridos de esta noche y de mañana revisaremos si el riesgo Leve se mantiene, si sube a Aumentado o si el área se mueve hacia el este o el oeste, y publicaremos cada cambio verificado. Mientras tanto, hoy el país sigue con el sistema del Suroeste como frente activo de agua y con la nieve de montaña de Nevada como frente de invierno: el patrón activo de diciembre no da tregua, solo cambia de región."
+      },
+      {
+        "type": "text",
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media y de Fenómenos USA."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-02T16:02:14.275Z",
+    "publishedAt": "2026-12-02T16:02:14.275Z",
+    "updatedAt": "2026-12-02T16:02:14.275Z",
+    "id": "BdBAJB1GFF0rmmdtyhcO",
+    "slug": "texas-se-prepara-para-el-jueves-riesgo-leve-de-tormentas-severas-del-este-de-texas-al-valle-bajo-del-misisipi"
+  },
+  {
+    "title": "El Suroeste bajo el agua hoy: aviso de inundación repentina con amenaza a la vida en Arizona y vigilancias en tres estados",
+    "titleHtml": "El Suroeste bajo el agua hoy: aviso de inundación repentina con amenaza a la vida en Arizona y vigilancias en tres estados",
+    "tags": [],
+    "categories": [
+      "Actualidad"
+    ],
+    "tag": "",
+    "excerpt": "Aviso de inundación repentina con amenaza a la vida en Sycamore Creek, Arizona. Riesgo Leve de lluvia excesiva del WPC y vigilancias en California y Nevada.",
+    "excerptHtml": "Aviso de inundación repentina con amenaza a la vida en Sycamore Creek, Arizona. Riesgo Leve de lluvia excesiva del WPC y vigilancias en California y Nevada.",
+    "cover": "/img/articulos/3c8eb5e123e67a9cb3a2.jpg",
+    "footer": "Perspectiva de lluvia excesiva del Día 1 para Arizona. Crédito: Fenómenos Media, sobre el área oficial del WPC del 2 de diciembre.",
+    "footerHtml": "Perspectiva de lluvia excesiva del Día 1 para Arizona. Crédito: Fenómenos Media, sobre el área oficial del WPC del 2 de diciembre.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Servicio Meteorológico Nacional (NWS); Centro de Predicción Meteorológica (WPC)"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo que está pasando hoy, en los productos oficiales",
+        "size": "md",
+        "html": "Lo que está pasando hoy, en los productos oficiales"
+      },
+      {
+        "type": "text",
+        "html": "El sistema del Suroeste llegó a su día de impacto. El Servicio Meteorológico Nacional (NWS) mantiene esta mañana un aviso de inundación repentina con amenaza a la vida en Sycamore Creek, en el condado de Yavapai, Arizona, con acumulados reportados de 38 a 76 milímetros en la zona y vigencia hasta las 10:00 a. m. EST de hoy. Es el aviso más serio del día en el país: no es una vigilancia ni una posibilidad, es agua ya en movimiento en un cauce concreto, con la etiqueta de amenaza a la vida que el NWS reserva para las situaciones en las que la inundación puede cobrar víctimas si alguien queda expuesto."
+      },
+      {
+        "type": "text",
+        "html": "El contexto regional lo dan dos productos oficiales verificados esta mañana. El Centro de Predicción Meteorológica (WPC) coloca hoy riesgo Leve (Slight) de lluvia excesiva en Arizona —el área cubre aproximadamente entre las longitudes 113,4 y 107,6 oeste y las latitudes 31,1 y 34,8 norte— y riesgo Marginal en el resto del Suroeste, en un área amplia que va del sur de California al oeste de Nuevo México. Y la discusión de precipitación de mesoescala MPD 1608 del WPC, vigente de 0528Z a 1100Z, se concentró en el este de California y el sur de Nevada, con tasas de lluvia de 0,50 a 0,75 pulgadas por hora y acumulados adicionales de 1 a 2 pulgadas o más, con inundación repentina posible. A eso se suman las vigilancias de inundación vigentes para las áreas de Las Vegas, San Diego y Kern, que mantienen a tres estados —Arizona, California y Nevada— bajo el mismo sistema."
+      },
+      {
+        "type": "text",
+        "html": "En total, la verificación de esta mañana contó 343 alertas activas del NWS en todo el país. El Suroeste no es el único frente del día, pero sí es el que tiene el agua como peligro principal y el único con un aviso de amenaza a la vida en las primeras horas."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/7b48600b1af6d31f9b8d.jpg",
+        "caption": "Aviso de inundación repentina con amenaza a la vida en Sycamore Creek, Arizona. Crédito: Fenómenos Media, sobre el aviso del NWS.",
+        "captionHtml": "Aviso de inundación repentina con amenaza a la vida en Sycamore Creek, Arizona. Crédito: Fenómenos Media, sobre el aviso del NWS."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué un cauce del desierto se vuelve mortal en minutos",
+        "size": "md",
+        "html": "Por qué un cauce del desierto se vuelve mortal en minutos"
+      },
+      {
+        "type": "text",
+        "html": "Contexto general: Sycamore Creek es exactamente el tipo de lugar donde el desierto cobra sus víctimas de inundación. Un «creek» en Arizona no es un río permanente como los del este del país: es un cauce que pasa buena parte del año seco o con un hilo de agua, y que está diseñado por la geología para una sola función en días como hoy —mover, en muy poco tiempo, toda el agua que cae sobre su cuenca. El suelo desértico, endurecido y con vegetación escasa, infiltra mal: cuando la lluvia cae a tasas de media a tres cuartos de pulgada por hora, como las que describe la discusión del WPC para la región, una fracción grande de esa agua no entra al suelo, corre por la superficie y se concentra en los cauces."
+      },
+      {
+        "type": "text",
+        "html": "El resultado es una crecida que no se parece a la subida lenta de un río grande. Es una pared de agua, lodo y escombros que baja por el cauce con la lluvia que cayó kilómetros arriba, a veces bajo un cielo ya despejado en el punto donde está la persona. Por eso el NWS puede pasar de vigilancia a aviso con amenaza a la vida en el mismo cauce en cuestión de una hora, y por eso los acumulados de 38 a 76 milímetros —que en un clima húmedo serían una lluvia fuerte más— en el desierto de Arizona son un evento peligroso: no es solo cuánto llueve, es sobre qué suelo y hacia qué cauces corre esa lluvia."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/b049bd9857ad9cf79d15.jpg",
+        "caption": "Vigilancias de inundación vigentes en el sur de Nevada. Crédito: Fenómenos Media, sobre las vigilancias del NWS.",
+        "captionHtml": "Vigilancias de inundación vigentes en el sur de Nevada. Crédito: Fenómenos Media, sobre las vigilancias del NWS."
+      },
+      {
+        "type": "heading",
+        "text": "Vigilancia, aviso y amenaza a la vida: tres escalones distintos",
+        "size": "md",
+        "html": "Vigilancia, aviso y amenaza a la vida: tres escalones distintos"
+      },
+      {
+        "type": "text",
+        "html": "Contexto general, con las definiciones del NWS: conviene no mezclar los tres niveles que hoy conviven en el Suroeste. La vigilancia de inundación —la de Las Vegas, San Diego y Kern— significa que las condiciones favorecen la inundación: es el momento de decidir rutas, revisar planes y no programar actividades en cauces o zonas bajas. El aviso de inundación repentina significa que la inundación ya ocurre o es inminente en un lugar concreto: es el momento de moverse a terreno alto, no de observar. Y la etiqueta de amenaza a la vida dentro de un aviso es el escalón superior de urgencia que el NWS usa cuando la situación puede ser mortal para quien quede en el camino del agua."
+      },
+      {
+        "type": "text",
+        "html": "La perspectiva del WPC añade el mapa de fondo: el riesgo Leve en Arizona quiere decir que la inundación repentina es posible y localizada donde la lluvia se concentre sobre los puntos sensibles; el Marginal del resto del Suroeste marca el borde amplio del sistema. Que hoy convivan los tres productos —perspectiva, vigilancias y un aviso con amenaza a la vida— cuenta la historia completa del día: un sistema amplio, con el núcleo del peligro ya materializado en un cauce de Arizona."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer hoy en Arizona, el sur de California y el sur de Nevada",
+        "size": "md",
+        "html": "Qué hacer hoy en Arizona, el sur de California y el sur de Nevada"
+      },
+      {
+        "type": "text",
+        "html": "Recomendaciones generales de seguridad del NWS: nunca cruces un cauce con agua corriendo, a pie ni en vehículo, aunque parezca poco profundo: la corriente del desierto arrastra piedras y escombros y puede socavar el pavimento bajo una capa de agua aparentemente tranquila. No acampes ni estaciones dentro de cauces secos ni en el fondo de cañones: son las vías por donde bajará el agua. Si el aviso con amenaza a la vida cubre tu zona, muévete a terreno alto de inmediato y no esperes a ver el agua. Y sigue los avisos de tu oficina local del NWS, porque en este tipo de sistema los avisos nuevos aparecen cauce por cauce, con poca anticipación."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que seguimos vigilando",
+        "size": "md",
+        "html": "Lo que seguimos vigilando"
+      },
+      {
+        "type": "text",
+        "html": "El aviso de Sycamore Creek vence a las 10:00 a. m. EST, pero el sistema sigue activo el resto del día: quedan las vigilancias de Las Vegas, San Diego y Kern, el riesgo Leve del WPC sobre Arizona y la discusión de mesoescala sobre el este de California y el sur de Nevada. En los barridos del mediodía y de la noche revisaremos si aparecen avisos nuevos, si las vigilancias se extienden o se retiran y cómo cierra el día de impacto del sistema del Suroeste. Cualquier cambio entra el mismo día en Fenómenos USA y en esta web."
+      },
+      {
+        "type": "text",
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media y de Fenómenos USA."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-02T15:47:27.457Z",
+    "publishedAt": "2026-12-02T15:47:27.457Z",
+    "updatedAt": "2026-12-02T15:47:27.457Z",
+    "id": "H3VN6GmskbqdEt3FhSZk",
+    "slug": "el-suroeste-bajo-el-agua-hoy-aviso-de-inundacion-repentina-con-amenaza-a-la-vida-en-arizona-y-vigilancias-en-tres-estados"
+  },
+  {
+    "title": "Perspectiva de Lluvias Significativas — Caribe · miércoles 2 de diciembre (edición de la mañana)",
+    "titleHtml": "Perspectiva de Lluvias Significativas — Caribe · miércoles 2 de diciembre (edición de la mañana)",
+    "tags": [],
+    "categories": [
+      "Fenómenos Caribe"
+    ],
+    "tag": "",
+    "excerpt": "",
+    "excerptHtml": "",
+    "cover": "/img/articulos/8dfe770da86b499939e6.jpg",
+    "footer": "Perspectiva de Lluvias Significativas (V0.1) de este miércoles para el Caribe. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "footerHtml": "Perspectiva de Lluvias Significativas (V0.1) de este miércoles para el Caribe. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Fenómenos Media — Severe Weather Lab, con datos del superensamble"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "La lectura de la mañana",
+        "size": "md",
+        "html": "<b>La lectura de la mañana</b>"
+      },
+      {
+        "type": "text",
+        "html": "La Perspectiva de Lluvias Significativas de este miércoles deja a todo el Caribe en el piso de la escala (Mínimo, 1 de 6): el campo del superensamble viene claro sobre Cuba, Jamaica, Puerto Rico y República Dominicana, sin ninguna zona sobre el piso y con probabilidad de superar 25 mm en 24 horas en cero o cerca de cero en toda la red insular. El mapa va limpio, sin áreas pintadas."
+      },
+      {
+        "type": "text",
+        "html": "República Dominicana y Puerto Rico se leen hoy desde el REFS, su fuente de producto: Santo Domingo promedia 7,5 mm, Samaná 4,8 mm y San Juan 1,5 mm, todos bajo el piso de la escala, y el Servicio Meteorológico Nacional en San Juan no mantiene avisos activos para Puerto Rico. La única señal declarada en vigilancia es Samaná para mañana (Día 2), donde el conjunto europeo se acerca al piso (media de 11,9 mm) sin respaldo del resto de fuentes: no levanta nivel y se revisará con el ciclo siguiente. El Día 2 se mantiene en Mínimo en todo el Caribe."
+      },
+      {
+        "type": "text",
+        "html": "Esta perspectiva clasifica solo con el superensamble (gran ensamble) y la tabla V0.1 del producto: probabilidad de superar 25 mm en 24 horas cruzada con la intensidad condicional de los miembros que superan ese umbral. Los demás modelos se citan solo como apoyo declarado, nunca como fuente del nivel. Es un producto de Fenómenos Media — Severe Weather Lab; no sustituye los avisos oficiales de los servicios meteorológicos nacionales."
+      },
+      {
+        "type": "text",
+        "html": "<b>La próxima actualización de este mapa llega tras el barrido de las 8:00 p. m. (hora de Toronto).</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Sigue la cobertura completa en la página de Facebook de Fenómenos Media.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-02T11:33:35.308Z",
+    "publishedAt": "2026-12-02T11:33:35.308Z",
+    "updatedAt": "2026-12-02T11:33:35.308Z",
+    "id": "poP3EZwqFiAlQVgScug7",
+    "slug": "perspectiva-de-lluvias-significativas-caribe-miercoles-2-de-diciembre-edicion-de-la-manana"
+  },
+  {
+    "title": "Perspectiva de Lluvias Significativas — Centroamérica · miércoles 2 de diciembre (edición de la mañana)",
+    "titleHtml": "Perspectiva de Lluvias Significativas — Centroamérica · miércoles 2 de diciembre (edición de la mañana)",
+    "tags": [],
+    "categories": [
+      "Fenómenos Centroamerica"
+    ],
+    "tag": "",
+    "excerpt": "",
+    "excerptHtml": "",
+    "cover": "/img/articulos/dcc6dff00dfde83a7b2b.jpg",
+    "footer": "Perspectiva de Lluvias Significativas (V0.1) de este miércoles para Centroamérica. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "footerHtml": "Perspectiva de Lluvias Significativas (V0.1) de este miércoles para Centroamérica. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Fenómenos Media — Severe Weather Lab, con datos del superensamble"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "La lectura de la mañana",
+        "size": "md",
+        "html": "<b>La lectura de la mañana</b>"
+      },
+      {
+        "type": "text",
+        "html": "La Perspectiva de Lluvias Significativas de este miércoles deja a toda Centroamérica en el piso de la escala (Mínimo, 1 de 6). Dos zonas traen lavado pintado en el mapa, ambas dentro de la banda Mínimo del campo: Panamá, con media de 11,3 mm en el superensamble, y la costa Caribe de Nicaragua, con 9,5 mm. En ninguna la probabilidad de superar 25 mm en 24 horas alcanza el 10 % (percentil 90 de 21,7 mm en Panamá y 15,5 mm en Nicaragua Caribe), así que la tabla V0.1 mantiene el nivel en el piso."
+      },
+      {
+        "type": "text",
+        "html": "Las dos quedan declaradas como señales en vigilancia. En Panamá hay divergencia entre familias: el conjunto estadounidense ve en solitario un evento más húmedo (media de 24,0 mm), pero el superensamble — la única fuente que clasifica en esta perspectiva — queda en 11,3 mm. En Nicaragua Caribe la señal estadounidense apunta al jueves (Día 2, media de 19,6 mm en ese conjunto), también en solitario; el superensamble marca 8,9 mm para ese día y el nivel sigue en Mínimo. Las vigilancias de días anteriores sobre Costa Rica y el Caribe de Guatemala se disolvieron sin llegar a nivel."
+      },
+      {
+        "type": "text",
+        "html": "Esta perspectiva clasifica solo con el superensamble (gran ensamble) y la tabla V0.1 del producto: probabilidad de superar 25 mm en 24 horas cruzada con la intensidad condicional de los miembros que superan ese umbral. Los demás modelos se citan solo como apoyo declarado, nunca como fuente del nivel. Es un producto de Fenómenos Media — Severe Weather Lab; no sustituye los avisos oficiales de los servicios meteorológicos nacionales."
+      },
+      {
+        "type": "text",
+        "html": "<b>La próxima actualización de este mapa llega tras el barrido de las 8:00 p. m. (hora de Toronto).</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Sigue la cobertura completa en la página de Facebook de Fenómenos Media.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-02T11:25:13.206Z",
+    "publishedAt": "2026-12-02T11:25:13.206Z",
+    "updatedAt": "2026-12-02T11:25:13.206Z",
+    "id": "TdeOZlBh6BV4gc4xZ0d9",
+    "slug": "perspectiva-de-lluvias-significativas-centroamerica-miercoles-2-de-diciembre-edicion-de-la-manana"
+  },
+  {
+    "title": "Perspectiva de Lluvias Significativas — México · miércoles 2 de diciembre (edición de la mañana)",
+    "titleHtml": "Perspectiva de Lluvias Significativas — México · miércoles 2 de diciembre (edición de la mañana)",
+    "tags": [],
+    "categories": [
+      "Fenómenos México"
+    ],
+    "tag": "",
+    "excerpt": "",
+    "excerptHtml": "",
+    "cover": "/img/articulos/759c3e85701c5337b5c5.jpg",
+    "footer": "Perspectiva de Lluvias Significativas (V0.1) de este miércoles para México. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "footerHtml": "Perspectiva de Lluvias Significativas (V0.1) de este miércoles para México. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Fenómenos Media — Severe Weather Lab, con datos del superensamble"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "La lectura de la mañana",
+        "size": "md",
+        "html": "<b>La lectura de la mañana</b>"
+      },
+      {
+        "type": "text",
+        "html": "La Perspectiva de Lluvias Significativas de este miércoles deja a todo México en el piso de la escala (Mínimo, 1 de 6). El evento del noroeste terminó: Baja California norte bajó a una media de 4,4 mm en el superensamble y su ventana de ayer cerró sin nueva señal. La única zona con lavado pintado en el mapa es Sonora norte, donde el superensamble promedia 11,2 mm en 24 horas — dentro de la banda Mínimo — y la probabilidad de superar 25 mm queda por debajo del 10 % (el percentil 90 es 17,8 mm), así que la tabla V0.1 no levanta el nivel."
+      },
+      {
+        "type": "text",
+        "html": "Sonora queda declarada como señal en vigilancia, bajo el piso en la fuente primaria: el conjunto europeo ve algo más (media de 15,1 mm) y los modelos deterministas marcan valores en banda baja, pero la perspectiva clasifica solo con el superensamble y ahí la zona no cruza. Para mañana (Día 2) el panorama se seca por completo en el noroeste — Sonora cae a 0,3 mm en el superensamble — y el nivel se mantiene en Mínimo en todo el país."
+      },
+      {
+        "type": "text",
+        "html": "Esta perspectiva clasifica solo con el superensamble (gran ensamble) y la tabla V0.1 del producto: probabilidad de superar 25 mm en 24 horas cruzada con la intensidad condicional de los miembros que superan ese umbral. Los demás modelos se citan solo como apoyo declarado, nunca como fuente del nivel. Es un producto de Fenómenos Media — Severe Weather Lab; no sustituye los avisos oficiales del SMN."
+      },
+      {
+        "type": "text",
+        "html": "<b>La próxima actualización de este mapa llega tras el barrido de las 8:00 p. m. (hora de Toronto).</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Sigue la cobertura completa en la página de Facebook de Fenómenos Media.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-02T11:21:58.967Z",
+    "publishedAt": "2026-12-02T11:21:58.967Z",
+    "updatedAt": "2026-12-02T11:21:58.967Z",
+    "id": "vd8WheFlbg2yPyBSFPNh",
+    "slug": "perspectiva-de-lluvias-significativas-mexico-miercoles-2-de-diciembre-edicion-de-la-manana"
+  },
+  {
+    "title": "Perspectiva de Lluvias Significativas — Caribe · martes 1 de diciembre (edición de la noche)",
+    "titleHtml": "Perspectiva de Lluvias Significativas — Caribe · martes 1 de diciembre (edición de la noche)",
+    "tags": [],
+    "categories": [
+      "Fenómenos Caribe"
+    ],
+    "tag": "",
+    "excerpt": "",
+    "excerptHtml": "",
+    "cover": "/img/articulos/794523f2b98f973b69cd.jpg",
+    "footer": "Perspectiva de Lluvias Significativas (V0.1) de este martes para el Caribe, edición de la noche. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "footerHtml": "Perspectiva de Lluvias Significativas (V0.1) de este martes para el Caribe, edición de la noche. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Fenómenos Media — Severe Weather Lab, con datos del superensamble"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "La lectura de la noche",
+        "size": "md",
+        "html": "La lectura de la noche"
+      },
+      {
+        "type": "text",
+        "html": "La edición de la noche de la Perspectiva de Lluvias Significativas cierra el día con todo el Caribe en el piso de la escala (Mínimo, 1 de 6): Cuba, Jamaica, Puerto Rico y República Dominicana quedan sin zonas sobre el piso. La lectura más alta de la región es el nordeste dominicano (Samaná, 7–9 mm en 24 horas), todavía por debajo del piso de Leve, en un régimen seco dominado por los alisios y con la temporada de huracanes ya cerrada. Puerto Rico cierra además sin avisos activos del NWS."
+      },
+      {
+        "type": "text",
+        "html": "Esta perspectiva clasifica solo con el superensamble (gran ensamble, ciclo 2026120106) y la tabla V0.1 del producto: probabilidad de superar 25 mm en 24 horas cruzada con la intensidad condicional de los miembros que superan ese umbral. Es un producto de Fenómenos Media — Severe Weather Lab; no sustituye los avisos oficiales de los servicios meteorológicos nacionales."
+      },
+      {
+        "type": "text",
+        "html": "La próxima actualización de este mapa llega tras el barrido de las 6:00 a. m. del miércoles (hora de Toronto)."
+      },
+      {
+        "type": "text",
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-02T03:05:40.155Z",
+    "publishedAt": "2026-12-02T03:05:40.155Z",
+    "updatedAt": "2026-12-02T03:05:40.155Z",
+    "id": "Og2CULledpTk8yUVnqzF",
+    "slug": "perspectiva-de-lluvias-significativas-caribe-martes-1-de-diciembre-edicion-de-la-noche"
+  },
+  {
+    "title": "Perspectiva de Lluvias Significativas — Centroamérica · martes 1 de diciembre (edición de la noche)",
+    "titleHtml": "Perspectiva de Lluvias Significativas — Centroamérica · martes 1 de diciembre (edición de la noche)",
+    "tags": [],
+    "categories": [
+      "Fenómenos Centroamerica"
+    ],
+    "tag": "",
+    "excerpt": "",
+    "excerptHtml": "",
+    "cover": "/img/articulos/31b5347b9504088baac9.jpg",
+    "footer": "Perspectiva de Lluvias Significativas (V0.1) de este martes para Centroamérica, edición de la noche. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "footerHtml": "Perspectiva de Lluvias Significativas (V0.1) de este martes para Centroamérica, edición de la noche. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Fenómenos Media — Severe Weather Lab, con datos del superensamble"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "La lectura de la noche",
+        "size": "md",
+        "html": "La lectura de la noche"
+      },
+      {
+        "type": "text",
+        "html": "La edición de la noche de la Perspectiva de Lluvias Significativas deja a toda Centroamérica en el piso de la escala (Mínimo, 1 de 6): ninguna zona de la región supera los criterios de lluvia significativa de la tabla V0.1."
+      },
+      {
+        "type": "text",
+        "html": "La novedad de la noche está en Panamá y es de Día 2: para el miércoles, los dos conjuntos de la División ya coinciden en Leve en la firma por bandas de lluvia (medias de 14 mm el europeo y 17 mm el estadounidense). En esta Perspectiva, que mide lluvia significativa de 25 mm o más, Panamá se mantiene en Mínimo — las dos lecturas miden cosas distintas y así se declara. Costa Rica sigue en vigilancia sin firma, con su señal de un solo conjunto más débil que al mediodía, y el Caribe de Guatemala entra en vigilancia con una señal nueva también de un solo conjunto."
+      },
+      {
+        "type": "text",
+        "html": "Esta perspectiva clasifica solo con el superensamble (gran ensamble, ciclo 2026120106) y la tabla V0.1 del producto: probabilidad de superar 25 mm en 24 horas cruzada con la intensidad condicional de los miembros que superan ese umbral. Es un producto de Fenómenos Media — Severe Weather Lab; no sustituye los avisos oficiales de los servicios meteorológicos nacionales."
+      },
+      {
+        "type": "text",
+        "html": "La próxima actualización de este mapa llega tras el barrido de las 6:00 a. m. del miércoles (hora de Toronto)."
+      },
+      {
+        "type": "text",
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-02T02:59:17.489Z",
+    "publishedAt": "2026-12-02T02:59:17.489Z",
+    "updatedAt": "2026-12-02T02:59:17.489Z",
+    "id": "4e1u96I0FVtfRDzMijA7",
+    "slug": "perspectiva-de-lluvias-significativas-centroamerica-martes-1-de-diciembre-edicion-de-la-noche"
+  },
+  {
+    "title": "Perspectiva de Lluvias Significativas — México · martes 1 de diciembre (edición de la noche)",
+    "titleHtml": "Perspectiva de Lluvias Significativas — México · martes 1 de diciembre (edición de la noche)",
+    "tags": [],
+    "categories": [
+      "Fenómenos México"
+    ],
+    "tag": "",
+    "excerpt": "",
+    "excerptHtml": "",
+    "cover": "/img/articulos/aeb2afa4e3d30e510f7d.jpg",
+    "footer": "Perspectiva de Lluvias Significativas (V0.1) de este martes para México, edición de la noche. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "footerHtml": "Perspectiva de Lluvias Significativas (V0.1) de este martes para México, edición de la noche. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Fenómenos Media — Severe Weather Lab, con datos del superensamble"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "La lectura de la noche",
+        "size": "md",
+        "html": "La lectura de la noche"
+      },
+      {
+        "type": "text",
+        "html": "La edición de la noche de la Perspectiva de Lluvias Significativas mantiene a Baja California norte en nivel Alto (4 de 6): es el tercer barrido del día con la misma lectura, con el núcleo de lluvia más intensa sobre el norte del estado y áreas menores anidadas de Elevado, Leve y Mínimo a su alrededor, incluida el área Leve del norte de Sonora. El resto de México queda en el piso de la escala (Mínimo)."
+      },
+      {
+        "type": "text",
+        "html": "Para el Día 2 (miércoles) el sistema sale de la región: las lecturas del noroeste bajan al piso y la perspectiva de mañana parte de Mínimo en Baja California y Sonora."
+      },
+      {
+        "type": "text",
+        "html": "Esta perspectiva clasifica solo con el superensamble (gran ensamble, ciclo 2026120106) y la tabla V0.1 del producto: probabilidad de superar 25 mm en 24 horas cruzada con la intensidad condicional de los miembros que superan ese umbral. Es un producto de Fenómenos Media — Severe Weather Lab; no sustituye los avisos oficiales del SMN."
+      },
+      {
+        "type": "text",
+        "html": "La próxima actualización de este mapa llega tras el barrido de las 6:00 a. m. del miércoles (hora de Toronto)."
+      },
+      {
+        "type": "text",
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-02T01:44:12.346Z",
+    "publishedAt": "2026-12-02T01:44:12.346Z",
+    "updatedAt": "2026-12-02T01:44:12.346Z",
+    "id": "KcIz6oQDihvLxsiSZ0Pc",
+    "slug": "perspectiva-de-lluvias-significativas-mexico-martes-1-de-diciembre-edicion-de-la-noche"
+  },
+  {
     "title": "El río Skokomish sube a inundación moderada en Washington y la costa espera la marea alta de hoy",
     "titleHtml": "El río Skokomish sube a inundación moderada en Washington y la costa espera la marea alta de hoy",
     "tags": [],
