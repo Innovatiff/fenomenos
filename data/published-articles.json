@@ -1,5 +1,457 @@
 [
   {
+    "title": "Un tornado fuerte es posible hoy en el este de Texas y el noroeste de Luisiana: el SPC mantiene el riesgo Potenciado",
+    "titleHtml": "Un tornado fuerte es posible hoy en el este de Texas y el noroeste de Luisiana: el SPC mantiene el riesgo Potenciado",
+    "tags": [],
+    "categories": [
+      "Actualidad"
+    ],
+    "tag": "",
+    "excerpt": "El SPC mantiene hoy riesgo Potenciado en el este de Texas y el noroeste de Luisiana, con varios tornados posibles y la posibilidad de un tornado fuerte.",
+    "excerptHtml": "El SPC mantiene hoy riesgo Potenciado en el este de Texas y el noroeste de Luisiana, con varios tornados posibles y la posibilidad de un tornado fuerte.",
+    "cover": "/img/articulos/ff9b72c4ffc471da5cb5.jpg",
+    "footer": "Portada: Perspectiva del Día 1 del SPC, ciclo 1300Z del 3 de diciembre, con el área Potenciada sobre el este de Texas y el extremo noroeste de Luisiana. Crédito: Fenómenos Media, sobre el área oficial del SPC.",
+    "footerHtml": "Portada: Perspectiva del Día 1 del SPC, ciclo 1300Z del 3 de diciembre, con el área Potenciada sobre el este de Texas y el extremo noroeste de Luisiana. Crédito: Fenómenos Media, sobre el área oficial del SPC.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Centro de Predicción de Tormentas (SPC) — Perspectiva del Día 1, ciclos 0548Z y 1257Z del 3 de diciembre de 2026",
+      "Centro de Predicción Meteorológica (WPC) — Discusión de Lluvia Excesiva del 3 de diciembre de 2026",
+      "Servicio Meteorológico Nacional (NWS) — recomendaciones generales de seguridad ante tornados e inundaciones"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo que cambió hoy: de riesgo Leve a riesgo Potenciado",
+        "size": "md",
+        "html": "Lo que cambió hoy: de riesgo Leve a riesgo Potenciado"
+      },
+      {
+        "type": "text",
+        "html": "El evento que ayer seguíamos como riesgo Leve para el jueves hoy es un evento de Día 1 con un escalón más alto. El Centro de Predicción de Tormentas (SPC), en su perspectiva del Día 1 emitida a las 12:48 a. m. EST (ciclo 0548Z, pronosticadores Broyles y Halbert) y confirmada en la actualización de las 7:57 a. m. EST (ciclo 1257Z, Smith y Moore), coloca riesgo Potenciado —Enhanced, 3 de 5— en partes del este de Texas y el extremo noroeste de Luisiana. El resumen oficial habla de tormentas severas con tornados, ráfagas dañinas y granizo en el este de Texas hacia el noroeste de Luisiana, incluidos los valles bajo del Misisipi y del Sabine."
+      },
+      {
+        "type": "text",
+        "html": "La actualización de la mañana no bajó la señal: la sostuvo. El SPC describe varios tornados posibles, incluida la posibilidad de un tornado fuerte o dos, con el riesgo de todos los peligros presente desde el final de la mañana, enfocado sobre todo en la tarde y con una amenaza aislada que puede continuar temprano en la noche hacia el río Misisipi y el sur de Misisipi. El corredor de mayor preocupación que señalaba el ciclo de la madrugada va de Shreveport hacia Houston."
+      },
+      {
+        "type": "text",
+        "html": "Ayer publicamos que el jueves llegaba con riesgo Leve y que el desglose de amenazas llegaría con el Día 1. Ese desglose ya existe, y es más serio que el escalón de ayer: cuando el SPC sube un área de Leve a Potenciado el día del impacto, está diciendo que la configuración atmosférica verificada esta mañana sostiene tormentas severas más organizadas y con mayor cobertura de lo que se firmaba ayer."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/16420ecfa7f82d0ad87b.jpg",
+        "caption": "Perspectiva del Día 1 del SPC, ciclo 0548Z del 3 de diciembre. Crédito: Fenómenos Media, sobre el área oficial del SPC.",
+        "captionHtml": "<b>Perspectiva del Día 1 del SPC, ciclo 0548Z del 3 de diciembre. Crédito: Fenómenos Media, sobre el área oficial del SPC.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Los ingredientes que el SPC verificó esta mañana",
+        "size": "md",
+        "html": "<b>Los ingredientes que el SPC verificó esta mañana</b>"
+      },
+      {
+        "type": "text",
+        "html": "La actualización 1257Z cita valores concretos, y son los que explican la subida de nivel. La energía disponible para las tormentas (MLCAPE) se sitúa entre 1.000 y 1.500 J/kg, con puntos de rocío de 65 a 70 °F: aire cálido y húmedo del golfo en superficie, suficiente para sostener corrientes ascendentes fuertes en diciembre. Sobre ese aire actúa el viento organizado con la altura: el ciclo de la madrugada midió un chorro de 850 mb de 40 a 55 nudos, helicidad relativa a la tormenta de 0 a 3 km de 250 a 350 m²/s² y cizalladura de 0 a 6 km de 45 a 50 nudos."
+      },
+      {
+        "type": "text",
+        "html": "Contexto general: esa combinación —humedad, energía y cizalladura con giro en niveles bajos— es la receta clásica de las supercélulas. Una supercélula es una tormenta con una corriente ascendente que rota; esa rotación es la que alarga su vida, separa sus corrientes y, cuando la rotación baja se concentra, puede producir tornados, incluidos tornados fuertes. La helicidad alta cerca del suelo es, precisamente, el ingrediente que los pronosticadores miran cuando quieren saber si una supercélula puede convertir su rotación en un tornado significativo y no solo en granizo o viento en línea recta."
+      },
+      {
+        "type": "text",
+        "html": "El SPC también señaló que el modelo de alta resolución HRRR concentra el mayor riesgo en el corredor de Shreveport hacia Houston. Eso no convierte el pronóstico en una trayectoria exacta —ningún modelo dice en qué condado caerá un tornado—, pero sí ayuda a entender por qué el área Potenciada se dibuja donde se dibuja y no más al oeste o más al norte."
+      },
+      {
+        "type": "heading",
+        "text": "El otro frente del mismo día: lluvia excesiva en el sureste de Luisiana",
+        "size": "md",
+        "html": "<b>El otro frente del mismo día: lluvia excesiva en el sureste de Luisiana</b>"
+      },
+      {
+        "type": "text",
+        "html": "El mismo sistema que organiza las tormentas severas trae un riesgo de agua. La Discusión de Lluvia Excesiva del WPC de las 3:10 a. m. EST mantiene para hoy un riesgo Leve (Slight) de lluvia excesiva en el sureste de Luisiana, el sur de Misisipi y el sur de Alabama, con un Marginal que se extiende del este de Texas al Medio Sur. El propio WPC declara que la confianza en ese riesgo Leve bajó y que el área puede recortarse: es una señal en vigilancia, no una certeza, y así la presentamos."
+      },
+      {
+        "type": "text",
+        "html": "Contexto general: severo y lluvia excesiva suelen compartir sistema porque comparten ingredientes: humedad profunda y tormentas que se regeneran sobre el mismo corredor. Donde una supercélula produce un tornado en minutos, un tren de tormentas puede dejar acumulados que anegan calles bajas en horas. Por eso, en un día como hoy, el refugio contra tornados y la precaución contra el agua en la vía son dos caras de la misma jornada."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/1758d94d23cc8bf04cf1.jpg",
+        "caption": "Riesgo de lluvia excesiva del Día 1 del WPC para el 3 de diciembre. Crédito: Fenómenos Media, sobre el área oficial del WPC.",
+        "captionHtml": "<b>Riesgo de lluvia excesiva del Día 1 del WPC para el 3 de diciembre. Crédito: Fenómenos Media, sobre el área oficial del WPC.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer hoy en el este de Texas y el noroeste de Luisiana",
+        "size": "md",
+        "html": "<b>Qué hacer hoy en el este de Texas y el noroeste de Luisiana</b>"
+      },
+      {
+        "type": "text",
+        "html": "Recomendaciones generales de seguridad del NWS: ten identificado desde esta mañana tu refugio —una habitación interior en la planta baja, lejos de ventanas, o un refugio reforzado— y no esperes a ver la tormenta para decidirlo. Mantén una forma de recibir avisos que funcione con el teléfono en silencio y que te despierte si la amenaza se extiende a la noche. Si se emite un aviso de tornado para tu condado, ve al refugio de inmediato: en un día con posibilidad de tornado fuerte, los minutos de anticipación se usan para estar bajo techo reforzado, no para grabar el cielo. Si vives en una casa móvil dentro del área Potenciada, identifica hoy un edificio sólido cercano al que puedas trasladarte antes de que lleguen las tormentas de la tarde. Y no cruces carreteras con agua: el frente de lluvia excesiva del sureste de Luisiana y el sur de Misisipi hace que una vía anegada sea un riesgo real el mismo día del riesgo de tornado."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que seguimos vigilando",
+        "size": "md",
+        "html": "<b>Lo que seguimos vigilando</b>"
+      },
+      {
+        "type": "text",
+        "html": "El SPC emitirá su próximo ciclo del Día 1 a las 1630Z. Vigilaremos si el área Potenciada se mantiene, se mueve o se amplía, si se emiten vigilancias de tornado o de tormenta severa, y cómo evoluciona el riesgo Leve de lluvia excesiva del WPC, cuya confianza hoy bajó. Para mañana viernes, el SPC solo marca por ahora riesgo Marginal en Misisipi, Alabama, Tennessee y Georgia, y para el sábado el WPC ya señala otro sistema con riesgo Leve de lluvia excesiva en el sureste de Oklahoma, el noreste de Texas y el sur de Arkansas: el patrón activo continúa, y cada cambio verificado se publicará. Sigue la cobertura completa en la página de Facebook de Fenómenos Media y de Fenómenos USA."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-03T15:57:15.541Z",
+    "publishedAt": "2026-12-03T15:57:15.541Z",
+    "updatedAt": "2026-12-03T15:57:15.541Z",
+    "id": "IBpcC6MNo4SXzBT741bd",
+    "slug": "un-tornado-fuerte-es-posible-hoy-en-el-este-de-texas-y-el-noroeste-de-luisiana-el-spc-mantiene-el-riesgo-potenciado"
+  },
+  {
+    "title": "Centroamérica firma lluvia Leve: el Caribe de Nicaragua espera de 12 a 25 mm el jueves y Panamá reconfirma su Leve de hoy",
+    "titleHtml": "Centroamérica firma lluvia Leve: el Caribe de Nicaragua espera de 12 a 25 mm el jueves y Panamá reconfirma su Leve de hoy",
+    "tags": [],
+    "categories": [
+      "Fenómenos Centroamerica"
+    ],
+    "tag": "",
+    "excerpt": "La División firma lluvia Leve para el Caribe de Nicaragua el jueves (12 a 25 mm) y Panamá reconfirma su Leve de hoy con acuerdo completo de los conjuntos.",
+    "excerptHtml": "La División firma lluvia Leve para el Caribe de Nicaragua el jueves (12 a 25 mm) y Panamá reconfirma su Leve de hoy con acuerdo completo de los conjuntos.",
+    "cover": "/img/articulos/e086012b4c171ec99625.jpg",
+    "footer": "Nivel Leve firmado para la costa Caribe de Nicaragua el jueves. Crédito: Fenómenos Media — División de Análisis Meteorológico, sobre el campo del superensamble.",
+    "footerHtml": "Nivel Leve firmado para la costa Caribe de Nicaragua el jueves. Crédito: Fenómenos Media — División de Análisis Meteorológico, sobre el campo del superensamble.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Fenómenos Media — División de Análisis Meteorológico"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo nuevo del mediodía: dos firmas Leve donde esta mañana no había ninguna",
+        "size": "md",
+        "html": "<b>Lo nuevo del mediodía: dos firmas Leve donde esta mañana no había ninguna</b>"
+      },
+      {
+        "type": "text",
+        "html": "El barrido regional del mediodía de hoy cambió el mapa de Centroamérica. Esta mañana, la División no firmó ningún nivel por encima del Mínimo en toda la red: las dos señales de la región —Panamá y el Caribe de Nicaragua— quedaban bajo el piso en la fuente primaria. Con el ciclo nuevo del gran ensamble (superensamble, ciclo 2026120200), las dos cruzan el piso y firman Leve, cada una en su día. En Panamá, el Leve es hoy, miércoles: el gran ensamble promedia 15,7 mm en 24 horas (mediana 15,3; percentil 90 de 27,4), y esta vez el acuerdo es completo: el conjunto europeo acompaña con 14,3 mm y el estadounidense con 23,8 mm, los tres en la misma banda. La salvedad con la que el nivel de Panamá amaneció —la fuente primaria a 0,7 mm bajo el piso, con un solo conjunto en solitario— quedó levantada al mediodía: el evento de hoy tiene respaldo pleno en su propia ventana.<br><br>En el Caribe de Nicaragua, el Leve es mañana, jueves (ventana de 12Z del 3 de diciembre a 12Z del 4 de diciembre), y es una firma nueva: el gran ensamble promedia 15,6 mm (mediana 14,1; percentil 90 de 30,1, con los 113 miembros del ciclo), lo que en la banda de la casa se espera como de 12 a 25 mm en Bluefields, Puerto Cabezas y la costa Caribe, con chubascos que pueden anegar calles bajas y hacer crecer arroyos. El conjunto estadounidense acompaña con 20,7 mm; el europeo queda más bajo, con 9,0 mm, y ese desacuerdo queda declarado en la firma: el nivel lo firma la fuente primaria —el gran ensamble— con el estadounidense de acuerdo, no por unanimidad. Hoy, en cambio, la misma costa queda en Mínimo, con 6,1 mm en el gran ensamble: el día de lluvia de Nicaragua es mañana, no hoy."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/7529e36674cface33222.jpg",
+        "caption": "Media del gran ensamble (ciclo 2026120200) para hoy: el Caribe insular limpio y el núcleo húmedo al sur, sobre Panamá. Crédito: Fenómenos Media — Severe Weather Lab, datos del superensamble.",
+        "captionHtml": "<b>Media del gran ensamble (ciclo 2026120200) para hoy: el Caribe insular limpio y el núcleo húmedo al sur, sobre Panamá. Crédito: Fenómenos Media — Severe Weather Lab, datos del superensamble.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué estas dos firmas no son el mismo producto que la Perspectiva de esta mañana",
+        "size": "md",
+        "html": "<b>Por qué estas dos firmas no son el mismo producto que la Perspectiva de esta mañana</b>"
+      },
+      {
+        "type": "text",
+        "html": "Esta mañana publicamos la Perspectiva de Lluvias Significativas (PLS) de Centroamérica con nivel Mínimo en toda la región, y no hay contradicción entre esa pieza y esta. Son dos productos que miden cosas distintas, y la diferencia se declara siempre que conviven: la PLS clasifica con la tabla V0.1 sobre el umbral de lluvia significativa de 25 mm en 24 horas; la firma de la División que recoge este artículo clasifica por bandas de lluvia desde 12 mm. Un día de 15 a 16 mm en el superensamble —el de Panamá hoy y el del Caribe de Nicaragua mañana— firma Leve en la escala de bandas de la División y, a la vez, no alcanza el umbral de 25 mm que mueve la PLS. Por eso la PLS de esta mañana se mantiene como se publicó, y su próxima actualización llegará tras el barrido de las 8:00 de la noche con el ciclo nuevo: si el campo del superensamble mueve alguna zona sobre el umbral de la PLS, esa actualización lo dirá con su propia tabla.<br><br>La distinción importa para quien lee desde la región. El Leve de bandas no es un aviso oficial ni lo sustituye: es la lectura firmada de la División de Análisis Meteorológico de Fenómenos Media sobre cuánto lloverá y dónde, construida solo con el superensamble como fuente de la categoría. Para Panamá, el día firmado es hoy y la ventana ya está en curso; para el Caribe de Nicaragua, la firma es un anticipo con un día de margen, que es exactamente el uso que debe dársele: decidir hoy lo que mañana la lluvia no dejará decidir."
+      },
+      {
+        "type": "heading",
+        "text": "El resto de la región: el Caribe insular limpio y Sonora en vigilancia",
+        "size": "md",
+        "html": "<b>El resto de la región: el Caribe insular limpio y Sonora en vigilancia</b>"
+      },
+      {
+        "type": "text",
+        "html": "Fuera de las dos firmas, el mediodía deja la red en calma. República Dominicana y Puerto Rico firman Mínimo, bajo el piso, desde el REFS —su fuente de producto— en las dos ventanas: Santo Domingo promedia 7,5 mm hoy y 5,2 mm mañana, Samaná 4,8 y 2,9, San Juan 3,5 mm mañana; la señal que el conjunto europeo insinuaba sobre Samaná se disolvió en la fuente de firma, y el NWS de San Juan no mantiene avisos activos para Puerto Rico. Cuba, Jamaica, Honduras, El Salvador y el Pacífico de Nicaragua quedan bajo el piso en el gran ensamble, y la señal de Costa Rica para mañana sube (7,0 mm) sin acercarse a firma.<br><br>En México, el punto de vigilancia de la tarde es Sonora norte: el gran ensamble bajó a 9,5 mm y firma Mínimo, pero los dos conjuntos —europeo con 13,1 mm y estadounidense con 13,0 mm— coinciden hoy en la banda Leve. Manda la fuente primaria: no se firma Leve con el superensamble bajo el piso, y el desacuerdo queda declarado en los dos sentidos. Si el ciclo de la noche mueve el gran ensamble sobre 12 mm, Sonora firmará en su ventana; mientras tanto, el evento del noroeste mexicano se da por terminado, con Baja California norte en Mínimo y los avisos de ayer ya vencidos."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer en el Caribe de Nicaragua entre hoy y el jueves",
+        "size": "md",
+        "html": "<b>Qué hacer en el Caribe de Nicaragua entre hoy y el jueves</b>"
+      },
+      {
+        "type": "text",
+        "html": "Recomendaciones generales de seguridad: con de 12 a 25 mm esperados en una costa de ríos cortos y drenaje limitado, el riesgo práctico del jueves no es el acumulado en sí, es dónde cae concentrado: calles bajas que se anegan con un chubasco fuerte y arroyos que crecen en horas. Hoy es el día de limpiar los drenajes cercanos, asegurar lo que esté en zonas que se anegan y revisar los planes de movimiento del jueves por caminos que crucen arroyos. Mañana, no cruces un arroyo crecido a pie ni en vehículo aunque lo conozcas de memoria: en la costa Caribe, la crecida baja de las zonas altas en poco tiempo y el vado que se cruzó en la mañana puede no ser el mismo en la tarde. Y sigue los avisos de las autoridades locales y de los servicios meteorológicos nacionales, que son la fuente oficial para tu municipio."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que seguimos vigilando",
+        "size": "md",
+        "html": "<b>Lo que seguimos vigilando</b>"
+      },
+      {
+        "type": "text",
+        "html": "De Panamá, el cierre de su ventana de hoy y los acumulados observados. Del Caribe de Nicaragua, si el ciclo de la noche mantiene el Leve del jueves con el gran ensamble sobre el piso y si el conjunto europeo se acerca o se aleja. De Sonora, el punto de vigilancia declarado. La actualización de las Perspectivas de Lluvias Significativas de México, Centroamérica y el Caribe llegará esta noche tras el barrido de las 8:00 p. m., y cualquier cambio de nivel firmado se publicará el mismo día.<br><br>Sigue la cobertura completa en la página de Facebook de Fenómenos Media."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-02T22:27:27.985Z",
+    "publishedAt": "2026-12-02T22:27:27.985Z",
+    "updatedAt": "2026-12-02T22:27:27.985Z",
+    "id": "6mD46F02lD0PgMFucJ0c",
+    "slug": "centroamerica-firma-lluvia-leve-el-caribe-de-nicaragua-espera-de-12-a-25-mm-el-jueves-y-panama-reconfirma-su-leve-de-hoy"
+  },
+  {
+    "title": "Actualización del SPC para el jueves: ya hay probabilidades de tornado en el este de Texas y Luisiana",
+    "titleHtml": "Actualización del SPC para el jueves: ya hay probabilidades de tornado en el este de Texas y Luisiana",
+    "tags": [],
+    "categories": [
+      "Actualidad"
+    ],
+    "tag": "",
+    "excerpt": "Actualización del SPC: riesgo Leve el jueves en el este de Texas y Luisiana, con 5 % de probabilidad de tornado, superceldas posibles y riesgo que sigue de noche.",
+    "excerptHtml": "Actualización del SPC: riesgo Leve el jueves en el este de Texas y Luisiana, con 5 % de probabilidad de tornado, superceldas posibles y riesgo que sigue de noche.",
+    "cover": "/img/articulos/e5959e7fafe7b8b964cf.jpg",
+    "footer": "Perspectiva de tormentas severas del Día 2 del SPC para el jueves, ciclo actualizado de las 1730Z. Crédito: Fenómenos Media, sobre el área oficial del SPC del 2 de diciembre.",
+    "footerHtml": "Perspectiva de tormentas severas del Día 2 del SPC para el jueves, ciclo actualizado de las 1730Z. Crédito: Fenómenos Media, sobre el área oficial del SPC del 2 de diciembre.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Storm Prediction Center (SPC)"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Qué cambió desde esta mañana: el SPC ya puso números al riesgo del jueves",
+        "size": "md",
+        "html": "<b>Qué cambió desde esta mañana: el SPC ya puso números al riesgo del jueves</b>"
+      },
+      {
+        "type": "text",
+        "html": "Esta mañana publicamos el evento con lo que el SPC había firmado en su primer ciclo: el área, el día y el escalón —riesgo Leve de tormentas severas el jueves desde el este de Texas hasta el valle bajo del Misisipi—, y dijimos, con honestidad, que los porcentajes por amenaza aún no existían y que no los íbamos a inventar. Ya existen. El ciclo actualizado del Día 2 (1730Z, texto SPC AC 021711, emitido a las 11:11 de la mañana CST por el pronosticador Kerr) mantiene el riesgo Leve, lo precisa y le pone los números que faltaban: probabilidad de tornado del 5 % dentro del área Leve (2 % en el área amplia que la rodea), probabilidad de viento dañino del 5 % y de granizo del 5 %. Este ciclo sustituye al de la mañana y fue verificado contra el texto oficial completo del SPC.<br><br>El área Leve cubre 45.681 millas cuadradas, donde viven unos 3,3 millones de personas, y su núcleo se movió hacia el corredor que el texto señala como el de mayor riesgo: Shreveport, en Luisiana, junto a Tyler, Longview, College Station y The Woodlands, en Texas, con la extensión del riesgo hasta el sur de Arkansas. El escalón siguiente, el riesgo Marginal, es más amplio e incluye a Houston, en Texas, y Jackson, en Misisipi. Y el texto oficial añade el matiz que más importa para la seguridad: el desarrollo fuerte a severo se espera en la tarde y la noche del jueves del este de Texas al noroeste de Luisiana, con un par de tormentas con riesgo de tornados, y con la posibilidad de que la actividad persista de noche hacia el valle bajo del Misisipi."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/7bfc7c0441a6738ed3dd.jpg",
+        "caption": "Perspectiva del Día 2 del SPC en su ciclo de la mañana. Crédito: Fenómenos Media, sobre el área oficial del SPC del 2 de diciembre.",
+        "captionHtml": "<b>Perspectiva del Día 2 del SPC en su ciclo de la mañana. Crédito: Fenómenos Media, sobre el área oficial del SPC del 2 de diciembre.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Superceldas posibles: lo que dice el texto, y la incertidumbre que el propio SPC declara",
+        "size": "md",
+        "html": "<b>Superceldas posibles: lo que dice el texto, y la incertidumbre que el propio SPC declara</b>"
+      },
+      {
+        "type": "text",
+        "html": "El texto del SPC describe superceldas posibles como modo de tormenta a vigilar, apoyadas en una cizalladura profunda fuerte —el cambio del viento con la altura que permite que las tormentas se organicen y roten—. Y declara, con la misma claridad, su propia incertidumbre: la extensión del potencial tornádico sigue incierta por los hodógrafos de niveles bajos, es decir, por cómo exactamente girará y se acelerará el viento cerca del suelo el jueves, que es el ingrediente que decide si una supercelda produce tornados o «solo» viento y granizo. Esa frase es la razón por la que el número de hoy es un 5 % y no algo mayor: hay señal de tornados, hay ambiente de superceldas, y hay una duda concreta y nombrada que los próximos ciclos —esta noche y mañana, ya en ventana del Día 1— tendrán que resolver.<br><br>Conviene leer ese 5 % como lo lee el SPC. Contexto general: en las perspectivas del Día 2, un 5 % de probabilidad de tornado significa que, en cualquier punto dentro del área sombreada, la probabilidad de que un tornado pase dentro de 25 millas es de una entre veinte para ese día. No suena alto hasta que se compara con la probabilidad de un día cualquiera de diciembre en esa misma región, que es una fracción pequeña de ese valor: el 5 % del Día 2 es la manera que tiene el SPC de decir «mañana, aquí, el riesgo de tornado es muchas veces el normal, y las tormentas que lo pueden producir tienen nombre técnico: superceldas». El contraste con hoy lo completa la perspectiva del Día 1 de esta tarde (1630Z): sin riesgo de tormentas severas en ninguna parte de Estados Unidos continental este miércoles. El país pasa, en 24 horas, de cero severo organizado a un jueves con tornados posibles."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/f0dbcec3e71cce0eb1e8.jpg",
+        "caption": "Perspectiva del Día 3 del SPC, ciclo 0830Z: la señal del jueves venía marcada desde la ventana de tres días. Crédito: Fenómenos Media, sobre el área oficial del SPC.",
+        "captionHtml": "<b>Perspectiva del Día 3 del SPC, ciclo 0830Z: la señal del jueves venía marcada desde la ventana de tres días. Crédito: Fenómenos Media, sobre el área oficial del SPC.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Tarde, noche y tornados: la combinación que exige prepararse hoy",
+        "size": "md",
+        "html": "<b>Tarde, noche y tornados: la combinación que exige prepararse hoy</b>"
+      },
+      {
+        "type": "text",
+        "html": "El detalle operativo del ciclo nuevo no es solo el 5 %: es el horario. «Tarde y noche», con persistencia nocturna posible hacia el valle bajo del Misisipi, describe el escenario en el que los avisos de tornado llegan cuando buena parte de la población duerme. Contexto general: en el sur de Estados Unidos, los tornados nocturnos de la temporada fría son desproporcionadamente mortales por tres razones que se combinan: no se ven venir (un tornado de noche, a menudo envuelto en lluvia, no se confirma a simple vista), llegan con la población dormida y sin el televisor encendido, y en diciembre la idea de «tormenta severa» compite con la sensación de que la temporada de tornados es cosa de la primavera. La temporada severa del sur tiene un segundo pulso en otoño e invierno, y este jueves es exactamente ese pulso.<br><br>Recomendaciones generales de seguridad del NWS: lo que se prepara hoy, miércoles, es lo que protege el jueves por la noche. Ten una forma de recibir avisos que te despierte: un radio meteorológico con alarma o las alertas del teléfono con el volumen activado, no en silencio. Identifica desde hoy tu habitación refugio —interior, en la planta baja, lejos de ventanas— y, si vives en una casa móvil dentro del área Leve, define hoy a qué estructura firme irás si se emite una vigilancia de tornado el jueves; esa decisión no se improvisa de madrugada. Carga los teléfonos y deja linterna y calzado junto a la cama: los tornados nocturnos se atraviesan a oscuras y entre escombros."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que seguimos vigilando",
+        "size": "md",
+        "html": "<b>Lo que seguimos vigilando</b>"
+      },
+      {
+        "type": "text",
+        "html": "Este ciclo del Día 2 muere el jueves a las 2:00 de la mañana EST, cuando el SPC emita el siguiente, y el evento pasará entonces a la ventana del Día 1 con el detalle final de horarios y amenazas. En los barridos de esta noche y de mañana revisaremos si el riesgo Leve se mantiene o sube a Aumentado, si la probabilidad de tornado cambia con los hodógrafos nuevos y si el área se desplaza, y publicaremos cada cambio verificado. Si el jueves se emiten vigilancias de tormenta severa o de tornado para tu condado, saldrán como piezas directas en Fenómenos USA el mismo día.<br><br>Sigue la cobertura completa en la página de Facebook de Fenómenos Media y de Fenómenos USA."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-02T22:14:19.163Z",
+    "publishedAt": "2026-12-02T22:14:19.163Z",
+    "updatedAt": "2026-12-02T22:14:19.163Z",
+    "id": "DvG84zcYs6UIqO7SGjP6",
+    "slug": "actualizacion-del-spc-para-el-jueves-ya-hay-probabilidades-de-tornado-en-el-este-de-texas-y-luisiana"
+  },
+  {
+    "title": "Los ríos que no bajan: el St. Johns sigue en inundación mayor en Florida y otros tres ríos y dos costas siguen en aviso",
+    "titleHtml": "Los ríos que no bajan: el St. Johns sigue en inundación mayor en Florida y otros tres ríos y dos costas siguen en aviso",
+    "tags": [
+      "Inundaciones"
+    ],
+    "categories": [
+      "Actualidad"
+    ],
+    "tag": "Inundaciones",
+    "excerpt": "El río St. Johns sigue en inundación mayor en sus cinco tramos en Florida. El Skokomish baja a menor, el Contentnea y el Gila siguen en aviso y hay inundación costera.",
+    "excerptHtml": "El río St. Johns sigue en inundación mayor en sus cinco tramos en Florida. El Skokomish baja a menor, el Contentnea y el Gila siguen en aviso y hay inundación costera.",
+    "cover": "/img/articulos/5f03575b43f770f443a2.jpg",
+    "footer": "El río St. Johns, en Florida: cinco tramos en inundación mayor. Crédito: Fenómenos Media, sobre las declaraciones fluviales del NWS de Melbourne.",
+    "footerHtml": "El río St. Johns, en Florida: cinco tramos en inundación mayor. Crédito: Fenómenos Media, sobre las declaraciones fluviales del NWS de Melbourne.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Servicio Meteorológico Nacional (NWS)"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Actualización de hoy: el St. Johns no cede y sigue mayor en sus cinco tramos",
+        "size": "md",
+        "html": "<b>Actualización de hoy: el St. Johns no cede y sigue mayor en sus cinco tramos</b>"
+      },
+      {
+        "type": "text",
+        "html": "Esta es la actualización del miércoles del evento que ya cubrimos ayer. El río St. Johns, en Florida, sigue en inundación MAYOR en sus cinco tramos bajo declaraciones fluviales vigentes de la oficina del NWS en Melbourne —Cocoa, Above Lake Harney, Sanford, DeLand y Astor— y, al barrido del mediodía de hoy, esos cinco avisos forman la mitad de todos los avisos de inundación fluvial del país (cinco de nueve) y son los únicos que no tienen fecha de cierre anunciada. Sanford se mantiene cerca de 9,2 pies, sobre su nivel récord; Cocoa y el tramo sobre el lago Harney también siguen sobre récord; DeLand sube hacia 6,6 pies, y Astor se mantiene entre 4,0 y 4,3 pies, con una bajada muy lenta que, según las declaraciones vigentes, se extiende toda la semana.<br><br>Que un río siga en su etapa mayor días después de la lluvia que lo creció no es una anomalía de este evento: es su comportamiento conocido, y ayer lo explicamos en detalle en el artículo de este mismo río. Contexto general: el St. Johns es uno de los pocos ríos grandes de Estados Unidos que fluye hacia el norte, y lo hace por una llanura tan plana que su desnivel total es mínimo; el agua no «corre» río abajo como en un río de montaña, se desplaza. Por eso sus crecidas se miden en semanas y no en horas, por eso los niveles récord se quedan días enteros sobre las comunidades ribereñas, y por eso un parte que dice «sin cambio» en este río no significa «sin problema»: significa que el agua sigue exactamente donde estaba, dentro de las zonas que inundó, un día más."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/31b84823c7cbc3d0e96d.jpg",
+        "caption": "Perfil del río St. Johns y sus tramos en inundación. Crédito: Fenómenos Media, elaborado con los niveles de las declaraciones del NWS.",
+        "captionHtml": "<b>Perfil del río St. Johns y sus tramos en inundación. Crédito: Fenómenos Media, elaborado con los niveles de las declaraciones del NWS.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Los otros ríos del día: uno baja, dos siguen",
+        "size": "md",
+        "html": "<b>Los otros ríos del día: uno baja, dos siguen</b>"
+      },
+      {
+        "type": "text",
+        "html": "Fuera de Florida, el mapa fluvial de hoy se reparte entre tres ríos con destinos distintos. El río Skokomish, en Potlatch, Washington, baja hoy a inundación menor y su aviso cierra esta tarde: es la bajada del evento que ayer llegó a inundación moderada en ese mismo río, y marca el cierre ordenado de un evento del noroeste que también incluía la marea alta costera de ayer. El río Contentnea, cerca de Hookerton, en Carolina del Norte, sigue en inundación menor hasta el sábado 5 de diciembre: una crecida menor, pero de varios días, en un afluente de llanura costera donde el agua baja despacio. Y el río Gila, en Yuma, Arizona, sube por desembalse —agua liberada de forma controlada aguas arriba— con aviso vigente hasta el 7 de diciembre a las 3:00 de la tarde MST: no es una crecida por lluvia local, es una crecida programada, lo que no la hace menos real para las zonas bajas de sus orillas.<br><br>A esos tres se suman hoy los coletazos del sistema del Suroeste en su versión fluvial: el aviso del área de Inyo, en California, y el río Amargosa venció hoy al mediodía, hora del Pacífico, dentro del evento de California y Nevada que cubrimos esta mañana, y el aviso de San Diego, en California, se mantiene hasta las 5:23 de la tarde, hora del Pacífico. El patrón completo del día es un país con el agua repartida en capas: un río mayor sin fecha de cierre en Florida, crecidas menores de varios días en ambas costas y un desembalse programado en el desierto."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/80cb9a65a6fe7801188e.jpg",
+        "caption": "Ríos secundarios en aviso y zonas de inundación costera menor hoy. Crédito: Fenómenos Media, sobre los avisos del NWS de Seattle, Newport/Morehead City, Phoenix y Jacksonville.",
+        "captionHtml": "<b>Ríos secundarios en aviso y zonas de inundación costera menor hoy. Crédito: Fenómenos Media, sobre los avisos del NWS de Seattle, Newport/Morehead City, Phoenix y Jacksonville.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "La costa también: inundación menor en Florida y en el estado de Washington",
+        "size": "md",
+        "html": "<b>La costa también: inundación menor en Florida y en el estado de Washington</b>"
+      },
+      {
+        "type": "text",
+        "html": "El tercer frente de agua del día es costero. La oficina del NWS en Jacksonville mantiene inundación costera menor hoy en los condados de Flagler y Putnam, en Florida —la misma costa que drena hacia la cuenca del St. Johns—, vigente hasta el jueves a las 7:00 de la mañana EST. En el otro extremo del país, la oficina de Seattle mantiene inundación costera en el condado de San Juan, en Washington, con 1,5 a 2 pies de agua hoy sobre las zonas más bajas. Y el conteo completo del mediodía suma cinco avisos de inundación costera en el país: los dos de la bahía de San Francisco, en California, que se extienden hasta el 7 de diciembre, el de Seattle y el condado de San Juan, el de Anchorage, en Alaska, y el de Jacksonville y Flagler.<br><br>Contexto general: la inundación costera menor no necesita una tormenta encima. Basta la coincidencia de mareas altas del ciclo lunar con viento que empuja el agua hacia la costa y, en lugares como la desembocadura del St. Johns, con un río crecido que no encuentra salida libre al mar. Es la combinación que hace que, en la costa de Florida, el frente fluvial y el frente costero de hoy sean en realidad el mismo problema visto desde dos orillas: demasiada agua dulce bajando muy lento y el mar empujando en sentido contrario en las horas de marea alta."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer si vives junto a uno de estos ríos o en estas costas",
+        "size": "md",
+        "html": "<b>Qué hacer si vives junto a uno de estos ríos o en estas costas</b>"
+      },
+      {
+        "type": "text",
+        "html": "Recomendaciones generales de seguridad del NWS: en un río que baja muy lento, el error más común es dar el evento por terminado porque dejó de llover. No retires pertenencias ni vuelvas a usar caminos ribereños mientras el aviso siga vigente: en el St. Johns, los niveles de hoy siguen sobre récord en tres tramos. Nunca cruces una carretera con agua cubriendo el pavimento, aunque la hayas cruzado ayer con menos agua: la corriente puede haber socavado el firme por debajo. En las zonas de desembalse, como el Gila en Yuma, respeta los cierres aunque el cielo esté despejado y no haya llovido: el agua que sube viene de una compuerta, no de una nube, y sube igual. Y en la costa, mueve los vehículos fuera de las zonas que se inundan con la marea alta de hoy antes de que llegue la hora de la marea, no cuando el agua ya esté en la calle."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que seguimos vigilando",
+        "size": "md",
+        "html": "<b>Lo que seguimos vigilando</b>"
+      },
+      {
+        "type": "text",
+        "html": "Del St. Johns vigilamos el primer tramo que baje de la etapa mayor: será la señal real de que el evento entra en su fase final, y con los niveles sobre récord de hoy, no se espera esta semana. Del Skokomish, el cierre de esta tarde confirma la bajada; del Contentnea, su vigencia hasta el sábado; del Gila, el desembalse hasta el 7 de diciembre; y de la costa de Florida, la ventana de marea que cierra el jueves a las 7:00 de la mañana. Actualizaremos esta cobertura en los barridos de la noche y de mañana con cada declaración nueva del NWS.<br><br>Sigue la cobertura completa en la página de Facebook de Fenómenos Media y de Fenómenos USA."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-02T21:53:58.280Z",
+    "publishedAt": "2026-12-02T21:53:58.280Z",
+    "updatedAt": "2026-12-02T21:53:58.280Z",
+    "id": "fRb5NY2irxAcQcven58H",
+    "slug": "los-rios-que-no-bajan-el-st-johns-sigue-en-inundacion-mayor-en-florida-y-otros-tres-rios-y-dos-costas-siguen-en-aviso"
+  },
+  {
+    "title": "Colorado recibe el jueves con avisos nuevos de tormenta invernal: de 3 a 10 pulgadas de nieve en la mañana",
+    "titleHtml": "Colorado recibe el jueves con avisos nuevos de tormenta invernal: de 3 a 10 pulgadas de nieve en la mañana",
+    "tags": [],
+    "categories": [
+      "Actualidad"
+    ],
+    "tag": "",
+    "excerpt": "Avisos nuevos de tormenta invernal en Colorado para el jueves: 3 a 7 pulgadas al norte de El Paso y 5 a 10 en Castle Rock, con ráfagas y viaje peligroso.",
+    "excerptHtml": "Avisos nuevos de tormenta invernal en Colorado para el jueves: 3 a 7 pulgadas al norte de El Paso y 5 a 10 en Castle Rock, con ráfagas y viaje peligroso.",
+    "cover": "/img/articulos/5180ff2c2cea8faf155a.jpg",
+    "footer": "Avisos de tormenta invernal nuevos para el jueves en Colorado. Crédito: Fenómenos Media, sobre los avisos del NWS emitidos hoy.",
+    "footerHtml": "Avisos de tormenta invernal nuevos para el jueves en Colorado. Crédito: Fenómenos Media, sobre los avisos del NWS emitidos hoy.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Servicio Meteorológico Nacional (NWS)"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo nuevo del mediodía: dos avisos de tormenta invernal que no existían esta mañana",
+        "size": "md",
+        "html": "<b>Lo nuevo del mediodía: dos avisos de tormenta invernal que no existían esta mañana</b>"
+      },
+      {
+        "type": "text",
+        "html": "El evento nuevo del día en Estados Unidos no estaba en la cola de la mañana. Hoy, a las 10:52 y 10:58 de la mañana, hora de la montaña, dos oficinas del Servicio Meteorológico Nacional (NWS) emitieron avisos de tormenta invernal nuevos para el jueves en Colorado. La oficina de Denver/Boulder cubre los condados de Elbert y el centro y este de Douglas, incluida Castle Rock, con vigencia el jueves de 2:00 de la mañana a 2:00 de la tarde MST y acumulados esperados de 127 a 254 milímetros (5 a 10 pulgadas). La oficina de Pueblo cubre el norte del condado El Paso y Monument Ridge, al norte de Colorado Springs, el jueves de 2:00 a 11:00 de la mañana MST, con 76 a 178 milímetros (3 a 7 pulgadas) y ráfagas de viento de 80 km/h (50 mph).<br><br>Son los dos acumulados de nieve por aviso más importantes emitidos hoy en el país para un día laborable, y caen sobre el corredor urbano que conecta Colorado Springs con el área metropolitana de Denver. A los dos avisos se suman los avisos invernales menores (Winter Weather Advisories) que la oficina de Pueblo mantiene en las montañas del centro y sur de Colorado, agrupados en esta misma pieza: en total, el país cuenta hoy con diez avisos invernales de ese tipo, con el foco puesto en Colorado. La combinación que describe el NWS para el jueves —nieve pesada en la madrugada y la mañana, viento en la zona de El Paso y una ventana de impacto que cubre exactamente el viaje de la mañana— es la que convierte una nevada de diciembre en un problema de movilidad para cientos de miles de personas."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/0bd7c5afa6b1fb2ef72f.jpg",
+        "caption": "Zonas de los avisos de tormenta invernal del jueves en Colorado. Crédito: Fenómenos Media, sobre los polígonos oficiales del NWS.",
+        "captionHtml": "<b>Zonas de los avisos de tormenta invernal del jueves en Colorado. Crédito: Fenómenos Media, sobre los polígonos oficiales del NWS.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué Castle Rock y Monument Ridge reciben más nieve que las llanuras vecinas",
+        "size": "md",
+        "html": "<b>Por qué Castle Rock y Monument Ridge reciben más nieve que las llanuras vecinas</b>"
+      },
+      {
+        "type": "text",
+        "html": "Contexto general: el corredor entre Colorado Springs y Denver no es una llanura uniforme. Entre ambas ciudades el terreno sube a una divisoria elevada —la zona de Monument Ridge y Castle Rock está varios cientos de metros por encima de las llanuras del este—, y esa altura cambia el pronóstico de dos maneras. Primero, el aire es más frío arriba, así que una fracción mayor de la precipitación cae como nieve en vez de lluvia y la que cae se acumula sin derretirse entre tandas. Segundo, cuando el viento sopla desde el este o el noreste contra esa divisoria, el aire se ve obligado a subir la pendiente, se enfría más y condensa más humedad: es el mecanismo de ascenso por pendiente que explica por qué, en un mismo sistema, Castle Rock puede terminar con 5 a 10 pulgadas mientras zonas más bajas y a pocos kilómetros reciben bastante menos.<br><br>Ese mismo relieve explica las ráfagas del aviso de Pueblo. El viento que acompaña a un sistema invernal se acelera al cruzar las divisorias y al bajar por los cañones del frente montañoso, y en la zona de Monument Ridge las ráfagas de 80 km/h se combinan con la nieve que está cayendo para producir el efecto más peligroso del evento: la visibilidad que cae de golpe a casi cero en los tramos expuestos, aunque la tasa de nevada en ese momento no sea la máxima del día. En nieve con viento, el problema no es solo cuánto se acumula en el pavimento: es que el conductor deja de ver el pavimento, las marcas de la carretera y los vehículos de adelante al mismo tiempo."
+      },
+      {
+        "type": "heading",
+        "text": "Un jueves de invierno en tres frentes, no en uno",
+        "size": "md",
+        "html": "<b>Un jueves de invierno en tres frentes, no en uno</b>"
+      },
+      {
+        "type": "text",
+        "html": "La nevada de Colorado no llega sola. Forma parte del mismo patrón activo de diciembre que hoy mantiene al oeste y al sur del país bajo alguna versión del mismo sistema: esta mañana publicamos la nieve mayor de montaña de Nevada —14 a 20 pulgadas hoy en las Spring Mountains y un evento de 25 a 35 pulgadas entre el jueves y el sábado en las Ruby Mountains—, el viento fuerte de las montañas de Guadalupe, entre Texas y Nuevo México, con ráfagas del orden de 60 millas por hora hoy y una vigilancia de viento que se extiende hacia el jueves, y el día de impacto del sistema del Suroeste, con las inundaciones de Arizona como frente de agua. Colorado aporta la versión urbana del invierno: no es nieve de una cordillera remota, es nieve sobre el corredor por el que se mueve la gente a trabajar un jueves por la mañana."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/e8135c8ba920f65a728f.jpg",
+        "caption": "Nieve mayor en las montañas de Nevada bajo el mismo patrón activo de la semana. Crédito: Fenómenos Media, sobre los datos del NWS verificados esta mañana.",
+        "captionHtml": "<b>Nieve mayor en las montañas de Nevada bajo el mismo patrón activo de la semana. Crédito: Fenómenos Media, sobre los datos del NWS verificados esta mañana.</b>"
+      },
+      {
+        "type": "text",
+        "html": "La hora del aviso importa tanto como la cantidad. La ventana de Pueblo cierra a las 11:00 de la mañana y la de Denver/Boulder a las 2:00 de la tarde: el grueso del evento cae entre la madrugada y el mediodía del jueves, es decir, sobre el viaje de ida, no sobre el de regreso. Los eventos que llegan de noche y amanecen acumulados son los que más cierres escolares, retrasos y accidentes en cadena producen, porque la decisión de salir o no salir se toma con la nevada ya en curso y con información que cambia hora a hora."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer si el jueves te toca moverte por el centro de Colorado",
+        "size": "md",
+        "html": "<b>Qué hacer si el jueves te toca moverte por el centro de Colorado</b>"
+      },
+      {
+        "type": "text",
+        "html": "Recomendaciones generales de seguridad del NWS y de las autoridades viales: si puedes posponer el viaje del jueves por la mañana por el corredor de Colorado Springs a Denver, pospónlo; la ventana más peligrosa es corta y el aviso dice exactamente cuándo cierra. Si el viaje es inevitable, sal con el tanque lleno, cadenas o el equipo invernal que exija la ley de tracción vigente en la ruta, agua, comida, mantas y el teléfono cargado, y avisa a alguien de tu ruta y tu hora esperada. Reduce la velocidad mucho antes de lo que el pavimento parece pedir: en las divisorias elevadas, la nieve con viento forma placas de hielo y ventisqueros que no se ven hasta estar encima. Y si la visibilidad cae a cero en un tramo expuesto, no te detengas en el carril: busca una salida o un área segura fuera de la vía, porque los choques en cadena de las mañanas de nevada empiezan casi siempre con un vehículo detenido donde no se le veía venir.<br><br>Para quienes viven en las faldas de las divisorias, el trabajo es hoy, miércoles: dejar resuelto lo que el jueves por la mañana no permitirá salir a buscar, revisar el equipo de los vehículos que sí tendrán que moverse y tener presente que los acumulados de 5 a 10 pulgadas con viento no se «palean» en una sola pasada: la limpieza se hace por tandas, al ritmo al que el evento lo permite."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que seguimos vigilando",
+        "size": "md",
+        "html": "<b>Lo que seguimos vigilando</b>"
+      },
+      {
+        "type": "text",
+        "html": "Los avisos entran en vigor el jueves a las 2:00 de la mañana MST. En los barridos de esta noche y de mañana seguiremos los acumulados observados, si el NWS amplía las zonas o extiende los horarios, y el estado del corredor entre Colorado Springs y Denver durante el viaje de la mañana, y actualizaremos esta cobertura con cada dato verificado. El jueves, además, el foco nacional se comparte con el riesgo Leve de tormentas severas del SPC del este de Texas al valle bajo del Misisipi: invierno en las Rocosas y severo en el sur, el mismo día.<br><br>Sigue la cobertura completa en la página de Facebook de Fenómenos Media y de Fenómenos USA."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-02T21:05:13.395Z",
+    "publishedAt": "2026-12-02T21:05:13.395Z",
+    "updatedAt": "2026-12-02T21:05:13.395Z",
+    "id": "DCum6YWbAQ2VXFb2Zsaf",
+    "slug": "colorado-recibe-el-jueves-con-avisos-nuevos-de-tormenta-invernal-de-3-a-10-pulgadas-de-nieve-en-la-manana"
+  },
+  {
     "title": "Nieve mayor de montaña en Nevada: 14 a 20 pulgadas hoy en las Spring Mountains y hasta 35 en las Ruby Mountains",
     "titleHtml": "Nieve mayor de montaña en Nevada: 14 a 20 pulgadas hoy en las Spring Mountains y hasta 35 en las Ruby Mountains",
     "tags": [],
