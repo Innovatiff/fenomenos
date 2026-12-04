@@ -1,5 +1,195 @@
 [
   {
+    "title": "El río St. Johns sigue en inundación mayor en Florida: Cocoa marcó 17,2 pies, sobre su récord, y la bajada será muy lenta",
+    "titleHtml": "El río St. Johns sigue en inundación mayor en Florida: Cocoa marcó 17,2 pies, sobre su récord, y la bajada será muy lenta",
+    "tags": [
+      "Inundaciones"
+    ],
+    "categories": [
+      "Actualidad"
+    ],
+    "tag": "Inundaciones",
+    "excerpt": "El St. Johns sigue en inundación mayor en Florida: 17,2 pies en Cocoa, 9,2 en Sanford y 6,5 en DeLand, todos sobre récord, con bajada muy lenta.",
+    "excerptHtml": "El St. Johns sigue en inundación mayor en Florida: 17,2 pies en Cocoa, 9,2 en Sanford y 6,5 en DeLand, todos sobre récord, con bajada muy lenta.",
+    "cover": "/img/articulos/9b4ab5ded857ab355840.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Fenómenos Media",
+    "sources": [
+      "NWS Melbourne, declaraciones del 3 dic 2026; alertas activas de api.weather.gov verificadas el 4 dic a las 06:00 EST; guías estándar del NWS (contexto general)"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo que está pasando hoy",
+        "size": "md",
+        "html": "Lo que está pasando hoy"
+      },
+      {
+        "type": "text",
+        "html": "El río St. Johns, en el centro y noreste de Florida, sigue en inundación mayor este viernes 4 de diciembre: en Cocoa marcó 17,2 pies, en Sanford 9,2 pies y en DeLand 6,5 pies, los tres niveles sobre sus récords históricos, según las declaraciones del NWS en Melbourne emitidas la noche del 3 de diciembre (20:00–20:09 EST) y las alertas activas verificadas a las 6:00 a. m. EST de hoy. Los cinco tramos del río siguen bajo aviso y el pronóstico oficial es una bajada muy lenta que se extenderá hasta la próxima semana. Este evento lleva semanas en seguimiento: tuvo artículo el 1 de diciembre y actualización el 2, y la de hoy es un desarrollo mayor — el río no solo no bajó, en Cocoa se mantiene por encima de todo lo registrado antes en ese medidor."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué el St. Johns baja tan lento",
+        "size": "md",
+        "html": "Por qué el St. Johns baja tan lento"
+      },
+      {
+        "type": "text",
+        "html": "Es un río de pendiente mínima: recorre Florida de sur a norte por terreno casi plano, el agua avanza despacio, se extiende hacia los lados y se acumula; los niveles altos aguas abajo actúan como tapón parcial y frenan la bajada. Por eso la frase clave del NWS no es solo «inundación mayor», sino «bajada muy lenta hasta la próxima semana»: no es un pico que pasa, es una meseta de agua alta."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa inundación mayor",
+        "size": "md",
+        "html": "Qué significa inundación mayor"
+      },
+      {
+        "type": "text",
+        "html": "Es la categoría más alta de la escala fluvial del NWS: inundaciones extensas de propiedades y caminos, con evacuaciones posibles en las zonas bajas; y en eventos largos el daño crece con la duración, no solo con la altura máxima."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer",
+        "size": "md",
+        "html": "Qué hacer"
+      },
+      {
+        "type": "text",
+        "html": "Recomendaciones estándar del NWS (contexto general): no cruces calles ni puentes bajos con agua — da la vuelta, no te ahogues; evita las orillas erosionadas; si vives en zona baja junto al río, ten listos documentos, medicamentos y un plan de salida hacia terreno alto; no des por terminado el evento cuando deje de llover, porque el nivel puede mantenerse días; sigue las declaraciones del NWS en Melbourne y a manejo de emergencias de tu condado."
+      },
+      {
+        "type": "heading",
+        "text": "Cierre",
+        "size": "md",
+        "html": "Cierre"
+      },
+      {
+        "type": "text",
+        "html": "Vigilamos que Cocoa, Sanford y DeLand inicien una bajada sostenida y salgan de récord, que ningún tramo más entre en mayor y que la lluvia nueva no frene la bajada. Sigue la cobertura completa en la página de Facebook de Fenómenos Media y en Fenómenos USA. Fuentes: NWS Melbourne, declaraciones del 3 dic 2026; alertas activas de api.weather.gov verificadas el 4 dic a las 06:00 EST; guías estándar del NWS (contexto general)."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-04T17:49:39.817Z",
+    "publishedAt": "2026-12-04T17:49:39.817Z",
+    "updatedAt": "2026-12-04T17:49:39.817Z",
+    "id": "ZYDkLmmAgkDdrgfDtoPT",
+    "slug": "el-rio-st-johns-sigue-en-inundacion-mayor-en-florida-cocoa-marco-17-2-pies-sobre-su-record-y-la-bajada-sera-muy-lenta"
+  },
+  {
+    "title": "Perspectiva de Lluvias Significativas — Caribe · jueves 3 de diciembre (edición de la noche)",
+    "titleHtml": "Perspectiva de Lluvias Significativas — Caribe · jueves 3 de diciembre (edición de la noche)",
+    "tags": [
+      "Pronósticos"
+    ],
+    "categories": [
+      "Fenómenos Caribe"
+    ],
+    "tag": "Pronósticos",
+    "excerpt": "Perspectiva de lluvias significativas, edición de la noche: el Caribe sigue en el piso de la escala (Mínimo, 1 de 6) según la tabla V0.1, con datos del superensamble y del REFS.",
+    "excerptHtml": "Perspectiva de lluvias significativas, edición de la noche: el Caribe sigue en el piso de la escala (Mínimo, 1 de 6) según la tabla V0.1, con datos del superensamble y del REFS.",
+    "cover": "/img/articulos/8e3aae599e88cc2f18ed.jpg",
+    "footer": "Perspectiva de Lluvias Significativas (V0.1) de este jueves para el Caribe, edición de la noche. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "footerHtml": "Perspectiva de Lluvias Significativas (V0.1) de este jueves para el Caribe, edición de la noche. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Fenómenos Media — Severe Weather Lab, con datos del superensamble"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "La lectura de la noche",
+        "size": "md",
+        "html": "La lectura de la noche"
+      },
+      {
+        "type": "text",
+        "html": "La edición de la noche de la Perspectiva de Lluvias Significativas deja a todo el Caribe en el piso de la escala (Mínimo, 1 de 6): el campo del superensamble viene claro sobre Cuba (La Habana, 1,2 mm), Jamaica (Kingston, 0,8 mm), Puerto Rico y República Dominicana, sin ninguna zona sobre el piso y con probabilidad de superar 25 mm en 24 horas en cero o cerca de cero en toda la red insular. El mapa va limpio, sin áreas pintadas, y el nivel se mantiene en Mínimo también para mañana (Día 2)."
+      },
+      {
+        "type": "text",
+        "html": "República Dominicana y Puerto Rico se leen desde el REFS, su fuente de producto, con el mismo ciclo 06Z de hoy: Santo Domingo promedia 5,0 mm, Samaná 1,9 mm y Santiago 3,8 mm; San Juan 1,4 mm y Ponce 0,2 mm — todos bajo el piso de la escala en las dos ventanas — y el Servicio Meteorológico Nacional en San Juan no mantiene avisos activos para Puerto Rico esta noche."
+      },
+      {
+        "type": "text",
+        "html": "Declaración de datos: el laboratorio no publicó un ciclo nuevo del gran ensamble ni del REFS esta noche; los vigentes siguen siendo los del ciclo 06Z de hoy. Esta perspectiva clasifica solo con el superensamble y la tabla V0.1. Es un producto de Fenómenos Media — Severe Weather Lab; no sustituye los avisos oficiales de los servicios meteorológicos nacionales."
+      },
+      {
+        "type": "text",
+        "html": "La próxima actualización llega tras el barrido de las 6:00 a. m. del viernes (hora de Toronto)."
+      },
+      {
+        "type": "text",
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-04T15:50:14.700Z",
+    "publishedAt": "2026-12-04T15:50:14.700Z",
+    "updatedAt": "2026-12-04T15:50:14.700Z",
+    "id": "m9Gs5w4SAG0VDUVVKBeN",
+    "slug": "perspectiva-de-lluvias-significativas-caribe-jueves-3-de-diciembre-edicion-de-la-noche"
+  },
+  {
+    "title": "Perspectiva de Lluvias Significativas — Centroamérica · jueves 3 de diciembre (edición de la noche)",
+    "titleHtml": "Perspectiva de Lluvias Significativas — Centroamérica · jueves 3 de diciembre (edición de la noche)",
+    "tags": [
+      "Pronósticos"
+    ],
+    "categories": [
+      "Fenómenos Centroamerica"
+    ],
+    "tag": "Pronósticos",
+    "excerpt": "Perspectiva de lluvias significativas, edición de la noche: Centroamérica queda en Mínimo (1 de 6) según la tabla V0.1; el Caribe de Nicaragua y Limón mantienen su Leve firmado en la tabla de bandas de la División.",
+    "excerptHtml": "Perspectiva de lluvias significativas, edición de la noche: Centroamérica queda en Mínimo (1 de 6) según la tabla V0.1; el Caribe de Nicaragua y Limón mantienen su Leve firmado en la tabla de bandas de la División.",
+    "cover": "/img/articulos/ef567a4e0b697ae14873.jpg",
+    "footer": "Perspectiva de Lluvias Significativas (V0.1) de este jueves para Centroamérica, edición de la noche. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "footerHtml": "Perspectiva de Lluvias Significativas (V0.1) de este jueves para Centroamérica, edición de la noche. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Fenómenos Media — Severe Weather Lab, con datos del superensamble"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "La lectura de la noche",
+        "size": "md",
+        "html": "La lectura de la noche"
+      },
+      {
+        "type": "text",
+        "html": "La edición de la noche de la Perspectiva de Lluvias Significativas deja a toda Centroamérica en el piso de la escala (Mínimo, 1 de 6). La zona más húmeda de la región es la costa Caribe de Nicaragua, donde el superensamble promedia 15,1 mm en 24 horas (percentil 90 de 24,8 mm): el campo del mapa pinta ahí su lavado y su contorno de lluvia, pero la probabilidad de superar 25 mm queda por debajo del 10 % — el percentil 90 ni siquiera llega a ese umbral — y la tabla V0.1, que mide lluvia significativa de 25 mm o más, mantiene el nivel en Mínimo."
+      },
+      {
+        "type": "text",
+        "html": "Aquí hay dos lecturas distintas y así se declara: la División mantiene hoy su nivel Leve firmado para el Caribe de Nicaragua en su tabla de bandas de lluvia (que firma desde los 12 mm), y para mañana viernes firma también Leve en el Caribe de Costa Rica, donde Limón promedia 15,2 mm en el superensamble. En esta Perspectiva, en cambio, ninguna de las dos zonas cruza el criterio de 25 mm — en Limón el percentil 90 es 23,8 mm y su probabilidad de superarlo también queda bajo el 10 % — así que ambas quedan en Mínimo en la escala de lluvias significativas."
+      },
+      {
+        "type": "text",
+        "html": "Para mañana, el Caribe de Nicaragua baja además en la tabla de bandas (10,3 mm en el superensamble) y Panamá cierra en Mínimo en ambas lecturas."
+      },
+      {
+        "type": "text",
+        "html": "Declaración de datos: el laboratorio no publicó un ciclo nuevo del gran ensamble esta noche; el vigente sigue siendo el ciclo 06Z de hoy (113 de 113 miembros). Esta perspectiva clasifica solo con el superensamble y la tabla V0.1: probabilidad de superar 25 mm en 24 horas cruzada con la intensidad condicional. Es un producto de Fenómenos Media — Severe Weather Lab; no sustituye los avisos oficiales."
+      },
+      {
+        "type": "text",
+        "html": "La próxima actualización llega tras el barrido de las 6:00 a. m. del viernes (hora de Toronto)."
+      },
+      {
+        "type": "text",
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-04T15:42:55.191Z",
+    "publishedAt": "2026-12-04T15:42:55.191Z",
+    "updatedAt": "2026-12-04T15:42:55.191Z",
+    "id": "NRGXKKgHf1daeo4YXWoM",
+    "slug": "perspectiva-de-lluvias-significativas-centroamerica-jueves-3-de-diciembre-edicion-de-la-noche"
+  },
+  {
     "title": "Perspectiva de Lluvias Significativas — México · jueves 3 de diciembre (edición de la noche)",
     "titleHtml": "Perspectiva de Lluvias Significativas — México · jueves 3 de diciembre (edición de la noche)",
     "tags": [],
