@@ -1,5 +1,275 @@
 [
   {
+    "title": "Perspectiva de Lluvias Significativas — México · jueves 3 de diciembre (edición de la noche)",
+    "titleHtml": "Perspectiva de Lluvias Significativas — México · jueves 3 de diciembre (edición de la noche)",
+    "tags": [],
+    "categories": [
+      "Fenómenos México"
+    ],
+    "tag": "",
+    "excerpt": "",
+    "excerptHtml": "",
+    "cover": "/img/articulos/e039ac1dba49e6101591.jpg",
+    "footer": "Perspectiva de Lluvias Significativas (V0.1) de este jueves para México, edición de la noche. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "footerHtml": "Perspectiva de Lluvias Significativas (V0.1) de este jueves para México, edición de la noche. Crédito: Fenómenos Media — Severe Weather Lab, con datos del superensamble.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Fenómenos Media — Severe Weather Lab, con datos del superensamble"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "La lectura de la noche",
+        "size": "md",
+        "html": "La lectura de la noche"
+      },
+      {
+        "type": "text",
+        "html": "La edición de la noche de la Perspectiva de Lluvias Significativas deja a todo México en el piso de la escala (Mínimo, 1 de 6): el superensamble viene seco en toda la red — los máximos del país son 3,2 mm en Quintana Roo y 2,9 mm en Baja California, con Sonora en 0,3 mm — y ninguna zona alcanza siquiera el piso de pintura del mapa (6 mm). El mapa va limpio, sin áreas pintadas, y la probabilidad de superar 25 mm en 24 horas es prácticamente cero en todo el país, así que la tabla V0.1 mantiene el nivel en el piso también para mañana (Día 2)."
+      },
+      {
+        "type": "text",
+        "html": "Declaración de datos de esta edición: el laboratorio no publicó un ciclo nuevo del gran ensamble esta noche; el vigente sigue siendo el ciclo 06Z de hoy (113 de 113 miembros), con registros idénticos a los del mediodía verificados por metadatos. El servicio de lecturas puntuales del laboratorio no respondió esta noche, así que esta lectura trabaja con los metadatos y los registros disponibles de ese mismo ciclo, sin datos nuevos inventados."
+      },
+      {
+        "type": "text",
+        "html": "Esta perspectiva clasifica solo con el superensamble (gran ensamble) y la tabla V0.1 del producto: probabilidad de superar 25 mm en 24 horas cruzada con la intensidad condicional de los miembros que superan ese umbral. Es un producto de Fenómenos Media — Severe Weather Lab; no sustituye los avisos oficiales del SMN."
+      },
+      {
+        "type": "text",
+        "html": "La próxima actualización de este mapa llega tras el barrido de las 6:00 a. m. del viernes (hora de Toronto)."
+      },
+      {
+        "type": "text",
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-04T02:00:22.858Z",
+    "publishedAt": "2026-12-04T02:00:22.858Z",
+    "updatedAt": "2026-12-04T02:00:22.858Z",
+    "id": "c53C4wYxVIL7NyHB51dJ",
+    "slug": "perspectiva-de-lluvias-significativas-mexico-jueves-3-de-diciembre-edicion-de-la-noche"
+  },
+  {
+    "title": "Centroamérica: el Caribe de Nicaragua cumple hoy su día Leve y el viernes la lluvia moderada se extiende a Limón, en Costa Rica",
+    "titleHtml": "Centroamérica: el Caribe de Nicaragua cumple hoy su día Leve y el viernes la lluvia moderada se extiende a Limón, en Costa Rica",
+    "tags": [
+      "Pronósticos"
+    ],
+    "categories": [
+      "Fenómenos Centroamerica"
+    ],
+    "tag": "Pronósticos",
+    "excerpt": "Nicaragua Caribe firma Leve hoy y el viernes con 12 a 25 mm; Costa Rica Caribe firma Leve el viernes en Limón. Panamá cierra hoy en Mínimo.",
+    "excerptHtml": "Nicaragua Caribe firma Leve hoy y el viernes con 12 a 25 mm; Costa Rica Caribe firma Leve el viernes en Limón. Panamá cierra hoy en Mínimo.",
+    "cover": "/img/articulos/1232acc4f0e4e6928d9e.jpg",
+    "footer": "Portada: Perspectiva de lluvia del viernes para el Caribe de Costa Rica, con Limón en banda Leve, reconfirmada al mediodía. Crédito: Fenómenos Media, sobre el gran ensamble del laboratorio.",
+    "footerHtml": "Portada: Perspectiva de lluvia del viernes para el Caribe de Costa Rica, con Limón en banda Leve, reconfirmada al mediodía. Crédito: Fenómenos Media, sobre el gran ensamble del laboratorio.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Fenómenos Media, sobre el gran ensamble del laboratorio"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Nicaragua: el Leve firmado ayer se reconfirma en su día",
+        "size": "md",
+        "html": "<b>Nicaragua: el Leve firmado ayer se reconfirma en su día</b>"
+      },
+      {
+        "type": "text",
+        "html": "El evento regional de la semana llega hoy a su día firmado y no se cae. La División de Análisis Meteorológico, con el gran ensamble del laboratorio en su ciclo nuevo 2026120218 (113 de 113 miembros), reconfirma para hoy —ventana de 12Z del 3 de diciembre a 12Z del 4 de diciembre— el nivel Leve en el Caribe de Nicaragua: la media en Bluefields es de 15,7 mm, con mediana de 14,6 mm y percentil 90 de 31,4 mm, prácticamente idéntica a los 15,6 mm firmados ayer para esta misma ventana. En la escala de la casa, Leve significa una banda esperada de 12 a 25 mm en 24 horas."
+      },
+      {
+        "type": "text",
+        "html": "El acuerdo entre conjuntos es el mismo patrón declarado ayer, sin maquillar: el conjunto estadounidense (GEFS) acompaña con 18,0 mm y una probabilidad de superar 12 mm del 84 %, mientras el conjunto europeo (ENS) queda por debajo del piso, con 8,6 mm y 18 %. La firma la sostiene la fuente primaria —el gran ensamble— con el respaldo del GEFS, y el desacuerdo del ENS queda declarado, como corresponde a un pronóstico honesto: dos de las tres lecturas están en banda Leve y la tercera advierte que el escenario bajo existe."
+      },
+      {
+        "type": "text",
+        "html": "Y el evento no termina hoy, pero su segundo día cambió al mediodía. Para el viernes —ventana de 12Z del 4 de diciembre a 12Z del 5 de diciembre— la División había firmado en la mañana Leve por segundo día en el Caribe nicaragüense: Bluefields promediaba 16,6 mm (mediana 13,2; percentil 90 de 35,8) con el ciclo 2026120218, con el GEFS en 20,3 mm y el ENS bajo el piso, con 9,1 mm. Actualización del mediodía: con el ciclo nuevo 2026120306, el gran ensamble de Bluefields bajó a 10,3 mm (mediana 9,2; percentil 90 de 17,9), bajo el piso de Leve. El GEFS sigue en banda con 13,7 mm y los deterministas también, pero manda la fuente primaria: al mediodía, el viernes de Nicaragua firma Mínimo, y el Leve de la mañana queda en salvedad hasta que el ciclo de la noche decida si vuelve antes de que abra la ventana de mañana. Puerto Cabezas, en cambio, queda hoy con dato real en 9,0 mm: Mínimo, sin pintar Leve donde la medición por punto no lo sostiene."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/39ce36771343826b9122.jpg",
+        "caption": "Perspectiva de lluvia del viernes para el Caribe de Nicaragua según la firma de la mañana (ciclo 2026120218). Al mediodía, el ciclo nuevo bajó Bluefields bajo el piso de Leve: ver la actualización en el texto. Crédito: Fenómenos Media, sobre el gran ensamble del laboratorio.",
+        "captionHtml": "Perspectiva de lluvia del viernes para el Caribe de Nicaragua según la firma de la mañana (ciclo 2026120218). Al mediodía, el ciclo nuevo bajó Bluefields bajo el piso de Leve: ver la actualización en el texto. Crédito: Fenómenos Media, sobre el gran ensamble del laboratorio."
+      },
+      {
+        "type": "heading",
+        "text": "Costa Rica: Limón firma Leve el viernes con acuerdo completo",
+        "size": "md",
+        "html": "<b>Costa Rica: Limón firma Leve el viernes con acuerdo completo</b>"
+      },
+      {
+        "type": "text",
+        "html": "La novedad regional de la mañana está al sur. Para el viernes, la División firma un Leve nuevo en el Caribe de Costa Rica, apoyado en el punto representativo de la vertiente, Limón: en la mañana el gran ensamble promediaba 19,9 mm (mediana 16,8; percentil 90 de 37,2), con el ENS en 14,9 mm y el GEFS en 13,3 mm. Al mediodía, el Leve de Limón se reconfirmó, más débil: el ciclo 2026120306 marca 15,2 mm (mediana 13,8; percentil 90 de 23,8), con el ENS en 17,7 mm acompañando en banda y el GEFS en 11,0 mm, a 1,0 mm bajo el piso. Es el Leve regional del viernes que sigue en pie al cierre de este turno."
+      },
+      {
+        "type": "text",
+        "html": "La precisión importa: hoy jueves, Limón no firma. Su lectura de hoy bajó al mediodía a 6,9 mm en el gran ensamble. El día firmado es mañana. En San José, el gran ensamble marcaba para el viernes una media de 16,4 mm con mediana de 10,5 mm —una cola ancha, declarada—: la señal firmada es la de la vertiente Caribe, no la del Valle Central."
+      },
+      {
+        "type": "text",
+        "html": "Contexto general: la vertiente Caribe de Nicaragua y Costa Rica recibe humedad directa del mar Caribe con los vientos alisios, y esa humedad se descarga donde el aire encuentra la costa y las primeras elevaciones. Por eso Bluefields y Limón pueden sostener días de lluvia moderada mientras el Pacífico de ambos países —Managua marca hoy 0,6 mm en el gran ensamble— permanece prácticamente seco en el mismo período. No es un sistema tropical: la temporada ciclónica del Atlántico cerró oficialmente el 30 de noviembre y el NHC no espera formación ciclónica. Es lluvia de patrón Caribe, persistente más que extrema."
+      },
+      {
+        "type": "heading",
+        "text": "Panamá cierra hacia abajo y el resto de la región queda en Mínimo",
+        "size": "md",
+        "html": "<b>Panamá cierra hacia abajo y el resto de la región queda en Mínimo</b>"
+      },
+      {
+        "type": "text",
+        "html": "El tercer movimiento del día es un cierre. Panamá, que ayer sostenía un Leve, hoy firma Mínimo en su ventana de cierre: en la mañana el gran ensamble marcaba 9,5 mm, con 5,0 mm en el ENS y 6,1 mm en el GEFS, y al mediodía bajó aún más, a 5,8 mm —las tres lecturas bajo el piso de 12 mm—. El artículo de ayer contaba el Leve vigente entonces; el de hoy cuenta su cierre, con el dato nuevo encima de la mesa. Para el viernes, Panamá también queda en Mínimo al mediodía: el gran ensamble bajó de 11,4 a 8,2 mm y el GEFS salió de banda, a 11,6 mm; su punto de vigilancia se disolvió."
+      },
+      {
+        "type": "text",
+        "html": "El resto de la red regional queda en Mínimo o bajo el piso: México seco en el noroeste —Sonora con 0,4 mm y el evento de esa región cerrado del todo—, Tabasco con 0,1 mm y Chiapas norte con 0,3 mm; Cuba, Jamaica, Honduras norte y el Caribe de Guatemala, todos bajo el piso. En República Dominicana y Puerto Rico, la fuente propia para esas islas —el REFS, en ciclo nuevo 2026120306 con sus 12 miembros— marca valores bajo el piso en ambas ventanas (Santo Domingo 5,0 y 5,1 mm; San Juan 1,4 y 2,5 mm), y el NWS de San Juan no tenía avisos activos esta mañana para Puerto Rico."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa un Leve de dos días en el Caribe",
+        "size": "md",
+        "html": "<b>Qué significa un Leve de dos días en el Caribe</b>"
+      },
+      {
+        "type": "text",
+        "html": "Contexto general: de 12 a 25 mm en 24 horas no es, por sí solo, una cifra de desastre. Su efecto depende de dónde cae y de la repetición: dos días seguidos en banda Leve sobre la misma costa suman suelo saturado, arroyos y quebradas que ya no parten de cero y calles bajas que se anegan con chubascos que, aislados, parecerían menores. En Bluefields y Limón, la recomendación práctica para hoy y mañana es la de cualquier episodio de lluvia persistente: precaución en cruces de arroyos, atención a crecidas rápidas de quebradas y margen extra en carreteras de la vertiente Caribe, donde los deslizamientos menores empiezan por cortes saturados, no por grandes temporales."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que seguimos vigilando",
+        "size": "md",
+        "html": "<b>Lo que seguimos vigilando</b>"
+      },
+      {
+        "type": "text",
+        "html": "El barrido del mediodía ya resolvió los dos puntos sin firma de la mañana: Panamá para el viernes bajó a 8,2 mm en el gran ensamble y su punto de vigilancia se disolvió, y Limón hoy bajó a 6,9 mm, sin firma para hoy. Quedan dos vigilancias para la noche: si el ciclo nuevo devuelve a Bluefields sobre el piso y rescata el Leve del viernes de Nicaragua, y si Limón se mantiene en banda para su primer día firmado en Costa Rica. Publicaremos cada confirmación o cierre con el ciclo que lo sostenga."
+      },
+      {
+        "type": "text",
+        "html": "<b>Sigue la cobertura completa en la página de Facebook de Fenómenos Media.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-03T22:03:12.960Z",
+    "publishedAt": "2026-12-03T22:03:12.960Z",
+    "updatedAt": "2026-12-03T22:03:12.960Z",
+    "id": "83addMgJjPJbYp4yKv7x",
+    "slug": "centroamerica-el-caribe-de-nicaragua-cumple-hoy-su-dia-leve-y-el-viernes-la-lluvia-moderada-se-extiende-a-limon-en-costa-rica"
+  },
+  {
+    "title": "Inundación repentina con amenaza a la vida en Arizona: el Little Colorado subió 2,5 pies en Winslow y los desembalses inundan cruces en Phoenix",
+    "titleHtml": "Inundación repentina con amenaza a la vida en Arizona: el Little Colorado subió 2,5 pies en Winslow y los desembalses inundan cruces en Phoenix",
+    "tags": [
+      "Inundaciones"
+    ],
+    "categories": [
+      "Actualidad"
+    ],
+    "tag": "Inundaciones",
+    "excerpt": "Aviso de inundación repentina con amenaza a la vida en el Little Colorado, Arizona, y ríos Verde y Salt inundando cruces en Phoenix por desembalses.",
+    "excerptHtml": "Aviso de inundación repentina con amenaza a la vida en el Little Colorado, Arizona, y ríos Verde y Salt inundando cruces en Phoenix por desembalses.",
+    "cover": "/img/articulos/df032fb26b91c4adb7a7.jpg",
+    "footer": "Portada: Aviso de inundación repentina del Little Colorado vigente esta mañana en Arizona. Crédito: Fenómenos Media, sobre el aviso del NWS de Flagstaff.",
+    "footerHtml": "Portada: Aviso de inundación repentina del Little Colorado vigente esta mañana en Arizona. Crédito: Fenómenos Media, sobre el aviso del NWS de Flagstaff.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Fenómenos Media, sobre datos oficiales del NWS (Flagstaff y Phoenix)"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "La emergencia de la mañana: un aviso con amenaza a la vida",
+        "size": "md",
+        "html": "La emergencia de la mañana: un aviso con amenaza a la vida"
+      },
+      {
+        "type": "text",
+        "html": "El dato más grave del barrido nacional de esta mañana está en Arizona. El Servicio Meteorológico Nacional (NWS) de Flagstaff mantiene un aviso de inundación repentina (Flash Flood Warning) con amenaza a la vida para el río Little Colorado, cerca de Winslow y Birdsprings, vigente hasta las 5:30 a. m. MST. El medidor en Winslow registró una subida de 2,5 pies. No hay una emergencia de inundación repentina (Flash Flood Emergency) declarada en el país esta mañana, pero este es el único aviso de inundación repentina entre las 475 alertas activas verificadas hoy, y lleva la etiqueta de amenaza a la vida: no es un aviso rutinario."
+      },
+      {
+        "type": "text",
+        "html": "A ese aviso se suma un aviso menor (Flood Advisory) en Beaver Creek, en el mismo contexto de cuencas respondiendo al agua del sistema del Suroeste que esta semana ya dejó inundaciones en Arizona, California y Nevada, y que ayer publicamos en esta misma cobertura."
+      },
+      {
+        "type": "heading",
+        "text": "Phoenix: no es solo lluvia, son desembalses controlados que inundan cruces",
+        "size": "md",
+        "html": "<b>Phoenix: no es solo lluvia, son desembalses controlados que inundan cruces</b>"
+      },
+      {
+        "type": "text",
+        "html": "El segundo frente de Arizona esta mañana no cae del cielo: sale de las presas. El NWS de Phoenix mantiene avisos de inundación (Flood Warnings) en los ríos Verde y Salt por desembalses, vigentes hasta las 11:00 a. m. MST (1:00 p. m. EST). Los caudales verificados son concretos: Bartlett libera del orden de 10.500 pies cúbicos por segundo, Stewart Mountain unos 6.500 y Granite Reef más de 1.200. Con esos caudales, los ríos inundan cruces bajos aguas abajo, en el área de Phoenix."
+      },
+      {
+        "type": "text",
+        "html": "Contexto general: un desembalse no es una falla de una presa. Es una liberación deliberada y controlada de agua para gestionar el nivel de un embalse cuando entra más agua de la que conviene almacenar. El agua liberada tiene que ir a algún sitio, y ese sitio es el cauce: por eso un día sin lluvia sobre la ciudad puede amanecer con cruces inundados río abajo. La diferencia con una crecida por lluvia es el origen, no el peligro: el agua que cubre un cruce bajo arrastra un vehículo igual, venga de una tormenta o de una compuerta."
+      },
+      {
+        "type": "text",
+        "html": "El mapa de avisos fluviales de Arizona se completa hoy con el río Gila cerca de Yuma, en aviso hasta el lunes a las 3:00 p. m. MST, y con avisos que vencen esta misma mañana en Pima (Tucson), hasta las 9:45 a. m. MST, y en Tecopa y el río Amargosa, en California, que venció a las 5:00 a. m. PST. En total, de los 13 avisos de inundación (Flood Warnings) activos en el país esta mañana, cuatro corresponden a ríos de Phoenix y su entorno."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/60a01840d223aad02416.jpg",
+        "caption": "Ríos en aviso el 3 de diciembre, con el Gila de Arizona entre ellos. Crédito: Fenómenos Media, sobre los avisos del NWS de Phoenix, Newport/Morehead City y Wilmington.",
+        "captionHtml": "<b>Ríos en aviso el 3 de diciembre, con el Gila de Arizona entre ellos. Crédito: Fenómenos Media, sobre los avisos del NWS de Phoenix, Newport/Morehead City y Wilmington.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué el desierto se inunda de repente",
+        "size": "md",
+        "html": "<b>Por qué el desierto se inunda de repente</b>"
+      },
+      {
+        "type": "text",
+        "html": "Contexto general: Arizona reúne tres condiciones que convierten episodios de lluvia moderada en inundaciones repentinas peligrosas. Primero, suelos secos y compactados y superficies rocosas que absorben poca agua al principio: la lluvia corre por la superficie en vez de infiltrarse. Segundo, una red de cauces normalmente secos —arroyos y ramblas— que concentran esa escorrentía en minutos y la llevan, crecida, a puntos bajos y cruces. Tercero, ríos regulados por embalses, como el Verde y el Salt, cuyo caudal puede cambiar por decisiones de desembalse aunque el cielo sobre la ciudad esté despejado."
+      },
+      {
+        "type": "text",
+        "html": "El Little Colorado añade su propia geografía: es un río de cuenca amplia y cauce arenoso, capaz de responder con subidas rápidas cuando la lluvia cae sobre su cuenca alta. Una subida medida de 2,5 pies en el medidor de Winslow, de madrugada, es exactamente el escenario para el que existe la etiqueta de amenaza a la vida: agua subiendo de noche, sobre comunidades ribereñas como Birdsprings, con poco tiempo para reaccionar si se espera a ver el agua en la puerta."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer hoy en el norte y el centro de Arizona",
+        "size": "md",
+        "html": "<b>Qué hacer hoy en el norte y el centro de Arizona</b>"
+      },
+      {
+        "type": "text",
+        "html": "Recomendaciones generales de seguridad del NWS: no cruces agua en la vía, ni a pie ni en vehículo —la campaña del NWS lo resume en «Turn Around, Don't Drown»— porque la profundidad y la corriente en un cruce anegado no se pueden juzgar desde el asiento. Si vives cerca del Little Colorado en el tramo en aviso, mantente atento a las actualizaciones del NWS de Flagstaff y listo para moverte a terreno alto si el agua se acerca. En el área de Phoenix, trata los cruces de los ríos Verde y Salt como cerrados mientras dure el aviso, aunque el agua parezca baja: el caudal de un desembalse puede mantenerse o cambiar sin lluvia local que lo anuncie. Y evita los cauces secos como atajo o estacionamiento en días de aviso en la cuenca: son los primeros lugares por donde baja la crecida."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/45247a3574814ce19018.jpg",
+        "caption": "Ilustración educativa sobre el peligro de cruzar agua en la vía. Crédito: ilustración generada, identificada como ilustración, con base en la guía general de seguridad del NWS.",
+        "captionHtml": "<b>Ilustración educativa sobre el peligro de cruzar agua en la vía. Crédito: ilustración generada, identificada como ilustración, con base en la guía general de seguridad del NWS.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Lo que seguimos vigilando",
+        "size": "md",
+        "html": "<b>Lo que seguimos vigilando</b>"
+      },
+      {
+        "type": "text",
+        "html": "El aviso del Little Colorado vence a las 5:30 a. m. MST y los avisos por desembalse en Phoenix a las 11:00 a. m. MST: en los barridos de hoy verificaremos si se extienden, si el nivel en Winslow sigue subiendo o empieza a bajar, y si el Gila mantiene su aviso hasta el lunes. El sistema del Suroeste empieza a ceder, pero deja una cola fluvial larga —como la del St. Johns en Florida, que sigue en inundación mayor— y esa cola es hoy el frente de agua más importante del país junto con el riesgo severo de Texas y Luisiana."
+      },
+      {
+        "type": "text",
+        "html": "<b>Sigue la cobertura completa en la página de Facebook de Fenómenos Media y de Fenómenos USA.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-03T21:03:47.781Z",
+    "publishedAt": "2026-12-03T21:03:47.781Z",
+    "updatedAt": "2026-12-03T21:03:47.781Z",
+    "id": "QxXALVBUIqfrdr9A8x5q",
+    "slug": "inundacion-repentina-con-amenaza-a-la-vida-en-arizona-el-little-colorado-subio-2-5-pies-en-winslow-y-los-desembalses-inundan-cruces-en-phoenix"
+  },
+  {
     "title": "Un tornado fuerte es posible hoy en el este de Texas y el noroeste de Luisiana: el SPC mantiene el riesgo Potenciado",
     "titleHtml": "Un tornado fuerte es posible hoy en el este de Texas y el noroeste de Luisiana: el SPC mantiene el riesgo Potenciado",
     "tags": [],
@@ -18,48 +288,65 @@
       "Centro de Predicción Meteorológica (WPC) — Discusión de Lluvia Excesiva del 3 de diciembre de 2026",
       "Servicio Meteorológico Nacional (NWS) — recomendaciones generales de seguridad ante tornados e inundaciones"
     ],
+    "status": "published",
+    "createdAt": "2026-12-03T15:57:15.541Z",
+    "publishedAt": "2026-12-03T15:57:15.541Z",
     "sections": [
       {
         "type": "heading",
-        "text": "Lo que cambió hoy: de riesgo Leve a riesgo Potenciado",
         "size": "md",
+        "text": "Lo que cambió hoy: de riesgo Leve a riesgo Potenciado",
         "html": "Lo que cambió hoy: de riesgo Leve a riesgo Potenciado"
       },
       {
-        "type": "text",
-        "html": "El evento que ayer seguíamos como riesgo Leve para el jueves hoy es un evento de Día 1 con un escalón más alto. El Centro de Predicción de Tormentas (SPC), en su perspectiva del Día 1 emitida a las 12:48 a. m. EST (ciclo 0548Z, pronosticadores Broyles y Halbert) y confirmada en la actualización de las 7:57 a. m. EST (ciclo 1257Z, Smith y Moore), coloca riesgo Potenciado —Enhanced, 3 de 5— en partes del este de Texas y el extremo noroeste de Luisiana. El resumen oficial habla de tormentas severas con tornados, ráfagas dañinas y granizo en el este de Texas hacia el noroeste de Luisiana, incluidos los valles bajo del Misisipi y del Sabine."
+        "html": "El evento que ayer seguíamos como riesgo Leve para el jueves hoy es un evento de Día 1 con un escalón más alto. El Centro de Predicción de Tormentas (SPC), en su perspectiva del Día 1 emitida a las 12:48 a. m. EST (ciclo 0548Z, pronosticadores Broyles y Halbert) y confirmada en la actualización de las 7:57 a. m. EST (ciclo 1257Z, Smith y Moore), coloca riesgo Potenciado —Enhanced, 3 de 5— en partes del este de Texas y el extremo noroeste de Luisiana. El resumen oficial habla de tormentas severas con tornados, ráfagas dañinas y granizo en el este de Texas hacia el noroeste de Luisiana, incluidos los valles bajo del Misisipi y del Sabine.",
+        "type": "text"
       },
       {
-        "type": "text",
-        "html": "La actualización de la mañana no bajó la señal: la sostuvo. El SPC describe varios tornados posibles, incluida la posibilidad de un tornado fuerte o dos, con el riesgo de todos los peligros presente desde el final de la mañana, enfocado sobre todo en la tarde y con una amenaza aislada que puede continuar temprano en la noche hacia el río Misisipi y el sur de Misisipi. El corredor de mayor preocupación que señalaba el ciclo de la madrugada va de Shreveport hacia Houston."
+        "html": "La actualización de la mañana no bajó la señal: la sostuvo. El SPC describe varios tornados posibles, incluida la posibilidad de un tornado fuerte o dos, con el riesgo de todos los peligros presente desde el final de la mañana, enfocado sobre todo en la tarde y con una amenaza aislada que puede continuar temprano en la noche hacia el río Misisipi y el sur de Misisipi. El corredor de mayor preocupación que señalaba el ciclo de la madrugada va de Shreveport hacia Houston.",
+        "type": "text"
       },
       {
-        "type": "text",
-        "html": "Ayer publicamos que el jueves llegaba con riesgo Leve y que el desglose de amenazas llegaría con el Día 1. Ese desglose ya existe, y es más serio que el escalón de ayer: cuando el SPC sube un área de Leve a Potenciado el día del impacto, está diciendo que la configuración atmosférica verificada esta mañana sostiene tormentas severas más organizadas y con mayor cobertura de lo que se firmaba ayer."
+        "html": "Ayer publicamos que el jueves llegaba con riesgo Leve y que el desglose de amenazas llegaría con el Día 1. Ese desglose ya existe, y es más serio que el escalón de ayer: cuando el SPC sube un área de Leve a Potenciado el día del impacto, está diciendo que la configuración atmosférica verificada esta mañana sostiene tormentas severas más organizadas y con mayor cobertura de lo que se firmaba ayer.",
+        "type": "text"
       },
       {
-        "type": "image",
+        "captionHtml": "<b>Perspectiva del Día 1 del SPC, ciclo 0548Z del 3 de diciembre. Crédito: Fenómenos Media, sobre el área oficial del SPC.</b>",
         "src": "/img/articulos/16420ecfa7f82d0ad87b.jpg",
-        "caption": "Perspectiva del Día 1 del SPC, ciclo 0548Z del 3 de diciembre. Crédito: Fenómenos Media, sobre el área oficial del SPC.",
-        "captionHtml": "<b>Perspectiva del Día 1 del SPC, ciclo 0548Z del 3 de diciembre. Crédito: Fenómenos Media, sobre el área oficial del SPC.</b>"
+        "type": "image",
+        "caption": "Perspectiva del Día 1 del SPC, ciclo 0548Z del 3 de diciembre. Crédito: Fenómenos Media, sobre el área oficial del SPC."
       },
       {
-        "type": "heading",
+        "html": "<b>Los ingredientes que el SPC verificó esta mañana</b>",
         "text": "Los ingredientes que el SPC verificó esta mañana",
         "size": "md",
-        "html": "<b>Los ingredientes que el SPC verificó esta mañana</b>"
+        "type": "heading"
       },
       {
-        "type": "text",
-        "html": "La actualización 1257Z cita valores concretos, y son los que explican la subida de nivel. La energía disponible para las tormentas (MLCAPE) se sitúa entre 1.000 y 1.500 J/kg, con puntos de rocío de 65 a 70 °F: aire cálido y húmedo del golfo en superficie, suficiente para sostener corrientes ascendentes fuertes en diciembre. Sobre ese aire actúa el viento organizado con la altura: el ciclo de la madrugada midió un chorro de 850 mb de 40 a 55 nudos, helicidad relativa a la tormenta de 0 a 3 km de 250 a 350 m²/s² y cizalladura de 0 a 6 km de 45 a 50 nudos."
+        "html": "La actualización 1257Z cita valores concretos, y son los que explican la subida de nivel. La energía disponible para las tormentas (MLCAPE) se sitúa entre 1.000 y 1.500 J/kg, con puntos de rocío de 65 a 70 °F: aire cálido y húmedo del golfo en superficie, suficiente para sostener corrientes ascendentes fuertes en diciembre. Sobre ese aire actúa el viento organizado con la altura: el ciclo de la madrugada midió un chorro de 850 mb de 40 a 55 nudos, helicidad relativa a la tormenta de 0 a 3 km de 250 a 350 m²/s² y cizalladura de 0 a 6 km de 45 a 50 nudos.",
+        "type": "text"
       },
       {
-        "type": "text",
-        "html": "Contexto general: esa combinación —humedad, energía y cizalladura con giro en niveles bajos— es la receta clásica de las supercélulas. Una supercélula es una tormenta con una corriente ascendente que rota; esa rotación es la que alarga su vida, separa sus corrientes y, cuando la rotación baja se concentra, puede producir tornados, incluidos tornados fuertes. La helicidad alta cerca del suelo es, precisamente, el ingrediente que los pronosticadores miran cuando quieren saber si una supercélula puede convertir su rotación en un tornado significativo y no solo en granizo o viento en línea recta."
+        "html": "Contexto general: esa combinación —humedad, energía y cizalladura con giro en niveles bajos— es la receta clásica de las supercélulas. Una supercélula es una tormenta con una corriente ascendente que rota; esa rotación es la que alarga su vida, separa sus corrientes y, cuando la rotación baja se concentra, puede producir tornados, incluidos tornados fuertes. La helicidad alta cerca del suelo es, precisamente, el ingrediente que los pronosticadores miran cuando quieren saber si una supercélula puede convertir su rotación en un tornado significativo y no solo en granizo o viento en línea recta.",
+        "type": "text"
       },
       {
         "type": "text",
         "html": "El SPC también señaló que el modelo de alta resolución HRRR concentra el mayor riesgo en el corredor de Shreveport hacia Houston. Eso no convierte el pronóstico en una trayectoria exacta —ningún modelo dice en qué condado caerá un tornado—, pero sí ayuda a entender por qué el área Potenciada se dibuja donde se dibuja y no más al oeste o más al norte."
+      },
+      {
+        "html": "<b>Actualización del mediodía: 4 avisos de inundación repentina en Texas y Luisiana</b>",
+        "text": "Actualización del mediodía: 4 avisos de inundación repentina en Texas y Luisiana",
+        "size": "md",
+        "type": "heading"
+      },
+      {
+        "type": "text",
+        "html": "El impacto de agua ya no es solo un riesgo en el mapa: al mediodía aparecieron 4 avisos de inundación repentina (Flash Flood Warnings) del NWS de Shreveport que no existían en la mañana: Harrison, Panola y Rusk, en Texas (hasta las 2:15 p. m. EST); Caddo y Shreveport, en Luisiana (2:30 p. m. EST); Angelina, Cherokee y Nacogdoches, en Texas, extendido (2:45 p. m. EST); y Jackson, Lincoln, Ouachita y Union, en Luisiana (3:15 p. m. EST). Los avisos reportan de 25 a 76 mm ya caídos, hasta 76 mm más posibles y tasas de 25 a 51 mm por hora. Es el impacto directo del evento Potenciado de hoy. Como coletazo fluvial, el río Angelina, en Nacogdoches y Rusk, quedó en aviso de inundación hasta el 6 de diciembre a las 7:00 a. m. CST."
+      },
+      {
+        "type": "text",
+        "html": "El SPC, en su ciclo de las 1630Z, mantuvo el riesgo Potenciado en el este de Texas y el noroeste de Luisiana, y la perspectiva del Día 2 de las 1730Z refinó el riesgo Marginal del viernes. La señal severa del mediodía no bajó: se sostuvo y ya produce inundaciones repentinas."
       },
       {
         "type": "heading",
@@ -69,43 +356,44 @@
       },
       {
         "type": "text",
-        "html": "El mismo sistema que organiza las tormentas severas trae un riesgo de agua. La Discusión de Lluvia Excesiva del WPC de las 3:10 a. m. EST mantiene para hoy un riesgo Leve (Slight) de lluvia excesiva en el sureste de Luisiana, el sur de Misisipi y el sur de Alabama, con un Marginal que se extiende del este de Texas al Medio Sur. El propio WPC declara que la confianza en ese riesgo Leve bajó y que el área puede recortarse: es una señal en vigilancia, no una certeza, y así la presentamos."
+        "html": "El mismo sistema que organiza las tormentas severas trae un riesgo de agua. La Discusión de Lluvia Excesiva del WPC de las 3:10 a. m. EST mantuvo para hoy un riesgo Leve (Slight) de lluvia excesiva en el sureste de Luisiana, el sur de Misisipi y el sur de Alabama, con un Marginal que se extendía del este de Texas al Medio Sur. El propio WPC declaró que la confianza en ese riesgo Leve bajó, y en su actualización de las 10:53 a. m. EST el riesgo Leve fue retirado: queda solo el riesgo Marginal. Así lo presentamos ahora: el área de lluvia excesiva se recortó en el papel el mismo día en que los avisos de inundación repentina se hacían reales más al oeste, sobre Texas y el norte de Luisiana."
+      },
+      {
+        "captionHtml": "<b>Riesgo de lluvia excesiva del Día 1 del WPC para el 3 de diciembre, en su emisión de la mañana; al mediodía el riesgo Leve fue retirado y quedó solo el Marginal. Crédito: Fenómenos Media, sobre el área oficial del WPC.</b>",
+        "caption": "Riesgo de lluvia excesiva del Día 1 del WPC para el 3 de diciembre, en su emisión de la mañana; al mediodía el riesgo Leve fue retirado y quedó solo el Marginal. Crédito: Fenómenos Media, sobre el área oficial del WPC.",
+        "type": "image",
+        "src": "/img/articulos/1758d94d23cc8bf04cf1.jpg"
       },
       {
         "type": "text",
         "html": "Contexto general: severo y lluvia excesiva suelen compartir sistema porque comparten ingredientes: humedad profunda y tormentas que se regeneran sobre el mismo corredor. Donde una supercélula produce un tornado en minutos, un tren de tormentas puede dejar acumulados que anegan calles bajas en horas. Por eso, en un día como hoy, el refugio contra tornados y la precaución contra el agua en la vía son dos caras de la misma jornada."
       },
       {
-        "type": "image",
-        "src": "/img/articulos/1758d94d23cc8bf04cf1.jpg",
-        "caption": "Riesgo de lluvia excesiva del Día 1 del WPC para el 3 de diciembre. Crédito: Fenómenos Media, sobre el área oficial del WPC.",
-        "captionHtml": "<b>Riesgo de lluvia excesiva del Día 1 del WPC para el 3 de diciembre. Crédito: Fenómenos Media, sobre el área oficial del WPC.</b>"
-      },
-      {
-        "type": "heading",
         "text": "Qué hacer hoy en el este de Texas y el noroeste de Luisiana",
-        "size": "md",
-        "html": "<b>Qué hacer hoy en el este de Texas y el noroeste de Luisiana</b>"
-      },
-      {
-        "type": "text",
-        "html": "Recomendaciones generales de seguridad del NWS: ten identificado desde esta mañana tu refugio —una habitación interior en la planta baja, lejos de ventanas, o un refugio reforzado— y no esperes a ver la tormenta para decidirlo. Mantén una forma de recibir avisos que funcione con el teléfono en silencio y que te despierte si la amenaza se extiende a la noche. Si se emite un aviso de tornado para tu condado, ve al refugio de inmediato: en un día con posibilidad de tornado fuerte, los minutos de anticipación se usan para estar bajo techo reforzado, no para grabar el cielo. Si vives en una casa móvil dentro del área Potenciada, identifica hoy un edificio sólido cercano al que puedas trasladarte antes de que lleguen las tormentas de la tarde. Y no cruces carreteras con agua: el frente de lluvia excesiva del sureste de Luisiana y el sur de Misisipi hace que una vía anegada sea un riesgo real el mismo día del riesgo de tornado."
-      },
-      {
+        "html": "<b>Qué hacer hoy en el este de Texas y el noroeste de Luisiana</b>",
         "type": "heading",
+        "size": "md"
+      },
+      {
+        "html": "Recomendaciones generales de seguridad del NWS: ten identificado desde esta mañana tu refugio —una habitación interior en la planta baja, lejos de ventanas, o un refugio reforzado— y no esperes a ver la tormenta para decidirlo. Mantén una forma de recibir avisos que funcione con el teléfono en silencio y que te despierte si la amenaza se extiende a la noche. Si se emite un aviso de tornado para tu condado, ve al refugio de inmediato: en un día con posibilidad de tornado fuerte, los minutos de anticipación se usan para estar bajo techo reforzado, no para grabar el cielo. Si vives en una casa móvil dentro del área Potenciada, identifica hoy un edificio sólido cercano al que puedas trasladarte antes de que lleguen las tormentas de la tarde. Y no cruces carreteras con agua: el frente de lluvia excesiva del sureste de Luisiana y el sur de Misisipi hace que una vía anegada sea un riesgo real el mismo día del riesgo de tornado.",
+        "type": "text"
+      },
+      {
         "text": "Lo que seguimos vigilando",
-        "size": "md",
-        "html": "<b>Lo que seguimos vigilando</b>"
+        "html": "<b>Lo que seguimos vigilando</b>",
+        "type": "heading",
+        "size": "md"
       },
       {
         "type": "text",
-        "html": "El SPC emitirá su próximo ciclo del Día 1 a las 1630Z. Vigilaremos si el área Potenciada se mantiene, se mueve o se amplía, si se emiten vigilancias de tornado o de tormenta severa, y cómo evoluciona el riesgo Leve de lluvia excesiva del WPC, cuya confianza hoy bajó. Para mañana viernes, el SPC solo marca por ahora riesgo Marginal en Misisipi, Alabama, Tennessee y Georgia, y para el sábado el WPC ya señala otro sistema con riesgo Leve de lluvia excesiva en el sureste de Oklahoma, el noreste de Texas y el sur de Arkansas: el patrón activo continúa, y cada cambio verificado se publicará. Sigue la cobertura completa en la página de Facebook de Fenómenos Media y de Fenómenos USA."
+        "html": "El SPC ya emitió su ciclo de las 1630Z y mantuvo el área Potenciada. Vigilaremos si se emiten vigilancias de tornado o de tormenta severa, si los avisos de inundación repentina de Texas y Luisiana se extienden y cómo evoluciona el riesgo Marginal de lluvia excesiva del WPC, que hoy reemplazó al Leve de la mañana. Para mañana viernes, el SPC marca riesgo Marginal en Misisipi, Alabama, Tennessee y Georgia, y para el sábado el WPC ya señala otro sistema con riesgo Leve de lluvia excesiva en el sureste de Oklahoma, el noreste de Texas y el sur de Arkansas: el patrón activo continúa, y cada cambio verificado se publicará."
+      },
+      {
+        "type": "text",
+        "html": "<b>Sigue la cobertura completa en la página de Facebook de Fenómenos Media y de Fenómenos USA.</b>"
       }
     ],
-    "status": "published",
-    "createdAt": "2026-12-03T15:57:15.541Z",
-    "publishedAt": "2026-12-03T15:57:15.541Z",
-    "updatedAt": "2026-12-03T15:57:15.541Z",
+    "updatedAt": "2026-12-03T22:12:43.006Z",
     "id": "IBpcC6MNo4SXzBT741bd",
     "slug": "un-tornado-fuerte-es-posible-hoy-en-el-este-de-texas-y-el-noroeste-de-luisiana-el-spc-mantiene-el-riesgo-potenciado"
   },
