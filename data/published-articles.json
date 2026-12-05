@@ -1,5 +1,259 @@
 [
   {
+    "title": "Inundación repentina en el sureste: 203 a 254 mm cayeron cerca de Wiggins y hoy la lluvia se repite sobre Misisipi, Alabama y Tennessee",
+    "titleHtml": "Inundación repentina en el sureste: 203 a 254 mm cayeron cerca de Wiggins y hoy la lluvia se repite sobre Misisipi, Alabama y Tennessee",
+    "tags": [
+      "Inundaciones"
+    ],
+    "categories": [
+      "Actualidad"
+    ],
+    "tag": "Inundaciones",
+    "excerpt": "Inundación repentina en Misisipi y Alabama: 203–254 mm cerca de Wiggins y tasas de 51–76 mm/h; el WPC advierte que hoy se repite en la región.",
+    "excerptHtml": "Inundación repentina en Misisipi y Alabama: 203–254 mm cerca de Wiggins y tasas de 51–76 mm/h; el WPC advierte que hoy se repite en la región.",
+    "cover": "/img/articulos/8775b1da78eb28e9a120.jpg",
+    "footer": "Polígonos oficiales de los avisos de inundación repentina (Flash Flood Warnings) del NWS en el sur de Misisipi y Alabama esta mañana. Crédito: Fenómenos Media, sobre datos oficiales del NWS.",
+    "footerHtml": "Polígonos oficiales de los avisos de inundación repentina (Flash Flood Warnings) del NWS en el sur de Misisipi y Alabama esta mañana. Crédito: Fenómenos Media, sobre datos oficiales del NWS.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "WPC, Discusión de Precipitación de Mesoescala 1615 (01:50 EST, válida 0650–1250Z): 203–254 mm cerca de Wiggins, tasas de 76 mm/h; NWS Mobile/Jackson, cinco avisos de inundación repentina, vencimiento verificado en vivo 6:45 a. m. CST.",
+      "WPC, Discusión de Precipitación de Mesoescala 1616 (emitida 7:54 a. m. EST, válida hasta las 18:45Z): inundación repentina posible en el centro de Misisipi, Alabama, centro-sur de Tennessee y extremo noroeste de Georgia; tasas de 51–64 mm/h y franjas de 51–102 mm.",
+      "Alertas activas de api.weather.gov verificadas el 4 de diciembre de 2026 a las 06:00 EST (410 avisos en el país, 0 emergencias de inundación repentina).",
+      "Contexto de seguridad: guías estándar del NWS sobre inundaciones repentinas (contexto general)."
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Una madrugada de lluvia extrema en el sur de Misisipi",
+        "size": "md",
+        "html": "<b>Una madrugada de lluvia extrema en el sur de Misisipi</b>"
+      },
+      {
+        "type": "text",
+        "html": "La jornada empezó con una emergencia de lluvia en el sureste de Estados Unidos. Según la Discusión de Precipitación de Mesoescala 1615 del WPC, verificada por lectura directa esta mañana, cerca de Wiggins, Misisipi, ya habían caído entre 203 y 254 mm (8 a 10 pulgadas) de lluvia, con tasas de precipitación de hasta 76 mm por hora (3 pulgadas por hora), y el NWS mantenía cinco avisos de inundación repentina en el sur de Misisipi y Alabama. La historia urgente de ese bloque se publicó esta mañana en Fenómenos USA con los polígonos vivos de los avisos — que vencían a las 6:45 a. m. CST, según la verificación en vivo, y no a las 7:00 a. m. como decía el primer borrador — y el evento no terminó ahí."
+      },
+      {
+        "type": "text",
+        "html": "A media mañana llegó la segunda parte: la Discusión 1616 del WPC, emitida a las 7:54 a. m. EST de hoy y válida hasta la 1:45 p. m. EST, advierte que la inundación repentina es posible en una zona más amplia: el centro de Misisipi, Alabama, el centro-sur de Middle Tennessee y el extremo noroeste de Georgia. El mecanismo que describe el WPC es el clásico de los días peligrosos de lluvia: dos bandas de tormentas que se repiten sobre el mismo lugar, con tasas de 51 a 64 mm por hora (2 a 2,5 pulgadas por hora) y franjas angostas de 51 a 102 mm (2 a 4 pulgadas) adicionales. Cuando las tormentas pasan una tras otra por el mismo corredor — el fenómeno que los meteorólogos llaman training, como vagones de un mismo tren — el suelo no alcanza a drenar entre una y otra, y el total se acumula hasta convertir calles y arroyos en cauces."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/2b3df1e77a3df0c6b85f.jpg",
+        "caption": "Área de discusión del WPC (MPD 1616) para hoy: centro de Misisipi, Alabama, centro-sur de Tennessee y extremo noroeste de Georgia. Crédito: Fenómenos Media, sobre el área oficial del WPC.",
+        "captionHtml": "<b>Área de discusión del WPC (MPD 1616) para hoy: centro de Misisipi, Alabama, centro-sur de Tennessee y extremo noroeste de Georgia. Crédito: Fenómenos Media, sobre el área oficial del WPC.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué 76 mm por hora es una cifra que asusta",
+        "size": "md",
+        "html": "<b>Por qué 76 mm por hora es una cifra que asusta</b>"
+      },
+      {
+        "type": "text",
+        "html": "Para dimensionar lo de Wiggins: una tasa de 76 mm por hora significa que, si esa lluvia cae sobre una superficie que no absorbe — asfalto, techos, suelo ya saturado —, en una sola hora se acumula una lámina de agua equivalente a más de tres pulgadas. Los sistemas de drenaje urbano están diseñados para evacuar una fracción de eso; el resto corre por la superficie buscando el punto bajo, que suele ser un paso deprimido, un arroyo urbano o el cruce de una carretera rural. Por eso las inundaciones repentinas no necesitan un río grande cerca: les basta una hora de lluvia extrema sobre terreno que ya no admite más agua."
+      },
+      {
+        "type": "text",
+        "html": "Y el terreno de hoy ya no admite más agua en varias zonas. Cuando un área recibe primero 203–254 mm en la madrugada, cualquier banda adicional de 51–102 mm — como las que describe la MPD 1616 para el centro de Misisipi y Alabama — cae sobre suelo saturado y escurre casi por completo. Es la diferencia entre la primera lluvia del día y la tercera: la misma cantidad de agua produce mucha más inundación al final del evento que al principio."
+      },
+      {
+        "type": "heading",
+        "text": "La diferencia entre la discusión del WPC y un aviso",
+        "size": "md",
+        "html": "<b>La diferencia entre la discusión del WPC y un aviso</b>"
+      },
+      {
+        "type": "text",
+        "html": "Conviene aclarar los productos que se citan en esta cobertura, porque no significan lo mismo. Una Discusión de Precipitación de Mesoescala (MPD) del Centro de Predicción Meteorológica (WPC) no es un aviso: es el análisis con el que el WPC señala, con horas de anticipación, dónde la lluvia puede volverse capaz de producir inundación repentina, para que las oficinas locales del NWS y los manejos de emergencia se preparen. El aviso de inundación repentina (Flash Flood Warning), en cambio, lo emite la oficina local del NWS cuando la inundación ya ocurre o es inminente, y es la señal de actuar de inmediato. Esta mañana el sureste tuvo las dos cosas en secuencia: la MPD 1615 describiendo la lluvia extrema en curso en el sur, los avisos locales activos en Misisipi y Alabama, y después la MPD 1616 abriendo la ventana de riesgo hacia el norte para el resto de la mañana y el mediodía."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/edc10c96136d4598c211.jpg",
+        "caption": "Ilustración de una vía anegada durante una inundación repentina. Crédito: Fenómenos Media (ilustración generada, no es una fotografía del evento de hoy).",
+        "captionHtml": "<b>Ilustración de una vía anegada durante una inundación repentina. Crédito: Fenómenos Media (ilustración generada, no es una fotografía del evento de hoy).</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer en las zonas bajo riesgo hoy",
+        "size": "md",
+        "html": "<b>Qué hacer en las zonas bajo riesgo hoy</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Recomendaciones estándar del NWS para inundación repentina (contexto general):</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Si hay un aviso de inundación repentina para tu zona, muévete a terreno alto de inmediato. No esperes a ver el agua subir: en eventos de tasas de 51–76 mm/h, un cruce puede volverse intransitable en minutos.",
+          "Nunca cruces una calle o carretera con agua cubriendo el pavimento. No se ve el fondo: el agua puede haber socavado el asfalto o arrastrar el vehículo. Da la vuelta, no te ahogues.",
+          "Evita arroyos, zanjas de drenaje y pasos bajos durante y justo después de la lluvia fuerte; son los primeros cauces que se desbordan y los últimos que bajan.",
+          "De noche, el riesgo se multiplica: con bandas de tormentas repitiéndose, una segunda ronda puede llegar con visibilidad mínima. Si tu ruta habitual cruza zonas bajas, busca alternativa antes de salir.",
+          "Reporta inundaciones a las autoridades locales y sigue las actualizaciones del NWS de tu oficina (Mobile, Jackson, Huntsville, Morristown y Peachtree City cubren la zona de hoy) y del WPC."
+        ],
+        "itemsHtml": [
+          "Si hay un aviso de inundación repentina para tu zona, muévete a terreno alto de inmediato. No esperes a ver el agua subir: en eventos de tasas de 51–76 mm/h, un cruce puede volverse intransitable en minutos.",
+          "Nunca cruces una calle o carretera con agua cubriendo el pavimento. No se ve el fondo: el agua puede haber socavado el asfalto o arrastrar el vehículo. Da la vuelta, no te ahogues.",
+          "Evita arroyos, zanjas de drenaje y pasos bajos durante y justo después de la lluvia fuerte; son los primeros cauces que se desbordan y los últimos que bajan.",
+          "De noche, el riesgo se multiplica: con bandas de tormentas repitiéndose, una segunda ronda puede llegar con visibilidad mínima. Si tu ruta habitual cruza zonas bajas, busca alternativa antes de salir.",
+          "Reporta inundaciones a las autoridades locales y sigue las actualizaciones del NWS de tu oficina (Mobile, Jackson, Huntsville, Morristown y Peachtree City cubren la zona de hoy) y del WPC."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lo que sigue",
+        "size": "md",
+        "html": "<b>Lo que sigue</b>"
+      },
+      {
+        "type": "text",
+        "html": "La ventana de la MPD 1616 cierra a la 1:45 p. m. EST de hoy, pero el patrón del día — bandas que se repiten sobre el sureste — es el mismo que mañana y el domingo alimentará las tormentas severas que el SPC ya marca con riesgo Potenciado para el sábado en Oklahoma y Texas y para el domingo en Tennessee y el norte de Alabama. Es decir: la región que hoy se inunda es, en parte, la misma que el fin de semana entra en modo tormenta severa, con suelos saturados que agravan cualquier lluvia adicional. Esta redacción mantiene el evento en seguimiento activo y actualizará este artículo si se emiten avisos nuevos de inundación repentina o si el WPC extiende la discusión."
+      },
+      {
+        "type": "text",
+        "html": "<b>Sigue la cobertura completa, aviso por aviso, en la página de Facebook de Fenómenos Media y en Fenómenos USA, donde esta mañana ya se publicó la historia urgente de Misisipi y Alabama.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-05T17:21:41.785Z",
+    "publishedAt": "2026-12-05T17:21:41.785Z",
+    "updatedAt": "2026-12-05T17:21:41.785Z",
+    "id": "uozbUJAZoltzU5y8Ijxq",
+    "slug": "inundacion-repentina-en-el-sureste-203-a-254-mm-cayeron-cerca-de-wiggins-y-hoy-la-lluvia-se-repite-sobre-misisipi-alabama-y-tennessee"
+  },
+  {
+    "title": "Inundación repentina en curso en Atlanta: aviso del NWS hasta las 6:30 p. m. para seis condados del área metropolitana",
+    "titleHtml": "Inundación repentina en curso en Atlanta: aviso del NWS hasta las 6:30 p. m. para seis condados del área metropolitana",
+    "tags": [
+      "Inundaciones"
+    ],
+    "categories": [
+      "Actualidad"
+    ],
+    "tag": "Inundaciones",
+    "excerpt": "Aviso de inundación repentina en Atlanta hasta las 6:30 p. m. EST: seis condados, 13–38 mm caídos y 13–38 mm más posibles, según el NWS.",
+    "excerptHtml": "Aviso de inundación repentina en Atlanta hasta las 6:30 p. m. EST: seis condados, 13–38 mm caídos y 13–38 mm más posibles, según el NWS.",
+    "cover": "/img/articulos/3c1a9f6321f4298f0411.jpg",
+    "footer": "Polígono oficial del aviso de inundación repentina del NWS Peachtree City sobre el área metropolitana de Atlanta, emitido a las 12:24 p. m. EST de hoy. Crédito: Fenómenos Media, sobre el polígono oficial del aviso (api.weather.gov).",
+    "footerHtml": "Polígono oficial del aviso de inundación repentina del NWS Peachtree City sobre el área metropolitana de Atlanta, emitido a las 12:24 p. m. EST de hoy. Crédito: Fenómenos Media, sobre el polígono oficial del aviso (api.weather.gov).",
+    "author": "Fenómenos Media",
+    "sources": [
+      "NWS Peachtree City, Flash Flood Warning del 4 de diciembre de 2026 (emitido 12:24 p. m. EST, vigente hasta 6:30 p. m. EST): condados Clayton, Cobb, DeKalb, Douglas, Fulton y Gwinnett; 13–38 mm caídos y 13–38 mm adicionales posibles; inundación en curso o inminente según el texto oficial.",
+      "WPC, MPD 1617 (discusión previa de inundación posible en el centro de Georgia, verificada en la re-revisión del mediodía del 4 de diciembre de 2026).",
+      "Alertas activas de api.weather.gov verificadas el 4 de diciembre de 2026 hacia la 1:00 p. m. EST.",
+      "Contexto de seguridad: guías estándar del NWS sobre inundaciones repentinas (contexto general)."
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo que está pasando ahora",
+        "size": "md",
+        "html": "<b>Lo que está pasando ahora</b>"
+      },
+      {
+        "type": "text",
+        "html": "El área metropolitana de Atlanta está bajo un aviso de inundación repentina (Flash Flood Warning) en curso este viernes 4 de diciembre. El aviso, emitido por el Servicio Meteorológico Nacional (NWS) en Peachtree City a las 12:24 p. m. EST, está vigente hasta las 6:30 p. m. EST de hoy y cubre seis condados: Clayton, Cobb, DeKalb, Douglas, Fulton y Gwinnett. Según el texto oficial del aviso, ya cayeron entre 13 y 38 mm (0,5 a 1,5 pulgadas) de lluvia y pueden caer entre 13 y 38 mm adicionales; el radar muestra tormentas con lluvia intensa sobre la zona y la inundación ya ocurre o está por comenzar."
+      },
+      {
+        "type": "text",
+        "html": "Este aviso es la escalada de un proceso que esta redacción venía siguiendo desde la mañana: el Centro de Predicción del Tiempo (WPC) había discutido en su producto MPD 1617 la posibilidad de inundación en el centro de Georgia, y al mediodía esa posibilidad se convirtió en un aviso en vigor sobre la zona urbana más poblada del estado. En la re-revisión del mediodía (1:00 p. m. EST), este era el único aviso de inundación repentina activo en el seguimiento nacional de esta redacción, sin ninguna emergencia de inundación repentina declarada."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué una ciudad se inunda con «solo» una pulgada de lluvia",
+        "size": "md",
+        "html": "<b>Por qué una ciudad se inunda con «solo» una pulgada de lluvia</b>"
+      },
+      {
+        "type": "text",
+        "html": "La cifra puede engañar: 13 a 38 mm suena a poca lluvia. Pero una inundación repentina urbana no depende solo de cuánto cae, sino de a qué velocidad cae y sobre qué superficie. En una zona metropolitana, casi todo el suelo es impermeable — asfalto, concreto, techos — así que la lluvia no se infiltra: corre. Si esa lluvia cae en poco tiempo, el agua llega a las calles y a los drenajes más rápido de lo que el sistema puede evacuarla, y los puntos bajos — pasos a desnivel, intersecciones en vaguada, arroyos urbanos entubados o canalizados — se llenan en minutos."
+      },
+      {
+        "type": "text",
+        "html": "A eso se suma que el aviso habla de lluvia adicional sobre lluvia ya caída. El suelo y los drenajes de la zona ya procesaron la primera ronda; la segunda ronda, con tormentas de lluvia intensa moviéndose sobre la misma área según el radar, encuentra un sistema sin margen. Por eso el texto del NWS no dice que la inundación «podría» ocurrir: dice que ya ocurre o está por comenzar, y mantiene el aviso durante seis horas, hasta las 6:30 p. m., cubriendo la salida de la jornada laboral — el momento del día en que más vehículos están en las calles de una metrópoli."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/ae365c271c5a5be84cf0.jpg",
+        "caption": "Campaña oficial de seguridad del NWS ante inundaciones repentinas: «Turn Around, Don't Drown» (da la vuelta, no te ahogues). Crédito: Servicio Meteorológico Nacional (NWS/NOAA).",
+        "captionHtml": "<b>Campaña oficial de seguridad del NWS ante inundaciones repentinas: «Turn Around, Don't Drown» (da la vuelta, no te ahogues). Crédito: Servicio Meteorológico Nacional (NWS/NOAA).</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Dónde está el riesgo esta tarde",
+        "size": "md",
+        "html": "<b>Dónde está el riesgo esta tarde</b>"
+      },
+      {
+        "type": "text",
+        "html": "Con un aviso urbano como este, el riesgo se concentra en la vía pública: calles anegadas donde la profundidad real no se distingue del asfalto mojado, pasos a desnivel que se llenan desde abajo, y arroyos urbanos que suben dentro de su canal y pueden salirse en los cruces. El peligro mayor es el vehículo: el agua en movimiento sobre una calle puede empujar un auto con mucha menos profundidad de la que el conductor imagina, y una vez que el vehículo flota o se apaga en el agua, sus ocupantes quedan atrapados en la corriente."
+      },
+      {
+        "type": "text",
+        "html": "El segundo riesgo es la hora. El aviso cubre la tarde completa hasta las 6:30 p. m. EST, es decir, el regreso a casa. La combinación de lluvia intensa, visibilidad reducida y prisa por llegar es exactamente el escenario en el que más conductores intentan cruzar «ese tramo que siempre se llena un poco». Hoy, en seis condados, ese tramo puede estar bajo un aviso activo."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/df2849b22481bcf0b5fe.jpg",
+        "caption": "Ilustración educativa sobre el riesgo de cruzar agua en movimiento. Crédito: Fenómenos Media (ilustración generada, no es una fotografía de Atlanta).",
+        "captionHtml": "<b>Ilustración educativa sobre el riesgo de cruzar agua en movimiento. Crédito: Fenómenos Media (ilustración generada, no es una fotografía de Atlanta).</b>"
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/edc10c96136d4598c211.jpg",
+        "caption": "Ilustración de una vía anegada por inundación repentina. Crédito: Fenómenos Media (ilustración generada, no es una fotografía de Atlanta).",
+        "captionHtml": "<b>Ilustración de una vía anegada por inundación repentina. Crédito: Fenómenos Media (ilustración generada, no es una fotografía de Atlanta).</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer si estás en los seis condados",
+        "size": "md",
+        "html": "<b>Qué hacer si estás en los seis condados</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Las recomendaciones que siguen son las de seguridad estándar del NWS para inundaciones repentinas (contexto general), aplicadas a la vigencia de este aviso:</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "No cruces calles anegadas, ni a pie ni en vehículo. Da la vuelta y busca otra ruta, aunque llegues tarde. Es la regla central del NWS: da la vuelta, no te ahogues.",
+          "Evita pasos a desnivel y zonas bajas mientras el aviso esté vigente, hasta las 6:30 p. m. EST; son los primeros puntos en llenarse.",
+          "Si el agua sube alrededor de tu vehículo, abandónalo y busca terreno alto si puedes hacerlo sin cruzar agua en movimiento.",
+          "No te acerques a arroyos ni canales urbanos a mirar la crecida: las orillas mojadas ceden y la corriente de un arroyo crecido no perdona.",
+          "Sigue al NWS en Peachtree City y a manejo de emergencias de tu condado para extensiones o cancelaciones del aviso, y reporta inundaciones solo por los canales oficiales y sin ponerte en riesgo."
+        ],
+        "itemsHtml": [
+          "No cruces calles anegadas, ni a pie ni en vehículo. Da la vuelta y busca otra ruta, aunque llegues tarde. Es la regla central del NWS: da la vuelta, no te ahogues.",
+          "Evita pasos a desnivel y zonas bajas mientras el aviso esté vigente, hasta las 6:30 p. m. EST; son los primeros puntos en llenarse.",
+          "Si el agua sube alrededor de tu vehículo, abandónalo y busca terreno alto si puedes hacerlo sin cruzar agua en movimiento.",
+          "No te acerques a arroyos ni canales urbanos a mirar la crecida: las orillas mojadas ceden y la corriente de un arroyo crecido no perdona.",
+          "Sigue al NWS en Peachtree City y a manejo de emergencias de tu condado para extensiones o cancelaciones del aviso, y reporta inundaciones solo por los canales oficiales y sin ponerte en riesgo."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lo que vigilamos ahora",
+        "size": "md",
+        "html": "<b>Lo que vigilamos ahora</b>"
+      },
+      {
+        "type": "text",
+        "html": "Vigilamos si el aviso se extiende más allá de las 6:30 p. m. EST o se amplía a otros condados, si las tormentas de la tarde dejan acumulados por encima de lo previsto en el texto del aviso, y si el WPC emite una nueva discusión para el centro de Georgia esta noche. Este es un evento en curso: cualquier desarrollo mayor tendrá su actualización aquí."
+      },
+      {
+        "type": "text",
+        "html": "<b>Sigue la cobertura completa en la página de Facebook de Fenómenos Media y en Fenómenos USA, donde publicamos las historias urgentes de este aviso.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-05T17:05:06.837Z",
+    "publishedAt": "2026-12-05T17:05:06.837Z",
+    "updatedAt": "2026-12-05T17:05:06.837Z",
+    "id": "StBR0yaNDlEWXwChZjZn",
+    "slug": "inundacion-repentina-en-curso-en-atlanta-aviso-del-nws-hasta-las-6-30-p-m-para-seis-condados-del-area-metropolitana"
+  },
+  {
     "title": "El río St. Johns sigue en inundación mayor en Florida: Cocoa marcó 17,2 pies, sobre su récord, y la bajada será muy lenta",
     "titleHtml": "El río St. Johns sigue en inundación mayor en Florida: Cocoa marcó 17,2 pies, sobre su récord, y la bajada será muy lenta",
     "tags": [
