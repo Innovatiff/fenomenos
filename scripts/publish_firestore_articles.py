@@ -401,7 +401,7 @@ def render_page(template: str, article: dict, slug: str) -> str:
     og_image = ""
     if article.get("cover") and not str(article["cover"]).startswith("data:"):
         schema["image"] = absolute_url(article["cover"])
-        og_image = f'<meta property="og:image" content="{html.escape(schema["image"], quote=True)}">'
+        og_image = f'<meta property="og:image" content="{html.escape(schema["image"], quote=True)}"><meta name="twitter:card" content="summary_large_image">'
     head = f'<link rel="canonical" href="{canonical}"><meta property="og:type" content="article"><meta property="og:title" content="{html.escape(title, quote=True)}"><meta property="og:url" content="{canonical}">{og_image}<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>'
     page = page.replace('    <meta name="robots" content="noindex, follow" />\n', '')
     page = page.replace('</head>', head + '</head>', 1)
