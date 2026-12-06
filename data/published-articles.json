@@ -1,5 +1,378 @@
 [
   {
+    "title": "El sábado llegan tormentas severas organizadas a Oklahoma y Texas: el SPC marca riesgo Potenciado y un par de tornados podrían ser fuertes",
+    "titleHtml": "El sábado llegan tormentas severas organizadas a Oklahoma y Texas: el SPC marca riesgo Potenciado y un par de tornados podrían ser fuertes",
+    "tags": [
+      "Tiempo severo"
+    ],
+    "categories": [],
+    "tag": "Tiempo severo",
+    "excerpt": "El SPC marca riesgo Potenciado (3 de 5) el sábado en Oklahoma, Texas, Arkansas y Luisiana: superceldas, línea de tormentas y tornados posibles.",
+    "excerptHtml": "El SPC marca riesgo Potenciado (3 de 5) el sábado en Oklahoma, Texas, Arkansas y Luisiana: superceldas, línea de tormentas y tornados posibles.",
+    "cover": "/img/articulos/dadaa200a41cc4a2ae87.jpg",
+    "footer": "Imagen de portada: Área oficial de riesgo del SPC (Día 2, ciclo 0700Z) para el sábado: Potenciado en el sureste de Oklahoma, noreste de Texas, oeste de Arkansas y extremo noroeste de Luisiana. Crédito: Fenómenos Media, sobre datos oficiales del SPC.",
+    "footerHtml": "Imagen de portada: Área oficial de riesgo del SPC (Día 2, ciclo 0700Z) para el sábado: Potenciado en el sureste de Oklahoma, noreste de Texas, oeste de Arkansas y extremo noroeste de Luisiana. Crédito: Fenómenos Media, sobre datos oficiales del SPC.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "SPC, Perspectiva Convectiva Día 2, ciclo 0700Z (emitida 1:52 a. m. EST, 4 de diciembre de 2026), válida para el sábado 5 de diciembre: riesgo Potenciado en el sureste de Oklahoma, noreste de Texas, oeste de Arkansas y extremo noroeste de Luisiana; superceldas primero y luego una línea hacia Arkansas; algunos tornados posibles, un par podría ser fuerte; viento y granizo severos.",
+      "SPC, Perspectiva Convectiva Día 3, ciclo 0830Z (emitida 3:34 a. m. EST, 4 de diciembre de 2026), válida para el domingo: riesgo Potenciado en el centro de Tennessee, noreste de Misisipi, norte de Alabama y extremo noroeste de Georgia.",
+      "Geometría oficial verificada en el ArcGIS del SPC (SPC_wx_outlks, ISSUE 202612040652 para el Día 2).",
+      "Contexto de seguridad: guías estándar del NWS sobre preparación ante tornados (contexto general)."
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo que pronostica el SPC para el sábado",
+        "size": "md",
+        "html": "<b>Lo que pronostica el SPC para el sábado</b>"
+      },
+      {
+        "type": "text",
+        "html": "Este artículo se adelanta dos días a propósito, porque el evento lo merece. La Perspectiva Día 2 del Centro de Predicción de Tormentas (SPC), emitida a la 1:52 a. m. EST de hoy, viernes 4 de diciembre (ciclo 0700Z), y válida para el sábado, marca riesgo Potenciado — nivel 3 de 5 — en el sureste de Oklahoma, el noreste de Texas, el oeste de Arkansas y el extremo noroeste de Luisiana. La lectura oficial es directa: el sábado en la tarde y la noche llegan tormentas severas organizadas, con algunos tornados posibles — y un par podría ser fuerte —, además de viento y granizo severos."
+      },
+      {
+        "type": "text",
+        "html": "La secuencia que describe el SPC tiene dos actos. Primero, superceldas: tormentas individuales con rotación, que son el tipo de tormenta que produce los tornados más intensos y el granizo más grande. Después, esas tormentas tienden a organizarse en una línea que avanza hacia Arkansas, donde el peligro principal pasa a ser el viento severo en ráfagas, sin que el riesgo de tornado desaparezca por completo. Es el patrón clásico de los eventos de diciembre en el sur de las Llanuras: no hace falta que sea primavera para que la atmósfera combine humedad del Golfo, viento fuerte en altura y un frente que lo organice todo."
+      },
+      {
+        "type": "text",
+        "html": "Este evento ya es el primero del empuje especial de cobertura de esta casa: el Reel de avance del sábado en Oklahoma y Texas — con el mapa de riesgo renderizado y las simulaciones animadas de ráfagas de los modelos de corto plazo — se publicó hoy en Fenómenos USA y es, hasta ahora, la pieza central de la cobertura previa. Este artículo es su contraparte escrita: el evento queda así cubierto en video y en texto, como manda la regla de esta redacción de que cada evento en seguimiento tenga por lo menos un artículo en la web."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa «Potenciado, 3 de 5» — y qué no significa",
+        "size": "md",
+        "html": "<b>Qué significa «Potenciado, 3 de 5» — y qué no significa</b>"
+      },
+      {
+        "type": "text",
+        "html": "La escala del SPC tiene cinco niveles: Marginal (1), Leve (2), Potenciado (3), Moderado (4) y Alto (5). El nivel 3 no es el techo de la escala, pero sí es el nivel a partir del cual el SPC espera tormentas severas extendidas y más intensas que en un día de riesgo Leve, incluyendo la posibilidad explícita de tornados fuertes — en la escala de daño, eso apunta a tornados capaces de causar daño severo a estructuras bien construidas. La frase del SPC «un par podría ser fuerte» no es relleno: cuando el centro la incluye en una perspectiva a dos días, está señalando que los ingredientes para tornados significativos están en su sitio con una confianza poco habitual a ese plazo."
+      },
+      {
+        "type": "text",
+        "html": "Lo que el nivel 3 no significa es que toda la zona vaya a ver un tornado. El área Potenciada cubre miles de kilómetros cuadrados entre cuatro estados; dentro de ella, la mayoría de los lugares verá lluvia y quizá una tormenta fuerte, y una fracción pequeña quedará bajo la trayectoria de una supercelda. El error más común en estos días es doble y opuesto: unos descartan el riesgo porque «a mí nunca me toca», y otros lo viven como una certeza de desastre. La lectura correcta es la intermedia: es un día para tener el plan hecho, el teléfono cargado y la forma de recibir avisos de noche resuelta, especialmente porque la ventana de riesgo incluye la noche del sábado, cuando los tornados son más peligrosos porque llegan con la gente dormida y sin ver el cielo."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué diciembre también produce tornados en el sur",
+        "size": "md",
+        "html": "<b>Por qué diciembre también produce tornados en el sur</b>"
+      },
+      {
+        "type": "text",
+        "html": "Hay una idea extendida de que los tornados son «de primavera», y es verdad a medias: el máximo anual del país ocurre entre abril y junio. Pero el sureste y el sur de las Llanuras tienen una segunda temporada en otoño e invierno, menos famosa y en cierto modo más traicionera. En diciembre, el chorro en altura ya es fuerte — como en invierno — mientras el Golfo de México todavía puede aportar aire húmedo e inestable; cuando ambos coinciden sobre Texas, Oklahoma, Arkansas y Luisiana, la atmósfera tiene a la vez la energía y el giro que necesitan las superceldas. Los eventos invernales, además, se mueven rápido y caen con frecuencia en horas nocturnas, dos factores que históricamente pesan en las estadísticas de víctimas."
+      },
+      {
+        "type": "text",
+        "html": "El contexto inmediato ayuda a entender la semana que está viviendo la región: hoy viernes, el sureste lidia con inundaciones repentinas por bandas de lluvia que se repiten sobre Misisipi y Alabama, y el domingo el propio SPC ya marca otro riesgo Potenciado — en su Perspectiva Día 3 emitida hoy a las 3:34 a. m. EST — para el centro de Tennessee, el noreste de Misisipi, el norte de Alabama y el extremo noroeste de Georgia, con ráfagas fuertes a severas y algunos tornados. Es decir, no es un día aislado: es una secuencia de varios días de tiempo activo sobre el sur y el sureste, con suelos que llegarán al fin de semana ya saturados por la lluvia de hoy."
+      },
+      {
+        "type": "heading",
+        "text": "Cómo prepararse desde el viernes",
+        "size": "md",
+        "html": "<b>Cómo prepararse desde el viernes</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Recomendaciones estándar del NWS para días de riesgo de tornado (contexto general):</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Ten dos formas de recibir avisos que funcionen de noche: las alertas inalámbricas del teléfono (WEA) activadas y una radio meteorológica NOAA o una aplicación oficial con sonido. Un aviso de tornado a las 2 a. m. solo sirve si te despierta.",
+          "Identifica hoy tu lugar seguro: la habitación interior más baja de la casa, sin ventanas — un baño, un clóset o un pasillo interior — o el refugio comunitario si vives en casa móvil. Las casas móviles no son refugio en un tornado: el plan debe ser salir hacia un refugio sólido antes de que llegue la tormenta, no durante.",
+          "Prepara lo mínimo junto al refugio: calzado cerrado, casco o protección para la cabeza si la tienes, linterna, medicamentos y el cargador del teléfono.",
+          "Si vas a manejar el sábado en la tarde o la noche por el corredor de Oklahoma City–Dallas–Texarkana–Little Rock, revisa la perspectiva actualizada del SPC antes de salir y no cruces zonas bajo aviso de tornado.",
+          "Sigue las actualizaciones: la perspectiva del sábado se refinará con los ciclos de hoy y de mañana del SPC; las zonas de mayor probabilidad de tornado se delimitan mejor a medida que se acerca el evento."
+        ],
+        "itemsHtml": [
+          "Ten dos formas de recibir avisos que funcionen de noche: las alertas inalámbricas del teléfono (WEA) activadas y una radio meteorológica NOAA o una aplicación oficial con sonido. Un aviso de tornado a las 2 a. m. solo sirve si te despierta.",
+          "Identifica hoy tu lugar seguro: la habitación interior más baja de la casa, sin ventanas — un baño, un clóset o un pasillo interior — o el refugio comunitario si vives en casa móvil. Las casas móviles no son refugio en un tornado: el plan debe ser salir hacia un refugio sólido antes de que llegue la tormenta, no durante.",
+          "Prepara lo mínimo junto al refugio: calzado cerrado, casco o protección para la cabeza si la tienes, linterna, medicamentos y el cargador del teléfono.",
+          "Si vas a manejar el sábado en la tarde o la noche por el corredor de Oklahoma City–Dallas–Texarkana–Little Rock, revisa la perspectiva actualizada del SPC antes de salir y no cruces zonas bajo aviso de tornado.",
+          "Sigue las actualizaciones: la perspectiva del sábado se refinará con los ciclos de hoy y de mañana del SPC; las zonas de mayor probabilidad de tornado se delimitan mejor a medida que se acerca el evento."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lo que vigilamos ahora",
+        "size": "md",
+        "html": "<b>Lo que vigilamos ahora</b>"
+      },
+      {
+        "type": "text",
+        "html": "Esta redacción seguirá el evento en tres tiempos: la actualización de la Perspectiva Día 2 que el SPC emita hoy al mediodía, la perspectiva Día 1 del sábado por la mañana — donde el riesgo puede subir, bajar o moverse — y la cobertura en vivo del sábado en la tarde y la noche si se emiten vigilancias de tornado. El evento del domingo en Tennessee y Alabama tendrá su propio artículo cuando la perspectiva se acerque. Si vives en el sureste de Oklahoma, el noreste de Texas, el oeste de Arkansas o el noroeste de Luisiana, el mensaje de este viernes es simple: el sábado no es un día para improvisar."
+      },
+      {
+        "type": "text",
+        "html": "<b>Sigue la cobertura completa en la página de Facebook de Fenómenos Media y en Fenómenos USA, donde ya está publicado el Reel de avance de este evento con el mapa de riesgo y las simulaciones de ráfagas.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "text",
+        "html": "SPC, Perspectiva Convectiva Día 2, ciclo 0700Z (emitida 1:52 a. m. EST, 4 de diciembre de 2026), válida para el sábado 5 de diciembre: riesgo Potenciado en el sureste de Oklahoma, noreste de Texas, oeste de Arkansas y extremo noroeste de Luisiana; superceldas primero y luego una línea hacia Arkansas; algunos tornados posibles, un par podría ser fuerte; viento y granizo severos. SPC, Perspectiva Convectiva Día 3, ciclo 0830Z (emitida 3:34 a. m. EST, 4 de diciembre de 2026), válida para el domingo: riesgo Potenciado en el centro de Tennessee, noreste de Misisipi, norte de Alabama y extremo noroeste de Georgia. Geometría oficial verificada en el ArcGIS del SPC (SPC_wx_outlks, ISSUE 202612040652 para el Día 2). Contexto de seguridad: guías estándar del NWS sobre preparación ante tornados (contexto general)."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-05T21:18:15.289Z",
+    "publishedAt": "2026-12-05T21:18:15.289Z",
+    "updatedAt": "2026-12-05T21:18:15.289Z",
+    "id": "l0hXMlHJlB1n2bcgETJ6",
+    "slug": "el-sabado-llegan-tormentas-severas-organizadas-a-oklahoma-y-texas-el-spc-marca-riesgo-potenciado-y-un-par-de-tornados-podrian-ser-fuertes"
+  },
+  {
+    "title": "Tormenta invernal en las Rocosas: 17 avisos en Wyoming, Montana, Idaho y Nevada, y el fin de semana suma más nieve en Wyoming",
+    "titleHtml": "Tormenta invernal en las Rocosas: 17 avisos en Wyoming, Montana, Idaho y Nevada, y el fin de semana suma más nieve en Wyoming",
+    "tags": [
+      "Tormentas invernales"
+    ],
+    "categories": [
+      "Actualidad"
+    ],
+    "tag": "Tormentas invernales",
+    "excerpt": "17 avisos de tormenta invernal en las Rocosas hasta el sábado; al mediodía, Laramie espera 6–10 pulgadas y Casper Mountain 10–18 el fin de semana.",
+    "excerptHtml": "17 avisos de tormenta invernal en las Rocosas hasta el sábado; al mediodía, Laramie espera 6–10 pulgadas y Casper Mountain 10–18 el fin de semana.",
+    "cover": "/img/articulos/93ce44f41434c601ed78.jpg",
+    "footer": "Zonas bajo aviso de tormenta invernal en Wyoming, Montana, Idaho y Nevada, según las alertas activas del NWS verificadas a las 6:00 a. m. EST de hoy. Crédito: Fenómenos Media, sobre datos oficiales del NWS.",
+    "footerHtml": "Zonas bajo aviso de tormenta invernal en Wyoming, Montana, Idaho y Nevada, según las alertas activas del NWS verificadas a las 6:00 a. m. EST de hoy. Crédito: Fenómenos Media, sobre datos oficiales del NWS.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Alertas activas de api.weather.gov verificadas el 4 de diciembre de 2026 a las 06:00 EST: 17 Winter Storm Warnings en WY/MT/ID/NV (oficinas NWS de Riverton, Cheyenne, Great Falls, Boise, Pocatello y Elko), vigentes hasta el sábado.",
+      "Re-revisión del mediodía del 4 de diciembre de 2026 (13:00 EST): vigilancias de Wyoming subidas a Winter Storm Warnings para el sistema del sábado–domingo (Laramie Range 6–10 pulg., sáb 02:00 MST–dom 11:00 MST; Casper Mountain 10–18 pulg.); vigilancias de Colorado se mantienen.",
+      "Perspectiva verificada esta mañana: 7 Winter Storm Watches en CO/WY/SD/AK y 5 Freeze Watches en AZ/CA para el fin de semana.",
+      "Contexto de seguridad: guías estándar del NWS sobre tormentas invernales (contexto general)."
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo que está pasando hoy",
+        "size": "md",
+        "html": "<b>Lo que está pasando hoy</b>"
+      },
+      {
+        "type": "text",
+        "html": "Las Rocosas están bajo una tormenta invernal en curso este viernes 4 de diciembre. A las 6:00 a. m. EST había 17 avisos de tormenta invernal (Winter Storm Warnings) activos en Wyoming, Montana, Idaho y Nevada, emitidos por las oficinas del Servicio Meteorológico Nacional (NWS) en Riverton, Cheyenne, Great Falls, Boise, Pocatello y Elko, con vigencia hasta el sábado, según las alertas activas verificadas por esta redacción. La recomendación oficial que acompaña a la pieza de seguimiento de hoy es directa: nieve fuerte y viaje difícil en montaña; maneja solo si es necesario y lleva un kit de emergencia."
+      },
+      {
+        "type": "text",
+        "html": "Y el evento no termina el sábado. En la re-revisión del mediodía (1:00 p. m. EST), las vigilancias de tormenta invernal de Wyoming subieron a avisos para el sistema del sábado–domingo: la cordillera de Laramie espera de 6 a 10 pulgadas de nieve entre el sábado a las 2:00 a. m. MST y el domingo a las 11:00 a. m. MST, y Casper Mountain, de 10 a 18 pulgadas en el mismo sistema. Las vigilancias de Colorado se mantienen. Es decir: hay una tormenta en curso hoy y otra ya avisada para el fin de semana sobre buena parte de la misma región."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué las Rocosas acumulan tanta nieve",
+        "size": "md",
+        "html": "<b>Por qué las Rocosas acumulan tanta nieve</b>"
+      },
+      {
+        "type": "text",
+        "html": "La explicación empieza por la geografía. Las Rocosas son una barrera alta y larga en el camino de las masas de aire húmedo que avanzan desde el Pacífico y de los sistemas que bajan desde el norte. Cuando un sistema invernal empuja aire húmedo contra esa barrera, el aire se ve obligado a subir por las laderas — lo que los meteorólogos llaman ascenso orográfico — y al subir se enfría, condensa su humedad y la deja caer como nieve, concentrada precisamente en las zonas altas. Por eso dos lugares separados por pocos kilómetros, uno en el valle y otro en la montaña, pueden terminar un mismo evento con acumulados muy distintos, y por eso los avisos de hoy se concentran en terreno montañoso de cuatro estados."
+      },
+      {
+        "type": "text",
+        "html": "A eso se suma la secuencia: no es un solo pulso. El sistema de hoy deja nieve y suelos fríos hasta el sábado, y el sistema del fin de semana llega detrás sobre la misma región, con sus propios avisos ya emitidos en Wyoming. Cuando las tormentas invernales vienen en cadena, el problema deja de ser un acumulado aislado y pasa a ser la acumulación de impactos: caminos que no terminan de limpiarse, pasos de montaña que se cierran y se reabren, y conductores que enfrentan condiciones difíciles dos veces en tres días."
+      },
+      {
+        "type": "heading",
+        "text": "Vigilancia y aviso no son lo mismo — y hoy se vio la diferencia",
+        "size": "md",
+        "html": "<b>Vigilancia y aviso no son lo mismo — y hoy se vio la diferencia</b>"
+      },
+      {
+        "type": "text",
+        "html": "Este evento es un buen ejemplo en vivo de la escalera de productos del NWS. Una vigilancia (watch) significa que las condiciones son favorables para una tormenta invernal significativa y que hay que prepararse; un aviso (warning) significa que la tormenta ya ocurre o es inminente y que hay que actuar. Esta mañana, Wyoming tenía vigilancias para el fin de semana; al mediodía, esas vigilancias ya eran avisos, con acumulados concretos publicados — 6 a 10 pulgadas en Laramie y 10 a 18 en Casper Mountain. Ese cambio no es un trámite: es el momento en que la preparación debe estar terminada."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/910c35b9945b132f24f0.jpg",
+        "caption": "La diferencia entre vigilancia y aviso, explicada con el material educativo de Fenómenos Media. Crédito: Fenómenos Media (ilustración propia, no es salida de un modelo).",
+        "captionHtml": "<b>La diferencia entre vigilancia y aviso, explicada con el material educativo de Fenómenos Media. Crédito: Fenómenos Media (ilustración propia, no es salida de un modelo).</b>"
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/6e62df04cca29005a4b6.jpg",
+        "caption": "Perspectiva verificada esta mañana: vigilancias de tormenta invernal en Colorado, Wyoming y Dakota del Sur hasta el domingo y vigilancias de helada en Arizona y California. Crédito: Fenómenos Media, sobre datos oficiales del NWS.",
+        "captionHtml": "<b>Perspectiva verificada esta mañana: vigilancias de tormenta invernal en Colorado, Wyoming y Dakota del Sur hasta el domingo y vigilancias de helada en Arizona y California. Crédito: Fenómenos Media, sobre datos oficiales del NWS.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer si vives o viajas por la zona",
+        "size": "md",
+        "html": "<b>Qué hacer si vives o viajas por la zona</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Las recomendaciones que siguen son las de seguridad estándar del NWS para tormentas invernales (contexto general, aplicables a cualquier evento de nieve significativa):</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Evita viajar por montaña mientras el aviso esté vigente. Si el viaje no puede esperar, avisa a alguien tu ruta y tu hora estimada de llegada.",
+          "Lleva un kit de emergencia en el vehículo: manta, agua, alimentos, linterna, cargador, pala pequeña y ropa de abrigo extra. Si quedas detenido, ese kit es tu margen de seguridad.",
+          "Conduce pensando en hielo, no solo en nieve. Bajo la nieve puede haber una capa de hielo casi invisible, sobre todo en puentes y zonas sombreadas.",
+          "No des por terminado el evento el sábado. Hay un segundo sistema avisado para el sábado–domingo en Wyoming; revisa el aviso de tu zona antes de cualquier desplazamiento del fin de semana.",
+          "Protege lo que el frío puede dañar en las zonas bajo vigilancia de helada en Arizona y California: plantas sensibles y tuberías expuestas."
+        ],
+        "itemsHtml": [
+          "Evita viajar por montaña mientras el aviso esté vigente. Si el viaje no puede esperar, avisa a alguien tu ruta y tu hora estimada de llegada.",
+          "Lleva un kit de emergencia en el vehículo: manta, agua, alimentos, linterna, cargador, pala pequeña y ropa de abrigo extra. Si quedas detenido, ese kit es tu margen de seguridad.",
+          "Conduce pensando en hielo, no solo en nieve. Bajo la nieve puede haber una capa de hielo casi invisible, sobre todo en puentes y zonas sombreadas.",
+          "No des por terminado el evento el sábado. Hay un segundo sistema avisado para el sábado–domingo en Wyoming; revisa el aviso de tu zona antes de cualquier desplazamiento del fin de semana.",
+          "Protege lo que el frío puede dañar en las zonas bajo vigilancia de helada en Arizona y California: plantas sensibles y tuberías expuestas."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lo que vigilamos ahora",
+        "size": "md",
+        "html": "<b>Lo que vigilamos ahora</b>"
+      },
+      {
+        "type": "text",
+        "html": "Seguimos tres cosas: que los 17 avisos de hoy se cumplan y expiren el sábado sin incidentes mayores; la evolución del sistema del fin de semana en Wyoming, donde Laramie y Casper Mountain ya tienen acumulados avisados de 6–10 y 10–18 pulgadas; y si las vigilancias de Colorado y Dakota del Sur siguen el mismo camino de subida a aviso que hoy siguieron las de Wyoming."
+      },
+      {
+        "type": "text",
+        "html": "<b>Sigue la cobertura completa en la página de Facebook de Fenómenos Media y en Fenómenos USA, donde publicamos las historias de seguimiento de este evento.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-05T20:58:06.990Z",
+    "publishedAt": "2026-12-05T20:58:06.990Z",
+    "updatedAt": "2026-12-05T20:58:06.990Z",
+    "id": "3LuSu1xD1TXBvVWCvf3l",
+    "slug": "tormenta-invernal-en-las-rocosas-17-avisos-en-wyoming-montana-idaho-y-nevada-y-el-fin-de-semana-suma-mas-nieve-en-wyoming"
+  },
+  {
+    "title": "Ríos en inundación en Arizona: avisos en Phoenix, Flagstaff y Tucson, y el río Gila bajo aviso en Yuma hasta el 7 de diciembre",
+    "titleHtml": "Ríos en inundación en Arizona: avisos en Phoenix, Flagstaff y Tucson, y el río Gila bajo aviso en Yuma hasta el 7 de diciembre",
+    "tags": [
+      "Inundaciones"
+    ],
+    "categories": [
+      "Actualidad"
+    ],
+    "tag": "Inundaciones",
+    "excerpt": "Avisos de inundación en ríos de Arizona: Phoenix, Flagstaff y Tucson hoy, y el río Gila en Yuma bajo aviso hasta el 7 de diciembre, según el NWS.",
+    "excerptHtml": "Avisos de inundación en ríos de Arizona: Phoenix, Flagstaff y Tucson hoy, y el río Gila en Yuma bajo aviso hasta el 7 de diciembre, según el NWS.",
+    "cover": "/img/articulos/808da495b4e705470e44.jpg",
+    "footer": "Zonas bajo aviso de inundación en Arizona, según las alertas activas del NWS verificadas a las 6:00 a. m. EST de hoy. Crédito: Fenómenos Media, sobre datos oficiales del NWS.",
+    "footerHtml": "Zonas bajo aviso de inundación en Arizona, según las alertas activas del NWS verificadas a las 6:00 a. m. EST de hoy. Crédito: Fenómenos Media, sobre datos oficiales del NWS.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Alertas activas de api.weather.gov verificadas el 4 de diciembre de 2026 a las 06:00 EST: Flood Warnings de las oficinas NWS de Phoenix, Flagstaff y Tucson, y del río Gila en Yuma con vigencia hasta el 7 de diciembre; bloque regional con avisos vinculados a NWS Las Vegas (Inyo/San Bernardino, CA).",
+      "Cobertura previa de esta redacción: artículo del 3 de diciembre de 2026 sobre el río Little Colorado en Winslow y los cruces inundados de los ríos Verde y Salt en Phoenix.",
+      "Contexto de seguridad: guías estándar del NWS sobre inundaciones fluviales (contexto general)."
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo que está pasando hoy",
+        "size": "md",
+        "html": "<b>Lo que está pasando hoy</b>"
+      },
+      {
+        "type": "text",
+        "html": "Arizona tiene ríos en inundación este viernes 4 de diciembre. Según las alertas activas verificadas a las 6:00 a. m. EST, hay avisos de inundación (Flood Warnings) de las oficinas del NWS en Phoenix, Flagstaff y Tucson por crecidas hoy, y el río Gila, en Yuma, permanece bajo aviso hasta el 7 de diciembre. El bloque de avisos de la región incluye además avisos vinculados a la oficina del NWS en Las Vegas para zonas de Inyo y San Bernardino, en California. La instrucción de seguridad de la pieza de seguimiento de hoy es la de siempre en este tipo de evento, y es literal: no cruces cauces ni caminos con agua."
+      },
+      {
+        "type": "text",
+        "html": "Este evento tiene continuidad en la cobertura de esta redacción. Arizona viene de días de lluvia e inundaciones en seguimiento — el 3 de diciembre publicamos el artículo del río Little Colorado, que subió 2,5 pies en Winslow con aviso de inundación repentina con amenaza a la vida, y los ríos Verde y Salt inundando cruces en Phoenix por desembalses. Lo de hoy no es ese mismo aviso: es la fase fluvial que sigue, con ríos ya crecidos bajo aviso formal en tres oficinas del estado y una vigencia que, en el caso del Gila, se extiende tres días más."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué un río del desierto sigue creciendo días después",
+        "size": "md",
+        "html": "<b>Por qué un río del desierto sigue creciendo días después</b>"
+      },
+      {
+        "type": "text",
+        "html": "Arizona es un estado árido, pero su hidrología es de extremos. El suelo seco y compactado de las zonas desérticas absorbe mal la lluvia intensa: gran parte del agua corre por la superficie en vez de infiltrarse, se concentra en cauces y arroyos que normalmente van secos o bajos, y baja con rapidez hacia los ríos principales. Cuando a eso se suma la lluvia caída en días previos sobre las cuencas altas — y, en el caso del área de Phoenix, los desembalses de las presas que regulan ríos como el Verde y el Salt — el resultado es una crecida que no depende de que esté lloviendo en ese momento sobre tu calle."
+      },
+      {
+        "type": "text",
+        "html": "Por eso la vigencia importa tanto como el nivel. Que el aviso del Gila en Yuma llegue hasta el 7 de diciembre dice que el agua ya está en el sistema fluvial y va a tardar días en pasar: es el mismo patrón de «bajada lenta» que esta semana mantiene en inundación mayor al río St. Johns en Florida, aunque en un paisaje completamente distinto. En los ríos regulados o alimentados por cuencas grandes, el pico de la crecida viaja aguas abajo y puede llegar a una comunidad cuando el cielo ya está despejado sobre ella."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/df2849b22481bcf0b5fe.jpg",
+        "caption": "Ilustración educativa sobre el riesgo de cruzar agua en movimiento. Crédito: Fenómenos Media (ilustración generada, no es una fotografía de Arizona).",
+        "captionHtml": "<b>Ilustración educativa sobre el riesgo de cruzar agua en movimiento. Crédito: Fenómenos Media (ilustración generada, no es una fotografía de Arizona).</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Dónde está el riesgo concreto",
+        "size": "md",
+        "html": "<b>Dónde está el riesgo concreto</b>"
+      },
+      {
+        "type": "text",
+        "html": "El riesgo principal de un aviso fluvial como este no está en el centro del cauce, sino en sus bordes: los cruces bajos y vados donde los caminos atraviesan arroyos y ríos, las zonas ribereñas bajas y los accesos que quedan cortados cuando el agua sube. En Arizona, muchos caminos secundarios cruzan cauces normalmente secos; con el río crecido, ese cruce familiar puede tener agua con corriente suficiente para arrastrar un vehículo, y la profundidad real no se puede juzgar desde el asiento del conductor."
+      },
+      {
+        "type": "text",
+        "html": "El segundo riesgo es el de la confianza: como la crecida fluvial es lenta y silenciosa comparada con una inundación repentina, es fácil tratarla como un espectáculo — acercarse a mirar el río, caminar por la orilla, dejar que los niños se aproximen. Las orillas de un río crecido están erosionadas y pueden ceder sin aviso. La distancia es parte de la protección."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/edc10c96136d4598c211.jpg",
+        "caption": "Ilustración de una vía anegada por inundación fluvial. Crédito: Fenómenos Media (ilustración generada, no es una fotografía de Arizona).",
+        "captionHtml": "<b>Ilustración de una vía anegada por inundación fluvial. Crédito: Fenómenos Media (ilustración generada, no es una fotografía de Arizona).</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer si vives cerca de estos ríos",
+        "size": "md",
+        "html": "<b>Qué hacer si vives cerca de estos ríos</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Las recomendaciones que siguen son las de seguridad estándar del NWS para inundaciones fluviales (contexto general, aplicables a cualquier río en crecida):</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "No cruces cauces ni caminos con agua, ni a pie ni en vehículo. Si un cruce está cerrado o señalizado, no lo rodees: la señal está ahí porque alguien ya midió ese riesgo.",
+          "Da la vuelta y busca otra ruta, aunque el desvío sea largo. La regla del NWS para agua sobre el camino es tajante: da la vuelta, no te ahogues.",
+          "Evita las orillas y los cauces normalmente secos mientras los avisos estén vigentes; pueden llenarse de nuevo si cae lluvia sobre la cuenca alta, aunque no llueva donde estás.",
+          "Si vives en zona baja junto a uno de estos ríos, ten listo lo esencial y un plan de salida que no dependa de cruces que puedan quedar bajo el agua.",
+          "Sigue los avisos de tu oficina local del NWS — Phoenix, Flagstaff o Tucson según tu zona — y las indicaciones de manejo de emergencias de tu condado. En el Gila, recuerda que el aviso corre hasta el 7 de diciembre."
+        ],
+        "itemsHtml": [
+          "No cruces cauces ni caminos con agua, ni a pie ni en vehículo. Si un cruce está cerrado o señalizado, no lo rodees: la señal está ahí porque alguien ya midió ese riesgo.",
+          "Da la vuelta y busca otra ruta, aunque el desvío sea largo. La regla del NWS para agua sobre el camino es tajante: da la vuelta, no te ahogues.",
+          "Evita las orillas y los cauces normalmente secos mientras los avisos estén vigentes; pueden llenarse de nuevo si cae lluvia sobre la cuenca alta, aunque no llueva donde estás.",
+          "Si vives en zona baja junto a uno de estos ríos, ten listo lo esencial y un plan de salida que no dependa de cruces que puedan quedar bajo el agua.",
+          "Sigue los avisos de tu oficina local del NWS — Phoenix, Flagstaff o Tucson según tu zona — y las indicaciones de manejo de emergencias de tu condado. En el Gila, recuerda que el aviso corre hasta el 7 de diciembre."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lo que vigilamos ahora",
+        "size": "md",
+        "html": "<b>Lo que vigilamos ahora</b>"
+      },
+      {
+        "type": "text",
+        "html": "Vigilamos que los niveles en los tramos bajo aviso empiecen una bajada sostenida, que el Gila en Yuma cumpla su vigencia hasta el 7 de diciembre sin que se extienda, y que la lluvia nueva sobre las cuencas del estado no reactive arroyos que hoy están bajando. Mientras haya avisos fluviales vigentes en Arizona, este evento seguirá teniendo actualizaciones en nuestra cobertura."
+      },
+      {
+        "type": "text",
+        "html": "<b>Sigue la cobertura completa en la página de Facebook de Fenómenos Media y en Fenómenos USA, donde publicamos las historias de seguimiento de este evento.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-05T20:01:49.265Z",
+    "publishedAt": "2026-12-05T20:01:49.265Z",
+    "updatedAt": "2026-12-05T20:01:49.265Z",
+    "id": "pULW8elk7vy6jGniDOyU",
+    "slug": "rios-en-inundacion-en-arizona-avisos-en-phoenix-flagstaff-y-tucson-y-el-rio-gila-bajo-aviso-en-yuma-hasta-el-7-de-diciembre"
+  },
+  {
     "title": "Inundación repentina en el sureste: 203 a 254 mm cayeron cerca de Wiggins y hoy la lluvia se repite sobre Misisipi, Alabama y Tennessee",
     "titleHtml": "Inundación repentina en el sureste: 203 a 254 mm cayeron cerca de Wiggins y hoy la lluvia se repite sobre Misisipi, Alabama y Tennessee",
     "tags": [
