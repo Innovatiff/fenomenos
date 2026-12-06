@@ -1,5 +1,404 @@
 [
   {
+    "title": "Los ríos de Arizona siguen en inundación este domingo: desembalses de más de 10.000 pies cúbicos por segundo en el Salt y avisos hasta el martes en el Little Colorado",
+    "titleHtml": "Los ríos de Arizona siguen en inundación este domingo: desembalses de más de 10.000 pies cúbicos por segundo en el Salt y avisos hasta el martes en el Little Colorado",
+    "tags": [
+      "Inundaciones"
+    ],
+    "categories": [],
+    "tag": "Inundaciones",
+    "excerpt": "Arizona mantiene avisos de inundación este domingo: desembalses en el Salt y el Verde, el Gila hasta el lunes y el Little Colorado crecido hasta el martes.",
+    "excerptHtml": "Arizona mantiene avisos de inundación este domingo: desembalses en el Salt y el Verde, el Gila hasta el lunes y el Little Colorado crecido hasta el martes.",
+    "cover": "/img/articulos/83f2aafe77898fa62d5b.jpg",
+    "footer": "Imagen de portada: Zonas bajo aviso de inundación en Arizona según las alertas activas del NWS verificadas a las 6:00 a. m. EST de hoy. Crédito: Fenómenos Media, sobre datos oficiales del NWS.",
+    "footerHtml": "Imagen de portada: Zonas bajo aviso de inundación en Arizona según las alertas activas del NWS verificadas a las 6:00 a. m. EST de hoy. Crédito: Fenómenos Media, sobre datos oficiales del NWS.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "NWS Phoenix y Flagstaff, avisos de inundación vigentes a las 06:00 EST del 6 de diciembre de 2026: desembalses de más de 10.000 pies cúbicos por segundo sobre Granite Reef (río Salt) y de unos 6.000 desde Bartlett (río Verde); Maricopa hasta el lunes 11:00 a. m. MST; Yuma hasta el lunes 3:00 p. m. MST; río Little Colorado cerca de Birdsprings crecido hasta el martes 6:00 p. m. MST.",
+      "NWS Melbourne, declaraciones del río St. Johns del 5 de diciembre en la noche: DeLand 6,5 pies y Sanford 9,2 pies, ambos sobre récord, en etapa mayor.",
+      "Cobertura previa de esta redacción: artículo del 3 de diciembre de 2026 sobre el río Little Colorado en Winslow.",
+      "Contexto de seguridad: guías estándar del NWS sobre inundaciones fluviales (contexto general)."
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo que está pasando hoy",
+        "size": "md",
+        "html": "Lo que está pasando hoy"
+      },
+      {
+        "type": "text",
+        "html": "Arizona cierra la semana con sus ríos todavía en inundación. Según las alertas activas verificadas a las 6:00 a. m. EST de hoy, domingo 6 de diciembre, el NWS mantiene avisos de inundación (Flood Warnings) de las oficinas de Phoenix y Flagstaff sobre los ríos Gila, Salt y Verde, sostenidos por los desembalses de las presas que los regulan: más de 10.000 pies cúbicos por segundo sobre Granite Reef, en el Salt, y unos 6.000 pies cúbicos por segundo desde Bartlett, en el Verde. En el condado de Maricopa, los avisos corren hasta el lunes a las 11:00 a. m. MST; en Yuma, hasta el lunes a las 3:00 p. m. MST; y el río Little Colorado, cerca de Birdsprings, sigue crecido hasta el martes a las 6:00 p. m. MST. La instrucción de seguridad de la pieza de seguimiento de hoy es la de siempre en este evento, y es literal: no cruces cauces ni caminos con agua."
+      },
+      {
+        "type": "text",
+        "html": "Este evento tiene continuidad larga en la cobertura de esta redacción. El 3 de diciembre publicamos el artículo del río Little Colorado, que subió 2,5 pies en Winslow con aviso de inundación repentina con amenaza a la vida, junto a los cruces inundados de los ríos Verde y Salt en Phoenix por los desembalses. El 4 de diciembre, los avisos fluviales cubrían las oficinas de Phoenix, Flagstaff y Tucson, con el Gila en Yuma bajo aviso. Lo de hoy no es un evento nuevo: es la misma crecida, en su fase fluvial lenta, todavía con caudales de desembalse de cinco cifras en el Salt y con vigencias que llegan al lunes y al martes según el tramo."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/d8e579194d5bd15d4a8a.jpg",
+        "caption": "Avisos vigentes hoy en los ríos Gila, Salt, Verde y Little Colorado. Crédito: Fenómenos Media, sobre datos oficiales del NWS.",
+        "captionHtml": "Avisos vigentes hoy en los ríos Gila, Salt, Verde y Little Colorado. Crédito: Fenómenos Media, sobre datos oficiales del NWS."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa un desembalse de 10.000 pies cúbicos por segundo",
+        "size": "md",
+        "html": "Qué significa un desembalse de 10.000 pies cúbicos por segundo"
+      },
+      {
+        "type": "text",
+        "html": "Un pie cúbico por segundo es el volumen de un cubo de un pie de lado pasando cada segundo por un punto del río. Diez mil de esos cubos por segundo sobre Granite Reef equivalen a un río que mueve, de forma sostenida, el caudal de una crecida importante — no un pulso de minutos, sino horas y días de agua pasando por los mismos cruces y las mismas zonas bajas. Los desembalses no son un accidente: son la operación normal de un sistema de presas que debe dejar salir el agua que las lluvias de la cuenca alta trajeron, para proteger la capacidad de los embalses. El efecto aguas abajo, sin embargo, es el de una inundación real: cauces llenos, cruces bajos bajo el agua y orillas erosionadas, aunque sobre Phoenix no esté cayendo ni una gota en ese momento."
+      },
+      {
+        "type": "text",
+        "html": "Por eso la vigencia importa tanto como el caudal. Que Maricopa tenga aviso hasta el lunes a las 11:00 a. m. MST, Yuma hasta el lunes a las 3:00 p. m. MST y el Little Colorado hasta el martes a las 6:00 p. m. MST dibuja el viaje del agua por el sistema: el pico de la crecida se traslada aguas abajo y llega a cada comunidad en su propio horario, a veces con el cielo ya despejado encima. Es el mismo patrón de bajada lenta que mantiene en inundación mayor al río St. Johns en Florida — que hoy sigue sobre récord en DeLand, con 6,5 pies, y en Sanford, con 9,2 pies — aunque en un paisaje completamente distinto: allí, un río de llanura que drena despacio; aquí, ríos del desierto regulados por presas y alimentados por cuencas que respondieron a días de lluvia."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/f1a0939666ce6e2242e1.jpg",
+        "caption": "Ilustración de una vía anegada por inundación fluvial. Crédito: Fenómenos Media (ilustración generada, no es una fotografía de Arizona).",
+        "captionHtml": "Ilustración de una vía anegada por inundación fluvial. Crédito: Fenómenos Media (ilustración generada, no es una fotografía de Arizona)."
+      },
+      {
+        "type": "heading",
+        "text": "Dónde está el riesgo concreto",
+        "size": "md",
+        "html": "Dónde está el riesgo concreto"
+      },
+      {
+        "type": "text",
+        "html": "El riesgo principal de un aviso fluvial como este no está en el centro del cauce, sino en sus bordes: los cruces bajos y vados donde los caminos atraviesan arroyos y ríos, las zonas ribereñas bajas y los accesos que quedan cortados mientras el agua pasa. En Arizona, muchos caminos secundarios cruzan cauces que en semanas normales van bajos o secos; con desembalses de este tamaño, ese cruce familiar puede tener corriente suficiente para arrastrar un vehículo, y la profundidad real no se puede juzgar desde el asiento del conductor."
+      },
+      {
+        "type": "text",
+        "html": "El segundo riesgo es el de la confianza. Como la crecida fluvial es lenta y silenciosa comparada con una inundación repentina, es fácil tratarla como un espectáculo: acercarse a mirar el río, caminar por la orilla, dejar que los niños se aproximen. Las orillas de un río crecido están erosionadas y pueden ceder sin aviso. La distancia es parte de la protección, y lo es durante toda la vigencia del aviso, no solo el primer día."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer si vives cerca de estos ríos",
+        "size": "md",
+        "html": "Qué hacer si vives cerca de estos ríos"
+      },
+      {
+        "type": "text",
+        "html": "Las recomendaciones que siguen son las de seguridad estándar del NWS para inundaciones fluviales (contexto general, aplicables a cualquier río en crecida):"
+      },
+      {
+        "type": "list",
+        "items": [
+          "No cruces cauces ni caminos con agua, ni a pie ni en vehículo. Si un cruce está cerrado o señalizado, no lo rodees: la señal está ahí porque alguien ya midió ese riesgo.",
+          "Da la vuelta y busca otra ruta, aunque el desvío sea largo. La regla del NWS para agua sobre el camino es tajante: da la vuelta, no te ahogues.",
+          "Evita las orillas y los cauces normalmente secos mientras los avisos estén vigentes; los desembalses mantienen el caudal alto durante días.",
+          "Si vives en zona baja junto a uno de estos ríos, ten listo lo esencial y un plan de salida que no dependa de cruces que puedan quedar bajo el agua.",
+          "Sigue los avisos de tu oficina local del NWS — Phoenix o Flagstaff según tu zona — y las indicaciones de manejo de emergencias de tu condado. Recuerda las vigencias: Maricopa hasta el lunes 11:00 a. m. MST, Yuma hasta el lunes 3:00 p. m. MST y el Little Colorado hasta el martes 6:00 p. m. MST."
+        ],
+        "itemsHtml": [
+          "No cruces cauces ni caminos con agua, ni a pie ni en vehículo. Si un cruce está cerrado o señalizado, no lo rodees: la señal está ahí porque alguien ya midió ese riesgo.",
+          "Da la vuelta y busca otra ruta, aunque el desvío sea largo. La regla del NWS para agua sobre el camino es tajante: da la vuelta, no te ahogues.",
+          "Evita las orillas y los cauces normalmente secos mientras los avisos estén vigentes; los desembalses mantienen el caudal alto durante días.",
+          "Si vives en zona baja junto a uno de estos ríos, ten listo lo esencial y un plan de salida que no dependa de cruces que puedan quedar bajo el agua.",
+          "Sigue los avisos de tu oficina local del NWS — Phoenix o Flagstaff según tu zona — y las indicaciones de manejo de emergencias de tu condado. Recuerda las vigencias: Maricopa hasta el lunes 11:00 a. m. MST, Yuma hasta el lunes 3:00 p. m. MST y el Little Colorado hasta el martes 6:00 p. m. MST."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lo que vigilamos ahora",
+        "size": "md",
+        "html": "Lo que vigilamos ahora"
+      },
+      {
+        "type": "text",
+        "html": "Vigilamos que los caudales de desembalse empiecen a bajar de forma sostenida, que los avisos de Maricopa y Yuma cumplan su vigencia del lunes sin extenderse, y que el Little Colorado complete su bajada hacia el martes. Mientras haya avisos fluviales vigentes en Arizona, este evento seguirá teniendo actualizaciones en nuestra cobertura."
+      },
+      {
+        "type": "text",
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media y en Fenómenos USA, donde publicamos las historias de seguimiento de este evento."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "Fuentes"
+      },
+      {
+        "type": "text",
+        "html": "NWS Phoenix y Flagstaff, avisos de inundación vigentes a las 06:00 EST del 6 de diciembre de 2026: desembalses de más de 10.000 pies cúbicos por segundo sobre Granite Reef (río Salt) y de unos 6.000 desde Bartlett (río Verde); Maricopa hasta el lunes 11:00 a. m. MST; Yuma hasta el lunes 3:00 p. m. MST; río Little Colorado cerca de Birdsprings crecido hasta el martes 6:00 p. m. MST. NWS Melbourne, declaraciones del río St. Johns del 5 de diciembre en la noche: DeLand 6,5 pies y Sanford 9,2 pies, ambos sobre récord, en etapa mayor. Cobertura previa de esta redacción: artículo del 3 de diciembre de 2026 sobre el río Little Colorado en Winslow. Contexto de seguridad: guías estándar del NWS sobre inundaciones fluviales (contexto general)."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-06T16:10:24.128Z",
+    "publishedAt": "2026-12-06T16:10:24.128Z",
+    "updatedAt": "2026-12-06T16:10:24.128Z",
+    "id": "yEitdDvDIsVQsA1WVNwm",
+    "slug": "los-rios-de-arizona-siguen-en-inundacion-este-domingo-desembalses-de-mas-de-10-000-pies-cubicos-por-segundo-en-el-salt-y-avisos-hasta-el-martes-en-el-little-colorado"
+  },
+  {
+    "title": "Lluvia excesiva este domingo del noreste de Misisipi a Virginia: el WPC marca riesgo Slight, 50 milímetros o más y vigilancias de inundación en cinco estados",
+    "titleHtml": "Lluvia excesiva este domingo del noreste de Misisipi a Virginia: el WPC marca riesgo Slight, 50 milímetros o más y vigilancias de inundación en cinco estados",
+    "tags": [
+      "Inundaciones"
+    ],
+    "categories": [],
+    "tag": "Inundaciones",
+    "excerpt": "El WPC marca riesgo Slight de lluvia excesiva hoy del noreste de Misisipi a Virginia: 50 mm o más, 75 mm locales y vigilancias en cinco estados.",
+    "excerptHtml": "El WPC marca riesgo Slight de lluvia excesiva hoy del noreste de Misisipi a Virginia: 50 mm o más, 75 mm locales y vigilancias en cinco estados.",
+    "cover": "/img/articulos/d31ffabcf383402f5512.jpg",
+    "footer": "Imagen de portada: Área oficial de riesgo de lluvia excesiva del WPC (Día 1) para hoy: Slight del noreste de Misisipi al suroeste de Virginia. Crédito: Fenómenos Media, sobre datos oficiales del WPC.",
+    "footerHtml": "Imagen de portada: Área oficial de riesgo de lluvia excesiva del WPC (Día 1) para hoy: Slight del noreste de Misisipi al suroeste de Virginia. Crédito: Fenómenos Media, sobre datos oficiales del WPC.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "WPC, Discusión de Lluvia Excesiva del Día 1, emitida a las 3:05 a. m. EST del 6 de diciembre de 2026 (Pereira): riesgo Slight del noreste de Misisipi al suroeste de Virginia; 50 mm o más esperados y más de 75 mm posibles en la meseta de Cumberland y el sur de los Apalaches; respaldo del REFS.",
+      "WPC, Discusión de Precipitación Mesoescala 1621, emitida a las 4:22 a. m. EST, válida hasta las 10:22 a. m. EST: tasas de 25 a 38 mm/h sobre Arkansas, Luisiana, el oeste de Misisipi y Tennessee, con suelos ya mojados.",
+      "Barrido de la mañana de esta redacción (06:00 EST): vigilancias de inundación en cinco estados.",
+      "Contexto de seguridad: guías estándar del NWS sobre inundaciones repentinas (contexto general)."
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo que espera el WPC para hoy",
+        "size": "md",
+        "html": "Lo que espera el WPC para hoy"
+      },
+      {
+        "type": "text",
+        "html": "El mismo sistema que hoy trae tormentas severas al sureste trae también un problema de agua. La Discusión de Lluvia Excesiva del Día 1 del Centro de Predicción Meteorológica (WPC), emitida a las 3:05 a. m. EST de hoy, domingo 6 de diciembre, marca riesgo Slight (Leve, nivel 2 de 4 en la escala de lluvia excesiva) del noreste de Misisipi al suroeste de Virginia. El WPC espera 50 milímetros (2 pulgadas) o más de lluvia en esa franja, con más de 75 milímetros (3 pulgadas) posibles en la meseta de Cumberland y el sur de los Apalaches. Como respaldo de esa lectura, el WPC cita las altas probabilidades del modelo de corto plazo REFS de superar los 50 mm, con probabilidades también presentes de superar los 75 mm en puntos locales. Hay vigilancias de inundación (Flood Watches) en cinco estados asociadas a este evento, y el aviso de inundación repentina vigente esta mañana en Kentucky y Misuri quedó agrupado dentro de esta misma cobertura."
+      },
+      {
+        "type": "text",
+        "html": "La mañana ya dejó su primera señal en el flanco oeste. El WPC mantuvo hasta las 10:22 a. m. EST su Discusión de Precipitación Mesoescala 1621, emitida a las 4:22 a. m. EST, para Arkansas, Luisiana, el oeste de Misisipi y Tennessee: tormentas con tasas de lluvia de 25 a 38 milímetros por hora (1 a 1,5 pulgadas por hora) sobre suelos ya mojados. Esa combinación — lluvia intensa en poco tiempo sobre suelo que ya no absorbe — es exactamente la receta de la inundación repentina, y es la razón por la que el riesgo de hoy no depende solo del total final, sino de la velocidad a la que cae el agua."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/13c79c23ba4238e3be64.jpg",
+        "caption": "Área de la MPD 1621 del WPC, válida hasta las 10:22 a. m. EST de hoy, con tasas de 25 a 38 mm/h sobre suelos ya mojados. Crédito: Fenómenos Media, sobre el polígono oficial de la MPD 1621.",
+        "captionHtml": "Área de la MPD 1621 del WPC, válida hasta las 10:22 a. m. EST de hoy, con tasas de 25 a 38 mm/h sobre suelos ya mojados. Crédito: Fenómenos Media, sobre el polígono oficial de la MPD 1621."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué el terreno de los Apalaches y Cumberland amplifica el riesgo",
+        "size": "md",
+        "html": "Por qué el terreno de los Apalaches y Cumberland amplifica el riesgo"
+      },
+      {
+        "type": "text",
+        "html": "La franja del riesgo Slight no es plana ni uniforme, y eso importa. En la meseta de Cumberland y el sur de los Apalaches, el agua que cae sobre laderas y cuencas estrechas se concentra rápido en arroyos y ríos pequeños que pueden crecer en minutos u horas. Cuando el suelo ya viene mojado de los días previos — esta región lleva una secuencia de varios días de tiempo activo, con lluvia el viernes sobre Misisipi y Alabama y el evento severo del sábado al oeste — cada milímetro nuevo corre por la superficie en vez de infiltrarse. Por eso el WPC puede esperar totales moderados en el papel, de 50 a 75 milímetros, y aun así marcar un riesgo formal de inundación: en terreno inclinado y saturado, ese volumen basta para anegar cruces bajos, desbordar arroyos y convertir caminos rurales en corrientes."
+      },
+      {
+        "type": "text",
+        "html": "También importa la forma en que cae. Las tasas de 25 a 38 mm/h de la discusión de esta mañana significan que una tormenta que se detiene o que repite su paso sobre el mismo lugar — lo que los meteorólogos llaman entrenamiento de tormentas — puede dejar en una o dos horas lo que en otro contexto caería en un día. La inundación repentina urbana es el otro frente: en ciudades y pueblos, el pavimento impide la infiltración y el agua busca las calles bajas, los pasos subterráneos y los estacionamientos junto a cauces."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/4e4f7fa1132b83e52193.jpg",
+        "caption": "Ilustración educativa sobre el riesgo de cruzar agua en movimiento. Crédito: Fenómenos Media (ilustración generada, no es una fotografía del evento).",
+        "captionHtml": "Ilustración educativa sobre el riesgo de cruzar agua en movimiento. Crédito: Fenómenos Media (ilustración generada, no es una fotografía del evento)."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa Slight en la escala de lluvia excesiva",
+        "size": "md",
+        "html": "Qué significa Slight en la escala de lluvia excesiva"
+      },
+      {
+        "type": "text",
+        "html": "La Perspectiva de Lluvia Excesiva del WPC usa cuatro niveles: Marginal, Slight, Moderate y High. Slight es el segundo escalón: indica que el riesgo de lluvia que supere la capacidad de drenaje y produzca inundaciones repentinas es real y localizado, no generalizado. En la práctica, un día Slight como hoy significa que la mayoría de los lugares de la franja verá lluvia fuerte sin consecuencias mayores, pero que los puntos donde las tormentas se repitan — sobre todo en la meseta de Cumberland y el sur de los Apalaches, donde el propio WPC espera los totales mayores — pueden terminar con inundación repentina. Las vigilancias de inundación en cinco estados son la señal institucional de esa lectura: no es un aviso de que el agua ya está ahí, es la orden de estar listos porque las condiciones están puestas."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer hoy en la zona de riesgo",
+        "size": "md",
+        "html": "Qué hacer hoy en la zona de riesgo"
+      },
+      {
+        "type": "text",
+        "html": "Las recomendaciones que siguen son las de seguridad estándar del NWS para inundaciones repentinas (contexto general):"
+      },
+      {
+        "type": "list",
+        "items": [
+          "No cruces carreteras inundadas, ni a pie ni en vehículo. La profundidad real no se puede juzgar desde el asiento del conductor, y el agua en movimiento arrastra vehículos con niveles que parecen menores.",
+          "Da la vuelta, no te ahogues: si un camino está bajo el agua, busca otra ruta aunque el desvío sea largo.",
+          "Evita pasos subterráneos, cruces bajos y orillas de arroyos mientras las vigilancias estén vigentes, sobre todo en terreno inclinado de Cumberland y los Apalaches.",
+          "Si vives junto a un arroyo o en zona baja, ten listo lo esencial y un plan de salida que no dependa de cruces que puedan quedar bajo el agua.",
+          "Sigue los avisos de tu oficina local del NWS y las indicaciones de manejo de emergencias de tu condado; una vigilancia puede convertirse en aviso con poco margen."
+        ],
+        "itemsHtml": [
+          "No cruces carreteras inundadas, ni a pie ni en vehículo. La profundidad real no se puede juzgar desde el asiento del conductor, y el agua en movimiento arrastra vehículos con niveles que parecen menores.",
+          "Da la vuelta, no te ahogues: si un camino está bajo el agua, busca otra ruta aunque el desvío sea largo.",
+          "Evita pasos subterráneos, cruces bajos y orillas de arroyos mientras las vigilancias estén vigentes, sobre todo en terreno inclinado de Cumberland y los Apalaches.",
+          "Si vives junto a un arroyo o en zona baja, ten listo lo esencial y un plan de salida que no dependa de cruces que puedan quedar bajo el agua.",
+          "Sigue los avisos de tu oficina local del NWS y las indicaciones de manejo de emergencias de tu condado; una vigilancia puede convertirse en aviso con poco margen."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lo que vigilamos ahora",
+        "size": "md",
+        "html": "Lo que vigilamos ahora"
+      },
+      {
+        "type": "text",
+        "html": "Vigilamos si las tormentas de esta tarde repiten su paso sobre la meseta de Cumberland y el sur de los Apalaches — donde el WPC espera los totales mayores —, si las vigilancias de los cinco estados escalan a avisos de inundación repentina y cómo evoluciona el frente a medida que el sistema sale hacia el este esta noche. El evento severo asociado, con riesgo Reforzado del SPC en Tennessee, Misisipi y Alabama, tiene su propio artículo hoy en esta web."
+      },
+      {
+        "type": "text",
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media y en Fenómenos USA, donde publicamos las piezas de seguimiento de este evento durante todo el día."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "Fuentes"
+      },
+      {
+        "type": "text",
+        "html": "WPC, Discusión de Lluvia Excesiva del Día 1, emitida a las 3:05 a. m. EST del 6 de diciembre de 2026 (Pereira): riesgo Slight del noreste de Misisipi al suroeste de Virginia; 50 mm o más esperados y más de 75 mm posibles en la meseta de Cumberland y el sur de los Apalaches; respaldo del REFS. WPC, Discusión de Precipitación Mesoescala 1621, emitida a las 4:22 a. m. EST, válida hasta las 10:22 a. m. EST: tasas de 25 a 38 mm/h sobre Arkansas, Luisiana, el oeste de Misisipi y Tennessee, con suelos ya mojados. Barrido de la mañana de esta redacción (06:00 EST): vigilancias de inundación en cinco estados. Contexto de seguridad: guías estándar del NWS sobre inundaciones repentinas (contexto general)."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-06T15:57:40.975Z",
+    "publishedAt": "2026-12-06T15:57:40.975Z",
+    "updatedAt": "2026-12-06T15:57:40.975Z",
+    "id": "1ELI44FwN1MRVP0QqDyQ",
+    "slug": "lluvia-excesiva-este-domingo-del-noreste-de-misisipi-a-virginia-el-wpc-marca-riesgo-slight-50-milimetros-o-mas-y-vigilancias-de-inundacion-en-cinco-estados"
+  },
+  {
+    "title": "Domingo de tormentas severas en el sureste: el SPC marca riesgo Reforzado en Tennessee, Misisipi y Alabama, y Luisiana ya amaneció con avisos de tornado",
+    "titleHtml": "Domingo de tormentas severas en el sureste: el SPC marca riesgo Reforzado en Tennessee, Misisipi y Alabama, y Luisiana ya amaneció con avisos de tornado",
+    "tags": [
+      "Tiempo severo"
+    ],
+    "categories": [],
+    "tag": "Tiempo severo",
+    "excerpt": "El SPC marca riesgo Reforzado (3 de 5) este domingo en Tennessee, Misisipi, Alabama, Georgia y Kentucky: tornados, viento dañino y granizo posibles.",
+    "excerptHtml": "El SPC marca riesgo Reforzado (3 de 5) este domingo en Tennessee, Misisipi, Alabama, Georgia y Kentucky: tornados, viento dañino y granizo posibles.",
+    "cover": "/img/articulos/7715b2dad52957df27e9.jpg",
+    "footer": "Imagen de portada: Área oficial de riesgo del SPC (Día 1, ciclo 1300Z, emitida a las 7:58 a. m. EST de hoy) para este domingo. Crédito: Fenómenos Media, sobre datos oficiales del SPC.",
+    "footerHtml": "Imagen de portada: Área oficial de riesgo del SPC (Día 1, ciclo 1300Z, emitida a las 7:58 a. m. EST de hoy) para este domingo. Crédito: Fenómenos Media, sobre datos oficiales del SPC.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "SPC, Perspectiva Convectiva Día 1, ciclo 1300Z (emitida 7:58 a. m. EST, domingo 6 de diciembre de 2026; texto oficial completo AC 061258, geometría oficial ISSUE 202612061258, válida 061300Z–071200Z).",
+      "NWS Lake Charles, Shreveport y Jackson: avisos de tornado vigentes a las 06:00 EST del 6 de diciembre de 2026 en Rapides y Caldwell (LA) y Catahoula y Franklin (hacia MS), con rotación indicada por radar.",
+      "SPC: Vigilancias de Tornado 714 y 715 sobre Luisiana, Arkansas, el noreste de Texas, Misisipi y Memphis.",
+      "SPC, Perspectiva Día 2: riesgo Marginal el lunes en las Carolinas y el sur de Georgia.",
+      "Contexto de seguridad: guías estándar del NWS sobre preparación ante tornados (contexto general)."
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo que pronostica el SPC para hoy",
+        "size": "md",
+        "html": "Lo que pronostica el SPC para hoy"
+      },
+      {
+        "type": "text",
+        "html": "Este domingo 6 de diciembre es un día de clima severo activo en el sureste de Estados Unidos. La Perspectiva Día 1 del Centro de Predicción de Tormentas (SPC), emitida a las 7:58 a. m. EST (ciclo 1300Z) y válida hasta la mañana del lunes, coloca en riesgo Reforzado — nivel 3 de 5 — el norte de Misisipi, el norte de Alabama, el extremo noroeste de Georgia, el centro de Tennessee y el sur-centro de Kentucky. La lectura oficial espera tormentas en una zona amplia que va del Sureste al valle de Ohio y los Apalaches del sur y el centro, con viento dañino, algunos tornados y granizo posibles. El SPC describe supercélulas dentro de las líneas de tormentas y algunas discretas por delante de ellas, apoyadas en una fuerte cizalladura en niveles bajos."
+      },
+      {
+        "type": "text",
+        "html": "No es un riesgo que empiece de cero esta tarde: la mañana ya trajo actividad real en el flanco oeste del sistema. El Servicio Meteorológico Nacional (NWS) mantuvo avisos de tornado en Luisiana y hacia Misisipi — en los condados de Rapides y Caldwell, en Luisiana, y en Catahoula y Franklin, hacia Misisipi — con rotación indicada por radar, verificados a las 6:00 a. m. EST. Y el SPC mantuvo durante la mañana las vigilancias de tornado 714 y 715 sobre Luisiana, Arkansas, el noreste de Texas, Misisipi y el área de Memphis, la primera hasta las 7:00 a. m. EST y la segunda hasta las 9:00 a. m. EST. Es decir, el sistema que el SPC marca como Reforzado para esta tarde y noche ya demostró esta mañana que puede producir rotación."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/dce2899cc8f7e15e372c.jpg",
+        "caption": "Vigilancias de tornado 714 y 715, vigentes esta mañana según el SPC. Crédito: Fenómenos Media, sobre datos oficiales del SPC.",
+        "captionHtml": "Vigilancias de tornado 714 y 715, vigentes esta mañana según el SPC. Crédito: Fenómenos Media, sobre datos oficiales del SPC."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa «Reforzado, 3 de 5»",
+        "size": "md",
+        "html": "Qué significa «Reforzado, 3 de 5»"
+      },
+      {
+        "type": "text",
+        "html": "La escala del SPC tiene cinco niveles: Marginal (1), Leve (2), Reforzado (3), Moderado (4) y Alto (5). El nivel 3 señala que se esperan tormentas severas más extendidas y potencialmente más intensas que en un día de riesgo Leve. En el caso de hoy, el SPC nombra tres peligros concretos: viento dañino como amenaza amplia, tornados — algunos posibles dentro de supercélulas — y granizo. Que las supercélulas puedan ir incrustadas dentro de líneas importa para la seguridad: una tormenta en línea avanza rápido, llega con poco tiempo de reacción visual y puede esconder un tornado envuelto en lluvia que no se ve venir. Por eso, en días como hoy, el aviso oficial es la única señal confiable: no se espera a ver el cielo."
+      },
+      {
+        "type": "text",
+        "html": "Lo que el nivel 3 no significa es que cada pueblo dentro del área vaya a ver un tornado. El área Reforzada cubre porciones de cinco estados; dentro de ella, la mayoría de los lugares verá lluvia y tormentas fuertes, y una fracción menor quedará bajo la trayectoria de una supercélula. La lectura correcta es la de preparación: es un domingo para tener el plan de refugio claro, el teléfono cargado y dos formas de recibir avisos, especialmente porque la ventana de riesgo se extiende hasta la noche, cuando los tornados son más peligrosos porque llegan con la gente en casa, con menos luz y a veces dormida."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/4cb55a97fb5f996a1466.jpg",
+        "caption": "Avisos de tornado verificados esta mañana en Rapides y Caldwell (Luisiana) y Catahoula y Franklin (hacia Misisipi). Crédito: Fenómenos Media, sobre datos oficiales del NWS.",
+        "captionHtml": "Avisos de tornado verificados esta mañana en Rapides y Caldwell (Luisiana) y Catahoula y Franklin (hacia Misisipi). Crédito: Fenómenos Media, sobre datos oficiales del NWS."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué diciembre también produce tornados en el sur",
+        "size": "md",
+        "html": "Por qué diciembre también produce tornados en el sur"
+      },
+      {
+        "type": "text",
+        "html": "La idea de que los tornados son solo «de primavera» es una verdad a medias. El sureste y el valle bajo del Misisipi tienen una segunda temporada en otoño e invierno: en diciembre, el viento en altura ya es fuerte como en invierno, mientras el Golfo de México todavía puede aportar aire húmedo e inestable. Cuando ambos ingredientes coinciden — energía cerca del suelo y giro con la altura, lo que los meteorólogos llaman cizalladura — las tormentas pueden organizarse en supercélulas incluso en pleno diciembre. La perspectiva de hoy lo refleja en su propio lenguaje: cizalladura fuerte en niveles bajos y supercélulas tanto dentro de las líneas como por delante de ellas."
+      },
+      {
+        "type": "text",
+        "html": "Este domingo, además, no llega aislado. Es el tercer día de una secuencia activa sobre el sur: el sábado el riesgo Reforzado estuvo sobre Oklahoma, Texas y Arkansas, y hoy el foco se desplaza al este, hacia Tennessee, Misisipi y Alabama. Mañana lunes, según la Perspectiva Día 2 del SPC verificada esta mañana, el riesgo baja a Marginal en las Carolinas y el sur de Georgia: el sistema sale hacia el este y el severo pierde fuerza. Esa perspectiva del lunes tendrá su seguimiento propio en nuestra cobertura de esta tarde."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer hoy si vives en la zona de riesgo",
+        "size": "md",
+        "html": "Qué hacer hoy si vives en la zona de riesgo"
+      },
+      {
+        "type": "text",
+        "html": "Recomendaciones estándar del NWS para días de riesgo de tornado (contexto general):"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Ten dos formas de recibir avisos que funcionen también de noche: las alertas inalámbricas del teléfono (WEA) activadas y una radio meteorológica NOAA o una aplicación oficial con sonido.",
+          "Identifica ahora tu lugar seguro: la habitación interior más baja de la casa, sin ventanas — un baño, un clóset o un pasillo interior. Si vives en casa móvil, tu plan debe ser trasladarte a un refugio sólido antes de que llegue la tormenta.",
+          "Ante un aviso de tornado, busca refugio interior de inmediato. Esta mañana, esa fue la instrucción literal para las zonas bajo aviso en Luisiana y Misisipi, y vale igual esta tarde en Tennessee, Alabama y Kentucky.",
+          "No te fíes de lo que se ve por la ventana: los tornados de hoy pueden venir envueltos en lluvia, dentro de líneas que avanzan rápido.",
+          "Si vas a manejar por los corredores de Memphis, Nashville, Huntsville o Birmingham, revisa la perspectiva actualizada del SPC antes de salir y no cruces zonas bajo aviso."
+        ],
+        "itemsHtml": [
+          "Ten dos formas de recibir avisos que funcionen también de noche: las alertas inalámbricas del teléfono (WEA) activadas y una radio meteorológica NOAA o una aplicación oficial con sonido.",
+          "Identifica ahora tu lugar seguro: la habitación interior más baja de la casa, sin ventanas — un baño, un clóset o un pasillo interior. Si vives en casa móvil, tu plan debe ser trasladarte a un refugio sólido antes de que llegue la tormenta.",
+          "Ante un aviso de tornado, busca refugio interior de inmediato. Esta mañana, esa fue la instrucción literal para las zonas bajo aviso en Luisiana y Misisipi, y vale igual esta tarde en Tennessee, Alabama y Kentucky.",
+          "No te fíes de lo que se ve por la ventana: los tornados de hoy pueden venir envueltos en lluvia, dentro de líneas que avanzan rápido.",
+          "Si vas a manejar por los corredores de Memphis, Nashville, Huntsville o Birmingham, revisa la perspectiva actualizada del SPC antes de salir y no cruces zonas bajo aviso."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lo que vigilamos ahora",
+        "size": "md",
+        "html": "Lo que vigilamos ahora"
+      },
+      {
+        "type": "text",
+        "html": "Seguimos la próxima actualización de la Perspectiva Día 1 del SPC — el propio ciclo de hoy programa la siguiente para las 1630Z —, la emisión de nuevas vigilancias de tornado sobre el área Reforzada esta tarde y cualquier aviso que el NWS emita sobre Tennessee, Misisipi, Alabama, Georgia y Kentucky. El evento de lluvia excesiva asociado a este mismo sistema, con riesgo Slight del WPC del noreste de Misisipi a Virginia, tiene su propio artículo hoy en esta web."
+      },
+      {
+        "type": "text",
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media y en Fenómenos USA, donde el Reel de avance de este evento del domingo ya está en la Bandeja de la redacción."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "Fuentes"
+      },
+      {
+        "type": "text",
+        "html": "SPC, Perspectiva Convectiva Día 1, ciclo 1300Z (emitida 7:58 a. m. EST, domingo 6 de diciembre de 2026; texto oficial completo AC 061258, geometría oficial ISSUE 202612061258, válida 061300Z–071200Z). NWS Lake Charles, Shreveport y Jackson: avisos de tornado vigentes a las 06:00 EST del 6 de diciembre de 2026 en Rapides y Caldwell (LA) y Catahoula y Franklin (hacia MS), con rotación indicada por radar. SPC: Vigilancias de Tornado 714 y 715 sobre Luisiana, Arkansas, el noreste de Texas, Misisipi y Memphis. SPC, Perspectiva Día 2: riesgo Marginal el lunes en las Carolinas y el sur de Georgia. Contexto de seguridad: guías estándar del NWS sobre preparación ante tornados (contexto general)."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-06T15:46:19.254Z",
+    "publishedAt": "2026-12-06T15:46:19.254Z",
+    "updatedAt": "2026-12-06T15:46:19.254Z",
+    "id": "nP9t7KXUXlFOPzd6lkcF",
+    "slug": "domingo-de-tormentas-severas-en-el-sureste-el-spc-marca-riesgo-reforzado-en-tennessee-misisipi-y-alabama-y-luisiana-ya-amanecio-con-avisos-de-tornado"
+  },
+  {
     "title": "El sábado llegan tormentas severas organizadas a Oklahoma y Texas: el SPC marca riesgo Potenciado y un par de tornados podrían ser fuertes",
     "titleHtml": "El sábado llegan tormentas severas organizadas a Oklahoma y Texas: el SPC marca riesgo Potenciado y un par de tornados podrían ser fuertes",
     "tags": [
