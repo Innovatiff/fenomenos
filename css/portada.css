@@ -372,3 +372,8 @@ a.nivel:hover,a.nivel:focus-visible{transform:scale(1.12);box-shadow:0 0 0 2px v
 .ahora__anuncio-texto span{font-size:1.4rem;line-height:1.5;color:#c9d6cf}
 #fuentes-comunidad .maq-banda__fila{grid-template-columns:1fr;justify-items:center;text-align:center}
 #fuentes-comunidad .maq-banda__redes{justify-content:center}
+/* Subtítulo de «Peligros inminentes»: qué es y cuándo se actualizó. */
+.inminentes__sub{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.6rem 1.2rem;max-width:72rem;margin-inline:auto;line-height:1.5}
+.inminentes__que{color:var(--text-2,#c9d2e3)}
+.inminentes__hora{font-size:1.2rem;font-weight:600;padding:.3rem 1rem;border-radius:99rem;background:rgba(127,214,165,.12);color:#7fd6a5;border:.1rem solid rgba(127,214,165,.35)}
+.inminentes__hora[hidden]{display:none}

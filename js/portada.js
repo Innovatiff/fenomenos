@@ -226,6 +226,15 @@ async function riesgo() {
   // La PLS manual del equipo (artículos) quedó descartada (6 dic 2026): todo sale del Laboratorio.
   const [caribe, usa, oficial] = await Promise.all([cargar(RIESGO_URL), cargar(RIESGO_USA_URL), cargar(RIESGO_OFICIAL_URL)]);
   oficialActual = oficial;
+  // «Actualizado hace X h» con la hora de los datos de la región visible.
+  const sello = document.getElementById('ahora-actualizado');
+  const marcarHora = zona => {
+    const t = Date.parse((zona === 'usa' ? usa : caribe)?.generated_at || '');
+    if (!sello || !t) { if (sello) sello.hidden = true; return; }
+    const h = Math.max(0, Math.round((Date.now() - t) / 3600e3));
+    sello.textContent = h < 1 ? 'Actualizado hace menos de 1 h' : `Actualizado hace ${h} h`;
+    sello.hidden = false;
+  };
   if (!caribe && !usa) { ul.hidden = true; document.querySelector('.ahora__pestanas')?.setAttribute('hidden', ''); return; }
   const datos = { caribe, usa };
   const salaDe = { caribe: p => SALA[p.division] || 'lluvia-observada.html', usa: () => 'sala-usa.html' };
@@ -236,6 +245,7 @@ async function riesgo() {
     fechasActual = datos[zona]?.fechas || [];
     zonaTxt = zona === 'usa' ? (n => n === 1 ? 'región' : 'regiones') : (n => n === 1 ? 'país' : 'países');
     renderizar(ul, datos[zona]?.paises || [], salaDe[zona]);
+    marcarHora(zona);
   };
   tabs.forEach(t => t.addEventListener('click', () => { try { localStorage.setItem('ahora-zona', t.dataset.zona); } catch {} mostrar(t.dataset.zona); }));
   let inicial = null;
