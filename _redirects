@@ -8,3 +8,11 @@
 /radar/belice/ /radar.html 200
 /radar/* http://150.230.24.24/output/radar-web/:splat 200
 /articulos/ /articulos.html 200
+
+# Salas especiales convertidas en laboratorios (dic 2026)
+/sala-terremotos-caribe.html /laboratorio-terremotos.html 301
+/sala-terremotos-caribe /laboratorio-terremotos.html 301
+/sala-huracanes-caribe.html /laboratorio-huracanes.html 301
+/sala-huracanes-caribe /laboratorio-huracanes.html 301
+/sala-fenomenos-espaciales-caribe.html /laboratorio-espacio-caribe.html 301
+/sala-fenomenos-espaciales-caribe /laboratorio-espacio-caribe.html 301

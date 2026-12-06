@@ -1,0 +1,374 @@
+/* Portada en 5 secciones (dic 2026): portada con «Ahora mismo», herramientas, regiones, artículos y franja de fuentes y comunidad. */
+.project-hero{min-height:auto}
+.hero{padding:calc(var(--header-h) + 3.2rem) 0 3.2rem}
+.hero__body{padding-block:1.2rem}
+.ahora{margin-top:3.2rem;border-top:.1rem solid var(--line-2);padding-top:2rem}
+.ahora__titulo{display:flex;align-items:center;gap:.8rem;margin:0 0 1.2rem;font-size:1.3rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-3)}
+.ahora__lista{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem}
+.ahora__item{display:flex;flex-direction:column;gap:.4rem;padding:1.4rem 1.6rem;border:.1rem solid var(--line-2);border-radius:1.2rem;background:rgba(9,15,34,.72);backdrop-filter:blur(6px);min-width:0}
+.ahora__item a{color:inherit;text-decoration:none;display:flex;flex-direction:column;gap:.4rem}
+.ahora__etq{font-size:1.2rem;letter-spacing:.06em;text-transform:uppercase;color:var(--text-4)}
+.ahora__val{font-size:2rem;line-height:1.2;color:var(--text)}
+.ahora__val[data-nivel="1"]{color:#7fd6a5}.ahora__val[data-nivel="2"]{color:#cfe37a}.ahora__val[data-nivel="3"]{color:#ffd21f}
+.ahora__val[data-nivel="4"]{color:#ffb020}.ahora__val[data-nivel="5"]{color:#ff7a45}.ahora__val[data-nivel="6"]{color:#ff4d6d}
+.ahora__det{font-size:1.3rem;line-height:1.4;color:var(--text-3);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.maq{padding-block:6.4rem}
+.maq__cabeza{margin-bottom:2.4rem}
+.maq__grid{list-style:none;margin:0;padding:0;display:grid;gap:1.6rem}
+.maq__grid--4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.maq__card{display:flex;flex-direction:column;gap:.8rem;height:100%;padding:2rem;border:.1rem solid var(--line-2);border-radius:1.4rem;background:var(--surface);color:var(--text);text-decoration:none;transition:border-color .2s,transform .2s}
+.maq__card:hover{border-color:#ffd21f;transform:translateY(-2px)}
+.maq__card ion-icon{font-size:2.6rem;color:#ffd21f}
+.maq__card strong{font-size:1.8rem}
+.maq__card span{font-size:1.4rem;line-height:1.5;color:var(--text-3)}
+.maq__grid--regiones{grid-template-columns:repeat(auto-fill,minmax(26rem,1fr))}
+.maq__region{display:flex;align-items:center;gap:1.4rem;padding:1.2rem 1.6rem;border:.1rem solid var(--line-2);border-radius:1.2rem;background:var(--surface)}
+.maq__region img{width:5.6rem;height:5.6rem;object-fit:contain;flex:none}
+.maq__region strong{display:block;font-size:1.6rem;color:var(--text)}
+.maq__region span{font-size:1.35rem;color:var(--text-4)}
+.maq__region a{color:var(--text-2)}.maq__region a:hover{color:#ffd21f}
+.maq-banda{border-top:.1rem solid var(--line);background:var(--surface);padding-block:3.2rem}
+.maq-banda__fila{display:grid;grid-template-columns:2fr 1fr;gap:3.2rem;align-items:start}
+.maq-banda__fuentes{font-size:1.5rem;line-height:1.7;color:var(--text-2);margin:0}
+.maq-banda__redes{display:flex;flex-wrap:wrap;gap:1rem;margin:0}
+.maq-banda__redes a{padding:.6rem 1.4rem;border:.1rem solid var(--line-2);border-radius:999px;color:var(--text);text-decoration:none;font-size:1.4rem}
+.maq-banda__redes a:hover{border-color:#ffd21f}
+@media (max-width:900px){.ahora__lista,.maq__grid--4{grid-template-columns:repeat(2,minmax(0,1fr))}.maq-banda__fila{grid-template-columns:1fr}}
+@media (max-width:520px){.ahora__lista{grid-template-columns:1fr 1fr;gap:.8rem}.ahora__item{padding:1rem 1.1rem}.ahora__val{font-size:1.7rem}.maq__grid--4{grid-template-columns:1fr}.maq{padding-block:4rem}}
+
+/* Regiones: las tarjetas originales, en pequeño y en una sola rejilla. */
+.brands.brands--regions.maq-regiones{grid-template-columns:repeat(auto-fill,minmax(15.5rem,1fr));gap:1.2rem}
+.maq-regiones .brand{min-height:15rem;padding:1.4rem .8rem;color:var(--text);text-decoration:none;transition:border-color .2s,transform .2s}
+.maq-regiones .brand:hover{transform:translateY(-2px)}
+.maq-regiones .brand__logo{width:6.8rem;height:6.8rem}
+.maq-regiones .brand__title{font-size:1.45rem;min-height:2.6em}
+.maq-regiones .region-card__option{font-size:1.35rem;padding:.6rem .8rem}
+@media (min-width:64em){.brands.brands--regions.maq-regiones{grid-template-columns:repeat(7,minmax(0,1fr))}}
+@media (max-width:520px){.brands.brands--regions.maq-regiones{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Países: accesos rápidos a la sala de su región. */
+.maq-paises__titulo{margin:2.4rem 0 1rem;font-size:1.3rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-4)}
+.maq-paises{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.8rem}
+.maq-pais{display:inline-flex;align-items:center;gap:.6rem;padding:.6rem 1.2rem;border:.1rem solid var(--line-2);border-radius:999px;background:var(--surface);color:var(--text-2);font-size:1.4rem;text-decoration:none;transition:border-color .2s,color .2s}
+.maq-pais:hover{border-color:#ffd21f;color:var(--text)}
+.maq-pais span{font-size:1.7rem;line-height:1}
+
+/* Dos grupos: páginas regionales y laboratorios, ligeramente separados. */
+.maq-grupos{display:grid;grid-template-columns:4fr 3fr;gap:3.2rem;align-items:start}
+.maq-grupo__titulo{margin:0 0 1rem;font-size:1.25rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-4)}
+.brands.brands--regions.maq-regiones--4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.brands.brands--regions.maq-regiones--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:900px){.maq-grupos{grid-template-columns:1fr;gap:2rem}}
+@media (max-width:520px){.brands.brands--regions.maq-regiones--4,.brands.brands--regions.maq-regiones--3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Logos de región siempre circulares, como en las tarjetas originales. */
+.maq-regiones .brand__logo{width:7.6rem;height:7.6rem;padding:0;border-radius:50%;overflow:hidden}
+.maq-regiones .brand__logo .brand__regional-mark{border-radius:50%;clip-path:circle(50%)}
+.maq-regiones .brand__logo::after{border-radius:50%}
+
+/* Países centrados; línea vertical entre páginas regionales y laboratorios. */
+.maq-paises__titulo{text-align:center}
+.maq-paises{justify-content:center}
+.maq-grupos{gap:0}
+.maq-grupos>.maq-grupo:first-child{padding-right:2.4rem}
+.maq-grupos>.maq-grupo+.maq-grupo{padding-left:2.4rem;border-left:.1rem solid var(--line-2)}
+@media (max-width:900px){.maq-grupos{gap:2rem}.maq-grupos>.maq-grupo:first-child{padding-right:0}.maq-grupos>.maq-grupo+.maq-grupo{padding-left:0;border-left:0;border-top:.1rem solid var(--line-2);padding-top:2rem}}
+.maq__grid--5{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media (max-width:1100px){.maq__grid--5{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:900px){.maq__grid--5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.maq__grid--5{grid-template-columns:1fr}}
+/* Países en riesgo (Laboratorio): fila de chips con bandera encima de la lista. */
+.ahora__paises{list-style:none;margin:0 0 1.2rem;padding:0;display:flex;flex-wrap:wrap;gap:1rem}
+.pais{border:.1rem solid var(--line-2);border-radius:999px;background:rgba(9,15,34,.72);backdrop-filter:blur(6px)}
+.pais a,.pais--tranquilo{display:flex;align-items:center;gap:1rem;padding:.8rem 1.6rem .8rem 1rem;color:inherit;text-decoration:none}
+.pais__bandera{font-size:2.8rem;line-height:1}
+.pais__texto{display:flex;flex-direction:column;gap:.1rem;font-size:1.3rem;color:var(--text-3)}
+.pais__texto strong{font-size:1.5rem;color:var(--text)}
+.pais__nivel{font-style:normal;font-size:1.1rem;letter-spacing:.06em;text-transform:uppercase;margin-left:.6rem;padding:.15rem .7rem;border-radius:999px;background:rgba(255,255,255,.08)}
+.pais{border-radius:1.6rem}
+.pais a:hover{border-radius:1.6rem}
+.pais__evento{display:flex;align-items:baseline;gap:.6rem;flex-wrap:wrap;margin-top:.3rem}
+.pais__evento b{color:var(--text);font-weight:600}
+.pais__evento .pais__nivel{margin-left:0;flex:none}
+.pais__nivel[data-nivel="atencion"]{color:#cfe37a}
+.pais__nivel[data-nivel="posible"]{color:#ffd21f}
+.pais__nivel[data-nivel="probable"]{color:#ff9a3c}
+.pais__nivel[data-nivel="muy_probable"]{color:#ff5a5f}
+.pais[data-nivel="probable"],.pais[data-nivel="muy_probable"]{border-color:rgba(255,122,69,.6)}
+.pais--tranquilo .pais__bandera{color:#7fd6a5;font-size:2rem}
+.pais a:hover{background:rgba(255,255,255,.04);border-radius:999px}
+@media (max-width:520px){.pais__bandera{font-size:2.2rem}.pais a,.pais--tranquilo{padding:.6rem 1.2rem .6rem .8rem}}
+.pais__texto{text-align:left}
+
+/* «Ahora mismo» agrupado por evento: una fila por evento con banderas por nivel. */
+.ahora__paises{flex-direction:column;gap:.8rem}
+.evento{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem 1.2rem;padding:.9rem 1.4rem;border:.1rem solid var(--line-2);border-radius:1.4rem;background:rgba(9,15,34,.72);backdrop-filter:blur(6px)}
+.evento__icono{font-size:2.2rem;line-height:1}
+.evento__nombre{font-size:1.5rem;color:var(--text);min-width:11rem}
+.evento__grupo{display:inline-flex;align-items:center;gap:.4rem}
+.evento__grupo .pais__nivel{margin:0 .4rem 0 0}
+.evento__bandera{font-size:2.4rem;line-height:1;text-decoration:none;border-radius:.6rem;padding:.1rem .2rem;transition:transform .15s}
+.evento__bandera:hover,.evento__bandera:focus-visible{transform:scale(1.2);outline:2px solid #ffd21f;outline-offset:2px}
+.evento[data-nivel="probable"],.evento[data-nivel="muy_probable"]{border-color:rgba(255,122,69,.6)}
+@media (max-width:520px){.evento__nombre{min-width:0}.evento__bandera{font-size:2.1rem}}
+
+/* Titular + 3 tarjetas (diseño elegido el 6 dic 2026). */
+.ahora__paises{gap:1rem}
+.ahora__titular{font-size:2rem;line-height:1.3;font-weight:700;color:var(--text)}
+.ahora__titular--tranquilo{color:#7fd6a5;font-size:1.7rem}
+.ahora__tarjetas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+.tarjeta{display:flex;flex-direction:column;gap:.5rem;padding:1.4rem 1.6rem;border:.1rem solid var(--line-2);border-radius:1.2rem;background:rgba(9,15,34,.72);backdrop-filter:blur(6px);color:inherit;text-decoration:none;transition:border-color .15s,transform .15s}
+.tarjeta:hover,.tarjeta:focus-visible{border-color:#ffd21f;transform:translateY(-2px)}
+.tarjeta[data-nivel="probable"],.tarjeta[data-nivel="muy_probable"]{border-color:rgba(255,122,69,.6)}
+.tarjeta__pais{display:flex;align-items:center;gap:.8rem;font-size:1.6rem;font-weight:700;color:var(--text)}
+.tarjeta__bandera{font-size:2.6rem;line-height:1}
+.tarjeta__evento{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem;font-size:1.4rem;color:var(--text)}
+.tarjeta__evento .pais__nivel{margin:0}
+.tarjeta__dato{font-size:1.6rem;color:var(--text)}
+.tarjeta__cuando{font-size:1.3rem;color:var(--text-3)}
+.ahora__todos summary{cursor:pointer;font-size:1.4rem;color:#ffd21f;padding:.4rem 0;list-style:none}
+.ahora__todos summary::after{content:" →"}
+.ahora__todos details[open] summary::after{content:" ↑"}
+.ahora__filas{display:flex;flex-direction:column;gap:.8rem;margin-top:.8rem}
+@media (max-width:900px){.ahora__tarjetas{grid-template-columns:1fr}}
+@media (max-width:520px){.ahora__titular{font-size:1.7rem}.tarjeta{padding:1.1rem 1.2rem}}
+/* Tarjetas con fondo del color de su nivel (degradado sobre el azul del sitio). */
+.tarjeta{background:linear-gradient(135deg,var(--t-color) 0%,var(--t-color-2) 45%,rgba(9,15,34,.92) 100%);border-color:var(--t-borde);box-shadow:0 .8rem 2.4rem -1.2rem var(--t-sombra)}
+.tarjeta[data-nivel="atencion"]{--t-color:rgba(207,227,122,.34);--t-color-2:rgba(207,227,122,.12);--t-borde:rgba(207,227,122,.55);--t-sombra:rgba(207,227,122,.45)}
+.tarjeta[data-nivel="posible"]{--t-color:rgba(255,210,31,.38);--t-color-2:rgba(255,210,31,.13);--t-borde:rgba(255,210,31,.6);--t-sombra:rgba(255,210,31,.5)}
+.tarjeta[data-nivel="probable"]{--t-color:rgba(255,140,50,.45);--t-color-2:rgba(255,140,50,.16);--t-borde:rgba(255,140,50,.75);--t-sombra:rgba(255,140,50,.55)}
+.tarjeta[data-nivel="muy_probable"]{--t-color:rgba(255,77,95,.5);--t-color-2:rgba(255,77,95,.18);--t-borde:rgba(255,77,95,.85);--t-sombra:rgba(255,77,95,.6)}
+.tarjeta .pais__nivel{background:rgba(9,15,34,.55)}
+.tarjeta__cuando{color:var(--text-2,#c9d3e3)}
+/* Pestañas de «Ahora mismo». */
+.ahora__pestanas{display:flex;gap:.6rem;flex-wrap:wrap;margin:0 0 1.2rem}
+.ahora__pestanas [role=tab]{font:inherit;font-size:1.35rem;cursor:pointer;color:var(--text-3);background:rgba(9,15,34,.6);border:.1rem solid var(--line-2);border-radius:999px;padding:.6rem 1.4rem}
+.ahora__pestanas [role=tab][aria-selected=true]{background:#ffd21f;border-color:#ffd21f;color:#000b33;font-weight:700}
+.ahora__pestanas [role=tab]:focus-visible{outline:2px solid #ffd21f;outline-offset:2px}
+.evento__region{font-size:1.3rem;color:var(--text);text-decoration:none;padding:.2rem .8rem;border-radius:999px;border:.1rem solid var(--line-2);background:rgba(255,255,255,.05)}
+.evento__region:hover,.evento__region:focus-visible{border-color:#ffd21f;outline:none}
+/* Rótulos que separan la probabilidad automática (modelos) del nivel de riesgo (PLS). */
+.ahora__seccion{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem 1rem;margin:0 0 1rem;font-size:1.35rem;font-weight:700;letter-spacing:.04em;color:var(--text)}
+.ahora__seccion span{font-size:1.2rem;font-weight:400;letter-spacing:0;color:var(--text-3)}
+.ahora__seccion--riesgo{margin-top:2rem;padding-top:1.6rem;border-top:.1rem dashed var(--line-2)}
+/* Nivel de riesgo por tipo (filas por tipo, regiones con su color). */
+.ahora__riesgos{margin-top:.4rem}
+.riesgos{width:100%;border-collapse:separate;border-spacing:0 .6rem}
+.riesgos th{text-align:left;font-size:1.4rem;font-weight:600;color:var(--text);white-space:nowrap;padding-right:1.2rem;width:1%}
+.riesgos td{padding:0 .3rem}
+.riesgo{display:flex;flex-direction:column;gap:.1rem;padding:.7rem 1rem;border-radius:1rem;font-size:1.25rem;font-weight:700;color:#0b1a2e;background:var(--r);border:.1rem solid transparent;min-width:0}
+.riesgo b{font-size:1.15rem;font-weight:600;opacity:.85}
+.riesgo[data-nivel="ninguno"]{--r:rgba(255,255,255,.05);color:var(--text-3);border-color:var(--line-2);font-weight:500}
+.riesgo[data-nivel="atencion"]{--r:#cfe37a}
+.riesgo[data-nivel="posible"]{--r:#ffd21f}
+.riesgo[data-nivel="probable"]{--r:#ff9a3c}
+.riesgo[data-nivel="muy_probable"]{--r:#ff5a5f;color:#fff}
+@media (max-width:620px){.riesgos,.riesgos tbody,.riesgos tr{display:block}.riesgos tr{margin-bottom:.8rem}.riesgos th{display:block;margin-bottom:.4rem}.riesgos td{display:inline-block;width:calc(33.3% - .4rem);padding:0 .2rem .4rem 0;vertical-align:top}}
+
+/* Escala de riesgo 1–6 (colores de la PLS). */
+.riesgo[data-n="1"]{--r:#7fd6a5}.riesgo[data-n="2"]{--r:#cfe37a}.riesgo[data-n="3"]{--r:#ffd21f}
+.riesgo[data-n="4"]{--r:#ffb020}.riesgo[data-n="5"]{--r:#ff7a45}.riesgo[data-n="6"]{--r:#ff4d6d;color:#fff}
+.riesgo i{font-style:normal;font-size:1rem;font-weight:600;opacity:.7;text-transform:uppercase;letter-spacing:.06em}
+/* Niveles de riesgo: colores oficiales de la PLS y estilo discreto (punto + texto, sin relleno). */
+.riesgos{border-spacing:0 .2rem}
+.riesgos th{font-size:1.3rem;font-weight:600;padding:.4rem 1.2rem .4rem 0}
+.riesgos td{padding:.2rem .4rem}
+.riesgo{display:flex;flex-direction:row;align-items:center;gap:.6rem;flex-wrap:wrap;padding:.45rem .8rem;border-radius:.8rem;
+  background:rgba(255,255,255,.03);border:.1rem solid var(--line-2);color:var(--text);font-size:1.25rem;font-weight:600}
+.riesgo::before{content:"";width:1rem;height:1rem;border-radius:50%;background:var(--r);flex:none;box-shadow:0 0 0 .2rem rgba(255,255,255,.08)}
+.riesgo b{font-size:1.2rem;font-weight:500;color:var(--text-3);opacity:1}
+.riesgo i{font-size:.95rem;color:var(--text-4,#7b8aa3);opacity:1;margin-left:auto}
+.riesgo[data-n="1"]{--r:#7cc47f}.riesgo[data-n="2"]{--r:#fcd05a}.riesgo[data-n="3"]{--r:#f5a046}
+.riesgo[data-n="4"]{--r:#e0524b}.riesgo[data-n="5"]{--r:#c64fae}.riesgo[data-n="6"]{--r:#2b2b2b;color:var(--text)}
+.riesgo[data-n="6"]::before{box-shadow:0 0 0 .2rem rgba(255,255,255,.35)}
+.riesgo[data-n="4"],.riesgo[data-n="5"],.riesgo[data-n="6"]{border-color:color-mix(in srgb,var(--r) 55%,transparent)}
+/* La lista de riesgos va al final, separada del bloque de los modelos. */
+.ahora__riesgos{margin-top:2rem;padding-top:1.6rem;border-top:.1rem dashed var(--line-2)}
+.riesgo--sin{--r:transparent;color:var(--text-4,#7b8aa3);font-weight:500;border-style:dashed}
+.riesgo--sin::before{box-shadow:inset 0 0 0 .15rem var(--line-2)}
+/* Matriz tipo × día (compacta). */
+.riesgos__cabeza{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.riesgos__region select{font:inherit;font-size:1.25rem;color:var(--text);background:rgba(9,15,34,.7);border:.1rem solid var(--line-2);border-radius:.8rem;padding:.35rem .8rem}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.riesgos--dias{width:auto;border-spacing:0;margin-top:.4rem}
+.riesgos--dias thead th{font-size:1.15rem;font-weight:500;color:var(--text-3);text-align:center;padding:0 .4rem .4rem;width:auto}
+.riesgos--dias tbody th{font-size:1.25rem;padding:.25rem 1.4rem .25rem 0}
+.riesgos--dias td{padding:.25rem .4rem;text-align:center}
+.nivel{display:inline-grid;place-items:center;min-width:2.4rem;height:2.2rem;padding:0 .4rem;border-radius:.6rem;font-size:1.2rem;font-weight:700;color:#10243a;background:var(--r,#6b7785);position:relative}
+.nivel sup{font-size:.75rem;font-weight:700;margin-left:.15rem;top:-.4em}
+.nivel[data-n="1"]{--r:#7cc47f}.nivel[data-n="2"]{--r:#fcd05a}.nivel[data-n="3"]{--r:#f5a046}
+.nivel[data-n="4"]{--r:#e0524b;color:#fff}.nivel[data-n="5"]{--r:#c64fae;color:#fff}.nivel[data-n="6"]{--r:#2b2b2b;color:#fff;box-shadow:inset 0 0 0 .1rem rgba(255,255,255,.35)}
+.nivel--sin{--r:transparent;color:var(--text-4,#7b8aa3);box-shadow:inset 0 0 0 .1rem var(--line-2)}
+.riesgos__leyenda{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .8rem;margin:.8rem 0 0;font-size:1.1rem;color:var(--text-3)}
+.riesgos__leyenda .nivel{min-width:1.8rem;height:1.7rem;font-size:1rem}
+/* «Ahora mismo» en su propia sección, debajo de la portada principal. */
+.ahora-seccion{padding-block:3.2rem 1.6rem}
+.ahora-seccion .ahora{margin-top:0;border-top:0;padding-top:0}
+.riesgos.riesgos--dias{width:auto;max-width:56rem}
+.riesgos--dias thead th:not(:first-child),.riesgos--dias td{width:5.6rem}
+.riesgos__cabeza{max-width:56rem}
+/* Dos grupos de riesgos, uno al lado del otro. */
+.riesgos__cabeza{max-width:none}
+.riesgos__grupos{display:flex;flex-wrap:wrap;gap:1rem 4rem;align-items:flex-start}
+.riesgos__grupos .riesgos--dias{max-width:none}
+.riesgos--dias thead th:not(:first-child),.riesgos--dias td{width:4.6rem}
+.riesgos--dias tbody th{min-width:13rem}
+/* Leyenda junto al título; grupos más separados con una línea fina entre ellos. */
+.riesgos__cabeza{justify-content:flex-start;align-items:center;gap:.6rem 2rem}
+.riesgos__cabeza .riesgos__region{margin-left:auto}
+.riesgos__cabeza .riesgos__leyenda{margin:0}
+.riesgos__paso{display:inline-flex;align-items:center;gap:.35rem}
+.riesgos__grupos{gap:1.5rem 0}
+.riesgos__grupos>.riesgos--dias+.riesgos--dias{border-left:1px solid var(--border,rgba(255,255,255,.08));padding-left:3.5rem;margin-left:3.5rem}
+.riesgos__nota{margin:.8rem 0 0;font-size:1.05rem;color:var(--text-3)}
+@media (max-width:760px){.riesgos__grupos>.riesgos--dias+.riesgos--dias{border-left:0;padding-left:0;margin-left:0}}
+/* Grupos repartidos a lo ancho; casillas que llevan a la sala. */
+.riesgos__grupos{display:grid;grid-template-columns:repeat(2,max-content);justify-content:space-between;gap:1.5rem 0}
+.riesgos__grupos>.riesgos--dias+.riesgos--dias{margin-left:0;padding-left:5rem}
+a.nivel{text-decoration:none;cursor:pointer;transition:transform .12s,box-shadow .12s}
+a.nivel:hover,a.nivel:focus-visible{transform:scale(1.12);box-shadow:0 0 0 2px var(--text-1,#fff)}
+@media (max-width:760px){.riesgos__grupos{grid-template-columns:1fr}.riesgos__grupos>.riesgos--dias+.riesgos--dias{padding-left:0}}
+/* Mapa de calor: regiones × tipo de evento, con los días en casillas pequeñas. */
+.riesgos__marco{overflow-x:auto;margin-top:.6rem}
+.riesgos--mapa{width:100%;border-collapse:separate;border-spacing:0}
+.riesgos--mapa thead th{font-size:1.15rem;font-weight:600;color:var(--text-2,var(--text));text-align:left;padding:0 1.2rem .5rem 0;vertical-align:bottom;white-space:nowrap;width:auto}
+.riesgos__tipo{display:block;margin-bottom:.3rem}
+.riesgos__dias,.riesgos__celdas{display:inline-grid;grid-auto-flow:column;grid-auto-columns:2.2rem;gap:.3rem}
+.riesgos__dias abbr{font-size:1rem;font-weight:500;color:var(--text-3);text-align:center;text-decoration:none;cursor:help}
+.riesgos--mapa tbody th{font-size:1.3rem;font-weight:600;padding:.35rem 1.6rem .35rem 0;white-space:nowrap;width:1%}
+.riesgos--mapa tbody th a{color:inherit;text-decoration:none}
+.riesgos--mapa tbody th a:hover{text-decoration:underline}
+.riesgos--mapa td{padding:.35rem 1.2rem .35rem 0;text-align:left;width:auto}
+.riesgos--mapa tbody tr+tr th,.riesgos--mapa tbody tr+tr td{border-top:1px solid rgba(255,255,255,.05)}
+.riesgos--mapa .nivel{min-width:0;width:2.2rem;height:2rem;font-size:1.05rem;padding:0}
+.nivel--pls{box-shadow:inset 0 0 0 2px rgba(255,255,255,.85)}
+/* Nivel de riesgo por región: una ficha por región del color de su nivel (sustituye a la matriz). */
+.riesgo-fichas{list-style:none;margin:1rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(26rem,1fr));gap:1rem}
+.riesgo-ficha{--c:#7cc47f;--t:#0b1a0c;display:flex;align-items:center;gap:1.2rem;padding:1.2rem 1.4rem;border-radius:1.2rem;text-decoration:none;color:var(--text);
+  background:linear-gradient(100deg,color-mix(in srgb,var(--c) 30%,transparent),color-mix(in srgb,var(--c) 8%,transparent) 70%);border:.1rem solid color-mix(in srgb,var(--c) 55%,transparent);transition:transform .15s,border-color .15s}
+.riesgo-ficha:hover,.riesgo-ficha:focus-visible{transform:translateY(-2px);border-color:var(--c)}
+.riesgo-ficha[data-n="2"]{--c:#fcd05a;--t:#2a2000}.riesgo-ficha[data-n="3"]{--c:#f5a046;--t:#2a1500}.riesgo-ficha[data-n="4"]{--c:#e0524b;--t:#fff}
+.riesgo-ficha[data-n="5"]{--c:#c64fae;--t:#fff}.riesgo-ficha[data-n="6"]{--c:#8a8a8a;--t:#fff}
+.riesgo-ficha[data-n="1"]{background:rgba(255,255,255,.03);border-color:rgba(255,255,255,.08)}
+.riesgo-ficha__num{flex:none;display:grid;place-items:center;width:4.4rem;height:4.4rem;border-radius:1rem;background:var(--c);color:var(--t);font-size:2.4rem;font-weight:800;line-height:1}
+.riesgo-ficha[data-n="6"] .riesgo-ficha__num{background:#2b2b2b;box-shadow:inset 0 0 0 2px #fff}
+.riesgo-ficha__txt{flex:1;min-width:0;display:flex;flex-direction:column;gap:.15rem}
+.riesgo-ficha__region{font-size:1.6rem;font-weight:700}
+.riesgo-ficha__nivel{font-size:1.15rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--c)}
+.riesgo-ficha[data-n="1"] .riesgo-ficha__nivel{color:var(--text-3)}
+.riesgo-ficha__detalle{font-size:1.25rem;color:var(--text-2,var(--text));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.riesgo-ficha__otros{display:flex;gap:.8rem;margin-top:.2rem;font-size:1.2rem}
+.riesgo-ficha__otros b{margin-left:.15rem;font-size:1.05rem;color:var(--text-2,var(--text))}
+.riesgo-ficha__ir{flex:none;font-size:2.2rem;color:var(--text-3)}
+.riesgo-escala{display:inline-flex;align-items:center;gap:.25rem;font-size:1rem}
+.riesgo-escala span{display:grid;place-items:center;width:1.8rem;height:1.6rem;border-radius:.4rem;font-weight:700;color:#111}
+.riesgo-escala span[data-n="1"]{background:#7cc47f}.riesgo-escala span[data-n="2"]{background:#fcd05a}.riesgo-escala span[data-n="3"]{background:#f5a046}
+.riesgo-escala span[data-n="4"]{background:#e0524b;color:#fff}.riesgo-escala span[data-n="5"]{background:#c64fae;color:#fff}.riesgo-escala span[data-n="6"]{background:#2b2b2b;color:#fff;box-shadow:inset 0 0 0 1px #fff}
+.riesgo-escala em{font-style:normal;color:var(--text-3);margin-left:.6rem}
+.riesgos__cabeza .ahora__seccion span{font-weight:400;color:var(--text-3);margin-left:.4rem}
+@media (max-width:620px){.riesgo-fichas{grid-template-columns:1fr;gap:.7rem}.riesgo-ficha{padding:1rem 1.1rem}.riesgo-ficha__num{width:3.8rem;height:3.8rem;font-size:2rem}.riesgo-escala em{display:none}}
+/* Que nada de «Ahora mismo» sea más ancho que la pantalla del teléfono. */
+#ahora-paises>li{min-width:0;max-width:100%;flex:1 1 100%}
+.riesgo-fichas>li,.riesgo-ficha{min-width:0}
+@media (max-width:620px){.riesgo-fichas{grid-template-columns:minmax(0,1fr)}}
+/* Los niveles 5 y 6 laten suavemente para llamar la atención. */
+.riesgo-ficha[data-n="6"]{--c:#ffffff;background:linear-gradient(100deg,rgba(198,79,174,.38),rgba(224,82,75,.18) 55%,rgba(9,15,34,.6));border-color:#fff}
+.riesgo-ficha[data-n="5"],.riesgo-ficha[data-n="6"]{animation:riesgo-latido 2.4s ease-in-out infinite}
+@keyframes riesgo-latido{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--c) 0%,transparent)}50%{box-shadow:0 0 0 .4rem color-mix(in srgb,var(--c) 22%,transparent)}}
+@media (prefers-reduced-motion:reduce){.riesgo-ficha{animation:none!important}}
+/* Cuadros de riesgo por región (sustituyen a las fichas): número en un cuadrado de bordes suaves. */
+.riesgo-cuadros{list-style:none;margin:1rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(10rem,1fr));gap:1.2rem;max-width:72rem}
+.riesgo-cuadro{display:flex;flex-direction:column;align-items:center;gap:.5rem;padding:.6rem .4rem;border-radius:1.2rem;text-decoration:none;color:var(--text);transition:background .15s}
+.riesgo-cuadro:hover,.riesgo-cuadro:focus-visible{background:rgba(255,255,255,.04)}
+.riesgo-cuadro__region{font-size:1.3rem;font-weight:600;text-align:center;line-height:1.2}
+.riesgo-cuadro__num{--c:#7cc47f;--t:#10240f;display:grid;place-items:center;width:5.6rem;height:5.6rem;border-radius:1.4rem;background:var(--c);color:var(--t);font-size:3rem;font-weight:800;line-height:1}
+.riesgo-cuadro__nivel{--c:#7cc47f;font-size:1.1rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--c)}
+.riesgo-cuadro[data-n="2"] *{--c:#fcd05a;--t:#2a2000}.riesgo-cuadro[data-n="3"] *{--c:#f5a046;--t:#2a1500}
+.riesgo-cuadro[data-n="4"] *{--c:#e0524b;--t:#fff}.riesgo-cuadro[data-n="5"] *{--c:#c64fae;--t:#fff}
+.riesgo-cuadro[data-n="6"] .riesgo-cuadro__num{--c:#2b2b2b;--t:#fff;box-shadow:inset 0 0 0 2px #fff}
+.riesgo-cuadro[data-n="6"] .riesgo-cuadro__nivel{--c:#fff}
+.riesgo-cuadro[data-n="5"] .riesgo-cuadro__num,.riesgo-cuadro[data-n="6"] .riesgo-cuadro__num{animation:riesgo-latido 2.4s ease-in-out infinite}
+@media (max-width:620px){.riesgo-cuadros{grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem .4rem}.riesgo-cuadro__num{width:4.8rem;height:4.8rem;font-size:2.6rem}}
+@media (prefers-reduced-motion:reduce){.riesgo-cuadro__num{animation:none!important}}
+/* Tres bloques por día. */
+.riesgo-dias{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem 2.4rem;margin-top:1rem}
+.riesgo-dia{min-width:0;padding:1.2rem 1rem 1rem;border:.1rem solid rgba(255,255,255,.07);border-radius:1.4rem;background:rgba(9,15,34,.45)}
+.riesgo-dia__titulo{margin:0 0 .4rem;font-size:1.5rem;font-weight:700;text-align:center}
+.riesgo-dia__titulo span{display:block;font-size:1.1rem;font-weight:400;color:var(--text-3)}
+.riesgo-dia .riesgo-cuadros{margin:0;grid-template-columns:repeat(auto-fill,minmax(8.4rem,1fr));gap:.6rem .2rem;max-width:none}
+.riesgo-dia .riesgo-cuadro__num{width:4.6rem;height:4.6rem;font-size:2.4rem;border-radius:1.2rem}
+.riesgo-dia .riesgo-cuadro__region{font-size:1.15rem}
+.riesgo-dia .riesgo-cuadro__nivel{font-size:1rem}
+.riesgo-cuadro__fuente{font-size:1rem;color:var(--text-3);text-align:center;line-height:1.2}
+/* Niveles oficiales (EE. UU.): color oficial, con texto oscuro; «Sin riesgo» en gris. */
+.riesgo-cuadro[data-oficial] .riesgo-cuadro__num{background:var(--c,#3a3f4b);color:#111;border-radius:50%}
+.riesgo-cuadro[data-oficial] .riesgo-cuadro__nivel{color:var(--c,var(--text-3))}
+.riesgo-cuadro[data-oficial][data-n="0"] .riesgo-cuadro__num{background:rgba(255,255,255,.06);color:var(--text-3)}
+.riesgo-oficial{font-size:1.1rem;color:var(--text-3)}
+.riesgo-oficial abbr{text-decoration:none;font-weight:700;color:var(--text-2,var(--text))}
+@media (max-width:900px){.riesgo-dias{grid-template-columns:minmax(0,1fr);gap:1rem}.riesgo-dia .riesgo-cuadros{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.riesgo-cuadro[data-oficial] .riesgo-cuadro__num{background:var(--oc,#3a3f4b)}
+.riesgo-cuadro[data-oficial] .riesgo-cuadro__nivel{color:var(--oc,var(--text-3))}
+.riesgo-cuadro[data-oficial][data-n="0"] .riesgo-cuadro__nivel{color:var(--text-3)}
+/* Primera pantalla: el hero ocupa la pantalla completa, solo; «Ahora mismo» empieza al hacer scroll. */
+.project-hero{min-height:100vh;min-height:100svh}
+.project-hero .hero{min-height:100%;align-items:center}
+.ahora-seccion{padding-block:4.8rem 1.6rem}
+/* «Peligros inminentes»: título grande con señal roja que late. */
+.inminentes__titulo{display:flex;align-items:center;gap:1.4rem;margin:.6rem 0 .4rem;font-family:var(--font-display,inherit);font-size:clamp(3.2rem,5.2vw,5.6rem);line-height:1.02;font-weight:700;letter-spacing:-.01em;color:#fff}
+.inminentes__senal{flex:none;position:relative;width:1.6rem;height:1.6rem;border-radius:50%;background:#ff4d4d;box-shadow:0 0 1.6rem rgba(255,77,77,.7)}
+.inminentes__senal::after{content:"";position:absolute;inset:-.6rem;border-radius:50%;border:.2rem solid #ff4d4d;animation:inminente-onda 1.8s ease-out infinite}
+@keyframes inminente-onda{0%{transform:scale(.6);opacity:1}100%{transform:scale(1.8);opacity:0}}
+.inminentes__sub{margin:0 0 1.4rem;font-size:1.4rem;color:var(--text-3)}
+.inminentes__sub strong{color:#ff8a7a;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:1.2rem}
+@media (prefers-reduced-motion:reduce){.inminentes__senal::after{animation:none}}
+@media (max-width:620px){.inminentes__titulo{gap:1rem}.inminentes__senal{width:1.2rem;height:1.2rem}}
+/* Píldora roja con luz de alarma intermitente (como «Monitoreo activo en tiempo real» del hero, en rojo). */
+.alarma{display:inline-flex;align-items:center;gap:1rem;margin:0 0 1.2rem;padding:.7rem 1.6rem;font-size:clamp(1.05rem,3vw,1.2rem);font-weight:700;letter-spacing:.1rem;text-transform:uppercase;white-space:nowrap;
+  color:#ffb3aa;background:rgba(120,12,12,.35);border:.1rem solid rgba(255,77,77,.55);border-radius:99rem;box-shadow:0 0 2.4rem -0.6rem rgba(255,50,50,.55)}
+.alarma__luz{flex:none;width:1rem;height:1rem;border-radius:50%;background:#ff2d2d;box-shadow:0 0 .8rem #ff2d2d,0 0 1.8rem rgba(255,45,45,.8);animation:alarma-parpadeo 1s steps(1,end) infinite}
+@keyframes alarma-parpadeo{0%{opacity:1}50%{opacity:.15;box-shadow:none}}
+.inminentes__titulo{margin-top:0}
+@media (prefers-reduced-motion:reduce){.alarma__luz{animation:none}}
+@media (max-width:420px){.alarma{white-space:normal;font-size:1rem}}
+/* Cuadros centrados en cada bloque del día (también cuando la última fila queda incompleta). */
+.riesgo-dia .riesgo-cuadros{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem .4rem}
+.riesgo-dia .riesgo-cuadros>li{flex:0 0 calc((100% - .8rem) / 3);min-width:0}
+@media (min-width:901px) and (max-width:1100px){.riesgo-dia .riesgo-cuadros>li{flex-basis:calc((100% - .4rem) / 2)}}
+/* Herramientas: tarjetas compactas con miniatura gráfica */
+.herr-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+.herr-card{display:flex;flex-direction:column;height:100%;border:.1rem solid var(--line-2);border-radius:1.2rem;overflow:hidden;background:var(--surface);color:var(--text);text-decoration:none;transition:border-color .2s,transform .2s,box-shadow .2s}
+.herr-card:hover{border-color:#ffd21f;transform:translateY(-2px);box-shadow:0 .8rem 2.4rem #0006}
+.herr-card:focus-visible{outline:2px solid #ffd21f;outline-offset:3px}
+.herr-card__thumb{display:block;height:8.4rem;background:radial-gradient(120% 100% at 30% 20%,#13254a,#070d1d)}
+.herr-card--lluvia .herr-card__thumb{background:radial-gradient(120% 100% at 40% 30%,#10284a,#060c1a)}
+.herr-card--radar .herr-card__thumb{background:radial-gradient(90% 120% at 50% 50%,#0b2a22,#050d0b)}
+.herr-card--mexico .herr-card__thumb{background:radial-gradient(90% 120% at 50% 50%,#0a2236,#050b12)}
+.herr-card--usa .herr-card__thumb{background:linear-gradient(135deg,#0d1a14,#06100c)}
+.herr-card--sismos .herr-card__thumb{background:linear-gradient(135deg,#2a1408,#0c0705)}
+.herr-card__thumb svg{display:block;width:100%;height:100%}
+.herr-card__body{display:flex;flex-direction:column;gap:.3rem;padding:1.1rem 1.3rem 1.3rem}
+.herr-card__body strong{font-size:1.5rem;line-height:1.3}
+.herr-card__body span{font-size:1.25rem;line-height:1.4;color:var(--text-3)}
+@media (max-width:900px){.herr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.herr-grid{gap:.8rem}.herr-card__thumb{height:6.4rem}.herr-card__body{padding:.9rem 1rem 1rem}.herr-card__body strong{font-size:1.35rem}.herr-card__body span{font-size:1.15rem}}
+/* «Peligros inminentes» centrado: cabecera, pestañas, titular y tarjetas desde el centro (6 dic 2026). */
+.ahora-seccion .ahora{text-align:center}
+.ahora-seccion .alarma{margin-inline:auto}
+.ahora-seccion .inminentes__titulo{justify-content:center}
+.ahora-seccion .ahora__pestanas{justify-content:center}
+.ahora-seccion .ahora__paises{align-items:center}
+.ahora-seccion .ahora__tarjetas{display:flex;flex-wrap:wrap;justify-content:center;width:100%}
+.ahora-seccion .ahora__tarjetas>*{flex:0 1 34rem;max-width:100%;text-align:left}
+.ahora-seccion .ahora__todos{width:100%;text-align:left}
+.ahora-seccion .ahora__todos summary{text-align:center}
+/* Botón de alertas (desactivado hasta que exista el servicio) y anuncio sin peligros. */
+.alertas-btn{display:inline-flex;align-items:center;gap:.8rem;margin:0 auto 1.6rem;padding:1rem 1.8rem;border:.1rem dashed #ffffff40;border-radius:99rem;background:rgba(255,255,255,.04);color:#9aa6bf;font:inherit;font-size:1.4rem;font-weight:600;cursor:not-allowed}
+.alertas-btn ion-icon{font-size:1.8rem}
+.alertas-btn small{font-size:1rem;letter-spacing:.08em;text-transform:uppercase;padding:.2rem .7rem;border-radius:99rem;background:#ffffff14;color:#c7cfdf}
+.ahora__anuncio{display:flex;align-items:center;gap:1.4rem;max-width:64rem;margin:0 auto;padding:1.6rem 2rem;border:.1rem solid rgba(127,214,165,.45);border-radius:1.4rem;background:linear-gradient(135deg,rgba(46,125,82,.35),rgba(9,15,34,.9));text-align:left}
+.ahora__anuncio-icono{flex:none;display:grid;place-items:center;width:4.4rem;height:4.4rem;border-radius:50%;background:#7fd6a5;color:#08301b;font-size:2.4rem;font-weight:800}
+.ahora__anuncio-texto{display:flex;flex-direction:column;gap:.4rem}
+.ahora__anuncio-texto strong{font-size:2rem;color:#fff}
+.ahora__anuncio-texto span{font-size:1.4rem;line-height:1.5;color:#c9d6cf}
+#fuentes-comunidad .maq-banda__fila{grid-template-columns:1fr;justify-items:center;text-align:center}
+#fuentes-comunidad .maq-banda__redes{justify-content:center}

@@ -7,7 +7,9 @@
       "sala": "sala-caribe",
       "name": "Fenómenos Caribe",
       "category": "Fenómenos Caribe",
-      "aliases": ["Fenómenos del Caribe"],
+      "aliases": [
+        "Fenómenos del Caribe"
+      ],
       "archiveTags": [],
       "facebook": "https://www.facebook.com/FenomenosCaribe"
     },
@@ -40,25 +42,29 @@
     },
     {
       "page": "huracanes-caribe",
-      "sala": "sala-huracanes-caribe",
+      "sala": "laboratorio-huracanes",
       "name": "Huracanes Caribe",
       "category": "Huracanes Caribe",
       "aliases": [],
-      "archiveTags": ["Tiempo Tropical"],
+      "archiveTags": [
+        "Tiempo Tropical"
+      ],
       "facebook": "https://www.facebook.com/HuracanesCaribe"
     },
     {
       "page": "terremotos-caribe",
-      "sala": "sala-terremotos-caribe",
+      "sala": "laboratorio-terremotos",
       "name": "Terremotos Caribe",
       "category": "Terremotos Caribe",
       "aliases": [],
-      "archiveTags": ["Temblores"],
+      "archiveTags": [
+        "Temblores"
+      ],
       "facebook": "https://www.facebook.com/terremotoscaribe"
     },
     {
       "page": "fenomenos-espaciales-caribe",
-      "sala": "sala-fenomenos-espaciales-caribe",
+      "sala": "laboratorio-espacio-caribe",
       "name": "Fenómenos Espaciales Caribe",
       "category": "Fenómenos Espaciales Caribe",
       "aliases": [],

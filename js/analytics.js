@@ -16,6 +16,14 @@
     for (const id of measurementIds) window[`ga-disable-${id}`] = !enabled;
   };
   setAnalyticsEnabled(false);
+  // Exclusión de este dispositivo (el equipo del sitio): abrir cualquier página con ?sin-analitica=1 la guarda en
+  // este navegador; ?sin-analitica=0 la quita. Con la marca puesta, GA4 no se carga nunca en este navegador.
+  try {
+    const flag = new URLSearchParams(location.search || "").get("sin-analitica");
+    if (flag === "1") window.localStorage.setItem("fdc-sin-analitica", "1");
+    if (flag === "0") window.localStorage.removeItem("fdc-sin-analitica");
+    if (window.localStorage.getItem("fdc-sin-analitica") === "1") return;
+  } catch { /* Sin almacenamiento (p. ej. navegación privada estricta): se sigue con el consentimiento normal. */ }
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
   const denied = { ad_storage: "denied", analytics_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" };

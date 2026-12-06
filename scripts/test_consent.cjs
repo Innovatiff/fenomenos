@@ -75,3 +75,15 @@ replaced.buttons[0].click();
 replaced.context.googlefc.callbackQueue.at(-1).CONSENT_API_READY();
 assert.equal(latestRevoked,1);
 console.log('PASS: both GA4 IDs gated for initial/unknown/denied/unconfigured consent, grant, revocation, re-grant, CMP errors; one tag/config only.');
+
+// Exclusión del dispositivo del equipo: ?sin-analitica=1 la guarda; con la marca, GA4 nunca se carga.
+{
+  const store={},storage={getItem:k=>store[k]??null,setItem:(k,v)=>{store[k]=String(v);},removeItem:k=>{delete store[k];}};
+  const run=search=>{const scripts=[];const context={URLSearchParams,location:{protocol:'https:',hostname:'fenomenosmedia.org',search},localStorage:storage,document:{head:{appendChild:s=>scripts.push(s)},createElement:()=>({style:{},addEventListener(){}}),getElementById:()=>null,querySelector:()=>null}};context.window=context;vm.createContext(context);vm.runInContext(code,context);return {context,scripts};};
+  let r=run('?sin-analitica=1');
+  assert.equal(store['fdc-sin-analitica'],'1');assert.equal(r.context.googlefc,undefined,'No consent bridge when excluded');
+  for(const id of ids)assert.equal(r.context[`ga-disable-${id}`],true,id);
+  r=run('');assert.equal(r.context.googlefc,undefined,'Exclusion persists across visits');assert.equal(r.scripts.length,0);
+  r=run('?sin-analitica=0');assert.equal(store['fdc-sin-analitica'],undefined);assert.ok(r.context.googlefc.callbackQueue.length>0,'Normal consent flow is back');
+}
+console.log('exclusión de dispositivo: ok');

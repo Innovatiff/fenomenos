@@ -45,3 +45,25 @@
   .analysis-field:last-child{grid-column:auto}
   .analysis-field label{margin-bottom:.3rem}
 }
+.analysis-lab {display:flex;align-items:center;gap:1.6rem;padding:1.8rem 2rem;margin-bottom:1.6rem;border:1px solid #f4c54266;border-radius:1.6rem;background:linear-gradient(135deg,#14203f,#0a1236);color:#e6eaf4;text-decoration:none;transition:border-color .2s,transform .2s}
+.analysis-lab:hover {border-color:#ffcc43;transform:translateY(-2px)}
+.analysis-lab:focus-visible {outline:2px solid #ffcc43;outline-offset:3px}
+.analysis-lab ion-icon {font-size:3.6rem;color:#ffcc43;flex-shrink:0}
+.analysis-lab__text {display:flex;flex-direction:column;gap:.4rem;min-width:0}
+.analysis-lab__text .eyebrow {font-size:1.1rem}
+.analysis-lab__text strong {font-size:1.9rem;color:#fff}
+.analysis-lab__text span:last-child {font-size:1.35rem;color:#acb7cd;line-height:1.6}
+.analysis-lab__go {margin-left:auto;flex-shrink:0;font-size:1.4rem;font-weight:600;padding:1rem 1.6rem;border-radius:.9rem;background:#ffcc43;color:#080d1c}
+@media(max-width:48em){.analysis-lab{flex-wrap:wrap;padding:1.4rem}.analysis-lab ion-icon{font-size:2.8rem}.analysis-lab__go{margin-left:0}}
+/* Radares de EE. UU. */
+.radar-usa{display:grid;grid-template-columns:minmax(0,1fr) 34rem;gap:1.6rem;align-items:start}
+.radar-usa__mapa{border:1px solid #26324d;border-radius:1.6rem;overflow:hidden;background:#080e1c}
+#radar-usa-mapa{height:min(72vh,68rem);min-height:42rem;background:#0b1020}
+.radar-usa__panel{border:1px solid #26324d;border-radius:1.6rem;background:linear-gradient(135deg,#0c142b,#000b33);padding:1.8rem}
+.radar-usa__panel h2{font-size:1.9rem;color:#fff;margin:.8rem 0 1rem}
+.radar-usa__local{margin-top:1.2rem;display:flex;flex-direction:column;gap:1.2rem}
+.radar-usa__local img{display:block;width:100%;height:auto;border-radius:1rem;border:1px solid #ffffff18}
+.radar-usa__estado{color:#adb8ce;font-size:1.3rem;margin:0}
+.radar-usa__abrir{align-self:flex-start;font-size:1.3rem;padding:1rem 1.6rem;background:#ffcc43;color:#080d1c;border-color:#ffcc43}
+.radar-usa .leaflet-container{font:inherit;font-size:1.2rem}
+@media(max-width:900px){.radar-usa{grid-template-columns:1fr}#radar-usa-mapa{height:58vh;min-height:34rem}}

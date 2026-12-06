@@ -1,0 +1,415 @@
+/* Riesgo de eventos significativos por provincia/departamento/estado (Laboratorio meteorológico de Fenómenos Media).
+   Un nivel de 1 a 6 por peligro y división. Regla del mapa: la división se pinta con el nivel más alto que cubre más
+   del 10 % de su territorio (contando ese nivel o peor); si ninguno pasa el 10 %, queda sin color. El nivel máximo
+   que aparece en la división, aunque cubra menos, se cuenta en la ficha. «Todos» es el más alto entre los peligros.
+   Geometría: data/pls-geo-<sala>.json (Natural Earth, estática). Niveles: provincias.json de la última edición del
+   Laboratorio: lluvia (PLS V0.1) más viento, calor y frío (V0.1-borrador). Tormentas y oleaje aparecen como «pronto» hasta que el Laboratorio
+   los publique dentro de cada división como { peligros: { calor: {...}, viento: {...} } }.
+   En local se puede apuntar a otra fuente con ?pls_base=outputs/pls-local/ */
+const LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname) && new URLSearchParams(location.search).get("pls_base");
+const BASE = LOCAL || "https://150.230.24.24/severe-weather/pls/";
+const DIAS_WEB = 3;
+const MAX_EDAD_H = 36;
+const UMBRAL = 10;   // % del territorio que debe cubrir un nivel (o peor) para pintar la división de ese color
+const NIVELES = ["Sin categoría", "Mínimo", "Leve", "Elevado", "Alto", "Muy alto", "Extremo"];
+const COLOR = ["#f5f0e6", "#7cc47f", "#fcd05a", "#f5a046", "#e0524b", "#c64fae", "#2b2b2b"];
+const TEXTO = ["#10243a", "#10243a", "#10243a", "#10243a", "#ffffff", "#ffffff", "#ffffff"];
+
+const PELIGROS = [
+  { id: "lluvia", nombre: "Lluvias significativas", corto: "Lluvias" },
+  { id: "calor", nombre: "Calor extremo", corto: "Calor" },
+  { id: "frio", nombre: "Frío", corto: "Frío" },
+  { id: "viento", nombre: "Vientos y ráfagas", corto: "Viento" },
+  { id: "tormentas", nombre: "Tormentas y tiempo severo", corto: "Tormentas" },
+  { id: "costa", nombre: "Oleaje e inundación costera", corto: "Oleaje" },
+];
+const NOMBRE_PELIGRO = Object.fromEntries(PELIGROS.map(p => [p.id, p.nombre]));
+const QUE = {
+  lluvia: [
+    "Ningún escenario del superensamble deja 25 mm o más en 24 horas en una parte apreciable del territorio.",
+    "Algún escenario deja 25 mm o más, pero es poco probable o poco intenso.",
+    "Lluvia significativa posible en puntos concretos.",
+    "Lluvia significativa probable en varias zonas o intensa en algunas.",
+    "Lluvias fuertes probables y extendidas.",
+    "Lluvias muy intensas con alta probabilidad.",
+    "Acumulados excepcionales muy probables.",
+  ],
+};
+const QUE_GENERAL = [
+  "Sin eventos significativos en una parte apreciable del territorio, con los peligros que ya calcula el Laboratorio.",
+  "Señal débil: poco probable o poco intenso.",
+  "Posible en puntos concretos.",
+  "Probable en varias zonas o intenso en algunas.",
+  "Probable y extendido, con impactos posibles.",
+  "Muy intenso y con alta probabilidad.",
+  "Excepcional y muy probable.",
+];
+const PAIS = {
+  "Dominican Republic": "República Dominicana", Haiti: "Haití", Jamaica: "Jamaica", Cuba: "Cuba", "Puerto Rico": "Puerto Rico",
+  "The Bahamas": "Bahamas", "Trinidad and Tobago": "Trinidad y Tobago", "Cayman Islands": "Islas Caimán",
+  "Turks and Caicos Islands": "Islas Turcas y Caicos", "British Virgin Islands": "Islas Vírgenes Británicas",
+  "United States Virgin Islands": "Islas Vírgenes de EE. UU.", "Antigua and Barbuda": "Antigua y Barbuda",
+  "Saint Kitts and Nevis": "San Cristóbal y Nieves", "Saint Lucia": "Santa Lucía", "Saint Vincent and the Grenadines": "San Vicente y las Granadinas",
+  "Saint Barthelemy": "San Bartolomé", "Saint Martin": "San Martín", "Sint Maarten": "Sint Maarten", "Caribbean Netherlands": "Caribe Neerlandés",
+  Netherlands: "Países Bajos", France: "Francia", "US Naval Base Guantanamo Bay": "Base naval de Guantánamo",
+  "United States Minor Outlying Islands": "Islas menores de EE. UU.", Belize: "Belice", "Costa Rica": "Costa Rica",
+  "El Salvador": "El Salvador", Guatemala: "Guatemala", Honduras: "Honduras", Nicaragua: "Nicaragua", Panama: "Panamá", Mexico: "México",
+};
+const MES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
+const SEM = ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"];
+const SVG = "http://www.w3.org/2000/svg";
+const PLURAL = { caribe: ["Provincias", "provincia"], centroamerica: ["Departamentos", "departamento"], mexico: ["Estados", "estado"] };
+
+/* % del territorio en cada nivel (exacto) y en ese nivel o peor (acumulado). */
+function porNivel(x) {
+  const exacto = Array(7).fill(0), acum = Array(7).fill(0);
+  if (!x || !x.celdas) return { exacto, acum };
+  let suma = 0;
+  for (let n = 6; n >= 1; n--) {
+    exacto[n] = (100 * (x.por_nivel?.[NIVELES[n]] || 0)) / x.celdas;
+    suma += exacto[n]; acum[n] = suma;
+  }
+  exacto[0] = Math.max(0, 100 - suma); acum[0] = 100;
+  return { exacto, acum };
+}
+/* Nivel con el que se pinta la división (regla del 10 %) y qué parte cubre ese nivel o peor. */
+function visible(x) {
+  const { acum } = porNivel(x);
+  for (let n = 6; n >= 1; n--) if (acum[n] > UMBRAL) return { n, pct: acum[n] };
+  return { n: 0, pct: 0 };
+}
+const porc = v => (v < 1 ? "menos del 1 %" : `el ${Math.round(v)} %`);
+const pctCorto = v => (v < 1 ? "<1 %" : `${Math.round(v)} %`);
+
+/* Peligros de una división: el formato nuevo trae {peligros: {...}}; el de la PLS V0.1 es directamente la lluvia. */
+const peligrosDe = x => (!x ? {} : x.peligros ? x.peligros : { lluvia: x });
+/* El peligro que manda: el de nivel visible más alto y, a igual nivel, el que cubre más territorio. */
+function peor(ps) {
+  let mejor = null;
+  for (const [id, x] of Object.entries(ps)) {
+    if (!x) continue;
+    const v = visible(x);
+    if (!mejor || v.n > mejor.v.n || (v.n === mejor.v.n && (v.pct > mejor.v.pct || (x.n || 0) > (mejor.x.n || 0)))) mejor = { id, x, v };
+  }
+  return mejor;
+}
+
+const fechaZ = iso => new Date(iso.replace(/Z$/, ":00:00Z").replace(/T(\d\d):00:00Z$/, "T$1:00:00Z"));
+/* Hora de República Dominicana (UTC−4) de un instante «AAAA-MM-DDTHHZ». */
+const horaRD = iso => {
+  const d = new Date(fechaZ(iso).getTime() - 4 * 3600e3), h = d.getUTCHours();
+  return `${SEM[d.getUTCDay()]} ${d.getUTCDate()} ${MES[d.getUTCMonth()]} ${h % 12 || 12} ${h < 12 ? "a. m." : "p. m."}`;
+};
+const dia = iso => { const d = fechaZ(iso); return `${SEM[d.getUTCDay()]} ${d.getUTCDate()} ${MES[d.getUTCMonth()]}`; };
+const pct = x => (x == null ? "—" : `${Math.round(x)} %`);
+const mm = x => (x == null ? "—" : `${Math.round(x)} mm`);
+
+function el(tag, cls, text) {
+  const e = document.createElement(tag);
+  if (cls) e.className = cls;
+  if (text != null) e.textContent = text;
+  return e;
+}
+function chip(n) {
+  const c = el("span", "riesgo__chip", n > 0 ? `${n} · ${NIVELES[n]}` : NIVELES[0]);
+  c.style.background = COLOR[n]; c.style.color = TEXTO[n];
+  return c;
+}
+function muestra(n) { const s = el("span", "riesgo__muestra"); s.style.background = COLOR[n]; return s; }
+
+async function json(url, opciones) {
+  const r = await fetch(url, opciones);
+  if (!r.ok) throw new Error(`${r.status} ${url}`);
+  return r.json();
+}
+
+/* Viento, calor y frío: perspectivas del gran ensamble con el mismo formato por división que la PLS
+   (por_nivel y celdas), en <raíz>/<peligro>/ultima.json. Ventanas 00Z–00Z; la lluvia va 12Z–12Z. */
+const RAIZ = BASE.replace(/pls\/$/, "");
+const OTROS = ["viento", "calor", "frio"];
+
+async function edicion(base) {
+  const u = await json(base + "ultima.json", { cache: "no-cache" });
+  const edad = (Date.now() - Date.parse(u.emitida.replace(/Z$/, ":00Z"))) / 3600e3;
+  if (!u.provincias) return { aviso: "La última edición del Laboratorio todavía no trae datos por provincia." };
+  if (edad > MAX_EDAD_H) return { aviso: "No hay una perspectiva reciente del Laboratorio. Vuelve a mirar más tarde." };
+  const p = await json(base + u.edicion + "/" + u.provincias, { cache: "no-cache" });
+  return { u, p };
+}
+
+async function cargar(sala) {
+  const geo = await json(`data/pls-geo-${sala}.json?v=2`);
+  let datos = null, aviso = null;
+  const fuentes = [["lluvia", BASE], ...(LOCAL ? [] : OTROS.map(id => [id, `${RAIZ}${id}/`]))];
+  const leidas = await Promise.all(fuentes.map(([id, base]) => edicion(base).then(r => ({ id, ...r })).catch(e => {
+    console.warn("Riesgo no disponible", id, e); return { id, aviso: "No se pudo leer el Laboratorio ahora mismo." };
+  })));
+  const validas = leidas.filter(r => r.p?.salas?.[sala]);
+  if (!validas.length) aviso = leidas[0].aviso || "El Laboratorio no trae datos para esta sala en la última edición.";
+  else {
+    // Un registro por división y día con todos los peligros: { peligros: { lluvia: {...}, viento: {...} } }.
+    const dias = {}, ventanas = {};
+    for (const { id, p } of validas) {
+      for (const [d, dd] of Object.entries(p.salas[sala].dias)) {
+        const destino = dias[d] ||= { divisiones: {} };
+        if (id === "lluvia" || !destino.valida_desde) Object.assign(destino, { valida_desde: dd.valida_desde, valida_hasta: dd.valida_hasta, sistemas: dd.sistemas ?? 4 });
+        (ventanas[id] ||= {})[d] = { desde: dd.valida_desde, hasta: dd.valida_hasta };
+        for (const [div, x] of Object.entries(dd.divisiones)) ((destino.divisiones[div] ||= { peligros: {} }).peligros)[id] = x;
+      }
+    }
+    const lluvia = validas.find(r => r.id === "lluvia");
+    datos = { dias, ventanas, peligros: validas.map(r => r.id), emitida: (lluvia || validas[0]).u.emitida, edicion: (lluvia || validas[0]).u.edicion };
+  }
+  return { geo, datos, aviso };
+}
+
+function montar(root, { geo, datos, aviso }) {
+  const [plural, singular] = PLURAL[geo.sala] || ["Divisiones", "división"];
+  const art = singular === "provincia" ? "de la provincia" : `del ${singular}`;
+  const disponibles = new Set(datos?.peligros || []);
+  const tooltip = el("div", "riesgo__tooltip"); tooltip.hidden = true;
+  const svg = document.createElementNS(SVG, "svg");
+  svg.setAttribute("viewBox", `0 0 ${geo.ancho} ${geo.alto}`);
+  svg.setAttribute("class", "riesgo__svg");
+  svg.setAttribute("role", "group");
+  svg.setAttribute("aria-label", `Mapa de ${geo.nombre} por divisiones`);
+  const mar = document.createElementNS(SVG, "rect");
+  mar.setAttribute("width", geo.ancho); mar.setAttribute("height", geo.alto); mar.setAttribute("class", "riesgo__mar");
+  svg.append(mar);
+  const ctx = document.createElementNS(SVG, "g"); ctx.setAttribute("class", "riesgo__contexto");
+  geo.contexto.forEach(d => { const p = document.createElementNS(SVG, "path"); p.setAttribute("d", d); ctx.append(p); });
+  svg.append(ctx);
+  const capa = document.createElementNS(SVG, "g"); capa.setAttribute("class", "riesgo__divisiones");
+  const formas = new Map();
+  geo.divisiones.forEach(dv => {
+    const p = document.createElementNS(SVG, "path");
+    p.setAttribute("d", dv.d); p.setAttribute("tabindex", "0"); p.setAttribute("role", "button");
+    p.dataset.id = dv.id;
+    capa.append(p); formas.set(dv.id, { dv, p });
+  });
+  svg.append(capa);
+  // Fronteras de país encima de las divisiones (línea gruesa con halo blanco), sin captar el ratón.
+  if (geo.paises?.length) {
+    const fronteras = document.createElementNS(SVG, "g"); fronteras.setAttribute("class", "riesgo__fronteras"); fronteras.setAttribute("aria-hidden", "true");
+    for (const cls of ["riesgo__frontera-halo", "riesgo__frontera"])
+      geo.paises.forEach(pa => { const p = document.createElementNS(SVG, "path"); p.setAttribute("d", pa.d); p.setAttribute("class", cls); fronteras.append(p); });
+    svg.append(fronteras);
+  }
+
+  const mapa = el("figure", "riesgo__mapa");
+  mapa.append(svg, tooltip);
+  const panel = el("div", "riesgo__panel");
+  const peligrosBar = el("div", "riesgo__peligros"); peligrosBar.setAttribute("role", "group"); peligrosBar.setAttribute("aria-label", "Peligro");
+  const dias = el("div", "riesgo__dias"); dias.setAttribute("role", "group"); dias.setAttribute("aria-label", "Día");
+  const leyenda = el("ul", "riesgo__leyenda");
+  NIVELES.forEach((n, i) => { const li = el("li"); li.append(muestra(i), el("span", null, n)); leyenda.append(li); });
+  leyenda.append(el("li", "riesgo__leyenda-nota",
+    `Cada ${singular} se pinta con el nivel más alto que cubre más del ${UMBRAL} % de su territorio.`));
+  const meta = el("p", "riesgo__meta");
+
+  const listaDias = datos ? Object.keys(datos.dias).map(Number).filter(d => d <= DIAS_WEB).sort((a, b) => a - b) : [];
+  let diaSel = listaDias[0], selec = null, peligroSel = "todos";
+
+  const crudo = (id, d = diaSel) => (datos && d ? datos.dias[String(d)].divisiones[id] : null);
+  /* {id del peligro, registro, nivel visible} para la división: el del peligro elegido o el peor de todos. */
+  function registro(id, d = diaSel) {
+    const ps = peligrosDe(crudo(id, d));
+    if (peligroSel === "todos") return peor(ps) || { id: null, x: null, v: { n: 0, pct: 0 } };
+    const x = ps[peligroSel] || null;
+    return { id: peligroSel, x, v: visible(x) };
+  }
+
+  function pintar() {
+    formas.forEach(({ dv, p }, id) => {
+      const { id: pid, v } = registro(id);
+      p.style.fill = COLOR[v.n];
+      p.classList.toggle("es-atenuada", selec != null && selec !== id);
+      p.classList.toggle("es-seleccionada", selec === id);
+      p.setAttribute("aria-label", `${dv.nombre}, ${PAIS[dv.pais] || dv.pais}: ${NIVELES[v.n]}` +
+        (v.n && pid ? ` por ${NOMBRE_PELIGRO[pid].toLowerCase()}, en ${porc(v.pct)} del territorio` : ""));
+      p.setAttribute("aria-pressed", String(selec === id));
+    });
+    if (selec) capa.append(formas.get(selec).p);          // el borde de la seleccionada por encima de los vecinos
+    [...dias.children].forEach(b => b.setAttribute("aria-pressed", String(Number(b.dataset.dia) === diaSel)));
+    [...peligrosBar.children].forEach(b => b.setAttribute("aria-pressed", String(b.dataset.peligro === peligroSel)));
+    if (datos && diaSel) {
+      const d = datos.dias[String(diaSel)];
+      const ids = peligroSel === "todos" ? datos.peligros : [peligroSel];
+      const lluviaV = ids.includes("lluvia") && datos.ventanas.lluvia?.[diaSel];
+      const otro = ids.find(id => id !== "lluvia" && datos.ventanas[id]?.[diaSel]);
+      const otroV = otro && datos.ventanas[otro][diaSel];
+      const partes = [];
+      if (lluviaV) partes.push(`${otroV ? "Lluvia: " : ""}${horaRD(lluviaV.desde)} → ${horaRD(lluviaV.hasta)}`);
+      if (otroV) partes.push(`${lluviaV ? "Viento, calor y frío: " : ""}${horaRD(otroV.desde)} → ${horaRD(otroV.hasta)}`);
+      meta.textContent = partes.length ? `Válida ${partes.join(" · ")} (hora de RD)` +
+        (lluviaV && d.sistemas < 4 ? ` · lluvia con cobertura reducida (${d.sistemas} de 4 sistemas)` : "") : "";
+    }
+    panel.replaceChildren(selec ? ficha(selec) : resumen());
+  }
+
+  function resumen() {
+    const box = el("div", "riesgo__resumen");
+    const que = peligroSel === "todos" ? "" : ` · ${PELIGROS.find(p => p.id === peligroSel).corto}`;
+    box.append(el("h3", "riesgo__panel-titulo", aviso ? "Sin datos" : `${plural} por nivel · Día ${diaSel}${que}`));
+    if (aviso) { box.append(el("p", "riesgo__vacio", aviso)); return box; }
+    if (peligroSel !== "todos" && !disponibles.has(peligroSel)) {
+      box.append(el("p", "riesgo__vacio", `${NOMBRE_PELIGRO[peligroSel]}: el Laboratorio todavía no calcula este peligro. Se sumará al mapa cuando esté validado.`));
+      return box;
+    }
+    const todas = [...formas.values()].map(({ dv }) => ({ dv, ...registro(dv.id) }));
+    const filas = todas.filter(f => f.v.n > 0)
+      .sort((a, b) => b.v.n - a.v.n || b.v.pct - a.v.pct || a.dv.nombre.localeCompare(b.dv.nombre));
+    // Divisiones con algo de señal que no llega al 10 %: se nombran aparte para que no se pierdan.
+    const puntuales = todas.filter(f => f.v.n === 0 && f.x?.n > 0).sort((a, b) => b.x.n - a.x.n || a.dv.nombre.localeCompare(b.dv.nombre));
+    if (!filas.length) {
+      box.append(el("p", "riesgo__vacio", peligroSel === "lluvia" ? `Ninguna ${singular === "provincia" ? "provincia" : singular} con lluvia significativa en más del ${UMBRAL} % de su territorio este día.`
+        : `Sin eventos significativos en más del ${UMBRAL} % de ninguna ${singular === "provincia" ? "provincia" : singular} este día.`));
+    } else {
+      const ul = el("ul", "riesgo__lista");
+      filas.forEach(({ dv, id: pid, v }) => {
+        const b = el("button", "riesgo__fila"); b.type = "button";
+        const pais = (PAIS[dv.pais] || dv.pais) + (peligroSel === "todos" && pid ? ` · ${PELIGROS.find(p => p.id === pid).corto}` : "");
+        b.append(muestra(v.n), el("span", "riesgo__fila-nombre", dv.nombre), el("span", "riesgo__fila-pais", pais),
+          el("span", "riesgo__fila-nivel", `${NIVELES[v.n]} · ${pctCorto(v.pct)}`));
+        b.addEventListener("click", () => seleccionar(dv.id));
+        const li = el("li"); li.append(b); ul.append(li);
+      });
+      box.append(ul);
+    }
+    if (puntuales.length) {
+      const p = el("p", "riesgo__puntuales");
+      p.append(el("strong", null, "Puntual (menos del 10 %): "));
+      puntuales.forEach(({ dv, x }, i) => {
+        const b = el("button", "riesgo__enlace", `${dv.nombre} (${NIVELES[x.n]})`); b.type = "button";
+        b.addEventListener("click", () => seleccionar(dv.id));
+        p.append(b, i < puntuales.length - 1 ? ", " : ".");
+      });
+      box.append(p);
+    }
+    box.append(el("p", "riesgo__ayuda", `El % es la parte ${art} con ese nivel o peor. Toca ${singular === "provincia" ? "una" : "un"} ${singular} en el mapa o en la lista para ver su ficha.`));
+    return box;
+  }
+
+  function detalleLluvia(box, x) {
+    const dl = el("dl", "riesgo__datos");
+    const fila = (k, v) => { dl.append(el("dt", null, k), el("dd", null, v)); };
+    fila("Probabilidad de 25 mm o más", pct(x.p25));
+    fila("Si llueve fuerte, cuánto (media de los escenarios)", mm(x.media));
+    if (x.exc) { fila("Probabilidad de 50 mm o más", pct(x.exc["50"])); fila("Probabilidad de 100 mm o más", pct(x.exc["100"])); }
+    box.append(dl);
+  }
+
+  const DETALLE = {
+    viento: { titulo: "Viento en números", valor: "Viento más fuerte esperado", unidad: "km/h" },
+    calor: { titulo: "Calor en números", valor: "Máxima más alta esperada", unidad: "°C" },
+    frio: { titulo: "Frío en números", valor: "Mínima más baja esperada", unidad: "°C" },
+  };
+  function detalleOtro(box, pid, x) {
+    const t = DETALLE[pid]; if (!t || !x) return;
+    const dl = el("dl", "riesgo__datos");
+    const fila = (k, v) => { dl.append(el("dt", null, k), el("dd", null, v)); };
+    if (x.valor != null) fila(t.valor, `${Math.round(x.valor)} ${t.unidad}`);
+    Object.entries(x.prob || {}).forEach(([umbral, v]) => fila(`Probabilidad ${umbral}`, pct(v)));
+    box.append(el("h4", "riesgo__subtitulo", t.titulo), dl);
+  }
+
+  function ficha(id) {
+    const { dv } = formas.get(id);
+    const { id: pid, x, v } = registro(id);
+    const box = el("div", "riesgo__ficha");
+    const volver = el("button", "riesgo__volver", plural === "Provincias" ? "← Todas las provincias" : `← Todos los ${plural.toLowerCase()}`); volver.type = "button";
+    volver.addEventListener("click", () => seleccionar(null));
+    const textos = QUE[pid] || QUE_GENERAL;
+    box.append(volver, el("p", "riesgo__ficha-pais", PAIS[dv.pais] || dv.pais), el("h3", "riesgo__ficha-nombre", dv.nombre), chip(v.n),
+      el("p", "riesgo__ficha-que", (v.n && pid ? `${NOMBRE_PELIGRO[pid]}. ` : "") + textos[v.n]));
+    if (x?.n > 0) {
+      const { exacto } = porNivel(x);
+      const partes = [];
+      for (let n = 6; n >= 1; n--) if (exacto[n] > 0) partes.push(`${NIVELES[n]} ${pctCorto(exacto[n])}`);
+      // Cada zona cuenta solo en su nivel (no se acumula): por eso Mínimo puede ser menor que Leve.
+      const total = 100 - exacto[0];
+      box.append(el("p", "riesgo__reparto", `Con algún nivel: ${porc(total)} ${art} (${partes.join(" · ")}; cada zona se cuenta solo en su nivel). ` +
+        `Sin categoría: ${porc(exacto[0])}.`));
+      if (x.n > v.n) box.append(el("p", "riesgo__nota",
+        `Hay zonas de nivel ${NIVELES[x.n]} en ${porc(porNivel(x).acum[x.n])} ${art}: no llegan al ${UMBRAL} %, por eso no cambian el color del mapa.`));
+    }
+    // Todos los peligros de la división este día.
+    const ps = peligrosDe(crudo(id));
+    const lista = el("ul", "riesgo__por-peligro");
+    PELIGROS.forEach(pl => {
+      const li = el("li"); const y = ps[pl.id];
+      li.append(el("span", "riesgo__pp-nombre", pl.nombre));
+      if (!disponibles.has(pl.id)) li.append(el("span", "riesgo__pp-pronto", "pronto"));
+      else { const w = visible(y); li.append(chip(w.n)); if (y?.n > w.n) li.append(el("span", "riesgo__pp-pct", `puntual ${NIVELES[y.n]}`)); }
+      lista.append(li);
+    });
+    box.append(el("h4", "riesgo__subtitulo", "Por peligro"), lista);
+    const lluvia = ps.lluvia;
+    if (lluvia && (peligroSel === "lluvia" || peligroSel === "todos")) { box.append(el("h4", "riesgo__subtitulo", "Lluvia en números")); detalleLluvia(box, lluvia); }
+    OTROS.forEach(o => { if (peligroSel === o || (peligroSel === "todos" && ps[o]?.n > 0)) detalleOtro(box, o, ps[o]); });
+    // Los tres días de esta división, para ver la evolución.
+    const evol = el("ol", "riesgo__evolucion");
+    listaDias.forEach(d => {
+      const n = registro(id, d).v.n;
+      const li = el("li"); const b = el("button", null); b.type = "button";
+      b.append(el("span", "riesgo__evol-dia", `Día ${d} · ${dia(datos.dias[String(d)].valida_desde)}`), chip(n));
+      b.addEventListener("click", () => { diaSel = d; pintar(); });
+      li.append(b); evol.append(li);
+    });
+    box.append(evol, el("p", "riesgo__ayuda", `Probabilidades y cantidades: valores máximos dentro ${art}. Consulta siempre los avisos oficiales de tu país.`));
+    return box;
+  }
+
+  function seleccionar(id) { selec = selec === id ? null : id; pintar(); }
+
+  [{ id: "todos", corto: "Todos", nombre: "Nivel más alto entre todos los peligros" }, ...PELIGROS].forEach(pl => {
+    const b = el("button", "riesgo__peligro"); b.type = "button"; b.dataset.peligro = pl.id; b.title = pl.nombre;
+    b.append(el("span", null, pl.corto));
+    if (pl.id !== "todos" && !disponibles.has(pl.id)) { b.classList.add("es-pronto"); b.append(el("small", null, "pronto")); }
+    b.addEventListener("click", () => { peligroSel = pl.id; pintar(); });
+    peligrosBar.append(b);
+  });
+  listaDias.forEach(d => {
+    const b = el("button", "riesgo__dia"); b.type = "button"; b.dataset.dia = String(d);
+    b.append(el("strong", null, `Día ${d}`), el("span", null, dia(datos.dias[String(d)].valida_desde)));
+    b.addEventListener("click", () => { diaSel = d; pintar(); });
+    dias.append(b);
+  });
+
+  capa.addEventListener("click", e => { const id = e.target.dataset?.id; if (id) seleccionar(id); });
+  capa.addEventListener("keydown", e => { const id = e.target.dataset?.id; if (id && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); seleccionar(id); } });
+  capa.addEventListener("pointermove", e => {
+    const id = e.target.dataset?.id; if (!id) { tooltip.hidden = true; return; }
+    const { dv } = formas.get(id); const { id: pid, x, v } = registro(id);
+    const extra = v.n ? ` en ${porc(v.pct)}` + (peligroSel === "todos" && pid ? ` · ${NOMBRE_PELIGRO[pid]}` : "")
+      : x?.n ? ` · puntual ${NIVELES[x.n]}` : "";
+    tooltip.replaceChildren(el("strong", null, dv.nombre), el("span", null, ` · ${PAIS[dv.pais] || dv.pais}`), el("br"), chip(v.n),
+      ...(extra ? [el("span", "riesgo__tooltip-pct", extra)] : []));
+    const r = mapa.getBoundingClientRect();
+    tooltip.style.left = `${Math.min(e.clientX - r.left + 14, r.width - 220)}px`;
+    tooltip.style.top = `${e.clientY - r.top + 14}px`;
+    tooltip.hidden = false;
+  });
+  capa.addEventListener("pointerleave", () => { tooltip.hidden = true; });
+
+  const cuerpo = root.querySelector(".riesgo__cuerpo");
+  const grid = el("div", "riesgo__grid");
+  const izquierda = el("div", "riesgo__izq"); izquierda.append(mapa, leyenda);
+  grid.append(izquierda, panel);
+  const hoy = PELIGROS.filter(p => disponibles.has(p.id)).map(p => p.nombre.toLowerCase());
+  const pie = el("p", "riesgo__pie", `Experimental · Laboratorio meteorológico de Fenómenos Media, con el superensamble (GEFS, IFS-ENS, AIFS-ENS y AIGEFS). ` +
+    `Por ahora incluye ${hoy.length ? hoy.join(", ") : "ningún peligro"}; los demás se irán sumando.` +
+    (datos?.peligros.some(id => OTROS.includes(id)) ? " Viento, calor y frío son una versión preliminar (V0.1, sin calibrar)." : "") + " No es un aviso oficial. ");
+  const que = el("a", null, "Cómo se calcula la lluvia →"); que.href = "perspectiva-lluvias-significativas.html"; pie.append(que);
+  cuerpo.replaceChildren(peligrosBar, dias, meta, grid, pie);
+  if (!datos) { dias.hidden = true; meta.hidden = true; peligrosBar.hidden = true; }
+  pintar();
+}
+
+const root = document.querySelector("[data-riesgo]");
+if (root) {
+  cargar(root.dataset.riesgo).then(d => montar(root, d)).catch(e => {
+    console.warn(e);
+    root.querySelector(".riesgo__cuerpo").replaceChildren(el("p", "riesgo__vacio", "No se pudo cargar el mapa de riesgo."));
+  });
+}

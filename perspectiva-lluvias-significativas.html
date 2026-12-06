@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000b33" />
+    <meta
+      name="description"
+      content="Cómo funciona la Perspectiva de Lluvias Significativas (PLS) V0.1 de Fenómenos Media: probabilidad × intensidad desde el superensamble, seis niveles y mapas diarios para el Caribe, Centroamérica y México."
+      id="meta-description"
+    />
+
+    <title>Perspectiva de Lluvias Significativas (PLS) V0.1 | Fenómenos Media</title>
+    <link rel="canonical" href="https://fenomenosmedia.org/perspectiva-lluvias-significativas">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Fenómenos Media">
+    <meta property="og:locale" content="es_419">
+    <meta property="og:title" content="Perspectiva de Lluvias Significativas (PLS) V0.1 | Fenómenos Media">
+    <meta property="og:description" content="Cómo funciona la Perspectiva de Lluvias Significativas (PLS) V0.1 de Fenómenos Media: probabilidad × intensidad desde el superensamble, seis niveles y mapas diarios para el Caribe, Centroamérica y México.">
+    <meta property="og:url" content="https://fenomenosmedia.org/perspectiva-lluvias-significativas">
+    <meta property="og:image" content="https://fenomenosmedia.org/img/logo.png">
+    <meta property="og:image:width" content="826">
+    <meta property="og:image:height" content="826">
+    <meta property="og:image:alt" content="Logo de Fenómenos Media">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="img/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/articles.css?v=guia-2" />
+    <link rel="stylesheet" href="css/pls.css?v=2" />
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.4.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.4.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script defer src="js/script.js"></script>
+    <script src="js/analytics.js" defer></script>
+
+<link rel="stylesheet" href="/css/brand.css" />
+</head>
+
+  <body>
+    <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;pointer-events:none">
+      <defs>
+        <filter id="wordmark-white" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+          <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -0.2126 -0.7152 -0.0722 0 1" />
+          <feComponentTransfer><feFuncA type="linear" slope="1.2" /></feComponentTransfer>
+          <feComposite in2="SourceAlpha" operator="in" />
+        </filter>
+      </defs>
+    </svg>
+    <a href="#contenido" class="skip-link">Ir al contenido</a>
+
+    <!-- ══════════════════════════════ HEADER ══════════════════════════════ -->
+    <header class="header">
+      <div class="header__container">
+        <a href="index.html" class="header__left">
+          <img
+            src="img/logo.png"
+            alt=""
+            class="header__logo"
+            width="44"
+            height="44"
+          />
+          <span class="header__wordmark"><span class="header__wordmark-name" aria-label="Fenómenos"><span aria-hidden="true">Fen</span><img class="header__wordmark-spiral" src="/img/regions/huracanes.png" alt="" width="32" height="32" /><span aria-hidden="true">menos</span></span><span class="header__wordmark-media">Media</span></span>
+        </a>
+
+        <div class="header__right">
+          <nav class="header__nav" aria-label="Navegación principal">
+            <a href="articulos.html" class="header__nav--links">Artículos</a>
+
+            <!-- «Datos y mapas» oculto hasta que sus páginas estén listas; quita `hidden` para reactivarlo -->
+            <div class="header__nav--box" hidden>
+              <button
+                class="header__nav--links header__nav--products"
+                aria-expanded="false"
+                aria-controls="dropdown-datos"
+              >
+                Datos y mapas
+                <ion-icon
+                  class="header__nav--icon"
+                  name="chevron-down-outline"
+                ></ion-icon>
+              </button>
+
+              <div class="products__dropdown hidden" id="dropdown-datos">
+                <div class="products__dropdown--container">
+                  <span class="products__dropdown--heading">Herramientas</span>
+                  <div class="products__dropdown--links">
+                    <a href="proximamente.html" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="map-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Mapas de análisis</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >Capas sinópticas y de riesgo, actualizadas.</span
+                        >
+                      </span>
+                    </a>
+
+                    <a href="/radar/full/" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="radio-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Radares del Caribe</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >Lluvia y tormentas en tiempo real.</span
+                        >
+                      </span>
+                    </a>
+
+                    <a href="proximamente.html" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="earth-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Pronóstico regional</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >El panorama del Caribe y las Américas.</span
+                        >
+                      </span>
+                    </a>
+
+                    <a href="proximamente.html" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="locate-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Pronósticos locales</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >El tiempo en tu país y tu zona.</span
+                        >
+                      </span>
+                    </a>
+
+                    <a href="proximamente.html" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="layers-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Modelo europeo interactivo</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >Explora el ECMWF capa por capa.</span
+                        >
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="index.html#cobertura" class="header__nav--links">Cobertura</a>
+            <a href="index.html#comunidad" class="header__nav--links">Comunidad</a>
+          </nav>
+
+          <div class="header__right--right">
+            <div class="header__right--sep" aria-hidden="true"></div>
+            <div class="header__right--start-back">
+              <a href="app.html" class="header__right--start"
+                >Lanzar app</a
+              >
+            </div>
+          </div>
+
+          <button
+            class="header__burger"
+            id="burger"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Abrir menú"
+          >
+            <span class="header__burger--bar"></span>
+            <span class="header__burger--bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ═══════════════════════════ PHONE NAV ═══════════════════════════ -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="mobile-nav__backdrop" data-close></div>
+
+      <div class="mobile-nav__panel">
+        <div class="mobile-nav__inner">
+          <nav aria-label="Navegación móvil">
+            <a href="articulos.html" class="mobile-nav__link">Artículos</a>
+
+            <!-- «Datos y mapas» oculto hasta que sus páginas estén listas; quita `hidden` para reactivarlo -->
+            <div class="mobile-nav__group" hidden>
+              <button
+                class="mobile-nav__link mobile-nav__toggle"
+                aria-expanded="false"
+              >
+                Datos y mapas
+                <ion-icon name="chevron-down-outline"></ion-icon>
+              </button>
+              <div class="mobile-nav__sub">
+                <div>
+                  <a href="proximamente.html" class="mobile-nav__sub--link"
+                    ><ion-icon name="map-outline"></ion-icon>Mapas de análisis</a
+                  >
+                  <a href="/radar/full/" class="mobile-nav__sub--link"
+                    ><ion-icon name="radio-outline"></ion-icon>Radares del
+                    Caribe</a
+                  >
+                  <a href="proximamente.html" class="mobile-nav__sub--link"
+                    ><ion-icon name="earth-outline"></ion-icon>Pronóstico
+                    regional</a
+                  >
+                  <a href="proximamente.html" class="mobile-nav__sub--link"
+                    ><ion-icon name="locate-outline"></ion-icon>Pronósticos
+                    locales</a
+                  >
+                  <a href="proximamente.html" class="mobile-nav__sub--link"
+                    ><ion-icon name="layers-outline"></ion-icon>Modelo europeo
+                    interactivo</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <a href="index.html#cobertura" class="mobile-nav__link">Cobertura</a>
+            <a href="index.html#comunidad" class="mobile-nav__link">Comunidad</a>
+          </nav>
+
+          <div class="mobile-nav__cta">
+            <div class="btn__back">
+              <a href="app.html" class="btn btn--primary"
+                >Lanzar app</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+
+    <main id="contenido" class="post-page sala pls-page">
+      <div class="post-shell">
+        <header class="post__head">
+          <p class="sala__eyebrow">Método · experimental</p>
+          <h1 class="heading__primary post__title">Perspectiva de Lluvias Significativas (PLS) V0.1</h1>
+          <p class="post__excerpt">Un mapa diario que dice dónde es probable que caigan lluvias importantes en las próximas 24 horas en el Caribe, Centroamérica y México, en seis niveles. Lo calcula de forma automática el Laboratorio meteorológico de Fenómenos Media.</p>
+        </header>
+
+        <figure class="pls-ejemplo">
+          <img src="img/pls/ejemplo-centroamerica.webp" alt="Ejemplo de mapa de la PLS para Centroamérica: nivel Mínimo en el este de Honduras y Nicaragua, Costa Rica y Panamá, y Leve en el Darién" width="1800" height="1388" loading="eager" />
+          <figcaption>Ejemplo real: Centroamérica, Día 2 (6–7 de diciembre de 2026). Solo se colorea la tierra de la región; el mar y los países de fuera quedan sin pintar.</figcaption>
+        </figure>
+
+        <nav class="pls-indice" aria-label="En esta página">
+          <a href="#escala">La escala</a><a href="#calculo">Cómo se calcula</a><a href="#tabla">La tabla</a><a href="#horarios">Cuándo sale</a><a href="#limites">Qué no es</a>
+        </nav>
+
+        <section class="pls-bloque" id="que-es">
+          <h2 class="pls-h2">Qué mide</h2>
+          <p>La PLS responde a una pregunta: <strong>¿qué tan probable es que en este lugar caiga una lluvia significativa —25 mm o más en 24 horas— y qué tan fuerte puede ser?</strong> 25 mm en un día es lluvia suficiente para anegar calles, crecer quebradas y, si se repite o cae sobre suelo saturado, provocar inundaciones.</p>
+          <p>Cada mapa cubre una ventana de 24 horas que va de <strong>8:00 a. m. a 8:00 a. m.</strong> del día siguiente en República Dominicana y Puerto Rico (12Z a 12Z). Aquí se publican tres días: <strong>Día 1</strong> (la próxima ventana), <strong>Día 2</strong> y <strong>Día 3</strong>.</p>
+        </section>
+
+        <section class="pls-bloque" id="escala">
+          <h2 class="pls-h2">La escala: seis niveles</h2>
+          <p>Es la escala de la casa de Fenómenos Media. No es la de otros centros (por ejemplo, la del WPC de Estados Unidos): los nombres y los umbrales no se mezclan.</p>
+          <ul class="pls-escala"><li class="pls-escala__nivel" style="--c:#7cc47f;--t:#10243a"><span class="pls-escala__chip">1 · Mínimo</span><span class="pls-escala__txt">Algún miembro del ensamble deja 25 mm o más, pero es poco probable o poco intenso. Día normal con aguaceros aislados.</span></li><li class="pls-escala__nivel" style="--c:#fcd05a;--t:#10243a"><span class="pls-escala__chip">2 · Leve</span><span class="pls-escala__txt">Lluvia significativa posible en puntos concretos. Charcos, calles anegadas y quebradas crecidas de forma breve.</span></li><li class="pls-escala__nivel" style="--c:#f5a046;--t:#10243a"><span class="pls-escala__chip">3 · Elevado</span><span class="pls-escala__txt">Lluvia significativa probable en varias zonas o intensa en algunas. Atención a crecidas de ríos y cañadas.</span></li><li class="pls-escala__nivel" style="--c:#e0524b;--t:#fff"><span class="pls-escala__chip">4 · Alto</span><span class="pls-escala__txt">Lluvias fuertes probables y extendidas. Inundaciones repentinas y deslizamientos posibles.</span></li><li class="pls-escala__nivel" style="--c:#c64fae;--t:#fff"><span class="pls-escala__chip">5 · Muy alto</span><span class="pls-escala__txt">Lluvias muy intensas con alta probabilidad. Inundaciones importantes probables.</span></li><li class="pls-escala__nivel" style="--c:#2b2b2b;--t:#fff"><span class="pls-escala__chip">6 · Extremo</span><span class="pls-escala__txt">Acumulados excepcionales (250 mm o más) muy probables. Situación de peligro grave.</span></li></ul>
+        </section>
+
+        <section class="pls-bloque" id="calculo">
+          <h2 class="pls-h2">Cómo se calcula</h2>
+          <ol class="pls-pasos">
+            <li><strong>Superensamble.</strong> Se juntan los cuatro sistemas de conjunto que procesa el Laboratorio: GEFS (NOAA), IFS-ENS y AIFS-ENS (ECMWF) y AIGEFS (NOAA, inteligencia artificial). Son cientos de escenarios posibles («miembros») del mismo día. Cada sistema tiene un peso fijo, con más peso para los europeos: IFS-ENS 35 %, AIFS-ENS 30 %, AIGEFS 20 % y GEFS 15 %. De cada uno se usa la corrida más reciente que cubre la ventana completa.</li>
+            <li><strong>Probabilidad.</strong> En cada punto de una malla de unos 28 km se cuenta qué parte de los miembros deja <strong>25 mm o más</strong> en las 24 horas.</li>
+            <li><strong>Intensidad condicional.</strong> Entre esos miembros que sí llegan a 25 mm, se calcula <strong>cuánto dejan en promedio</strong>. Se agrupa en cuatro tramos: I1 de 25 a 50 mm, I2 de 50 a 100, I3 de 100 a 250 e I4 de 250 o más.</li>
+            <li><strong>Nivel.</strong> La tabla de abajo cruza las dos cosas y da el nivel. Los límites son exactos: 49,9 mm es I1 y 50 mm ya es I2; nada se redondea antes de clasificar.</li>
+            <li><strong>Mapa.</strong> Las zonas de cada nivel se dibujan como áreas anidadas y suavizadas, al estilo de las perspectivas del SPC. Se quitan las manchas sueltas de menos de seis puntos de malla, que suelen ser ruido de uno o dos miembros.</li>
+          </ol>
+        </section>
+
+        <section class="pls-bloque" id="tabla">
+          <h2 class="pls-h2">La tabla de conversión</h2>
+          <div class="pls-tabla-envoltura">
+            <table class="pls-tabla">
+              <caption>Probabilidad de superar 25 mm en 24 h (filas) × intensidad condicional (columnas)</caption>
+              <thead><tr><th scope="col">P (≥25 mm)</th><th scope="col">I1<br><small>25–50 mm</small></th><th scope="col">I2<br><small>50–100 mm</small></th><th scope="col">I3<br><small>100–250 mm</small></th><th scope="col">I4<br><small>≥250 mm</small></th></tr></thead>
+              <tbody><tr><th scope="row">&lt;10 %</th><td style="background:#7cc47f;color:#10243a">Mínimo</td><td style="background:#7cc47f;color:#10243a">Mínimo</td><td style="background:#7cc47f;color:#10243a">Mínimo</td><td style="background:#fcd05a;color:#10243a">Leve</td></tr><tr><th scope="row">10–29 %</th><td style="background:#7cc47f;color:#10243a">Mínimo</td><td style="background:#fcd05a;color:#10243a">Leve</td><td style="background:#fcd05a;color:#10243a">Leve</td><td style="background:#f5a046;color:#10243a">Elevado</td></tr><tr><th scope="row">30–49 %</th><td style="background:#fcd05a;color:#10243a">Leve</td><td style="background:#f5a046;color:#10243a">Elevado</td><td style="background:#f5a046;color:#10243a">Elevado</td><td style="background:#e0524b;color:#fff">Alto</td></tr><tr><th scope="row">50–69 %</th><td style="background:#fcd05a;color:#10243a">Leve</td><td style="background:#f5a046;color:#10243a">Elevado</td><td style="background:#e0524b;color:#fff">Alto</td><td style="background:#c64fae;color:#fff">Muy alto</td></tr><tr><th scope="row">≥70 %</th><td style="background:#f5a046;color:#10243a">Elevado</td><td style="background:#e0524b;color:#fff">Alto</td><td style="background:#c64fae;color:#fff">Muy alto</td><td style="background:#2b2b2b;color:#fff">Extremo</td></tr></tbody>
+            </table>
+          </div>
+          <p class="pls-nota">Si ningún escenario llega a 25 mm, el punto queda sin categoría y no se pinta.</p>
+        </section>
+
+        <section class="pls-bloque" id="horarios">
+          <h2 class="pls-h2">Cuándo sale y dónde verla</h2>
+          <ul class="pls-lista">
+            <li><strong>Dos ediciones al día:</strong> una por la mañana, con el Día 1, el Día 2 y el Día 3, y un refresco por la noche.</li>
+            <li><strong>Un mapa por región</strong> en su sala: <a href="sala-caribe.html">Caribe</a>, <a href="sala-centroamerica.html">Centroamérica</a> y <a href="sala-mexico.html">México</a>, en la pestaña «Lluvias significativas».</li>
+            <li>Cada mapa lleva la hora de emisión y las corridas de los modelos que usó.</li>
+          </ul>
+        </section>
+
+        <section class="pls-bloque" id="limites">
+          <h2 class="pls-h2">Qué no es</h2>
+          <ul class="pls-lista">
+            <li><strong>No es un aviso oficial.</strong> Para decidir, sigue siempre al servicio meteorológico y a la protección civil de tu país.</li>
+            <li><strong>No es un pronóstico de inundaciones.</strong> Mide la amenaza de lluvia, no tiene en cuenta si el suelo ya está saturado, los ríos crecidos o la vulnerabilidad de cada lugar.</li>
+            <li><strong>La intensidad promedio puede esconder los extremos.</strong> Dos zonas con el mismo promedio pueden tener riesgos distintos si en una unos pocos escenarios dan lluvias enormes. Por eso estudiamos una V0.2 basada en la probabilidad de superar 25, 50, 100 y 250 mm por separado.</li>
+            <li><strong>Resolución de unos 28 km.</strong> Un aguacero muy local puede no aparecer, y en islas pequeñas el detalle es limitado.</li>
+            <li><strong>Es experimental.</strong> La V0.1 está en uso mientras una revisión retrospectiva con casos históricos (huracanes, tormentas tropicales y días normales) decide si se mantiene, se ajusta o se sustituye por la V0.2.</li>
+          </ul>
+        </section>
+
+        <aside class="sala-guia">
+          <p class="sala-guia__nota" style="margin:0">PLS V0.1 · tabla adoptada el 1 de diciembre de 2026 · Laboratorio meteorológico de Fenómenos Media. Esta página explica un producto experimental y no sustituye los avisos oficiales de tu país.</p>
+        </aside>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container footer__container">
+<nav class="footer__institutional" aria-label="Información del sitio" style="display:flex;flex-wrap:wrap;gap:1rem;margin-block:1.5rem"><a class="footer__link" href="/index.html">Inicio</a><a class="footer__link" href="/articulos.html">Artículos</a><a class="footer__link" href="/radar.html">Radar</a><a class="footer__link" href="/p/acerca-de.html">Acerca de</a><a class="footer__link" href="/p/privacy.html">Privacidad</a><a class="footer__link" href="/p/contacto.html">Contacto</a></nav>
+        <div class="footer__bottom" style="margin-top: 0; border-top: 0">
+          <p class="footer__copy">
+            © <span id="year">2026</span> Fenómenos Media. Todos los
+            derechos reservados.
+          </p>
+          <ul class="footer__social">
+            <li>
+              <a
+                href="https://www.facebook.com/HuracanesCaribe"
+                aria-label="Facebook"
+                target="_blank"
+                rel="noopener"
+                ><ion-icon name="logo-facebook"></ion-icon
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

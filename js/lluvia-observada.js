@@ -12,6 +12,10 @@
   const INDEX = BASE + "observaciones/imerg/indice.json";
   const REGIONS = { caribbean: "Caribe", mexico: "México", united_states: "Estados Unidos" };
   const PERIODS = ["24", "48", "72"];
+  // Últimas 6 y 12 h (radar MRMS + satélite IMERG Early), se renuevan cada 10 min en el Laboratorio.
+  const RECIENTES = ["6", "12"];
+  const AHORA = BASE + "observaciones/ahora/";
+  const MAX_EDAD_AHORA_H = 2;   // si el mapa es más viejo, no se muestra como «últimas horas»
   const MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
   const DIAS = ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"];
 
@@ -70,12 +74,25 @@
     section.hidden = false;
   }
 
+  const ahoraCache = {};
+  /* Mapa de las últimas 6 o 12 h de una región, o null si no hay uno reciente. */
+  async function loadAhora(region, period) {
+    const key = `${region}-${period}`;
+    if (!(key in ahoraCache)) ahoraCache[key] = fetch(`${AHORA}${region}/${period}h.json`, { cache: "no-cache" })
+      .then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    const it = await ahoraCache[key];
+    if (!it?.web_image || !it.generated_at) return null;   // solo la imagen terminada (mapa, ciudades y escala)
+    const edad = (Date.now() - Date.parse(it.generated_at)) / 3600e3;
+    return edad <= MAX_EDAD_AHORA_H ? it : null;
+  }
+  const horaLocal = (iso) => new Date(iso).toLocaleString("es", { timeZone: "America/Santo_Domingo", hour: "numeric", minute: "2-digit", day: "numeric", month: "short" });
+
   /* ── Página completa ── */
   async function app(root) {
     const params = new URLSearchParams(location.search);
     const state = {
       region: REGIONS[params.get("region")] ? params.get("region") : "caribbean",
-      period: PERIODS.includes(params.get("horas")) ? params.get("horas") : "24",
+      period: [...RECIENTES, ...PERIODS].includes(params.get("horas")) ? params.get("horas") : "24",
       i: 0,
     };
     const status = root.querySelector("[data-obs-status]");
@@ -90,17 +107,41 @@
     }
     const pill = (label, active, onclick) => el("button", { type: "button", class: "obs-pill" + (active ? " is-active" : ""), "aria-pressed": String(active), onclick }, label);
 
+    async function drawAhora() {
+      dayBox.replaceChildren(); dayBox.hidden = true;
+      status.textContent = "Cargando…";
+      const pedido = `${state.region}-${state.period}`;
+      const it = await loadAhora(state.region, state.period);
+      if (pedido !== `${state.region}-${state.period}`) return;
+      if (!it) {
+        status.textContent = `El mapa de las últimas ${state.period} h no está disponible ahora mismo. Prueba con 24 h.`;
+        figure.replaceChildren();
+        return;
+      }
+      const t = it.source_times || {};
+      const fuentes = [t.mrms && `radar hasta ${horaLocal(t.mrms)}`, t.imerg_early && `satélite hasta ${horaLocal(t.imerg_early)}`].filter(Boolean).join(" · ");
+      status.textContent = `${REGIONS[state.region]} · últimas ${state.period} h${fuentes ? ` · ${fuentes} (hora de RD)` : ""}`;
+      const src = `${BASE}${it.web_image}?t=${encodeURIComponent(it.generated_at)}`;
+      figure.replaceChildren(
+        el("img", { src, alt: `Mapa de lluvia observada en las últimas ${state.period} h, ${REGIONS[state.region]}`, class: "obs-figure__img", decoding: "async" }),
+        el("figcaption", { class: "obs-figure__caption" },
+          el("a", { href: src, download: `lluvia-observada-${state.region}-ultimas-${state.period}h.jpg`, class: "btn btn--ghost" }, "Descargar imagen"), " ",
+          "Radar NOAA MRMS donde hay cobertura (EE. UU. y alrededor de Puerto Rico); en el resto, satélite NASA IMERG Early, que va unas 4–5 h atrasado y puede quedarse corto con los aguaceros más intensos. Se renueva cada 10 minutos."));
+    }
+
     function draw() {
-      const items = list(idx, state.period, state.region).filter(imageUrl);
-      state.i = Math.min(state.i, Math.max(0, items.length - 1));
       regionBox.replaceChildren(...Object.entries(REGIONS).map(([k, v]) => pill(v, k === state.region, () => { state.region = k; state.i = 0; draw(); })));
-      periodBox.replaceChildren(...PERIODS.map((p) => pill(`${p} h`, p === state.period, () => { state.period = p; state.i = 0; draw(); })));
-      dayBox.replaceChildren(...items.slice(0, state.period === "24" ? 14 : 7).map((it, k) =>
-        pill(k === 0 ? `Último · ${fecha(it.valid_end)}` : fecha(it.valid_end), k === state.i, () => { state.i = k; draw(); })));
-      const item = items[state.i];
+      periodBox.replaceChildren(...[...RECIENTES, ...PERIODS].map((p) => pill(RECIENTES.includes(p) ? `Últimas ${p} h` : `${p} h`, p === state.period, () => { state.period = p; state.i = 0; draw(); })));
       const url = new URL(location.href);
       url.searchParams.set("region", state.region); url.searchParams.set("horas", state.period);
       history.replaceState(null, "", url);
+      if (RECIENTES.includes(state.period)) { drawAhora(); return; }
+      dayBox.hidden = false;
+      const items = list(idx, state.period, state.region).filter(imageUrl);
+      state.i = Math.min(state.i, Math.max(0, items.length - 1));
+      dayBox.replaceChildren(...items.slice(0, state.period === "24" ? 14 : 7).map((it, k) =>
+        pill(k === 0 ? `Último · ${fecha(it.valid_end)}` : fecha(it.valid_end), k === state.i, () => { state.i = k; draw(); })));
+      const item = items[state.i];
       if (!item) {
         status.textContent = `Todavía no hay mapas de ${state.period} h para ${REGIONS[state.region]}.`;
         figure.replaceChildren();
@@ -115,7 +156,10 @@
       // Precarga del día anterior para que el cambio sea inmediato.
       if (items[state.i + 1]) { const pre = new Image(); pre.src = imageUrl(items[state.i + 1]); }
     }
+    // Las últimas 6/12 h cambian cada 10 min: se vuelven a pedir cada 5 min mientras estén a la vista.
+    setInterval(() => { if (RECIENTES.includes(state.period)) { for (const k in ahoraCache) delete ahoraCache[k]; draw(); } }, 5 * 60e3);
     root.addEventListener("keydown", (e) => {
+      if (RECIENTES.includes(state.period)) return;
       const n = list(idx, state.period, state.region).filter(imageUrl).length;
       if (e.key === "ArrowLeft" && state.i < n - 1) { state.i++; draw(); }
       if (e.key === "ArrowRight" && state.i > 0) { state.i--; draw(); }

@@ -1607,3 +1607,19 @@
 .obs-update--pie { margin-top: 1.2rem; }
 /* Imágenes apaisadas con el estilo del Laboratorio: ocupan el ancho del contenido. */
 .obs-figure--sala { max-width: none; }
+
+/* Guía rápida de la región: compacta, al final de la sala (raíz de 10 px: 1rem = 10 px) */
+.sala-guia { margin-top: 4.8rem; padding: 2.2rem 2.6rem; border: 1px solid rgba(255,255,255,.1); border-radius: 1.4rem; background: rgba(255,255,255,.025); font-size: 1.45rem; }
+.sala-guia__titulo { margin: 0 0 1.6rem; font-size: 1.7rem; letter-spacing: .02em; }
+.sala-guia__cols { display: grid; grid-template-columns: 1.5fr 1fr; gap: 1.8rem 3.6rem; }
+.sala-guia__sub { margin: 0 0 1rem; font-size: 1.1rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #f4c542; }
+.sala-guia__temporadas { margin: 0; display: grid; gap: .7rem; }
+.sala-guia__temporadas > div { display: grid; grid-template-columns: 9.4rem 1fr; gap: 1.2rem; align-items: baseline; }
+.sala-guia__temporadas dt { font-weight: 700; font-size: 1.2rem; padding: .2rem .8rem; border-radius: 999px; background: rgba(244,197,66,.12); color: #f4c542; text-align: center; white-space: nowrap; }
+.sala-guia__temporadas dd { margin: 0; color: rgba(255,255,255,.82); line-height: 1.45; }
+.sala-guia__fuentes { margin: 0; padding: 0; list-style: none; display: grid; gap: .7rem; color: rgba(255,255,255,.82); line-height: 1.45; }
+.sala-guia__fuentes li { padding-left: 1.4rem; position: relative; }
+.sala-guia__fuentes li::before { content: ""; position: absolute; left: 0; top: .6em; width: .55rem; height: .55rem; border-radius: 50%; background: #f4c542; }
+.sala-guia__fuentes a { color: #f4c542; }
+.sala-guia__nota { margin: 1.6rem 0 0; font-size: 1.2rem; color: rgba(255,255,255,.55); }
+@media (max-width: 720px) { .sala-guia { padding: 1.8rem; } .sala-guia__cols { grid-template-columns: 1fr; } .sala-guia__temporadas > div { grid-template-columns: 8.4rem 1fr; } }

@@ -14,6 +14,17 @@
     />
 
     <title>Sala Fenómenos Caribe | Fenómenos Media</title>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Fenómenos Media">
+    <meta property="og:locale" content="es_419">
+    <meta property="og:title" content="Sala Fenómenos Caribe | Fenómenos Media">
+    <meta property="og:description" content="El tiempo en República Dominicana, Cuba, Puerto Rico y las Antillas.">
+    <meta property="og:url" content="https://fenomenosmedia.org/sala-caribe">
+    <meta property="og:image" content="https://fenomenosmedia.org/img/regions/caribe.png">
+    <meta property="og:image:width" content="1600">
+    <meta property="og:image:height" content="1600">
+    <meta property="og:image:alt" content="Mapa del Caribe">
+    <meta name="twitter:card" content="summary">
 
     <link rel="icon" href="img/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
@@ -21,7 +32,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/articles.css" />
+    <link rel="stylesheet" href="css/articles.css?v=guia-2" />
+    <link rel="stylesheet" href="css/sala-perspectivas.css?v=3" />
+    <link rel="stylesheet" href="css/sala-riesgo.css?v=3" />
 
     <script
       type="module"
@@ -259,11 +272,24 @@
           <p class="post__excerpt">El tiempo en República Dominicana, Cuba, Puerto Rico y las Antillas.</p>
         </header>
 
+        <!-- Riesgo de lluvias significativas por provincia: datos de la PLS del Laboratorio meteorológico. -->
+        <section class="riesgo" data-riesgo="caribe" aria-labelledby="riesgo-titulo">
+          <div class="riesgo__cabeza">
+            <div>
+              <h2 class="riesgo__titulo" id="riesgo-titulo">Riesgo de eventos significativos</h2>
+              <p class="riesgo__sub">Nivel por provincia para los próximos tres días en el Caribe: lluvias, calor, frío, viento, tormentas y oleaje. Toca una provincia para ver su ficha.</p>
+            </div>
+          </div>
+          <div class="riesgo__cuerpo"><p class="riesgo__vacio">Cargando el mapa…</p></div>
+        </section>
+
+
         <!-- Pronósticos finales (imágenes de Muse). Se muestra cuando exista el
              flujo de publicación de imágenes; mientras tanto queda oculto. -->
-        <section class="sala-forecast" id="sala-pronosticos" aria-labelledby="sala-pronosticos-title" hidden>
-          <h2 class="region-list__title" id="sala-pronosticos-title">Pronósticos vigentes</h2>
-          <div class="sala-forecast__grid" id="sala-forecast-grid"></div>
+        <section class="persp" id="perspectivas" data-region="Fenómenos Caribe" aria-labelledby="persp-titulo" hidden>
+          <h2 class="region-list__title" id="persp-titulo">Perspectivas oficiales</h2>
+          <div class="persp__cuerpo"><p class="persp__vacio" style="padding:2rem">Cargando perspectivas…</p></div>
+          <div class="persp__discusion" hidden></div>
         </section>
 
         <!-- Lluvia observada: último mapa de 24 h del Laboratorio meteorológico (se muestra si hay datos). -->
@@ -271,14 +297,6 @@
           <h2 class="region-list__title" id="sala-obs-title">Lluvia observada</h2>
           <div data-obs-slot></div>
         </section>
-
-        <!-- Guía breve de la región. -->
-        <article class="post sala-guide">
-          <div class="post__body">
-            <h2 class="post__heading">Qué vigilar</h2><ul class="post__list"><li><strong>Junio a noviembre:</strong> ondas tropicales, tormentas y huracanes.</li><li><strong>Junio a agosto:</strong> polvo del Sahara, con cielos brumosos y menos lluvia.</li><li><strong>Noviembre a abril:</strong> frentes fríos y vaguadas, con lluvias en la costa norte y oleaje.</li><li><strong>Todo el año:</strong> crecidas repentinas de ríos y cañadas tras aguaceros fuertes.</li></ul><h2 class="post__heading">Fuentes oficiales</h2><ul class="post__list"><li><a href="https://www.nhc.noaa.gov/?lang=es" rel="noopener" target="_blank">Centro Nacional de Huracanes (NHC)</a>.</li><li><a href="https://www.weather.gov/sju/" rel="noopener" target="_blank">Servicio Nacional de Meteorología en San Juan</a>, para Puerto Rico.</li><li>INDOMET en República Dominicana e INSMET en Cuba.</li></ul>
-          </div>
-          <p class="sala-guide__note">Esta guía no sustituye los avisos oficiales de tu país.</p>
-        </article>
 
         <section class="region-list" aria-labelledby="sala-articles-title">
           <h2 class="region-list__title" id="sala-articles-title">Últimos artículos de Fenómenos Caribe</h2>
@@ -294,6 +312,22 @@
             <a class="btn btn--ghost" href="https://www.facebook.com/FenomenosCaribe" rel="noopener" target="_blank">Síguenos en Facebook ↗</a>
           </nav>
         </section>
+
+        <!-- Guía rápida de la región (compacta, al final). -->
+        <aside class="sala-guia" aria-labelledby="sala-guia-titulo">
+          <h2 class="sala-guia__titulo" id="sala-guia-titulo">Guía rápida de la región</h2>
+          <div class="sala-guia__cols">
+            <div class="sala-guia__col">
+              <h3 class="sala-guia__sub">Qué vigilar en el año</h3>
+              <dl class="sala-guia__temporadas"><div><dt>Jun–nov</dt><dd>Ondas tropicales, tormentas y huracanes</dd></div><div><dt>Jun–ago</dt><dd>Polvo del Sahara, con cielos brumosos y menos lluvia</dd></div><div><dt>Nov–abr</dt><dd>Frentes fríos y vaguadas, con lluvias en la costa norte y oleaje</dd></div><div><dt>Todo el año</dt><dd>Crecidas repentinas de ríos y cañadas tras aguaceros fuertes</dd></div></dl>
+            </div>
+            <div class="sala-guia__col">
+              <h3 class="sala-guia__sub">Fuentes oficiales</h3>
+              <ul class="sala-guia__fuentes"><li><a href="https://www.nhc.noaa.gov/?lang=es" rel="noopener" target="_blank">Centro Nacional de Huracanes (NHC)</a></li><li><a href="https://www.weather.gov/sju/" rel="noopener" target="_blank">Servicio Nacional de Meteorología en San Juan</a>, para Puerto Rico</li><li>INDOMET en República Dominicana e INSMET en Cuba</li></ul>
+            </div>
+          </div>
+          <p class="sala-guia__nota">Esta guía no sustituye los avisos oficiales de tu país.</p>
+        </aside>
       </div>
     </main>
     <footer class="footer">
@@ -319,5 +353,7 @@
       </div>
     </footer>
       <script defer src="js/lluvia-observada.js"></script>
+      <script type="module" src="js/sala-perspectivas.js?v=3"></script>
+      <script type="module" src="js/sala-riesgo.js?v=9"></script>
   </body>
 </html>

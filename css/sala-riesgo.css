@@ -1,0 +1,91 @@
+/* Riesgo de lluvias significativas por provincia (sala). Raíz de 10 px: 1rem = 10 px. */
+.riesgo { margin-top: 2.4rem; }
+.riesgo__cabeza { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .6rem 2rem; }
+.riesgo__titulo { margin: 0; font-size: 2.4rem; line-height: 1.2; }
+.riesgo__sub { margin: .4rem 0 0; font-size: 1.45rem; opacity: .75; }
+.riesgo__cuerpo { margin-top: 1.6rem; }
+
+.riesgo__dias { display: flex; flex-wrap: wrap; gap: .8rem; }
+.riesgo__dia { display: grid; gap: .1rem; min-width: 11rem; padding: .8rem 1.4rem; border-radius: 1rem; cursor: pointer;
+  border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.04); color: inherit; font: inherit; text-align: left; }
+.riesgo__dia strong { font-size: 1.5rem; }
+.riesgo__dia span { font-size: 1.25rem; opacity: .75; }
+.riesgo__dia[aria-pressed="true"] { background: #f4c542; border-color: #f4c542; color: #10243a; }
+.riesgo__dia[aria-pressed="true"] span { opacity: .85; }
+.riesgo__dia:focus-visible, .riesgo__fila:focus-visible, .riesgo__volver:focus-visible { outline: 2px solid #f4c542; outline-offset: 2px; }
+.riesgo__meta { margin: 1rem 0 0; font-size: 1.3rem; opacity: .75; }
+
+.riesgo__grid { display: grid; grid-template-columns: minmax(0, 1fr) 32rem; gap: 1.6rem; margin-top: 1.4rem; align-items: start; }
+@media (max-width: 900px) { .riesgo__grid { grid-template-columns: 1fr; } }
+
+.riesgo__mapa { position: relative; margin: 0; border-radius: 1.4rem; overflow: hidden; border: 1px solid rgba(255,255,255,.12); background: #123a5c; }
+.riesgo__svg { display: block; width: 100%; height: auto; }
+.riesgo__mar { fill: #123a5c; }
+.riesgo__contexto path { fill: #c9c2b4; stroke: #123a5c; stroke-width: .6; }
+.riesgo__divisiones path { stroke: #ffffff; stroke-width: .7; stroke-linejoin: round; cursor: pointer; transition: opacity .15s, filter .15s; }
+.riesgo__divisiones path:hover { filter: brightness(1.08); stroke: #10243a; stroke-width: 1.4; }
+.riesgo__divisiones path:focus { outline: none; }
+.riesgo__divisiones path:focus-visible, .riesgo__divisiones path.es-seleccionada { stroke: #10243a; stroke-width: 2.2; }
+.riesgo__divisiones path.es-atenuada { opacity: .3; }
+
+.riesgo__tooltip { position: absolute; z-index: 2; max-width: 22rem; padding: .7rem 1rem; border-radius: .8rem; pointer-events: none;
+  background: rgba(16,36,58,.95); color: #fff; font-size: 1.3rem; line-height: 1.45; box-shadow: 0 .4rem 1.6rem rgba(0,0,0,.35); }
+.riesgo__tooltip .riesgo__chip { margin-top: .4rem; }
+
+.riesgo__leyenda { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; margin: 1rem 0 0; padding: 0; list-style: none; font-size: 1.25rem; }
+.riesgo__leyenda li { display: inline-flex; align-items: center; gap: .5rem; }
+.riesgo__muestra { display: inline-block; width: 1.3rem; height: 1.3rem; border-radius: .3rem; border: 1px solid rgba(0,0,0,.25); flex: none; }
+
+.riesgo__panel { padding: 1.6rem 1.8rem; border-radius: 1.4rem; border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.035);
+  font-size: 1.4rem; max-height: 64rem; overflow: auto; }
+.riesgo__panel-titulo { margin: 0 0 1rem; font-size: 1.6rem; }
+.riesgo__vacio { margin: 0; opacity: .8; }
+.riesgo__ayuda { margin: 1.2rem 0 0; font-size: 1.2rem; opacity: .65; }
+.riesgo__lista { margin: 0; padding: 0; list-style: none; display: grid; gap: .3rem; }
+.riesgo__fila { display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "m n v" "m p v"; align-items: center; gap: 0 .8rem;
+  width: 100%; padding: .6rem .7rem; border: 0; border-radius: .7rem; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.riesgo__fila:hover { background: rgba(255,255,255,.07); }
+.riesgo__fila .riesgo__muestra { grid-area: m; }
+.riesgo__fila-nombre { grid-area: n; font-weight: 600; }
+.riesgo__fila-pais { grid-area: p; font-size: 1.2rem; opacity: .65; }
+.riesgo__fila-nivel { grid-area: v; font-size: 1.25rem; font-weight: 600; }
+
+.riesgo__chip { display: inline-block; padding: .25rem .9rem; border-radius: 99rem; font-size: 1.25rem; font-weight: 700; }
+.riesgo__volver { padding: 0; border: 0; background: none; color: #f4c542; font: inherit; font-size: 1.3rem; cursor: pointer; }
+.riesgo__ficha-pais { margin: 1.2rem 0 0; font-size: 1.25rem; opacity: .7; text-transform: uppercase; letter-spacing: .06em; }
+.riesgo__ficha-nombre { margin: .2rem 0 .8rem; font-size: 2rem; }
+.riesgo__ficha-que { margin: .8rem 0 0; }
+.riesgo__datos { display: grid; grid-template-columns: 1fr auto; gap: .5rem 1.2rem; margin: 1.2rem 0 0; }
+.riesgo__datos dt { opacity: .75; }
+.riesgo__datos dd { margin: 0; font-weight: 700; text-align: right; }
+.riesgo__evolucion { display: grid; gap: .4rem; margin: 1.4rem 0 0; padding: 0; list-style: none; }
+.riesgo__evolucion button { display: flex; justify-content: space-between; align-items: center; gap: 1rem; width: 100%; padding: .6rem .8rem;
+  border: 1px solid rgba(255,255,255,.1); border-radius: .8rem; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.riesgo__evolucion button:hover { background: rgba(255,255,255,.06); }
+.riesgo__evol-dia { font-size: 1.3rem; }
+.riesgo__pie { margin: 1.4rem 0 0; font-size: 1.2rem; opacity: .65; }
+.riesgo__pie a { color: #f4c542; }
+
+/* Peligros (Todos, Lluvias, Calor…) y regla del 10 % */
+.riesgo__peligros { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 1.2rem; }
+.riesgo__peligro { display: inline-flex; align-items: baseline; gap: .5rem; padding: .6rem 1.3rem; border-radius: 99rem; cursor: pointer;
+  border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.04); color: inherit; font: inherit; font-size: 1.35rem; }
+.riesgo__peligro small { font-size: 1.05rem; opacity: .6; text-transform: uppercase; letter-spacing: .04em; }
+.riesgo__peligro.es-pronto { opacity: .6; }
+.riesgo__peligro[aria-pressed="true"] { background: #f4c542; border-color: #f4c542; color: #10243a; opacity: 1; }
+.riesgo__peligro:focus-visible, .riesgo__enlace:focus-visible { outline: 2px solid #f4c542; outline-offset: 2px; }
+.riesgo__leyenda-nota { flex-basis: 100%; opacity: .75; }
+.riesgo__reparto { margin: .8rem 0 0; font-size: 1.3rem; }
+.riesgo__nota { margin: .6rem 0 0; font-size: 1.25rem; opacity: .75; }
+.riesgo__tooltip-pct { font-size: 1.2rem; opacity: .85; }
+.riesgo__puntuales { margin: 1.2rem 0 0; font-size: 1.3rem; opacity: .85; }
+.riesgo__enlace { padding: 0; border: 0; background: none; color: #f4c542; font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: .2em; }
+.riesgo__subtitulo { margin: 1.6rem 0 .6rem; font-size: 1.3rem; text-transform: uppercase; letter-spacing: .06em; opacity: .7; }
+.riesgo__por-peligro { display: grid; gap: .4rem; margin: 0; padding: 0; list-style: none; }
+.riesgo__por-peligro li { display: flex; align-items: center; gap: .8rem; }
+.riesgo__pp-nombre { flex: 1; }
+.riesgo__pp-pronto, .riesgo__pp-pct { font-size: 1.15rem; opacity: .6; }
+/* Fronteras de país: separación clara entre países (encima de provincias/departamentos). */
+.riesgo__fronteras path { fill: none; pointer-events: none; stroke-linejoin: round; stroke-linecap: round; }
+.riesgo__frontera-halo { stroke: #ffffff; stroke-width: 4.2; }
+.riesgo__frontera { stroke: #10243a; stroke-width: 2; }

@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000b33" />
+    <meta
+      name="description"
+      content="Sismos en el Caribe, en el límite entre la placa del Caribe y la de Norteamérica."
+      id="meta-description"
+    />
+
+    <title>Laboratorio de Terremotos | Fenómenos Media</title>
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Fenómenos Media">
+    <meta property="og:locale" content="es_419">
+    <meta property="og:title" content="Laboratorio de Terremotos | Fenómenos Media">
+    <meta property="og:description" content="Sismos en el Caribe, en el límite entre la placa del Caribe y la de Norteamérica.">
+    <meta property="og:url" content="https://fenomenosmedia.org/sala-terremotos-caribe">
+    <meta property="og:image" content="https://fenomenosmedia.org/img/regions/terremotos.png">
+    <meta property="og:image:width" content="1320">
+    <meta property="og:image:height" content="1320">
+    <meta property="og:image:alt" content="Símbolo de sismógrafo">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="img/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/articles.css" />
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.4.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.4.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script defer src="js/script.js"></script>
+    <script src="js/analytics.js" defer></script>
+<meta name="robots" content="noindex, follow" />
+<link rel="stylesheet" href="/css/brand.css" />
+</head>
+
+  <body>
+    <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;pointer-events:none">
+      <defs>
+        <filter id="wordmark-white" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+          <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -0.2126 -0.7152 -0.0722 0 1" />
+          <feComponentTransfer><feFuncA type="linear" slope="1.2" /></feComponentTransfer>
+          <feComposite in2="SourceAlpha" operator="in" />
+        </filter>
+      </defs>
+    </svg>
+    <a href="#contenido" class="skip-link">Ir al contenido</a>
+
+    <!-- ══════════════════════════════ HEADER ══════════════════════════════ -->
+    <header class="header">
+      <div class="header__container">
+        <a href="index.html" class="header__left">
+          <img
+            src="img/logo.png"
+            alt=""
+            class="header__logo"
+            width="44"
+            height="44"
+          />
+          <span class="header__wordmark"><span class="header__wordmark-name" aria-label="Fenómenos"><span aria-hidden="true">Fen</span><img class="header__wordmark-spiral" src="/img/regions/huracanes.png" alt="" width="32" height="32" /><span aria-hidden="true">menos</span></span><span class="header__wordmark-media">Media</span></span>
+        </a>
+
+        <div class="header__right">
+          <nav class="header__nav" aria-label="Navegación principal">
+            <a href="articulos.html" class="header__nav--links">Artículos</a>
+
+            <!-- «Datos y mapas» oculto hasta que sus páginas estén listas; quita `hidden` para reactivarlo -->
+            <div class="header__nav--box" hidden>
+              <button
+                class="header__nav--links header__nav--products"
+                aria-expanded="false"
+                aria-controls="dropdown-datos"
+              >
+                Datos y mapas
+                <ion-icon
+                  class="header__nav--icon"
+                  name="chevron-down-outline"
+                ></ion-icon>
+              </button>
+
+              <div class="products__dropdown hidden" id="dropdown-datos">
+                <div class="products__dropdown--container">
+                  <span class="products__dropdown--heading">Herramientas</span>
+                  <div class="products__dropdown--links">
+                    <a href="proximamente.html" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="map-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Mapas de análisis</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >Capas sinópticas y de riesgo, actualizadas.</span
+                        >
+                      </span>
+                    </a>
+
+                    <a href="/radar/full/" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="radio-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Radares del Caribe</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >Lluvia y tormentas en tiempo real.</span
+                        >
+                      </span>
+                    </a>
+
+                    <a href="proximamente.html" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="earth-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Pronóstico regional</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >El panorama del Caribe y las Américas.</span
+                        >
+                      </span>
+                    </a>
+
+                    <a href="proximamente.html" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="locate-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Pronósticos locales</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >El tiempo en tu país y tu zona.</span
+                        >
+                      </span>
+                    </a>
+
+                    <a href="proximamente.html" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="layers-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Modelo europeo interactivo</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >Explora el ECMWF capa por capa.</span
+                        >
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="index.html#cobertura" class="header__nav--links">Cobertura</a>
+            <a href="index.html#comunidad" class="header__nav--links">Comunidad</a>
+          </nav>
+
+          <div class="header__right--right">
+            <div class="header__right--sep" aria-hidden="true"></div>
+            <div class="header__right--start-back">
+              <a href="app.html" class="header__right--start"
+                >Lanzar app</a
+              >
+            </div>
+          </div>
+
+          <button
+            class="header__burger"
+            id="burger"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Abrir menú"
+          >
+            <span class="header__burger--bar"></span>
+            <span class="header__burger--bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ═══════════════════════════ PHONE NAV ═══════════════════════════ -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="mobile-nav__backdrop" data-close></div>
+
+      <div class="mobile-nav__panel">
+        <div class="mobile-nav__inner">
+          <nav aria-label="Navegación móvil">
+            <a href="articulos.html" class="mobile-nav__link">Artículos</a>
+
+            <!-- «Datos y mapas» oculto hasta que sus páginas estén listas; quita `hidden` para reactivarlo -->
+            <div class="mobile-nav__group" hidden>
+              <button
+                class="mobile-nav__link mobile-nav__toggle"
+                aria-expanded="false"
+              >
+                Datos y mapas
+                <ion-icon name="chevron-down-outline"></ion-icon>
+              </button>
+              <div class="mobile-nav__sub">
+                <div>
+                  <a href="proximamente.html" class="mobile-nav__sub--link"
+                    ><ion-icon name="map-outline"></ion-icon>Mapas de análisis</a
+                  >
+                  <a href="/radar/full/" class="mobile-nav__sub--link"
+                    ><ion-icon name="radio-outline"></ion-icon>Radares del
+                    Caribe</a
+                  >
+                  <a href="proximamente.html" class="mobile-nav__sub--link"
+                    ><ion-icon name="earth-outline"></ion-icon>Pronóstico
+                    regional</a
+                  >
+                  <a href="proximamente.html" class="mobile-nav__sub--link"
+                    ><ion-icon name="locate-outline"></ion-icon>Pronósticos
+                    locales</a
+                  >
+                  <a href="proximamente.html" class="mobile-nav__sub--link"
+                    ><ion-icon name="layers-outline"></ion-icon>Modelo europeo
+                    interactivo</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <a href="index.html#cobertura" class="mobile-nav__link">Cobertura</a>
+            <a href="index.html#comunidad" class="mobile-nav__link">Comunidad</a>
+          </nav>
+
+          <div class="mobile-nav__cta">
+            <div class="btn__back">
+              <a href="app.html" class="btn btn--primary"
+                >Lanzar app</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+
+    <main id="contenido" class="post-page sala">
+      <div class="post-shell">
+        <header class="post__head">
+          <p class="sala__eyebrow">Laboratorio</p>
+          <h1 class="heading__primary post__title">Laboratorio de Terremotos</h1>
+          <p class="post__excerpt">Sismos en el Caribe, en el límite entre la placa del Caribe y la de Norteamérica.</p>
+        </header>
+
+        <!-- Pronósticos finales (imágenes de Muse). Se muestra cuando exista el
+             flujo de publicación de imágenes; mientras tanto queda oculto. -->
+        <section class="sala-forecast" id="sala-pronosticos" aria-labelledby="sala-pronosticos-title" hidden>
+          <h2 class="region-list__title" id="sala-pronosticos-title">Pronósticos vigentes</h2>
+          <div class="sala-forecast__grid" id="sala-forecast-grid"></div>
+        </section>
+
+        <!-- Guía breve de la región. -->
+        <article class="post sala-guide">
+          <div class="post__body">
+            <h2 class="post__heading">Lo básico</h2><ul class="post__list"><li>Los terremotos no se pueden predecir. Un mensaje que anuncie la fecha de un sismo es falso.</li><li><strong>Durante el sismo:</strong> agáchate, cúbrete y sujétate.</li><li><strong>En la costa:</strong> si tiembla fuerte o mucho rato, ve a terreno alto sin esperar una alerta de tsunami.</li></ul><h2 class="post__heading">Fuentes oficiales</h2><ul class="post__list"><li><a href="https://earthquake.usgs.gov/earthquakes/map/" rel="noopener" target="_blank">USGS</a>.</li><li><a href="https://redsismica.uprm.edu/" rel="noopener" target="_blank">Red Sísmica de Puerto Rico</a>.</li><li>Centro Nacional de Sismología de la UASD (República Dominicana) y CENAIS (Cuba).</li></ul>
+          </div>
+          <p class="sala-guide__note">Esta guía no sustituye los avisos oficiales de tu país.</p>
+        </article>
+
+        <section class="region-list" aria-labelledby="sala-articles-title">
+          <h2 class="region-list__title" id="sala-articles-title">Últimos artículos de Terremotos Caribe</h2>
+          <ul class="grid catalog__grid grid--3" id="sala-articles">
+<li class="card card--article"><a class="card__inner" href="/2025/07/aviso-de-tsunami-por-terremoto-en-rusia.html"><span class="article__media"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitqdolwUAG5k6nB7pfPNgOdo8UEcYCLX5f0KyL95DBYb1bMKiqE_OFDl89BBh_Ygi-LgBi1TaMapBkrAHrybuBRcjXy3NK6OiwllhNe8NlKSqaKFtXI_M6aVR2FlArmtujN3bDjlHpU0tjZFA0m5Vn-rNCS0edFNGvvrLGn7_igCUItPeG48Sbl1T6xsZ7/s16000/Screenshot%202025-07-29%20at%2010.11.35%E2%80%AFPM.png" alt="" loading="lazy" decoding="async"></span><span class="article__meta">Temblores · <time datetime="2025-07-30">2025-07-30</time></span><h3 class="card__title">🌊 Aviso de Tsunami por Terremoto en Rusia</h3><p class="card__text">🌊 AVISO DE TSUNAMI VIGENTE PARA GUAM Y LAS ISLAS MARIANAS DEL NORTE 📍 Boletín oficial #4 – Centro de Alerta de Tsunamis del Pacífico (PTWC) 📅 Miércoles 30 </p><span class="card__link">Leer más →</span></a></li>
+<li class="card card--article"><a class="card__inner" href="/2025/02/terremoto-de-76-en-el-mar-caribe-lo-que.html"><span class="article__media"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBAc_td5GftVucsemxTWWJzqk9isPu7IplGbT7PUeSlIU-t1t7-xT-yt9Yph8aGs4nKpKxS6Z6ypp1Sl9PE0jnsBd-c6gPWJOYMDCwJtAqqkvpjWBclyHXxthuaescXm0rRSBBEVwMPcLcd_RvYPN23JGYTZYBxe27Q5lMfdmE0WKdcQokJX_0KczGBQQT/s16000/Screenshot%202025-02-08%20at%207.45.13%E2%80%AFPM.png" alt="" loading="lazy" decoding="async"></span><span class="article__meta">Temblores · <time datetime="2025-02-09">2025-02-09</time></span><h3 class="card__title">Terremoto de 7.6 en el Mar Caribe: Lo Que Debes Saber</h3><p class="card__text">El pasado 8 de febrero de 2025, un terremoto de magnitud 7.6 sacudió el Mar Caribe, causando preocupación en varios países de la región. El sismo tuvo su e</p><span class="card__link">Leer más →</span></a></li>
+<li class="card card--article"><a class="card__inner" href="/2020/02/continua-temblando-en-puerto-rico.html"><span class="article__media"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1I_xTgFG6IXduSXb_UyGbd3dkztrdJtZKjJd5XYelQoxD4wNX4VuPgFWkZmHTmXyC5KA-gL1tUDYOyJGBejY6KRmWWCaapWjlC46C7NdN7hPCWl8-TgyGmNNocb4cMxsHT6jyvzn60ZQ/s1600/Captura+de+pantalla+2020-02-04+a+la%2528s%2529+11.15.54+a.+m..png" alt="" loading="lazy" decoding="async"></span><span class="article__meta">Temblores · <time datetime="2020-02-04">2020-02-04</time></span><h3 class="card__title">Continúa temblando en Puerto Rico</h3><p class="card__text">Otro sismo de magnitud 5.0 en la escala local ocurrió esta mañana de martes a las 10:45 al sur-sureste de Guánica cerca de la isla de Puerto Rico dando una</p><span class="card__link">Leer más →</span></a></li>
+<li class="card card--article"><a class="card__inner" href="/2019/12/ultima-hora-tiembla-otra-vez-en-puerto.html"><span class="article__media"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi2qj7NHM14TUuiEEBX3bvMM7Ygbz8n-S14ZoXq4eHpFpkjj0mKHD02fZsd39UabBTIyoF3C-SuJWgi2J17vBgVByhltHa21OlMQVM6EXzQpXeu19Wf8mFbcC6GLobdOB3VYpgGkLOd0tM/s1600/maxresdefault.jpg" alt="" loading="lazy" decoding="async"></span><span class="article__meta">Temblores · <time datetime="2019-12-31">2019-12-31</time></span><h3 class="card__title">Ultima Hora: Tiembla otra vez en Puerto Rico [Actualizado]</h3><p class="card__text">Acaba de ocurrir otro temblor moderado en el suroeste de la isla de Puerto Rico el cual fue sentido por decenas de personas en la isla. El mismo ocurrió a </p><span class="card__link">Leer más →</span></a></li>
+<li class="card card--article"><a class="card__inner" href="/2019/12/tiembla-la-tierra-en-puerto-rico.html"><span class="article__media"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBkX4JoJ990BlfD3Ic67oJ_GzUUSIMWMsULpJUhA_RrMDLbwXsfh4k16qahaV3XK3qxlEPmXzQmA0hCzqKJaLMbPK9B42veG6ilE_Chfq_o-Pu12IahyFPTvpW5drcNZ-wK0sQmVS2qH4/s1600/terremoto_0.jpg" alt="" loading="lazy" decoding="async"></span><span class="article__meta">Temblores · <time datetime="2019-12-29">2019-12-29</time></span><h3 class="card__title">Tiembla la tierra en Puerto Rico</h3><p class="card__text">Varios temblores moderados se han estado sintiendo durante las pasadas horas sobre la isla de Puerto Rico. Los mismos se han producido específicamente en l</p><span class="card__link">Leer más →</span></a></li>
+<li class="card card--article"><a class="card__inner" href="/2019/03/terremoto-sacude-puerto-rico.html"><span class="article__media"><img src="https://weathernewspr.files.wordpress.com/2019/03/sin-tc3adtulo.png" alt="" loading="lazy" decoding="async"></span><span class="article__meta">Temblores · <time datetime="2019-03-12">2019-03-12</time></span><h3 class="card__title">Terremoto sacude Puerto Rico</h3><p class="card__text">A eso de las 09:08 de la mañana de hoy se registro un intenso temblor en la Isla de Puerto Rico a 10 kilómetros (6.2 millas) de profundidad muy cerca de la</p><span class="card__link">Leer más →</span></a></li>
+</ul>
+          <nav class="sala-links" aria-label="Más de Terremotos Caribe">
+            <a class="btn btn--primary" href="/terremotos-caribe">Ver todos los artículos de Terremotos Caribe</a>
+            <a class="btn btn--ghost" href="https://www.facebook.com/terremotoscaribe" rel="noopener" target="_blank">Síguenos en Facebook ↗</a>
+          </nav>
+        </section>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container footer__container">
+<nav class="footer__institutional" aria-label="Información del sitio" style="display:flex;flex-wrap:wrap;gap:1rem;margin-block:1.5rem"><a class="footer__link" href="/index.html">Inicio</a><a class="footer__link" href="/articulos.html">Artículos</a><a class="footer__link" href="/radar.html">Radar</a><a class="footer__link" href="/p/acerca-de.html">Acerca de</a><a class="footer__link" href="/p/privacy.html">Privacidad</a><a class="footer__link" href="/p/contacto.html">Contacto</a></nav>
+        <div class="footer__bottom" style="margin-top: 0; border-top: 0">
+          <p class="footer__copy">
+            © <span id="year">2026</span> Fenómenos Media. Todos los
+            derechos reservados.
+          </p>
+          <ul class="footer__social">
+            <li>
+              <a
+                href="https://www.facebook.com/HuracanesCaribe"
+                aria-label="Facebook"
+                target="_blank"
+                rel="noopener"
+                ><ion-icon name="logo-facebook"></ion-icon
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
