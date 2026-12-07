@@ -89,3 +89,112 @@
 .riesgo__fronteras path { fill: none; pointer-events: none; stroke-linejoin: round; stroke-linecap: round; }
 .riesgo__frontera-halo { stroke: #ffffff; stroke-width: 4.2; }
 .riesgo__frontera { stroke: #10243a; stroke-width: 2; }
+
+/* ── Ficha de una división (rediseño 6 dic 2026): banda de nivel, territorio, mosaicos, cifras y días. ── */
+.ficha__banda { display: flex; align-items: center; gap: 1.4rem; margin: .4rem 0 0; padding: 1.4rem 1.6rem; border-radius: 1.2rem;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--nivel) 32%, transparent), color-mix(in srgb, var(--nivel) 8%, transparent));
+  border: 1px solid color-mix(in srgb, var(--nivel) 60%, transparent); }
+.ficha__num { flex: none; display: grid; place-items: center; width: 5.2rem; height: 5.2rem; border-radius: 50%;
+  background: var(--nivel); color: var(--tinta); font-size: 2.8rem; font-weight: 800; box-shadow: 0 0 2rem color-mix(in srgb, var(--nivel) 45%, transparent); }
+.ficha__banda-txt { display: grid; gap: .2rem; }
+.ficha__nivel { font-size: 1.15rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
+.ficha__peligro { font-size: 1.8rem; line-height: 1.2; }
+.ficha__que { font-size: 1.35rem; opacity: .85; }
+
+.ficha__reparto { margin: 1.2rem 0 0; }
+.ficha__reparto-txt { margin: 0 0 .6rem; font-size: 1.35rem; }
+.ficha__territorio { display: flex; height: 1rem; border-radius: 99rem; overflow: hidden; background: rgba(255,255,255,.08); }
+.ficha__territorio span { display: block; height: 100%; }
+
+.ficha__peligros { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; margin: .8rem 0 0; padding: 0; list-style: none; }
+.ficha__pp { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "i n" "i v" "i p"; align-items: center; gap: 0 .8rem;
+  padding: .8rem 1rem; border-radius: 1rem; border: 1px solid rgba(255,255,255,.1); background: rgba(255,255,255,.03); opacity: .7; }
+.ficha__pp.es-activo { opacity: 1; border-color: color-mix(in srgb, var(--nivel) 70%, transparent); background: color-mix(in srgb, var(--nivel) 14%, transparent); }
+.ficha__pp-icono { grid-area: i; font-size: 2.2rem; }
+.ficha__pp-nombre { grid-area: n; font-weight: 700; font-size: 1.4rem; }
+.ficha__pp-nivel { grid-area: v; font-size: 1.25rem; opacity: .85; }
+.ficha__pp.es-activo .ficha__pp-nivel { font-weight: 700; opacity: 1; }
+.ficha__pp-puntual { grid-area: p; font-size: 1.1rem; opacity: .7; }
+.ficha__pronto { margin: .6rem 0 0; font-size: 1.2rem; opacity: .6; }
+
+.ficha__bloque-cifras { display: grid; gap: .8rem; margin: .8rem 0 0; }
+.ficha__cifras { padding: 1.1rem 1.2rem; border-radius: 1rem; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); }
+.ficha__cifras-titulo { margin: 0 0 .6rem; font-size: 1.4rem; }
+.ficha__grande { display: flex; align-items: baseline; flex-wrap: wrap; gap: .3rem .8rem; margin: 0 0 .8rem; }
+.ficha__grande strong { font-size: 2.6rem; line-height: 1; color: #f4c542; }
+.ficha__grande span { font-size: 1.25rem; opacity: .75; }
+.ficha__probs { display: grid; gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.ficha__prob { display: grid; grid-template-columns: 10rem 1fr 4rem; align-items: center; gap: .8rem; font-size: 1.25rem; }
+.ficha__prob strong { text-align: right; }
+.ficha__pista { height: .8rem; border-radius: 99rem; background: rgba(255,255,255,.08); overflow: hidden; }
+.ficha__relleno { display: block; height: 100%; border-radius: 99rem; background: linear-gradient(90deg, #f4c542, #f5a046); }
+.ficha__nada { margin: .5rem 0 0; font-size: 1.2rem; opacity: .65; }
+
+.ficha__dias { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; margin: .8rem 0 0; padding: 0; list-style: none; }
+.ficha__dia { display: grid; gap: .2rem; width: 100%; padding: .8rem .6rem; border-radius: 1rem; cursor: pointer; text-align: center; font: inherit;
+  color: inherit; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.12); border-top: .5rem solid var(--nivel); }
+.ficha__dia[aria-pressed="true"] { background: color-mix(in srgb, var(--nivel) 22%, transparent); border-color: var(--nivel); }
+.ficha__dia-fecha { font-size: 1.15rem; opacity: .75; }
+.ficha__dia strong { font-size: 1.3rem; }
+.ficha__dia:focus-visible { outline: 2px solid #f4c542; outline-offset: 2px; }
+@media (max-width: 420px) { .ficha__peligros { grid-template-columns: 1fr; } }
+
+/* ── Hora a hora (serie cada 6 horas de la división elegida; 6 dic 2026). ── */
+.serie { margin-top: 1.8rem; padding: 1.8rem 2rem; border-radius: 1.4rem; border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.03); }
+.serie[hidden] { display: none; }
+.serie__titulo { margin: 0; font-size: 2rem; }
+.serie__sub { margin: .3rem 0 1.2rem; font-size: 1.3rem; opacity: .7; }
+.serie__vacio { margin: 0; opacity: .75; }
+.serie__marco { overflow-x: auto; }
+.serie__svg { display: block; width: 100%; min-width: 64rem; height: auto; font-family: inherit; }
+.serie__dia { fill: #f4c542; font-size: 13px; font-weight: 700; text-transform: capitalize; }
+.serie__hora { fill: rgba(255,255,255,.6); font-size: 11px; }
+.serie__sep { stroke: rgba(255,255,255,.25); stroke-dasharray: 3 3; }
+.serie__ahora { stroke: #ff6b6b; stroke-width: 2; }
+.serie__ahora-txt { fill: #ff8a7a; font-size: 11px; font-weight: 700; }
+.serie__fila { cursor: pointer; outline: none; }
+.serie__fila-txt { fill: #fff; font-size: 14px; font-weight: 600; }
+.serie__fila.es-sel .serie__fila-txt { fill: #f4c542; }
+.serie__fila:focus-visible .serie__fila-txt { text-decoration: underline; }
+.serie__celda { stroke: rgba(0,0,0,.15); }
+.serie__celda.es-pasado { opacity: .45; }
+.serie__celda-txt { font-size: 11px; font-weight: 700; pointer-events: none; }
+.serie__leyenda { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; margin: .8rem 0 0; padding: 0; list-style: none; font-size: 1.2rem; opacity: .85; }
+.serie__leyenda li { display: inline-flex; align-items: center; gap: .4rem; }
+.serie__muestra { width: 1.2rem; height: 1.2rem; border-radius: .3rem; border: 1px solid rgba(0,0,0,.25); }
+.serie__leyenda-nota { flex-basis: 100%; opacity: .75; }
+.serie__pestanas { display: flex; flex-wrap: wrap; gap: .6rem; margin: 2rem 0 1rem; }
+.serie__pestana { font: inherit; font-size: 1.35rem; cursor: pointer; color: inherit; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.15); border-radius: 99rem; padding: .5rem 1.3rem; }
+.serie__pestana[aria-selected="true"] { background: #f4c542; border-color: #f4c542; color: #10243a; font-weight: 700; }
+.serie__detalle { overflow-x: auto; }
+.serie__resumen { margin: 0 0 1rem; font-size: 1.45rem; line-height: 1.45; }
+.serie__rejilla { stroke: rgba(255,255,255,.1); }
+.serie__eje { fill: rgba(255,255,255,.6); font-size: 11px; }
+.serie__eje-titulo { fill: #fff; font-size: 12px; font-weight: 700; }
+.serie__umbral { stroke: #f5a046; stroke-width: 1.5; stroke-dasharray: 6 4; }
+.serie__umbral-txt { fill: #f5a046; font-size: 11px; font-weight: 600; }
+.serie__extremo { stroke: #e0524b; stroke-width: 1.5; stroke-dasharray: 2 4; }
+.serie__extremo-txt { fill: #ff7b73; font-size: 11px; font-weight: 600; }
+.serie__bigote { stroke: rgba(255,255,255,.7); stroke-width: 1.5; }
+.serie__iqr { stroke: rgba(0,0,0,.35); }
+.serie__caja.es-pasado { opacity: .4; }
+.serie__mediana { fill: none; stroke: #fff; stroke-width: 2; }
+.serie__punto { fill: #fff; stroke: #10243a; stroke-width: 1.5; }
+.serie__barra-txt { fill: rgba(255,255,255,.85); font-size: 10.5px; font-weight: 600; }
+.serie__ayuda { margin: .8rem 0 0; font-size: 1.2rem; opacity: .65; }
+
+/* Ficha debajo del mapa, a todo lo ancho y sin barra de desplazamiento propia; en pantallas anchas, en dos columnas. */
+.riesgo__grid.es-ficha { grid-template-columns: 1fr; }
+.riesgo__grid.es-ficha .riesgo__panel { max-height: none; overflow: visible; padding: 2rem 2.4rem; }
+@media (min-width: 900px) {
+  .riesgo__grid.es-ficha .ficha { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 3.2rem; align-items: start; }
+  .riesgo__grid.es-ficha .ficha > * { grid-column: 1; }
+  .riesgo__grid.es-ficha .ficha > .ficha__col-der { grid-column: 2; grid-row: 1 / span 20; }
+}
+/* El mapa siempre grande, a todo lo ancho; la lista o la ficha, debajo (no cambia de tamaño al tocar una zona). */
+.riesgo__grid { grid-template-columns: 1fr; }
+.riesgo__panel { max-height: none; overflow: visible; }
+.riesgo__lista { grid-template-columns: repeat(auto-fill, minmax(26rem, 1fr)); gap: .4rem 1rem; }
+/* Fronteras de país más sutiles (6 dic 2026). */
+.riesgo__frontera-halo { stroke: rgba(255,255,255,.45); stroke-width: 2.2; }
+.riesgo__frontera { stroke: rgba(16,36,58,.7); stroke-width: 1.1; }

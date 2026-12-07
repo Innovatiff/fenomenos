@@ -109,14 +109,29 @@ function renderizar(ul, paises, salaDe) {
   titular.className = 'ahora__titular';
   titular.textContent = texto.charAt(0).toUpperCase() + texto.slice(1);
 
+  // Cuándo: el momento del día en que suele darse (frío de madrugada, calor por la tarde) y la ventana en la hora del visitante.
+  const fmtHora = new Intl.DateTimeFormat('es', { weekday: 'short', hour: 'numeric', hour12: true });
+  const hora = t => fmtHora.format(new Date(t)).replace(/\./g, '').replace(/\s?a\s?m$/i, ' a. m.').replace(/\s?p\s?m$/i, ' p. m.');
+  const diaTxt = d => d === hoyISO ? 'hoy' : d === mananaISO ? 'mañana' : `el ${DIA_LARGO[new Date(d + 'T12:00:00Z').getUTCDay()]}`;
+  const MOMENTO = { frio: 'de madrugada y al amanecer', calor: 'a mediodía y por la tarde' };
+  const horario = e => {
+    const cuandoDia = diaTxt(e.dia);
+    const momento = MOMENTO[e.tipo] || (/helada/i.test(e.evento) ? MOMENTO.frio : '');
+    // El gran ensamble publica viento, calor y frío en días de 00Z a 00Z: si el evento no trae su ventana, es esa.
+    if (!e.inicio && ['viento', 'calor', 'frio'].includes(e.tipo)) e = { ...e, inicio: `${e.dia}T00:00Z`, fin: new Date(Date.parse(`${e.dia}T00:00Z`) + 24 * H).toISOString() };
+    const ventanaTxt = e.inicio && e.fin ? `${hora(Date.parse(e.inicio)).replace(/^./, c => c.toUpperCase())} → ${hora(Date.parse(e.fin))} (tu hora)` : '';
+    const base = momento ? `${cuandoDia.charAt(0).toUpperCase() + cuandoDia.slice(1)}, sobre todo ${momento}` : `${cuandoDia.charAt(0).toUpperCase() + cuandoDia.slice(1)}`;
+    return momento ? base : ventanaTxt || base;
+  };
   // 3 tarjetas.
   const tarjetas = document.createElement('li');
-  tarjetas.className = 'ahora__tarjetas';
+  tarjetas.className = `ahora__tarjetas ahora__tarjetas--${Math.min(todos.length, 3)}`;
   tarjetas.innerHTML = todos.slice(0, 3).map(e => `<a class="tarjeta" data-nivel="${e.nivel}" href="${enlace(e)}">
       <span class="tarjeta__pais"><span class="tarjeta__bandera" role="img" aria-label="Bandera de ${e.p.pais_frase ? 'EE. UU.' : e.p.pais}">${e.p.bandera}</span>${e.p.pais}</span>
       <span class="tarjeta__evento">${e.icono} ${e.evento} <em class="pais__nivel" data-nivel="${e.nivel}">${NIVEL_TXT[e.nivel]}</em></span>
       <span class="tarjeta__dato">${e.riesgo ? (e.tipo === 'lluvia' ? `Nivel ${e.riesgo} de 6 (PLS)${e.probabilidad != null ? ` · ${e.probabilidad} % de ${e.condicion}` : ''}` : `Nivel ${e.riesgo} de 6${e.condicion ? ` · ${e.condicion}` : ''}`) : `${e.calibrada ? '≈ ' : ''}${e.probabilidad} % de ${e.condicion}`}</span>
-      <span class="tarjeta__cuando">${e.dia === hoyISO ? 'Hoy' : e.dia === mananaISO ? 'Mañana' : dia(e.dia)} · ${e.ciudad}</span></a>`).join('');
+      <span class="tarjeta__cuando">🕒 ${horario(e)}</span>
+      <span class="tarjeta__donde">📍 ${e.ciudad}</span></a>`).join('');
 
   // Todos los eventos, agrupados por evento y nivel (desplegable).
   const nPaises = new Set(todos.map(e => e.p.pais)).size;
@@ -204,7 +219,7 @@ function renderizar(ul, paises, salaDe) {
     anuncio.innerHTML = `<span class="ahora__anuncio-icono" aria-hidden="true">✓</span><span class="ahora__anuncio-texto"><strong>Sin peligros inminentes</strong>` +
       `<span>El gran ensamble no ve eventos significativos en ${zonaActual === 'usa' ? 'Estados Unidos' : 'el Caribe, Centroamérica ni México'} en las próximas 24 horas. Abajo, el riesgo de los próximos días.</span></span>`;
   }
-  ul.replaceChildren(...(todos.length ? [titular, tarjetas] : [anuncio]), ...(todos.length > 3 ? [resto] : []), lista);  // riesgos al final, separados
+  ul.replaceChildren(...(todos.length ? [tarjetas] : [anuncio]), ...(todos.length > 3 ? [resto] : []), lista);  // riesgos al final, separados
 }
 
 

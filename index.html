@@ -50,9 +50,9 @@
     <script defer src="js/hero-hurricane.js"></script>
     <script defer src="js/region-cards.js"></script>
     <script type="module" src="js/index-articles.js"></script>
-    <script type="module" src="js/portada.js?v=20261207u"></script>
+    <script type="module" src="js/portada.js?v=20261208c"></script>
     <script src="js/analytics.js" defer></script>
-<link rel="stylesheet" href="css/portada.css?v=20261207t" />
+<link rel="stylesheet" href="css/portada.css?v=20261208b" />
 <link rel="canonical" href="https://fenomenosmedia.org/" />
 </head>
 
@@ -398,14 +398,15 @@
         <div class="container">
             <div class="ahora">
               <p class="alarma" id="ahora-titulo"><span class="alarma__luz" aria-hidden="true"></span>Monitoreo de peligros en tiempo real</p>
-              <h2 class="inminentes__titulo" id="ahora-modelos">Peligros inminentes</h2>
-              <p class="inminentes__sub"><strong>Próximas 24 horas</strong> <span class="inminentes__que">Combinamos más de 100 escenarios de los modelos de NOAA y del Centro Europeo para estimar qué tan probable es cada peligro.</span> <span class="inminentes__hora" id="ahora-actualizado" hidden></span></p>
-              <button type="button" class="alertas-btn" disabled aria-disabled="true" title="Muy pronto"><ion-icon name="notifications-outline" aria-hidden="true"></ion-icon>Recibir alertas en tiempo real<small>Próximamente</small></button>
+              <p class="inminentes__sub"><strong>Próximas 24 horas</strong><span class="inminentes__hora" id="ahora-actualizado" hidden></span><a class="inminentes__info" href="peligros-inminentes.html" title="Cómo funcionan los peligros inminentes" aria-label="Cómo funcionan los peligros inminentes"><ion-icon name="information-circle-outline" aria-hidden="true"></ion-icon></a></p>
+              <h2 class="inminentes__titulo" id="ahora-modelos">Peligro inminente</h2>
               <div class="ahora__pestanas" role="tablist" aria-label="Región">
                 <button type="button" role="tab" id="pestana-caribe" data-zona="caribe" aria-selected="true" aria-controls="ahora-paises">Caribe · Centroamérica · México</button>
                 <button type="button" role="tab" id="pestana-usa" data-zona="usa" aria-selected="false" aria-controls="ahora-paises">Estados Unidos</button>
+                <button type="button" class="alertas-btn" disabled aria-disabled="true" title="Recibir alertas en tiempo real · próximamente" aria-label="Recibir alertas en tiempo real (próximamente)"><ion-icon name="notifications-outline" aria-hidden="true"></ion-icon></button>
               </div>
               <ul class="ahora__paises" id="ahora-paises" role="tabpanel" aria-label="Peligros inminentes en las próximas 24 horas"></ul>
+              <p class="inminentes__que">Combinamos más de 100 escenarios de los modelos de NOAA y del Centro Europeo para estimar qué tan probable es cada peligro.</p>
 
         </div>
       </section>

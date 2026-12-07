@@ -1623,3 +1623,11 @@
 .sala-guia__fuentes a { color: #f4c542; }
 .sala-guia__nota { margin: 1.6rem 0 0; font-size: 1.2rem; color: rgba(255,255,255,.55); }
 @media (max-width: 720px) { .sala-guia { padding: 1.8rem; } .sala-guia__cols { grid-template-columns: 1fr; } .sala-guia__temporadas > div { grid-template-columns: 8.4rem 1fr; } }
+
+/* Lluvia observada en las salas: resumen en una línea y el mapa plegado hasta «Ver mapa» (6 dic 2026). */
+.obs-resumen { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem 1.6rem; margin-top: 1rem;
+  padding: 1.2rem 1.6rem; border-radius: 1.2rem; border: 1px solid rgba(255,255,255,.12); background: rgba(255,255,255,.035); }
+.obs-resumen .obs-status { margin: 0; }
+.obs-ver { font: inherit; font-size: 1.4rem; font-weight: 700; cursor: pointer; color: #10243a; background: #f4c542; border: 0; border-radius: 99rem; padding: .7rem 1.6rem; }
+.obs-ver[aria-expanded="true"] { background: transparent; color: #f4c542; border: 1px solid #f4c542; }
+.obs-ver:focus-visible { outline: 2px solid #f4c542; outline-offset: 2px; }

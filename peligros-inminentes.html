@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000b33" />
+    <meta
+      name="description"
+      content="Qué son los Peligros inminentes de Fenómenos Media: avisos automáticos de lluvia, viento, calor y frío para las próximas 24 horas, cómo se calculan y cómo leer sus niveles."
+      id="meta-description"
+    />
+
+    <title>Peligros inminentes: cómo funcionan | Fenómenos Media</title>
+    <link rel="canonical" href="https://fenomenosmedia.org/peligros-inminentes">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Fenómenos Media">
+    <meta property="og:locale" content="es_419">
+    <meta property="og:title" content="Peligros inminentes: cómo funcionan | Fenómenos Media">
+    <meta property="og:description" content="Qué son los Peligros inminentes de Fenómenos Media: avisos automáticos de lluvia, viento, calor y frío para las próximas 24 horas, cómo se calculan y cómo leer sus niveles.">
+    <meta property="og:url" content="https://fenomenosmedia.org/peligros-inminentes">
+    <meta property="og:image" content="https://fenomenosmedia.org/img/logo.png">
+    <meta property="og:image:width" content="826">
+    <meta property="og:image:height" content="826">
+    <meta property="og:image:alt" content="Logo de Fenómenos Media">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="img/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/articles.css" />
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.4.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.4.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script defer src="js/script.js"></script>
+    <script src="js/analytics.js" defer></script>
+
+<link rel="stylesheet" href="/css/brand.css" />
+<style>
+  .pi .post__body{max-width:68rem}
+  .pi-pasos{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1rem;margin:0 0 3rem;padding:0;list-style:none}
+  .pi-pasos li{display:grid;gap:.4rem;padding:1.6rem;border-radius:1.4rem;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}
+  .pi-pasos__icono{font-size:2.8rem}
+  .pi-pasos strong{font-size:1.7rem}
+  .pi-pasos span:last-child{font-size:1.4rem;opacity:.8;line-height:1.45}
+  .pi-niveles{display:grid;gap:.6rem;margin:1rem 0 1.4rem;padding:0;list-style:none}
+  .pi-niveles li{display:flex;align-items:center;gap:1.2rem;padding:1rem 1.4rem;border-radius:1rem;border-left:.6rem solid var(--c);background:color-mix(in srgb,var(--c) 12%,transparent)}
+  .pi-niveles b{min-width:12rem;font-size:1.6rem;color:var(--c)}
+  .pi-niveles span{font-size:1.4rem;opacity:.85}
+  .pi-peligros{display:flex;flex-wrap:wrap;gap:.8rem;margin:1rem 0 0;padding:0;list-style:none}
+  .pi-peligros li{display:inline-flex;align-items:center;gap:.6rem;padding:.8rem 1.4rem;border-radius:99rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);font-size:1.45rem}
+  .pi-peligros span{font-size:1.9rem}
+  .pi-peligros small{font-size:1.15rem;opacity:.65}
+  .pi-peligros .es-pronto{opacity:.55}
+  .pi-aviso{display:grid;gap:.5rem;margin:3rem 0 0;padding:1.6rem 1.8rem;border-radius:1.4rem;background:rgba(245,160,70,.1);border:1px solid rgba(245,160,70,.45)}
+  .pi-aviso strong{font-size:1.6rem;color:#f5a046}
+  .pi-aviso span{font-size:1.4rem;line-height:1.5}
+</style>
+</head>
+
+  <body>
+    <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;pointer-events:none">
+      <defs>
+        <filter id="wordmark-white" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+          <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -0.2126 -0.7152 -0.0722 0 1" />
+          <feComponentTransfer><feFuncA type="linear" slope="1.2" /></feComponentTransfer>
+          <feComposite in2="SourceAlpha" operator="in" />
+        </filter>
+      </defs>
+    </svg>
+    <a href="#contenido" class="skip-link">Ir al contenido</a>
+
+    <!-- ══════════════════════════════ HEADER ══════════════════════════════ -->
+    <header class="header">
+      <div class="header__container">
+        <a href="index.html" class="header__left">
+          <img
+            src="img/logo.png"
+            alt=""
+            class="header__logo"
+            width="44"
+            height="44"
+          />
+          <span class="header__wordmark"><span class="header__wordmark-name" aria-label="Fenómenos"><span aria-hidden="true">Fen</span><img class="header__wordmark-spiral" src="/img/regions/huracanes.png" alt="" width="32" height="32" /><span aria-hidden="true">menos</span></span><span class="header__wordmark-media">Media</span></span>
+        </a>
+
+        <div class="header__right">
+          <nav class="header__nav" aria-label="Navegación principal">
+            <a href="articulos.html" class="header__nav--links">Artículos</a>
+
+            <!-- «Datos y mapas» oculto hasta que sus páginas estén listas; quita `hidden` para reactivarlo -->
+            <div class="header__nav--box" hidden>
+              <button
+                class="header__nav--links header__nav--products"
+                aria-expanded="false"
+                aria-controls="dropdown-datos"
+              >
+                Datos y mapas
+                <ion-icon
+                  class="header__nav--icon"
+                  name="chevron-down-outline"
+                ></ion-icon>
+              </button>
+
+              <div class="products__dropdown hidden" id="dropdown-datos">
+                <div class="products__dropdown--container">
+                  <span class="products__dropdown--heading">Herramientas</span>
+                  <div class="products__dropdown--links">
+                    <a href="proximamente.html" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="map-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Mapas de análisis</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >Capas sinópticas y de riesgo, actualizadas.</span
+                        >
+                      </span>
+                    </a>
+
+                    <a href="/radar/full/" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="radio-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Radares del Caribe</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >Lluvia y tormentas en tiempo real.</span
+                        >
+                      </span>
+                    </a>
+
+                    <a href="proximamente.html" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="earth-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Pronóstico regional</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >El panorama del Caribe y las Américas.</span
+                        >
+                      </span>
+                    </a>
+
+                    <a href="proximamente.html" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="locate-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Pronósticos locales</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >El tiempo en tu país y tu zona.</span
+                        >
+                      </span>
+                    </a>
+
+                    <a href="proximamente.html" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="layers-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Modelo europeo interactivo</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >Explora el ECMWF capa por capa.</span
+                        >
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="index.html#cobertura" class="header__nav--links">Cobertura</a>
+            <a href="index.html#comunidad" class="header__nav--links">Comunidad</a>
+          </nav>
+
+          <div class="header__right--right">
+            <div class="header__right--sep" aria-hidden="true"></div>
+            <div class="header__right--start-back">
+              <a href="app.html" class="header__right--start"
+                >Lanzar app</a
+              >
+            </div>
+          </div>
+
+          <button
+            class="header__burger"
+            id="burger"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Abrir menú"
+          >
+            <span class="header__burger--bar"></span>
+            <span class="header__burger--bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ═══════════════════════════ PHONE NAV ═══════════════════════════ -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="mobile-nav__backdrop" data-close></div>
+
+      <div class="mobile-nav__panel">
+        <div class="mobile-nav__inner">
+          <nav aria-label="Navegación móvil">
+            <a href="articulos.html" class="mobile-nav__link">Artículos</a>
+
+            <!-- «Datos y mapas» oculto hasta que sus páginas estén listas; quita `hidden` para reactivarlo -->
+            <div class="mobile-nav__group" hidden>
+              <button
+                class="mobile-nav__link mobile-nav__toggle"
+                aria-expanded="false"
+              >
+                Datos y mapas
+                <ion-icon name="chevron-down-outline"></ion-icon>
+              </button>
+              <div class="mobile-nav__sub">
+                <div>
+                  <a href="proximamente.html" class="mobile-nav__sub--link"
+                    ><ion-icon name="map-outline"></ion-icon>Mapas de análisis</a
+                  >
+                  <a href="/radar/full/" class="mobile-nav__sub--link"
+                    ><ion-icon name="radio-outline"></ion-icon>Radares del
+                    Caribe</a
+                  >
+                  <a href="proximamente.html" class="mobile-nav__sub--link"
+                    ><ion-icon name="earth-outline"></ion-icon>Pronóstico
+                    regional</a
+                  >
+                  <a href="proximamente.html" class="mobile-nav__sub--link"
+                    ><ion-icon name="locate-outline"></ion-icon>Pronósticos
+                    locales</a
+                  >
+                  <a href="proximamente.html" class="mobile-nav__sub--link"
+                    ><ion-icon name="layers-outline"></ion-icon>Modelo europeo
+                    interactivo</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <a href="index.html#cobertura" class="mobile-nav__link">Cobertura</a>
+            <a href="index.html#comunidad" class="mobile-nav__link">Comunidad</a>
+          </nav>
+
+          <div class="mobile-nav__cta">
+            <div class="btn__back">
+              <a href="app.html" class="btn btn--primary"
+                >Lanzar app</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+
+    <main id="contenido" class="post-page sala">
+      <div class="post-shell">
+        <header class="post__head">
+          <p class="sala__eyebrow">Cómo funciona</p>
+          <h1 class="heading__primary post__title">Peligros inminentes</h1>
+          <p class="post__excerpt">Lo que necesitas saber en un minuto.</p>
+        </header>
+
+        <article class="post sala-guide pi">
+          <div class="post__body">
+            <ul class="pi-pasos">
+              <li><span class="pi-pasos__icono">⏱️</span><strong>Solo las próximas 24 horas</strong><span>De ahora hasta mañana a esta misma hora.</span></li>
+              <li><span class="pi-pasos__icono">🤖</span><strong>Automático</strong><span>Lo calculan los modelos de NOAA y del Centro Europeo, más de 100 escenarios a la vez.</span></li>
+              <li><span class="pi-pasos__icono">🔄</span><strong>Se actualiza solo</strong><span>Varias veces al día. Arriba ves cuándo fue la última vez.</span></li>
+            </ul>
+
+            <h2 class="post__heading">¿Qué tan probable es?</h2>
+            <p class="post__text">Cada tarjeta dice qué tan seguro está el pronóstico:</p>
+            <ul class="pi-niveles">
+              <li style="--c:#9aa6bf"><b>Atención</b><span>1 de cada 5 escenarios</span></li>
+              <li style="--c:#fcd05a"><b>Posible</b><span>2 de cada 5 escenarios</span></li>
+              <li style="--c:#f5a046"><b>Probable</b><span>3 de cada 5 escenarios</span></li>
+              <li style="--c:#e0524b"><b>Muy probable</b><span>4 de cada 5 escenarios o más</span></li>
+            </ul>
+            <p class="post__text">A veces verás también <strong>«Nivel 2 de 6»</strong>: es la escala de las salas, que junta la probabilidad con la fuerza del evento. 1 es lo más leve y 6 lo más extremo.</p>
+
+            <h2 class="post__heading">¿Qué peligros vigila?</h2>
+            <ul class="pi-peligros">
+              <li><span>🌧️</span><b>Lluvia fuerte</b></li>
+              <li><span>💨</span><b>Viento y ráfagas</b></li>
+              <li><span>🌡️</span><b>Calor</b><small>más de 35 °C</small></li>
+              <li><span>🥶</span><b>Frío y helada</b></li>
+              <li><span>❄️</span><b>Nieve</b><small>solo EE. UU.</small></li>
+              <li class="es-pronto"><span>⛈️</span><b>Tormentas severas</b><small>pronto</small></li>
+              <li class="es-pronto"><span>🌊</span><b>Oleaje y costas</b><small>pronto</small></li>
+            </ul>
+
+            <h2 class="post__heading">¿Y si no hay nada?</h2>
+            <p class="post__text">Verás un aviso verde: <strong>«Sin peligros inminentes»</strong>. Más abajo en la portada sigue el riesgo de los próximos días.</p>
+
+            <div class="pi-aviso">
+              <strong>⚠️ No es un aviso oficial</strong>
+              <span>Es un cálculo automático, sin revisión de un meteorólogo. Viento, calor y frío están en prueba. Para alertas, sigue siempre al servicio meteorológico y a la protección civil de tu país.</span>
+            </div>
+          </div>
+          <p class="sala-guide__note">🔔 Pronto podrás recibir estos avisos en tu teléfono.</p>
+        </article>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container footer__container">
+<nav class="footer__institutional" aria-label="Información del sitio" style="display:flex;flex-wrap:wrap;gap:1rem;margin-block:1.5rem"><a class="footer__link" href="/index.html">Inicio</a><a class="footer__link" href="/articulos.html">Artículos</a><a class="footer__link" href="/radar.html">Radar</a><a class="footer__link" href="/p/acerca-de.html">Acerca de</a><a class="footer__link" href="/p/privacy.html">Privacidad</a><a class="footer__link" href="/p/contacto.html">Contacto</a></nav>
+        <div class="footer__bottom" style="margin-top: 0; border-top: 0">
+          <p class="footer__copy">
+            © <span id="year">2026</span> Fenómenos Media. Todos los
+            derechos reservados.
+          </p>
+          <ul class="footer__social">
+            <li>
+              <a
+                href="https://www.facebook.com/HuracanesCaribe"
+                aria-label="Facebook"
+                target="_blank"
+                rel="noopener"
+                ><ion-icon name="logo-facebook"></ion-icon
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

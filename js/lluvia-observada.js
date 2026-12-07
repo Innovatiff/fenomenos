@@ -2,7 +2,8 @@
  *
  * Los mapas vienen terminados del Laboratorio (mapa base, lluvia, escala y marca): aquí solo se eligen y se muestran.
  * · Página completa: <div id="obs-app"> en lluvia-observada.html (región, 24/48/72 h y días).
- * · Bloque de sala: <section data-obs-region="caribbean|mexico|united_states"> con el último mapa de 24 h.
+ * · Bloque de sala: <section data-obs-region="caribbean|mexico|united_states">: últimas 6 y 12 h y 24/48/72 h; el mapa
+ *   queda plegado hasta que se pulsa «Ver mapa».
  */
 (() => {
   "use strict";
@@ -46,31 +47,51 @@
     const region = section.dataset.obsRegion;
     const views = (section.dataset.obsSalas || "").split(",").filter(Boolean);
     const slot = section.querySelector("[data-obs-slot]");
-    let idx;
-    try { idx = await loadIndex(); } catch { return; }
-    const st = { view: views[0], period: "24" };
-    const itemFor = () => list(idx, st.period, region).find((it) => it.salas && it.salas[st.view]);
-    if (!list(idx, "24", region).some((it) => it.salas && it.salas[views[0]])) return;
+    let idx = null;
+    try { idx = await loadIndex(); } catch { /* sin índice diario: quedan las últimas 6 y 12 h */ }
+    const hayDiario = !!idx && list(idx, "24", region).some((it) => it.salas && it.salas[views[0]]);
+    const hayReciente = !!(await loadAhora(region, "6"));
+    if (!hayDiario && !hayReciente) return;
+    // Por defecto: lo más reciente. La imagen queda plegada hasta que la persona pulse «Ver mapa».
+    const st = { view: views[0], period: hayReciente ? "6" : "24", abierto: false };
+    const periodos = [...(hayReciente ? RECIENTES : []), ...(hayDiario ? PERIODS : [])];
     const pill = (label, active, onclick) => el("button", { type: "button", class: "obs-pill" + (active ? " is-active" : ""), "aria-pressed": String(active), onclick }, label);
-    function draw() {
-      const item = itemFor();
+    const etiqueta = (p) => (RECIENTES.includes(p) ? `Últimas ${p} h` : `${p} h`);
+    async function draw() {
+      const reciente = RECIENTES.includes(st.period);
       const controls = el("div", { class: "obs-controls" },
-        views.length > 1 ? el("div", { class: "obs-group", role: "group", "aria-label": "Zona" },
+        !reciente && views.length > 1 ? el("div", { class: "obs-group", role: "group", "aria-label": "Zona" },
           ...views.map((v) => pill(SALA_NAMES[v] || v, v === st.view, () => { st.view = v; draw(); }))) : null,
         el("div", { class: "obs-group", role: "group", "aria-label": "Acumulado" },
-          ...PERIODS.map((p) => pill(`${p} h`, p === st.period, () => { st.period = p; draw(); }))));
-      if (!item) { slot.replaceChildren(controls, el("p", { class: "obs-status" }, `Todavía no hay mapa de ${st.period} h para esta zona.`)); return; }
-      const src = BASE + item.salas[st.view];
-      slot.replaceChildren(controls,
-        el("figure", { class: "obs-figure obs-figure--sala" },
-          el("a", { href: src, target: "_blank", rel: "noopener" },
-            el("img", { src, alt: `Lluvia observada en ${st.period} h, ${SALA_NAMES[st.view]}, hasta el ${fecha(item.valid_end)} a las 12Z, con el valor en las ciudades principales`, loading: "lazy", decoding: "async", class: "obs-figure__img" })),
-          el("figcaption", { class: "obs-figure__caption" },
-            `${st.period} h hasta el ${fecha(item.valid_end)} · ${hora(item.valid_start)} → ${hora(item.valid_end)} UTC. `,
-            el("a", { href: `lluvia-observada.html?region=${region}&horas=${st.period}` }, "Ver más días y toda la región →")),
-          el("p", { class: "obs-update" }, "Cada día nuevo aparece esa misma noche, hacia las 11 p. m. – 12 a. m. hora de República Dominicana y Puerto Rico, con la lluvia del día que terminó a las 8:00 a. m.")));
+          ...periodos.map((p) => pill(etiqueta(p), p === st.period, () => { st.period = p; draw(); }))));
+      let src, alt, resumen, caption;
+      if (reciente) {
+        const it = await loadAhora(region, st.period);
+        if (!it) { slot.replaceChildren(controls, el("p", { class: "obs-status" }, `El mapa de las últimas ${st.period} h no está al día en este momento.`)); return; }
+        src = `${BASE}${it.web_image}?t=${encodeURIComponent(it.generated_at)}`;
+        alt = `Lluvia observada en las últimas ${st.period} horas, ${REGIONS[region]}`;
+        const t = it.source_times || {};
+        resumen = `Últimas ${st.period} h · máximo ${Math.round(it.max ?? 0)} mm · radar hasta ${t.mrms ? horaLocal(t.mrms) : "—"} · satélite hasta ${t.imerg_early ? horaLocal(t.imerg_early) : "—"} (hora de RD)`;
+        caption = el("figcaption", { class: "obs-figure__caption" }, "Radar NOAA MRMS donde hay cobertura y satélite NASA IMERG en el resto. Se renueva cada 10 minutos. ",
+          el("a", { href: `lluvia-observada.html?region=${region}&horas=${st.period}` }, "Abrir en grande →"));
+      } else {
+        const item = list(idx, st.period, region).find((it) => it.salas && it.salas[st.view]);
+        if (!item) { slot.replaceChildren(controls, el("p", { class: "obs-status" }, `Todavía no hay mapa de ${st.period} h para esta zona.`)); return; }
+        src = BASE + item.salas[st.view];
+        alt = `Lluvia observada en ${st.period} h, ${SALA_NAMES[st.view]}, hasta el ${fecha(item.valid_end)} a las 12Z, con el valor en las ciudades principales`;
+        resumen = `${st.period} h hasta el ${fecha(item.valid_end)} · ${hora(item.valid_start)} → ${hora(item.valid_end)} UTC`;
+        caption = el("figcaption", { class: "obs-figure__caption" }, "Cada día nuevo aparece esa misma noche, con la lluvia del día que terminó a las 8:00 a. m. ",
+          el("a", { href: `lluvia-observada.html?region=${region}&horas=${st.period}` }, "Ver más días y toda la región →"));
+      }
+      const boton = el("button", { type: "button", class: "obs-ver", "aria-expanded": String(st.abierto),
+        onclick: () => { st.abierto = !st.abierto; draw(); } }, st.abierto ? "Ocultar mapa ▴" : "Ver mapa ▾");
+      const fila = el("div", { class: "obs-resumen" }, el("p", { class: "obs-status" }, resumen), boton);
+      const figura = st.abierto ? el("figure", { class: "obs-figure obs-figure--sala" },
+        el("a", { href: src.split("?")[0], target: "_blank", rel: "noopener" },
+          el("img", { src, alt, loading: "lazy", decoding: "async", class: "obs-figure__img" })), caption) : null;
+      slot.replaceChildren(...[controls, fila, figura].filter(Boolean));
     }
-    draw();
+    await draw();
     section.hidden = false;
   }
 

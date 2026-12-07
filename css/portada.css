@@ -377,3 +377,35 @@ a.nivel:hover,a.nivel:focus-visible{transform:scale(1.12);box-shadow:0 0 0 2px v
 .inminentes__que{color:var(--text-2,#c9d2e3)}
 .inminentes__hora{font-size:1.2rem;font-weight:600;padding:.3rem 1rem;border-radius:99rem;background:rgba(127,214,165,.12);color:#7fd6a5;border:.1rem solid rgba(127,214,165,.35)}
 .inminentes__hora[hidden]{display:none}
+/* Cabecera de peligros inminentes, menos cargada: una línea, campana pequeña y explicación abajo. */
+.ahora-seccion .inminentes__sub{gap:.8rem;margin:0 0 1.8rem}
+.ahora-seccion .inminentes__hora{background:none;border:0;padding:0;color:var(--text-3);font-weight:500;font-size:1.3rem}
+.ahora-seccion .inminentes__hora::before{content:"· ";color:var(--text-3)}
+.ahora-seccion .ahora__pestanas{align-items:center}
+.ahora-seccion .alertas-btn{margin:0;padding:0;width:3.6rem;height:3.6rem;justify-content:center;border-style:solid;border-color:var(--line-2);color:#7d88a3}
+.ahora-seccion .inminentes__que{max-width:60rem;margin:1.6rem auto 0;font-size:1.25rem;line-height:1.5;color:var(--text-3);text-align:center}
+/* «Próximas 24 horas · Actualizado…» encima del título, centrado. */
+.ahora-seccion .inminentes__sub{justify-content:center;text-align:center;margin:1rem auto .2rem}
+.ahora-seccion .inminentes__titulo{margin-top:0;margin-bottom:1.8rem}
+.inminentes__info{display:inline-flex;color:var(--text-3);font-size:1.7rem;line-height:1;transition:color .2s}
+.inminentes__info:hover,.inminentes__info:focus-visible{color:#ffd21f}
+/* Las tarjetas se adaptan a cuántas hay: una sola, más ancha y con letra mayor; dos, a media anchura. */
+.ahora-seccion .ahora__tarjetas--1>*{flex-basis:52rem}
+.ahora-seccion .ahora__tarjetas--1 .tarjeta{padding:1.8rem 2.2rem}
+.ahora-seccion .ahora__tarjetas--1 .tarjeta__dato{font-size:1.9rem}
+.ahora-seccion .ahora__tarjetas--2>*{flex-basis:40rem}
+/* Más aire en «Peligro inminente»: título, pestañas y tarjetas. */
+.ahora-seccion .alarma{margin-bottom:2.4rem}
+.ahora-seccion .inminentes__sub{margin:0 auto .6rem}
+.ahora-seccion .inminentes__titulo{margin-bottom:2.8rem}
+.ahora-seccion .ahora__pestanas{margin-bottom:2.8rem}
+.ahora-seccion .ahora__tarjetas{gap:1.8rem}
+.ahora-seccion .inminentes__titulo{margin-bottom:3.2rem}
+.ahora-seccion .ahora__pestanas{margin-bottom:3.6rem}
+.ahora-seccion #ahora-paises{gap:4rem}
+.ahora-seccion .ahora__tarjetas--1 .tarjeta{padding:2.4rem 2.8rem;gap:.9rem}
+/* Título en mayúsculas y con más espacio entre letras. */
+.ahora-seccion .inminentes__titulo{text-transform:uppercase;letter-spacing:.08em;word-spacing:.15em}
+/* Cuándo y dónde, en dos líneas claras. */
+.tarjeta__cuando{font-weight:600;color:#fff}
+.tarjeta__donde{font-size:1.3rem;color:var(--text-2,#c9d3e3)}
