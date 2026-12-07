@@ -7,7 +7,8 @@ const SVGNS = "http://www.w3.org/2000/svg";
    de riesgo 1–6, que son para el día completo (mapa). */
 const PROB_CORTES = [10, 20, 40, 60, 80];
 const PROB_TXT = ["menos de 10 %", "10–20 %", "20–40 %", "40–60 %", "60–80 %", "80 % o más"];
-// Mismos colores que el mapa de riesgo (crema, verde, amarillo, naranja, rojo, morado), por probabilidad del bloque.
+// Probabilidad de pasar el umbral mínimo en el bloque, con los colores del mapa de riesgo (crema, verde, amarillo,
+// naranja, rojo, morado). Ojo: no es el nivel de riesgo; ese va en la banda del día.
 const PCOLOR = ["#f5f0e6", "#7cc47f", "#fcd05a", "#f5a046", "#e0524b", "#c64fae"];
 const PTINTA = ["#10243a", "#10243a", "#10243a", "#10243a", "#ffffff", "#ffffff"];
 const clase = p => PROB_CORTES.filter(c => (p || 0) >= c).length;
@@ -163,9 +164,9 @@ export function dibujarSerie(caja, serie, id, diario = {}) {
   ejeTiempo(sev, top, peligros.length * filaH, true);
 
   const leyenda = el("ul", "serie__leyenda");
-  leyenda.append(el("li", "serie__leyenda-titulo", "Probabilidad en cada bloque:"));
+  leyenda.append(el("li", "serie__leyenda-titulo", "Probabilidad de pasar el umbral mínimo en cada bloque:"));
   PROB_TXT.forEach((t, i) => { const li = el("li"); const m = el("span", "serie__muestra"); m.style.background = PCOLOR[i]; li.append(m, el("span", null, t)); leyenda.append(li); });
-  leyenda.append(el("li", "serie__leyenda-nota", "Cada fila tiene dos partes. Arriba, la banda fina: el nivel de riesgo del día, el mismo del mapa. Debajo, los cuadros de 6 horas: el número es la probabilidad de que pase en ese rato. El nivel del día puede ser más alto que los cuadros: un escenario que lo supera por la tarde y otro que lo supera de noche cuentan los dos para el día, pero cada uno solo en su cuadro. Tormentas: verde desde 40 % y amarillo desde 70 %, porque solo dicen cuántas habrá, no qué tan fuertes. Toca un peligro para ver su detalle."));
+  leyenda.append(el("li", "serie__leyenda-nota", "Cada fila tiene dos partes. Arriba, la banda fina: el nivel de riesgo del día, el mismo del mapa. Debajo, los cuadros de 6 horas: el número es la probabilidad de que pase en ese rato. El color de los cuadros es solo la probabilidad de pasar el umbral mínimo del peligro (por ejemplo, 25 mm en 6 h o 37 km/h), no el nivel de riesgo: el nivel del día combina la probabilidad con la intensidad y el área, así que un cuadro rojo no significa riesgo alto. Además, un escenario que lo supera por la tarde y otro de noche cuentan los dos para el día, pero cada uno solo en su cuadro. Tormentas: verde desde 40 % y amarillo desde 70 %, porque solo dicen cuántas habrá, no qué tan fuertes. Toca un peligro para ver su detalle."));
 
   // ── 2 · Detalle del peligro elegido: distribución de la intensidad + probabilidad. ──
   const pestanas = el("div", "serie__pestanas"); pestanas.setAttribute("role", "tablist");

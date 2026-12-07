@@ -6,7 +6,7 @@
    Laboratorio: lluvia (PLS V0.1) más viento, calor y frío (V0.1-borrador). Tormentas y oleaje aparecen como «pronto» hasta que el Laboratorio
    los publique dentro de cada división como { peligros: { calor: {...}, viento: {...} } }.
    En local se puede apuntar a otra fuente con ?pls_base=outputs/pls-local/ */
-import { cargarSerie, dibujarSerie } from "./sala-serie.js?v=20";
+import { cargarSerie, dibujarSerie } from "./sala-serie.js?v=21";
 const LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname) && new URLSearchParams(location.search).get("pls_base");
 const BASE = LOCAL || "https://150.230.24.24/severe-weather/pls/";
 const DIAS_WEB = 3;
