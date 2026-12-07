@@ -1,5 +1,353 @@
 [
   {
+    "title": "Frío significativo en el norte de México: Chihuahua marca el nivel más alto de la región hoy y Sonora le sigue",
+    "titleHtml": "Frío significativo en el norte de México: Chihuahua marca el nivel más alto de la región hoy y Sonora le sigue",
+    "tags": [
+      "Prevención"
+    ],
+    "categories": [
+      "Fenómenos México"
+    ],
+    "tag": "Prevención",
+    "excerpt": "El sistema automático de riesgo marca frío nivel 3 en Chihuahua y nivel 2 en Sonora este 7 de diciembre. Qué significa y cómo protegerse ante las heladas.",
+    "excerptHtml": "El sistema automático de riesgo marca frío nivel 3 en Chihuahua y nivel 2 en Sonora este 7 de diciembre. Qué significa y cómo protegerse ante las heladas.",
+    "cover": "",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Sistema automático de riesgo por provincia de Fenómenos Media (laboratorio Severe Weather), edición generada el 7 de diciembre de 2026, 15:00 UTC.",
+      "Guías generales de seguridad ante frío del National Weather Service (contexto general de prevención)."
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo que marca el sistema este lunes",
+        "size": "md",
+        "html": "<b>Lo que marca el sistema este lunes</b>"
+      },
+      {
+        "type": "text",
+        "html": "Este lunes 7 de diciembre, el sistema automático de riesgo por provincia que alimenta la sección «Peligro inminente» de Fenómenos Media marca el frío como el peligro dominante de la región México–Centroamérica–Caribe: Chihuahua registra nivel 3 —el más alto de toda la región hoy— y Sonora nivel 2, en la ventana de 24 horas que corre de 12Z a 12Z. El resto de la región está en niveles mínimos: lluvia nivel 1 dispersa y viento nivel 1, sin ninguna otra señal comparable.<br><br>En la escala de riesgo de 1 a 6 de nuestro sistema, un nivel 3 no es una noche fresca más: es frío con capacidad de producir heladas dañinas en zonas altas y afectaciones a personas expuestas, cultivos sensibles y ganado sin resguardo, sobre todo en la sierra chihuahuense."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué el norte de México se enfría tanto en diciembre",
+        "size": "md",
+        "html": "<b>Por qué el norte de México se enfría tanto en diciembre</b>"
+      },
+      {
+        "type": "text",
+        "html": "Tras el paso de los frentes fríos, el norte de México queda bajo masas de aire polar continental. Chihuahua añade dos factores propios: su altitud —gran parte del estado está entre 1.000 y 2.500 metros— y sus noches despejadas y secas, que permiten que el calor del suelo se escape al espacio. El resultado es el enfriamiento radiativo: mínimas que se desploman de madrugada y heladas en valles. Sonora comparte el patrón en su franja norte y serrana."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa para la gente de la sierra y las ciudades",
+        "size": "md",
+        "html": "<b>Qué significa para la gente de la sierra y las ciudades</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Personas: el riesgo principal es la hipotermia en viviendas mal aisladas y el uso inseguro de braseros y calentones de gas en espacios cerrados, causa recurrente de intoxicaciones por monóxido de carbono. Nunca duermas con un brasero encendido en un cuarto sin ventilación.",
+          "Agua y tuberías: las mínimas bajo cero rompen tuberías expuestas; cúbrelas o deja un hilo de agua corriendo en las noches de helada fuerte.",
+          "Campo: cultivos sensibles y ganado joven necesitan resguardo en las madrugadas de helada.",
+          "Carreteras: la niebla de valle y la escarcha en puentes son el peligro silencioso de las primeras horas del día."
+        ],
+        "itemsHtml": [
+          "Personas: el riesgo principal es la hipotermia en viviendas mal aisladas y el uso inseguro de braseros y calentones de gas en espacios cerrados, causa recurrente de intoxicaciones por monóxido de carbono. Nunca duermas con un brasero encendido en un cuarto sin ventilación.",
+          "Agua y tuberías: las mínimas bajo cero rompen tuberías expuestas; cúbrelas o deja un hilo de agua corriendo en las noches de helada fuerte.",
+          "Campo: cultivos sensibles y ganado joven necesitan resguardo en las madrugadas de helada.",
+          "Carreteras: la niebla de valle y la escarcha en puentes son el peligro silencioso de las primeras horas del día."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Contexto general de prevención ante frío extremo",
+        "size": "md",
+        "html": "<b>Contexto general de prevención ante frío extremo</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general (guías estándar del NWS y de protección civil): viste por capas con la capa exterior cortaviento; cubre cabeza y manos; limita el tiempo al aire libre de niños y adultos mayores en la madrugada; y revisa a vecinos ancianos que vivan solos en noches de helada. Si una persona presenta confusión, habla arrastrada o deja de tiritar pese al frío, puede ser hipotermia: es una emergencia médica."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que vigilamos ahora",
+        "size": "md",
+        "html": "<b>Lo que vigilamos ahora</b>"
+      },
+      {
+        "type": "text",
+        "html": "Vigilamos la edición de esta tarde del sistema automático: si el nivel de Chihuahua se mantiene o sube mañana, o si la señal se extiende a Durango y Coahuila, ampliaremos esta cobertura.<br><br>Sigue el monitoreo de tu provincia en la sección «Peligro inminente» de fenomenosmedia.org y en Fenómenos Media en Facebook."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Sistema automático de riesgo por provincia de Fenómenos Media (laboratorio Severe Weather), edición generada el 7 de diciembre de 2026, 15:00 UTC.",
+          "Guías generales de seguridad ante frío del National Weather Service (contexto general de prevención)."
+        ],
+        "itemsHtml": [
+          "<b>Sistema automático de riesgo por provincia de Fenómenos Media (laboratorio Severe Weather), edición generada el 7 de diciembre de 2026, 15:00 UTC.</b>",
+          "<b>Guías generales de seguridad ante frío del National Weather Service (contexto general de prevención).</b>"
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-07T15:53:48.026Z",
+    "publishedAt": "2026-12-07T15:53:48.026Z",
+    "updatedAt": "2026-12-07T15:53:48.026Z",
+    "id": "tYsNSgURBDWciQXcNsq1",
+    "slug": "frio-significativo-en-el-norte-de-mexico-chihuahua-marca-el-nivel-mas-alto-de-la-region-hoy-y-sonora-le-sigue"
+  },
+  {
+    "title": "Tormenta invernal en camino al Pacífico Noroeste y Montana: el índice del WPC anticipa impactos Extremos entre el martes y el miércoles",
+    "titleHtml": "Tormenta invernal en camino al Pacífico Noroeste y Montana: el índice del WPC anticipa impactos Extremos entre el martes y el miércoles",
+    "tags": [
+      "Tormentas invernales"
+    ],
+    "categories": [
+      "Fenómenos USA"
+    ],
+    "tag": "Tormentas invernales",
+    "excerpt": "El WSSI del WPC anticipa impactos Extremos en Washington el martes y en Montana el miércoles por la próxima tormenta invernal. Colorado ya dejó hasta 20 pulgadas.",
+    "excerptHtml": "El WSSI del WPC anticipa impactos Extremos en Washington el martes y en Montana el miércoles por la próxima tormenta invernal. Colorado ya dejó hasta 20 pulgadas.",
+    "cover": "",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Fenómenos Media",
+    "sources": [
+      "WPC / NWS: Winter Storm Severity Index emitido el 7 de diciembre de 2026 (05:15 UTC).",
+      "NWS: listado de avisos en vigor leído el 7 de diciembre de 2026, 08:52 UTC.",
+      "CoCoRaHS vía parte diario de tormentas del 7 de diciembre de 2026."
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "La señal más fuerte del mapa invernal está en el noroeste",
+        "size": "md",
+        "html": "<b>La señal más fuerte del mapa invernal está en el noroeste</b>"
+      },
+      {
+        "type": "text",
+        "html": "Este lunes 7 de diciembre, el Índice de Severidad de Tormentas Invernales (WSSI) del Centro de Predicción Meteorológica (WPC) marca el nivel más alto de su escala —Extremo, 5 de 5— para zonas de Washington el día 2 (martes 8) y de Montana el día 3 (miércoles 9). En la misma ventana de tres días, el índice anticipa impactos Mayores (4 de 5) en áreas pequeñas de Nuevo Hampshire hoy, y de Oregón y Wyoming el miércoles, e impactos Moderados en partes de Nueva York, Maine e Idaho.<br><br>El WSSI no mide solo cuánta nieve cae: combina nieve, hielo y nieve arrastrada por el viento para estimar el impacto real sobre carreteras, servicios y la vida diaria. Un nivel Extremo significa que el WPC espera condiciones en las que viajar puede volverse imposible y los cortes de luz, probables en las zonas señaladas."
+      },
+      {
+        "type": "heading",
+        "text": "Alaska ya está bajo aviso de ventisca",
+        "size": "md",
+        "html": "<b>Alaska ya está bajo aviso de ventisca</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>A las 08:52 UTC de hoy había en vigor un aviso de tormenta invernal y un aviso de ventisca en Alaska, los únicos de su tipo en todo el país a esa hora según el listado del NWS.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Colorado muestra lo que este patrón puede dejar",
+        "size": "md",
+        "html": "<b>Colorado muestra lo que este patrón puede dejar</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Los reportes de nieve de las últimas 24 horas incluyen 20,3 pulgadas cerca de Aspen Park y 19 pulgadas al sur de Evergreen, Colorado, según reportes de la red CoCoRaHS recogidos en el parte de tormentas de hoy.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué el noroeste es vulnerable a estos sistemas",
+        "size": "md",
+        "html": "<b>Por qué el noroeste es vulnerable a estos sistemas</b>"
+      },
+      {
+        "type": "text",
+        "html": "Los sistemas que llegan a Washington y Montana desde el Pacífico traen aire húmedo que, al chocar con aire frío continental y subir por las Cascadas y las Rocosas, descarga nieve intensa en cotas medias y altas. Cuando además sopla viento fuerte, la nieve caída se levanta y la visibilidad cae a casi cero: esa combinación —nieve, hielo y viento— es exactamente la que el WSSI pondera para subir una zona a Mayor o Extremo."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer si estás en Washington, Montana o las Rocosas del norte",
+        "size": "md",
+        "html": "<b>Qué hacer si estás en Washington, Montana o las Rocosas del norte</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Revisa hoy el pronóstico de tu oficina local del NWS y el estado de las carreteras estatales antes de planear viajes del martes y el miércoles.",
+          "Si debes viajar, lleva kit de invierno en el vehículo: manta, agua, linterna, cargador y pala pequeña.",
+          "Carga combustible y baterías: los impactos Extremos incluyen cortes de luz prolongados.",
+          "Evita viajar durante el pico del sistema si tu oficina local emite avisos de tormenta invernal o de ventisca."
+        ],
+        "itemsHtml": [
+          "Revisa hoy el pronóstico de tu oficina local del NWS y el estado de las carreteras estatales antes de planear viajes del martes y el miércoles.",
+          "Si debes viajar, lleva kit de invierno en el vehículo: manta, agua, linterna, cargador y pala pequeña.",
+          "Carga combustible y baterías: los impactos Extremos incluyen cortes de luz prolongados.",
+          "Evita viajar durante el pico del sistema si tu oficina local emite avisos de tormenta invernal o de ventisca."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lo que vigilamos ahora",
+        "size": "md",
+        "html": "<b>Lo que vigilamos ahora</b>"
+      },
+      {
+        "type": "text",
+        "html": "Vigilamos la próxima actualización del WSSI y los primeros avisos de tormenta invernal que emitan las oficinas del NWS de Seattle, Spokane, Great Falls y Missoula. Si el área Extrema se expande o aparecen avisos de ventisca para el territorio continental, publicaremos la actualización el mismo día.<br><br>Sigue la cobertura del invierno en Estados Unidos en Fenómenos USA y Fenómenos Media en Facebook."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "WPC / NWS: Winter Storm Severity Index emitido el 7 de diciembre de 2026 (05:15 UTC).",
+          "NWS: listado de avisos en vigor leído el 7 de diciembre de 2026, 08:52 UTC.",
+          "CoCoRaHS vía parte diario de tormentas del 7 de diciembre de 2026."
+        ],
+        "itemsHtml": [
+          "<b>WPC / NWS: Winter Storm Severity Index emitido el 7 de diciembre de 2026 (05:15 UTC).</b>",
+          "<b>NWS: listado de avisos en vigor leído el 7 de diciembre de 2026, 08:52 UTC.</b>",
+          "<b>CoCoRaHS vía parte diario de tormentas del 7 de diciembre de 2026.</b>"
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-07T15:47:39.178Z",
+    "publishedAt": "2026-12-07T15:47:39.178Z",
+    "updatedAt": "2026-12-07T15:47:39.178Z",
+    "id": "dRNQaaTRhyDTa6GRjZu9",
+    "slug": "tormenta-invernal-en-camino-al-pacifico-noroeste-y-montana-el-indice-del-wpc-anticipa-impactos-extremos-entre-el-martes-y-el-miercoles"
+  },
+  {
+    "title": "El río St. Johns sigue en inundación mayor este lunes en Florida: Sanford y DeLand, sobre sus récords, bajan a ritmo de centímetros",
+    "titleHtml": "El río St. Johns sigue en inundación mayor este lunes en Florida: Sanford y DeLand, sobre sus récords, bajan a ritmo de centímetros",
+    "tags": [
+      "Inundaciones"
+    ],
+    "categories": [
+      "Fenómenos USA"
+    ],
+    "tag": "Inundaciones",
+    "excerpt": "El St. Johns sigue en inundación mayor de Cocoa a Astor este 7 de diciembre: Sanford en 9,04 ft y DeLand en 6,43 ft, sobre sus récords, con descenso muy lento.",
+    "excerptHtml": "El St. Johns sigue en inundación mayor de Cocoa a Astor este 7 de diciembre: Sanford en 9,04 ft y DeLand en 6,43 ft, sobre sus récords, con descenso muy lento.",
+    "cover": "",
+    "footer": "",
+    "footerHtml": "",
+    "sources": [
+      "NOAA / National Water Prediction Service (NWPS): lecturas de los medidores del St. Johns, 7 de diciembre de 2026, 7:30 a. m. ET, y pronósticos de descenso.",
+      "NWS Melbourne: avisos de inundación vigentes para el St. Johns cerca de Sanford y de DeLand."
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Una semana después de la crecida, el río apenas cede",
+        "size": "md",
+        "html": "<b>Una semana después de la crecida, el río apenas cede</b>"
+      },
+      {
+        "type": "text",
+        "html": "Este lunes 7 de diciembre, el río St. Johns continúa en inundación mayor en todo su tramo central de Florida, de Cocoa a Astor, según las lecturas de esta mañana del Servicio Nacional de Predicción de Agua (NWPS) de la NOAA y los avisos de inundación que el Servicio Meteorológico Nacional (NWS) de Melbourne mantiene vigentes hasta nuevo aviso."
+      },
+      {
+        "type": "text",
+        "html": "Los números de las 7:30 de la mañana, hora del este, lo dicen todo: cerca de Sanford, sobre el lago Monroe, el río marcó 9,04 pies; cerca de DeLand marcó 6,43 pies; cerca de Cocoa, 17,46 pies; sobre el lago Harney, 12,25 pies, y en Astor, 4,15 pies. Los cinco medidores están en etapa de inundación mayor."
+      },
+      {
+        "type": "heading",
+        "text": "Sanford y DeLand siguen por encima de sus récords",
+        "size": "md",
+        "html": "<b>Sanford y DeLand siguen por encima de sus récords</b>"
+      },
+      {
+        "type": "text",
+        "html": "Cerca de Sanford, el río creció hasta 9,24 pies el 1 de diciembre, por encima del récord anterior de 8,96 pies. Cerca de DeLand, la crecida llegó a 6,51 pies el 2 de diciembre, superando el récord anterior de 6,33 pies, que databa de octubre de 2022. Una semana después de la crecida, ambos medidores siguen por encima de los niveles que antes eran los más altos jamás registrados en esos puntos. En DeLand, la etapa de inundación mayor comienza a los 5,3 pies."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué el St. Johns baja tan lento",
+        "size": "md",
+        "html": "<b>Por qué el St. Johns baja tan lento</b>"
+      },
+      {
+        "type": "text",
+        "html": "El St. Johns es uno de los ríos más planos de Estados Unidos: recorre unas 310 millas hacia el norte con una caída total de apenas unos 30 pies. Cuando una tormenta lenta deja más de 24 pulgadas de lluvia —como ocurrió sobre la Costa Espacial y el condado de Volusia entre el 17 y el 20 de noviembre, según el conteo del NWS—, ese volumen de agua avanza tramo a tramo, lago a lago. Los lagos anchos —Harney, Monroe, George— funcionan como embalses naturales. Por eso el pronóstico del NWS es de un descenso muy lento: hacia 8,8 pies en Sanford y 6,2 pies en DeLand para principios de la próxima semana, y pasarán varias semanas antes de que DeLand baje de la etapa mayor."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa «inundación mayor» en la práctica",
+        "size": "md",
+        "html": "<b>Qué significa «inundación mayor» en la práctica</b>"
+      },
+      {
+        "type": "text",
+        "html": "En la escala del NWS, la inundación mayor es la categoría más alta de sus etapas fluviales: implica inundación extensa de estructuras y caminos, y evacuaciones posibles en las zonas ribereñas. En DeLand, a los 5,3 pies ya hay inundación mayor de muchas estructuras y marinas a lo largo del río y en el área de la isla Hontoon. En Sanford, a los 9,0 pies el agua se acerca a las zonas bajas del frente lacustre de la ciudad."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer si vives junto al río",
+        "size": "md",
+        "html": "<b>Qué hacer si vives junto al río</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "No cruces caminos inundados, a pie ni en vehículo: la mayoría de las muertes por inundación ocurren en automóviles.",
+          "No retires pertenencias de estructuras inundadas si el agua sigue en contacto con instalaciones eléctricas.",
+          "Documenta daños con fotos fechadas para seguros y ayudas, solo cuando sea seguro entrar.",
+          "Sigue los avisos del NWS de Melbourne y de la gestión de emergencias de tu condado."
+        ],
+        "itemsHtml": [
+          "No cruces caminos inundados, a pie ni en vehículo: la mayoría de las muertes por inundación ocurren en automóviles.",
+          "No retires pertenencias de estructuras inundadas si el agua sigue en contacto con instalaciones eléctricas.",
+          "Documenta daños con fotos fechadas para seguros y ayudas, solo cuando sea seguro entrar.",
+          "Sigue los avisos del NWS de Melbourne y de la gestión de emergencias de tu condado."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lo que vigilamos ahora",
+        "size": "md",
+        "html": "<b>Lo que vigilamos ahora</b>"
+      },
+      {
+        "type": "text",
+        "html": "Vigilamos las lecturas de la tarde del NWS y cualquier cambio en el ritmo de descenso. Si el río acelera su bajada o si un nuevo sistema de lluvia entra en la cuenca, actualizaremos este seguimiento el mismo día.<br><br>¿Te afecta esta inundación o sigues el tiempo severo de tu región? Síguenos en Facebook en Fenómenos Media y Huracanes Caribe para avisos y actualizaciones en tiempo real."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "NOAA / National Water Prediction Service (NWPS): lecturas de los medidores del St. Johns, 7 de diciembre de 2026, 7:30 a. m. ET, y pronósticos de descenso.",
+          "NWS Melbourne: avisos de inundación vigentes para el St. Johns cerca de Sanford y de DeLand."
+        ],
+        "itemsHtml": [
+          "<b>NOAA / National Water Prediction Service (NWPS): lecturas de los medidores del St. Johns, 7 de diciembre de 2026, 7:30 a. m. ET, y pronósticos de descenso.</b>",
+          "<b>NWS Melbourne: avisos de inundación vigentes para el St. Johns cerca de Sanford y de DeLand.</b>"
+        ]
+      }
+    ],
+    "createdAt": "2026-12-07T15:39:05.669Z",
+    "publishedAt": "2026-12-07T15:39:39.011Z",
+    "author": "Fenómenos Media",
+    "status": "published",
+    "updatedAt": "2026-12-07T15:39:39.011Z",
+    "id": "h1RtKKJC6v3F2Hafsbzv",
+    "slug": "el-rio-st-johns-sigue-en-inundacion-mayor-este-lunes-en-florida-sanford-y-deland-sobre-sus-records-bajan-a-ritmo-de-centimetros"
+  },
+  {
     "title": "Perspectiva del lunes: el tiempo severo baja a Marginal en las Carolinas y el sur de Georgia mientras el sistema sale al este",
     "titleHtml": "Perspectiva del lunes: el tiempo severo baja a Marginal en las Carolinas y el sur de Georgia mientras el sistema sale al este",
     "tags": [
