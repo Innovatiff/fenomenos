@@ -1,5 +1,659 @@
 [
   {
+    "title": "Perspectiva del lunes: el tiempo severo baja a Marginal en las Carolinas y el sur de Georgia mientras el sistema sale al este",
+    "titleHtml": "Perspectiva del lunes: el tiempo severo baja a Marginal en las Carolinas y el sur de Georgia mientras el sistema sale al este",
+    "tags": [
+      "Tiempo severo"
+    ],
+    "categories": [
+      "Fenómenos USA"
+    ],
+    "tag": "Tiempo severo",
+    "excerpt": "El lunes el SPC baja el riesgo a Marginal (1 de 5) en las Carolinas y el sur de Georgia: el sistema severo del domingo sale hacia el este.",
+    "excerptHtml": "El lunes el SPC baja el riesgo a Marginal (1 de 5) en las Carolinas y el sur de Georgia: el sistema severo del domingo sale hacia el este.",
+    "cover": "/img/articulos/9901513544931124c452.jpg",
+    "footer": "Imagen de portada: Área oficial de riesgo Día 2 del SPC para el lunes: Marginal en las Carolinas y el sur de Georgia. Crédito: Fenómenos Media, sobre datos oficiales del SPC.",
+    "footerHtml": "Imagen de portada: Área oficial de riesgo Día 2 del SPC para el lunes: Marginal en las Carolinas y el sur de Georgia. Crédito: Fenómenos Media, sobre datos oficiales del SPC.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "SPC, Perspectiva Convectiva Día 2, ciclo 060648 verificada en el barrido de la mañana del 6 de diciembre de 2026: riesgo Marginal el lunes en las Carolinas costeras al sur de Georgia.",
+      "SPC, Perspectiva Día 2 ciclo 1730Z del 6 de diciembre de 2026 (ítem 483 de la Bandeja, gráfico oficial D109).",
+      "SPC, Perspectiva Día 1 de hoy: riesgo Reforzado del Sureste a los valles de Ohio y Tennessee (ciclo 060505, válido 061200Z–071200Z), base de la comparación domingo–lunes.",
+      "Barrido USA del mediodía, 6 de diciembre de 2026, 13:00 EST: vigilancias SPC 716–719 de la tarde (718 hasta 6:00 p. m. EST y 719 hasta 8:00 p. m. EST), MPD 1622 del WPC válida hasta 4:15 p. m. EST y avisos de tornado e inundación repentina activos.",
+      "Contexto de seguridad: guías estándar del NWS (contexto general)."
+    ],
+    "createdAt": "2026-12-06T21:04:18.805Z",
+    "publishedAt": "2026-12-06T21:10:49.329Z",
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Después del domingo activo, el lunes baja",
+        "size": "md",
+        "html": "Después del domingo activo, el lunes baja"
+      },
+      {
+        "type": "text",
+        "html": "Este domingo fue un día de clima activo en Estados Unidos: riesgo Reforzado (3 de 5) del SPC sobre Tennessee, Misisipi, Alabama, Georgia y Kentucky, avisos de tornado desde la mañana en Luisiana, inundaciones repentinas con etiqueta CONSIDERABLE al mediodía en Misisipi y Alabama, nieve en Colorado y Wyoming y viento dañino en Nueva York. La pregunta que cierra el día es qué queda para mañana. La respuesta verificada del Centro de Predicción de Tormentas (SPC) es clara: el lunes el riesgo baja a Marginal — nivel 1 de 5 — en las Carolinas costeras y el sur de Georgia."
+      },
+      {
+        "type": "text",
+        "html": "Esa es la Perspectiva Día 2 del SPC verificada esta mañana: ciclo 060648 en el barrido de las 6:00 a. m. EST, que colocó el Marginal del lunes «en las Carolinas costeras al sur de Georgia». La pieza de perspectiva de Fenómenos USA — la número 9 de la cola del día, programada para las 7:00 p. m. EST — lo resume en su primera línea: el severo se desplaza al este esta tarde y mañana baja; el SPC mantiene hoy el Reforzado del Sureste a los valles de Ohio y Tennessee, y mañana solo Marginal en las Carolinas y el sur de Georgia, mientras el frente frío avanza y el viento sube en el Noreste."
+      },
+      {
+        "type": "text",
+        "html": "Durante el día llegó además la actualización Día 2 de las 1730Z, ya en la Bandeja de la redacción como ítem 483, cuyo gráfico oficial acompaña este artículo. Es decir, la perspectiva del lunes no depende de una sola lectura de la mañana: tuvo su ciclo de actualización de la tarde, como corresponde a un producto Día 2."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/aacc6b3eb445a4a1a5cf.jpg",
+        "caption": "Geometría oficial del SPC, Día 2 ciclo 1730Z del 6 de diciembre de 2026. Crédito: Fenómenos Media, sobre datos oficiales del SPC.",
+        "captionHtml": "Geometría oficial del SPC, Día 2 ciclo 1730Z del 6 de diciembre de 2026. Crédito: Fenómenos Media, sobre datos oficiales del SPC."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa Marginal, 1 de 5",
+        "size": "md",
+        "html": "Qué significa Marginal, 1 de 5"
+      },
+      {
+        "type": "text",
+        "html": "La escala del SPC tiene cinco niveles: Marginal (1), Leve (2), Reforzado (3), Moderado (4) y Alto (5). Marginal no significa «cero tormentas»: significa que, dentro del área marcada, pueden formarse tormentas fuertes aisladas y de corta duración, con algún episodio puntual de viento dañino o granizo, pero sin la organización, la cobertura ni la intensidad que hoy justifican el Reforzado del domingo. La diferencia práctica entre el domingo y el lunes es esa: hoy el sistema tiene energía, cizalladura y cobertura para producir tornados en varios estados; mañana, el remanente que llegue a la costa de las Carolinas y al sur de Georgia conserva solo una fracción de ese potencial."
+      },
+      {
+        "type": "text",
+        "html": "Leer bien un Marginal evita dos errores opuestos. El primero es ignorarlo por completo: una tormenta aislada bajo un aviso puntual puede dañar un techo o derribar un árbol igual que una tormenta de un día mayor; si el NWS emite un aviso para tu condado el lunes, el aviso manda, sea cual sea el color del mapa del día. El segundo error es tratarlo como si fuera el mismo riesgo del domingo: no lo es, y decirlo con claridad también es parte de informar bien. El lunes es un día de vigilancia normal, no de plan de refugio activado."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué el sistema pierde fuerza",
+        "size": "md",
+        "html": "Por qué el sistema pierde fuerza"
+      },
+      {
+        "type": "text",
+        "html": "El motor del domingo es un sistema de estación fría completo: aire húmedo del Golfo subiendo hacia el sureste, un frente frío avanzando desde el interior y viento fuerte en altura que organiza las tormentas en líneas y supercélulas. Cuando ese conjunto sale hacia el este — hacia el Atlántico — ocurren tres cosas a la vez: el frente deja atrás la zona de mayor inestabilidad, el aire frío y seco entra detrás y corta el suministro de energía cerca del suelo, y la zona de viento más favorable se desplaza mar adentro. Lo que queda sobre tierra el lunes es la cola del sistema: humedad residual sobre la costa de las Carolinas y el sur de Georgia, suficiente para tormentas aisladas, insuficiente para otro brote."
+      },
+      {
+        "type": "text",
+        "html": "Ese mismo avance del frente explica las otras dos piezas del lunes que ya están en la cobertura de hoy: el viento que sube en el Noreste — con los avisos de esta tarde y noche en Nueva York, de hasta 60 mph en Chautauqua, Erie y Jefferson — y el cierre progresivo de la tormenta invernal en Colorado y Wyoming, cuyos avisos de Cheyenne vencen esta mañana de domingo. Un solo sistema, tres firmas distintas, y una salida ordenada hacia el este."
+      },
+      {
+        "type": "heading",
+        "text": "Cómo queda el mapa de eventos del día",
+        "size": "md",
+        "html": "Cómo queda el mapa de eventos del día"
+      },
+      {
+        "type": "text",
+        "html": "Con este artículo, cada evento en seguimiento hoy tiene su artículo en la web, como manda la regla de la casa. El domingo dejó: el tiempo severo del sureste con riesgo Reforzado y su escalada del mediodía (vigilancias nuevas 716–719, avisos de inundación repentina CONSIDERABLE y la discusión de inundación del WPC válida hasta las 4:15 p. m. EST); la lluvia excesiva del WPC del noreste de Misisipi a Virginia; el río St. Johns en inundación mayor en Florida; los ríos de Arizona en actualización; la tormenta invernal de Colorado y Wyoming; el viento dañino en Nueva York; la lluvia Leve del lunes en Tabasco y el norte de Chiapas, en México; y esta perspectiva del lunes en las Carolinas y Georgia. Ocho eventos, ocho artículos."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer el lunes en las Carolinas y Georgia",
+        "size": "md",
+        "html": "Qué hacer el lunes en las Carolinas y Georgia"
+      },
+      {
+        "type": "text",
+        "html": "Recomendaciones estándar del NWS para días de riesgo Marginal (contexto general):"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Mantén una forma de recibir avisos durante el día: en un Marginal, el aviso puntual es la herramienta que convierte un riesgo bajo y general en una instrucción concreta para tu zona.",
+          "Ante una tormenta fuerte aislada, entra a un lugar sólido y aléjate de ventanas hasta que pase; la mayoría de los daños de un día Marginal vienen de una sola ráfaga o de una rama caída.",
+          "No cruces calles inundadas por chubascos locales: la lluvia del sistema que sale puede anegar pasos bajos aunque el riesgo severo sea bajo.",
+          "Revisa la Perspectiva Día 1 del SPC del lunes por la mañana: la perspectiva de mañana se refinará con el ciclo nuevo, y cualquier cambio de nivel se anunciará ahí primero."
+        ],
+        "itemsHtml": [
+          "Mantén una forma de recibir avisos durante el día: en un Marginal, el aviso puntual es la herramienta que convierte un riesgo bajo y general en una instrucción concreta para tu zona.",
+          "Ante una tormenta fuerte aislada, entra a un lugar sólido y aléjate de ventanas hasta que pase; la mayoría de los daños de un día Marginal vienen de una sola ráfaga o de una rama caída.",
+          "No cruces calles inundadas por chubascos locales: la lluvia del sistema que sale puede anegar pasos bajos aunque el riesgo severo sea bajo.",
+          "Revisa la Perspectiva Día 1 del SPC del lunes por la mañana: la perspectiva de mañana se refinará con el ciclo nuevo, y cualquier cambio de nivel se anunciará ahí primero."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lo que vigilamos ahora",
+        "size": "md",
+        "html": "Lo que vigilamos ahora"
+      },
+      {
+        "type": "text",
+        "html": "Seguimos el ciclo Día 1 del SPC del lunes para las Carolinas y el sur de Georgia: si el Marginal se mantiene, se reduce a una zona menor o — lo menos probable con el sistema saliendo — se eleva. También seguimos el cierre del evento de hoy en el sureste durante la noche, con las vigilancias 718 y 719 vigentes hasta las 6:00 y las 8:00 p. m. EST respectivamente, según el barrido del mediodía."
+      },
+      {
+        "type": "text",
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media y en Fenómenos USA."
+      }
+    ],
+    "status": "published",
+    "updatedAt": "2026-12-06T21:10:49.329Z",
+    "id": "zguwiqMN55wV69XY9jb3",
+    "slug": "perspectiva-del-lunes-el-tiempo-severo-baja-a-marginal-en-las-carolinas-y-el-sur-de-georgia-mientras-el-sistema-sale-al-este"
+  },
+  {
+    "title": "Lluvia de nivel Leve el lunes en Tabasco y el norte de Chiapas: hoy el sureste de México sigue seco",
+    "titleHtml": "Lluvia de nivel Leve el lunes en Tabasco y el norte de Chiapas: hoy el sureste de México sigue seco",
+    "tags": [
+      "Pronósticos"
+    ],
+    "categories": [
+      "Fenómenos México"
+    ],
+    "tag": "Pronósticos",
+    "excerpt": "Nivel Leve firmado para el lunes en Tabasco y el norte de Chiapas: las familias del laboratorio coinciden en 12–35 mm en 24 horas. Hoy, seco.",
+    "excerptHtml": "Nivel Leve firmado para el lunes en Tabasco y el norte de Chiapas: las familias del laboratorio coinciden en 12–35 mm en 24 horas. Hoy, seco.",
+    "cover": "/img/articulos/417321a927c71774390f.jpg",
+    "footer": "Imagen de portada: Gráfico de la casa construido con los valores por punto de las familias del laboratorio: Tabasco 21,1 mm y Chiapas norte 23,3 mm en los chequeos de campo, ambos en banda Leve. Crédito: Fenómenos Media, División de Análisis Meteorológico. No es salida directa de un modelo.",
+    "footerHtml": "Imagen de portada: Gráfico de la casa construido con los valores por punto de las familias del laboratorio: Tabasco 21,1 mm y Chiapas norte 23,3 mm en los chequeos de campo, ambos en banda Leve. Crédito: Fenómenos Media, División de Análisis Meteorológico. No es salida directa de un modelo.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "División de Análisis Meteorológico de Fenómenos Media, barrido regional de la mañana del 6 de diciembre de 2026: firma Leve para el lunes (ventana 12Z 7 dic–12Z 8 dic) en Tabasco y Chiapas norte, con valores por punto GEFS/AIGEFS/AIFS_ENS citados en el cuerpo; hoy domingo seco (Tabasco ≤0,2 mm, Chiapas ≤1,0 mm); gran ensamble ilegible por punto (404) declarado; lectura Elevado en Chiapas sin firma.",
+      "Revisión regional del mediodía, 6 de diciembre de 2026, 13:00 EST: piso conjunto Leve reforzado; Elevado de dos familias en Chiapas declarado sin firma; Panamá resuelto en la práctica hacia Mínimo.",
+      "Borrador de la Bandeja, ítem 475 (Fenómenos México): «Tabasco marca 13 a 16 mm en 24 horas y el norte de Chiapas 15 a 35 mm».",
+      "Gráfico: plantilla de Fenómenos Media construida desde los valores por punto de las familias del laboratorio (chequeos: Tabasco 21,1 · Chiapas norte 23,3 · Cancún 1,5 · Veracruz norte 1,5)."
+    ],
+    "createdAt": "2026-12-06T20:50:01.721Z",
+    "publishedAt": "2026-12-06T20:57:30.559Z",
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Un anticipo, no una alarma",
+        "size": "md",
+        "html": "Un anticipo, no una alarma"
+      },
+      {
+        "type": "text",
+        "html": "Este artículo es un anticipo: el evento no es hoy, es mañana lunes 7 de diciembre, en la ventana de 24 horas que va de las 12Z del lunes a las 12Z del martes. La División de Análisis Meteorológico de Fenómenos Media firmó esta mañana un nivel Leve de lluvia significativa para Tabasco y el norte de Chiapas, a partir del piso conjunto de las familias del laboratorio. Hoy domingo, en cambio, el sureste de México sigue seco en todas las familias: Tabasco marca como máximo 0,2 mm y Chiapas 1,0 mm en la ventana de hoy. Esa diferencia entre hoy y mañana es la noticia: el cambio llega el lunes, y llega con tiempo para prepararse."
+      },
+      {
+        "type": "text",
+        "html": "La pieza correspondiente ya está en la Bandeja de la redacción como ítem 475, en formato clásico, y este artículo es su versión web completa, con los datos de la firma, sus límites y lo que la División sigue vigilando."
+      },
+      {
+        "type": "heading",
+        "text": "Los datos de la firma, punto por punto",
+        "size": "md",
+        "html": "Los datos de la firma, punto por punto"
+      },
+      {
+        "type": "text",
+        "html": "El método de la casa no firma un nivel con una sola corrida ni con un solo modelo: firma cuando las familias disponibles del laboratorio coinciden en un piso común. Para el lunes, las tres familias legibles cruzan el piso de la banda Leve — 12 mm en 24 horas — en los dos puntos:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Tabasco: GEFS 13,7 mm (mediana 12,6) · AIGEFS 13,2 mm (12,2) · AIFS_ENS 15,8 mm (13,5).",
+          "Chiapas norte: GEFS 14,5 mm (10,6) · AIGEFS 20,7 mm (21,6) · AIFS_ENS 34,9 mm (28,5)."
+        ],
+        "itemsHtml": [
+          "Tabasco: GEFS 13,7 mm (mediana 12,6) · AIGEFS 13,2 mm (12,2) · AIFS_ENS 15,8 mm (13,5).",
+          "Chiapas norte: GEFS 14,5 mm (10,6) · AIGEFS 20,7 mm (21,6) · AIFS_ENS 34,9 mm (28,5)."
+        ]
+      },
+      {
+        "type": "text",
+        "html": "El rango que resume la pieza de la Bandeja es el mismo: Tabasco marca 13 a 16 mm en 24 horas y el norte de Chiapas 15 a 35 mm. En los chequeos del gráfico de la casa, los valores de campo usados fueron Tabasco 21,1 mm y Chiapas norte 23,3 mm, ambos en banda Leve, frente a Cancún 1,5 mm y Veracruz norte 1,5 mm, fuera del evento. El resto de México queda seco en esta ventana: Cancún hasta 2,3 mm, Veracruz norte hasta 2,9 mm y Sonora 0,0 mm en las lecturas de la mañana."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/8276250c92bc4dc8e81e.jpg",
+        "caption": "Plantilla A · Clásico de Fenómenos Media para este evento, sobre valores por punto de GEFS, AIGEFS y AIFS_ENS.",
+        "captionHtml": "Plantilla A · Clásico de Fenómenos Media para este evento, sobre valores por punto de GEFS, AIGEFS y AIFS_ENS."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que NO se firmó, y por qué importa decirlo",
+        "size": "md",
+        "html": "Lo que NO se firmó, y por qué importa decirlo"
+      },
+      {
+        "type": "text",
+        "html": "En el norte de Chiapas hay una lectura más alta que el nivel firmado. El conjunto europeo fresco marca 36,9 mm, con probabilidad de 88 % de superar 12 mm y de 59 % de superar 25 mm, y la familia AIFS_ENS del laboratorio marca 34,9 mm: ambos apuntan a la banda siguiente, Elevado. Sin embargo, la División no firmó Elevado. La razón es de método y queda escrita en el análisis: esa lectura alta la sostienen solo una parte de las familias, y el gran ensamble — la fuente que en el método de la casa ayuda a decidir — no pudo leerse por punto en esta corrida, porque su endpoint devolvió error 404 para esas capas, un fallo técnico declarado abiertamente en el informe de la mañana y de nuevo en el del mediodía."
+      },
+      {
+        "type": "text",
+        "html": "Firmar solo el piso que todas comparten — Leve — es la decisión conservadora correcta: si mañana el gran ensamble vuelve a ser legible y confirma 25 mm o más con probabilidad, el nivel se sube entonces, con la evidencia en la mano. Mientras tanto, la lectura de Elevado queda en vigilancia, no en el titular. Ninguna imagen de este artículo se presenta como salida de un modelo: el gráfico es una construcción de la casa desde los valores por punto declarados arriba."
+      },
+      {
+        "type": "heading",
+        "text": "La revisión del mediodía mantuvo el Leve",
+        "size": "md",
+        "html": "La revisión del mediodía mantuvo el Leve"
+      },
+      {
+        "type": "text",
+        "html": "A las 13:00 EST, la División volvió a revisar la región con el ciclo nuevo del gran ensamble (2026120600) y mantuvo el cierre: acuerdo de piso conjunto reforzado en el Leve del lunes en Tabasco y Chiapas, con el Elevado de dos familias en Chiapas declarado sin firma. El mediodía también dejó otros cierres que delimitan el evento: Cuba, Jamaica, el resto de Centroamérica y el resto de México fuera del sureste siguen secos o bajo el piso, y Panamá — que en la mañana quedó en Mínimo en frontera, sin firma de Leve por familias divididas — se resolvió en la práctica hacia Mínimo. El evento firmado de la región, hoy, es solo este: el sureste de México el lunes."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa un nivel Leve",
+        "size": "md",
+        "html": "Qué significa un nivel Leve"
+      },
+      {
+        "type": "text",
+        "html": "En la escala de lluvias significativas de Fenómenos Media, Leve es el primer nivel con firma: lluvia que supera el piso de 12 mm en 24 horas de forma sostenida en la zona, suficiente para mojar a fondo, crecer arroyos y complicar caminos de tierra y zonas bajas, pero por debajo de los niveles que la casa asocia a inundaciones amplias. Para Tabasco y el norte de Chiapas — una región de ríos grandes, planicies bajas y comunidades acostumbradas a la lluvia — un Leve de lunes es una jornada de precaución en zonas bajas, como dice la propia pieza de la Bandeja, no una emergencia. La precaución concreta: no cruzar arroyos crecidos, vigilar los vados y caminos rurales, y estar atentos a la actualización de esta noche y de mañana, cuando la ventana del evento ya esté encima."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que vigilamos ahora",
+        "size": "md",
+        "html": "Lo que vigilamos ahora"
+      },
+      {
+        "type": "text",
+        "html": "Dos vigilancias quedaron escritas en el análisis y se mantienen: (1) Chiapas norte — si la lectura de Elevado se confirma con el gran ensamble legible, el ítem 475 se actualiza, no se duplica, y este artículo se actualizará con él; (2) la avería técnica del laboratorio — el endpoint de puntos que devuelve 404 para el gran ensamble y para IFS_ENS —, porque de su recuperación depende la lectura que hoy falta. Si el lunes amanece con el Leve cumpliéndose sin incidentes mayores, el evento se cierra como anticipo cumplido; si la lluvia se concentra más de lo firmado, lo diremos con los datos observados."
+      },
+      {
+        "type": "text",
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media."
+      }
+    ],
+    "status": "published",
+    "updatedAt": "2026-12-06T20:57:30.559Z",
+    "id": "CtmIOGEwflko2wsQXQkd",
+    "slug": "lluvia-de-nivel-leve-el-lunes-en-tabasco-y-el-norte-de-chiapas-hoy-el-sureste-de-mexico-sigue-seco"
+  },
+  {
+    "title": "Viento dañino en Nueva York desde esta tarde: ráfagas de hasta 60 mph en Chautauqua, Erie y Jefferson, con apagones dispersos posibles",
+    "titleHtml": "Viento dañino en Nueva York desde esta tarde: ráfagas de hasta 60 mph en Chautauqua, Erie y Jefferson, con apagones dispersos posibles",
+    "tags": [
+      "Tiempo severo"
+    ],
+    "categories": [
+      "Fenómenos USA"
+    ],
+    "tag": "Tiempo severo",
+    "excerpt": "Ráfagas de hasta 60 mph desde esta tarde en Chautauqua, el sur de Erie y Jefferson, Nueva York: el NWS advierte de apagones dispersos posibles.",
+    "excerptHtml": "Ráfagas de hasta 60 mph desde esta tarde en Chautauqua, el sur de Erie y Jefferson, Nueva York: el NWS advierte de apagones dispersos posibles.",
+    "cover": "/img/articulos/749b6bac93df1b72724a.jpg",
+    "footer": "Imagen de portada: Avisos de viento fuerte vigentes esta mañana para esta tarde y noche en Nueva York. Crédito: Fenómenos Media, sobre datos oficiales del NWS Buffalo.",
+    "footerHtml": "Imagen de portada: Avisos de viento fuerte vigentes esta mañana para esta tarde y noche en Nueva York. Crédito: Fenómenos Media, sobre datos oficiales del NWS Buffalo.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "NWS Buffalo, Cleveland, Morristown y Amarillo, High Wind Warnings vigentes a las 06:00 EST del 6 de diciembre de 2026: ráfagas de hasta 60 mph en Chautauqua y el sur de Erie (1:00 p. m.–4:00 a. m. EST) y en Jefferson desde las 7:00 p. m., con apagones dispersos posibles; avisos también en los Smokies y el Panhandle de Texas.",
+      "Conteo nacional de la mañana: 6 High Wind Warnings y 12 Wind Advisories; High Wind Watch de Montana (NWS Great Falls, lunes–miércoles) en seguimiento dentro de la familia.",
+      "Contexto de seguridad: guías estándar del NWS sobre viento fuerte (contexto general)."
+    ],
+    "createdAt": "2026-12-06T20:38:23.827Z",
+    "publishedAt": "2026-12-06T20:45:20.785Z",
+    "sections": [
+      {
+        "type": "heading",
+        "text": "El viento llega esta tarde",
+        "size": "md",
+        "html": "El viento llega esta tarde"
+      },
+      {
+        "type": "text",
+        "html": "El tercer fenómeno del domingo en Estados Unidos no trae agua ni nieve: trae viento dañino. El Servicio Meteorológico Nacional (NWS) en Buffalo espera ráfagas de hasta 60 mph en Chautauqua y el sur de Erie desde la 1:00 p. m. hasta las 4:00 a. m. EST, y en el condado de Jefferson desde las 7:00 p. m., con apagones dispersos posibles. Es la pieza número 8 de la cola del día de Fenómenos USA, programada como historia para las 4:30 p. m. EST, y cubre una familia más amplia: también hay avisos de viento en los Smokies y en el Panhandle de Texas, firmados por las oficinas de Morristown y Amarillo."
+      },
+      {
+        "type": "text",
+        "html": "Las oficinas que sostienen los avisos vigentes a las 6:00 a. m. EST son Buffalo, Cleveland, Morristown y Amarillo. En el conteo nacional de la mañana, el NWS registraba 6 avisos de viento fuerte (High Wind Warnings) y 12 avisos de viento (Wind Advisories) en el país, además de una vigilancia de viento fuerte (High Wind Watch) en Montana, de la oficina de Great Falls para lunes a miércoles, que queda en seguimiento dentro de la misma familia, sin pieza propia."
+      },
+      {
+        "type": "heading",
+        "text": "Qué pueden hacer 60 mph",
+        "size": "md",
+        "html": "Qué pueden hacer 60 mph"
+      },
+      {
+        "type": "text",
+        "html": "Una ráfaga de 60 mph no es «mucho aire». Es viento con fuerza suficiente para derribar ramas grandes y árboles ya debilitados, arrancar tejas y objetos sueltos, volcar remolques y vehículos altos en tramos expuestos, y — el impacto que el propio aviso nombra — provocar apagones dispersos cuando las ramas caen sobre el tendido eléctrico. En la orilla del lago Erie y hacia el lago Ontario, el terreno abierto deja que el viento acelere sin obstáculos, y los corredores junto al lago suelen registrar las ráfagas más altas del evento."
+      },
+      {
+        "type": "text",
+        "html": "La ventana horaria también importa. En Chautauqua y el sur de Erie el viento fuerte entra a primera hora de la tarde y se sostiene hasta la madrugada (4:00 a. m. EST); en Jefferson empieza más tarde, desde las 7:00 p. m. Es decir, no es un golpe de una hora: es una tarde, una noche y una madrugada de viento, con el tramo más incómodo coincidiendo con la oscuridad, cuando un apagón o una rama caída se detectan peor."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/ef14010a3631b96392cb.jpg",
+        "caption": "Ventanas del aviso: Chautauqua y sur de Erie, 1:00 p. m.–4:00 a. m. EST; Jefferson desde las 7:00 p. m. Crédito: Fenómenos Media, sobre datos oficiales del NWS.",
+        "captionHtml": "Ventanas del aviso: Chautauqua y sur de Erie, 1:00 p. m.–4:00 a. m. EST; Jefferson desde las 7:00 p. m. Crédito: Fenómenos Media, sobre datos oficiales del NWS."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué sopla tan fuerte detrás de un sistema así",
+        "size": "md",
+        "html": "Por qué sopla tan fuerte detrás de un sistema así"
+      },
+      {
+        "type": "text",
+        "html": "El patrón de hoy es clásico de la estación fría. El mismo sistema que produce tornados en el sureste y nieve en Colorado y Wyoming arrastra un frente frío hacia el este; detrás y alrededor de ese frente, la diferencia de presión entre el aire frío que entra y el aire que se retira se estrecha, y ese gradiente es el motor del viento. Cuanto más apretadas están las líneas de presión, más rápido se mueve el aire. En los Grandes Lagos se suma el efecto del agua abierta del lago: el aire frío que cruza el lago se desestabiliza, mezcla hacia abajo el viento más fuerte de altura y lo entrega en superficie en forma de ráfagas."
+      },
+      {
+        "type": "text",
+        "html": "Por eso el aviso de Nueva York no es un evento aislado en el mapa nacional: es la firma, en el noreste, del mismo sistema que hoy firma el riesgo Reforzado del SPC en Tennessee y la nieve de Palmer Divide. La perspectiva del lunes de Fenómenos USA lo resume en una frase verificada esta mañana: el frente frío avanza y el viento sube en el Noreste, mientras el tiempo severo del sur pierde fuerza."
+      },
+      {
+        "type": "heading",
+        "text": "Los Smokies, Texas y Montana, en la misma familia",
+        "size": "md",
+        "html": "Los Smokies, Texas y Montana, en la misma familia"
+      },
+      {
+        "type": "text",
+        "html": "La agrupación completa del barrido deja constancia de que no todo aviso merece pieza propia, pero sí seguimiento. Los avisos de viento en los Smokies (oficina de Morristown) y en el Panhandle de Texas (oficina de Amarillo) forman parte de esta misma familia de viento del domingo y se cubren dentro de este artículo. La vigilancia de Montana (Great Falls, lunes a miércoles) es un evento posterior: queda registrada como seguimiento y solo tendrá pieza propia si se convierte en aviso con impacto. En el otro extremo, las familias sin pieza de hoy — avisos de niebla densa y productos marinos — quedaron agrupadas y descartadas en el barrido por rutinarias, con su razón escrita."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer antes de que llegue el viento",
+        "size": "md",
+        "html": "Qué hacer antes de que llegue el viento"
+      },
+      {
+        "type": "text",
+        "html": "Recomendaciones estándar del NWS para viento fuerte (contexto general):"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Asegura o guarda ahora muebles de patio, contenedores, decoraciones y cualquier objeto que pueda volar: a 60 mph, un objeto suelto se convierte en proyectil.",
+          "Carga teléfonos y linternas antes de la noche y ten a mano lo necesario ante un apagón disperso; no uses velas sin supervisión.",
+          "Evita estacionar bajo árboles grandes y aléjate de ramas visiblemente dañadas durante el evento.",
+          "Si manejas un vehículo alto o con remolque, reduce la velocidad en tramos expuestos junto al lago y considera posponer el viaje en las horas de ráfagas máximas.",
+          "No te acerques a cables caídos: repórtalos a la compañía eléctrica o al 911 y trátalos siempre como si tuvieran corriente."
+        ],
+        "itemsHtml": [
+          "Asegura o guarda ahora muebles de patio, contenedores, decoraciones y cualquier objeto que pueda volar: a 60 mph, un objeto suelto se convierte en proyectil.",
+          "Carga teléfonos y linternas antes de la noche y ten a mano lo necesario ante un apagón disperso; no uses velas sin supervisión.",
+          "Evita estacionar bajo árboles grandes y aléjate de ramas visiblemente dañadas durante el evento.",
+          "Si manejas un vehículo alto o con remolque, reduce la velocidad en tramos expuestos junto al lago y considera posponer el viaje en las horas de ráfagas máximas.",
+          "No te acerques a cables caídos: repórtalos a la compañía eléctrica o al 911 y trátalos siempre como si tuvieran corriente."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lo que vigilamos ahora",
+        "size": "md",
+        "html": "Lo que vigilamos ahora"
+      },
+      {
+        "type": "text",
+        "html": "Seguimos las actualizaciones del NWS Buffalo durante la tarde: si las ráfagas verificadas se acercan a las 60 mph previstas, si los apagones dispersos se materializan en Chautauqua, Erie o Jefferson, y si la vigilancia de Montana se convierte en aviso para la semana. También seguimos el avance del frente frío hacia el este, que es el mismo frente que mañana deja el riesgo severo en solo Marginal en las Carolinas y el sur de Georgia."
+      },
+      {
+        "type": "text",
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media y en Fenómenos USA."
+      }
+    ],
+    "status": "published",
+    "updatedAt": "2026-12-06T20:45:20.785Z",
+    "id": "svYPjfrvtntTV0bVuVZW",
+    "slug": "viento-danino-en-nueva-york-desde-esta-tarde-rafagas-de-hasta-60-mph-en-chautauqua-erie-y-jefferson-con-apagones-dispersos-posibles"
+  },
+  {
+    "title": "Tormenta invernal en Colorado y Wyoming: Denver espera 3 a 6 pulgadas más en Palmer Divide, con ráfagas de 50 mph",
+    "titleHtml": "Tormenta invernal en Colorado y Wyoming: Denver espera 3 a 6 pulgadas más en Palmer Divide, con ráfagas de 50 mph",
+    "tags": [
+      "Tormentas invernales"
+    ],
+    "categories": [
+      "Fenómenos USA"
+    ],
+    "tag": "Tormentas invernales",
+    "excerpt": "Nieve pesada y viento hoy en Colorado y Wyoming: Denver espera 3–6 pulgadas más en Palmer Divide hasta las 5 p. m. MST, con ráfagas de 50 mph.",
+    "excerptHtml": "Nieve pesada y viento hoy en Colorado y Wyoming: Denver espera 3–6 pulgadas más en Palmer Divide hasta las 5 p. m. MST, con ráfagas de 50 mph.",
+    "cover": "/img/articulos/aaa8ad0a813de65ad95d.jpg",
+    "footer": "Imagen de portada: Avisos de tormenta invernal vigentes esta mañana en Colorado, Wyoming, Kansas y Nuevo México. Crédito: Fenómenos Media, sobre datos oficiales del NWS.",
+    "footerHtml": "Imagen de portada: Avisos de tormenta invernal vigentes esta mañana en Colorado, Wyoming, Kansas y Nuevo México. Crédito: Fenómenos Media, sobre datos oficiales del NWS.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "NWS Denver, Cheyenne, Goodland y Pueblo, avisos vigentes a las 06:00 EST del 6 de diciembre de 2026: 10 Winter Storm Warnings en CO/WY/KS/NM y 30 Winter Weather Advisories agrupados; Denver espera 75–150 mm (3–6 pulg.) adicionales en Palmer Divide hasta las 5:00 p. m. MST, con ráfagas de 50 mph; Cheyenne con avisos hasta las 11:00 a. m. MST.",
+      "NWS Fairbanks: Blizzard Warning en St. Lawrence Island, Alaska, hasta el lunes 9:00 a. m. AKST (mención de contexto).",
+      "Contexto de seguridad: guías estándar del NWS sobre tormentas invernales (contexto general)."
+    ],
+    "createdAt": "2026-12-06T20:25:21.539Z",
+    "publishedAt": "2026-12-06T20:31:50.139Z",
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Nieve y viento en pleno domingo",
+        "size": "md",
+        "html": "Nieve y viento en pleno domingo"
+      },
+      {
+        "type": "text",
+        "html": "Mientras el sureste del país enfrenta tornados e inundaciones repentinas, el interior oeste vive hoy el otro extremo del mismo sistema invernal: nieve pesada y viento en Colorado y Wyoming. El Servicio Meteorológico Nacional (NWS) mantiene vigentes esta mañana 10 avisos de tormenta invernal (Winter Storm Warnings) en Colorado, Wyoming, Kansas y Nuevo México, agrupados en esta cobertura junto con 30 avisos de tiempo invernal (Winter Weather Advisories) de la misma región. No es una nevada decorativa de diciembre: con viento, la nieve se convierte en un problema de transporte y de visibilidad."
+      },
+      {
+        "type": "text",
+        "html": "El dato central para el área metropolitana de Denver lo da el barrido verificado de las 6:00 a. m. EST: Denver espera de 75 a 150 mm de nieve adicional — 3 a 6 pulgadas — en Palmer Divide hasta las 5:00 p. m. MST, con ráfagas de 50 mph. Palmer Divide es la franja elevada al sur de Denver, entre la ciudad y Colorado Springs, conocida por atrapar más nieve que el centro urbano cuando el viento trae humedad cuesta arriba. Que el aviso nombre esa franja con acumulados propios significa que el viaje por ese corredor es hoy el punto más delicado del estado."
+      },
+      {
+        "type": "heading",
+        "text": "Cheyenne y el resto de la región",
+        "size": "md",
+        "html": "Cheyenne y el resto de la región"
+      },
+      {
+        "type": "text",
+        "html": "Al norte, Cheyenne mantiene avisos hasta las 11:00 a. m. MST de hoy, según el NWS Cheyenne. Las oficinas que firman el conjunto de avisos vigentes a las 6:00 a. m. EST son Denver, Cheyenne, Goodland y Pueblo: es decir, el frente invernal cubre el este de Colorado, el sureste de Wyoming, el noroeste de Kansas y sectores de Nuevo México, no solo las montañas. Esa amplitud importa porque mucha gente subestima una tormenta invernal cuando su ciudad está en el borde del aviso: en estos eventos, la diferencia entre lluvia fría, hielo y nieve pesada puede estar a pocas millas, y el aviso es la línea oficial que hay que respetar."
+      },
+      {
+        "type": "text",
+        "html": "Como contexto secundario del mismo barrido, el NWS Fairbanks mantiene un aviso de ventisca (Blizzard Warning) en St. Lawrence Island, Alaska, hasta el lunes a las 9:00 a. m. AKST. Es otro sistema y otra región, pero completa el mapa de un domingo en el que el invierno está activo en varios frentes del país a la vez."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/e733ffe306f76b9bc8b2.jpg",
+        "caption": "Avisos de tormenta invernal en CO/WY/KS/NM y, como contexto, la ventisca de St. Lawrence Island, Alaska. Crédito: Fenómenos Media, sobre datos oficiales del NWS.",
+        "captionHtml": "Avisos de tormenta invernal en CO/WY/KS/NM y, como contexto, la ventisca de St. Lawrence Island, Alaska. Crédito: Fenómenos Media, sobre datos oficiales del NWS."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué el viento cambia la historia",
+        "size": "md",
+        "html": "Por qué el viento cambia la historia"
+      },
+      {
+        "type": "text",
+        "html": "Tres a seis pulgadas de nieve, sin viento, serían una nevada manejable para una región acostumbrada. Con ráfagas de 50 mph, el problema es otro. El viento levanta la nieve ya caída y la que está cayendo, reduce la visibilidad a tramos casi nulos en campo abierto, forma acumulaciones desiguales — ventisqueros — sobre las carreteras y hace que una vía que fue limpiada vuelva a cubrirse en minutos. La propia pieza del barrido lo resume en una línea: viajar puede ser muy difícil."
+      },
+      {
+        "type": "text",
+        "html": "Hay además un efecto térmico: el viento acelera la pérdida de calor del cuerpo y de cualquier persona que quede detenida en la carretera. Por eso, en tormentas invernales con viento, la recomendación no es solo «maneja despacio», sino reconsiderar el viaje completo mientras el aviso esté vigente, especialmente en tramos elevados y expuestos como Palmer Divide y los corredores hacia Wyoming."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa cada aviso",
+        "size": "md",
+        "html": "Qué significa cada aviso"
+      },
+      {
+        "type": "text",
+        "html": "Un Winter Storm Warning significa que el NWS espera una combinación significativa de nieve, hielo o viento invernal con impacto real en la vida diaria: no es una posibilidad lejana, es el nivel de aviso. Un Winter Weather Advisory es un escalón menor: tiempo invernal que causa inconvenientes importantes, pero por debajo del umbral del aviso mayor. Hoy conviven los dos niveles — 10 avisos mayores y 30 avisos menores agrupados —, lo que dibuja un núcleo de impacto fuerte rodeado por una zona amplia de condiciones difíciles. Leer el mapa así evita dos errores: creer que fuera del polígono mayor «no pasa nada», y creer que todo el estado está igual de afectado."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer hoy en la zona",
+        "size": "md",
+        "html": "Qué hacer hoy en la zona"
+      },
+      {
+        "type": "text",
+        "html": "Recomendaciones estándar del NWS para tormentas invernales (contexto general):"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Pospón los viajes no esenciales mientras el aviso esté vigente, en especial por Palmer Divide y los corredores elevados; si el viaje es inevitable, avisa tu ruta y tu hora estimada.",
+          "Lleva en el vehículo manta, agua, linterna, cargador, pala pequeña y algo de comida: en una tormenta con viento, una detención corta puede volverse larga.",
+          "Reduce la velocidad y aumenta la distancia: la nieve soplada crea parches de visibilidad casi nula sin aviso, y el hielo puede estar bajo la nieve fresca.",
+          "No te acerques a cuadrillas ni máquinas quitanieves y dales espacio para trabajar.",
+          "Protege a mascotas, tuberías expuestas y personas mayores del viento frío, y revisa que los generadores y calefactores se usen con ventilación segura, nunca en espacios cerrados."
+        ],
+        "itemsHtml": [
+          "Pospón los viajes no esenciales mientras el aviso esté vigente, en especial por Palmer Divide y los corredores elevados; si el viaje es inevitable, avisa tu ruta y tu hora estimada.",
+          "Lleva en el vehículo manta, agua, linterna, cargador, pala pequeña y algo de comida: en una tormenta con viento, una detención corta puede volverse larga.",
+          "Reduce la velocidad y aumenta la distancia: la nieve soplada crea parches de visibilidad casi nula sin aviso, y el hielo puede estar bajo la nieve fresca.",
+          "No te acerques a cuadrillas ni máquinas quitanieves y dales espacio para trabajar.",
+          "Protege a mascotas, tuberías expuestas y personas mayores del viento frío, y revisa que los generadores y calefactores se usen con ventilación segura, nunca en espacios cerrados."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lo que vigilamos ahora",
+        "size": "md",
+        "html": "Lo que vigilamos ahora"
+      },
+      {
+        "type": "text",
+        "html": "Seguimos la evolución de los avisos de Denver, Cheyenne, Goodland y Pueblo durante la tarde: si los acumulados de Palmer Divide se acercan al extremo alto del rango (6 pulgadas) y si las ráfagas sostienen el problema de visibilidad después de que deje de nevar. También vigilamos si los avisos de Cheyenne, que vencen a las 11:00 a. m. MST, se extienden o se dejan expirar, porque esa será la primera señal de que el sistema empieza a salir de la región."
+      },
+      {
+        "type": "text",
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media y en Fenómenos USA."
+      }
+    ],
+    "status": "published",
+    "updatedAt": "2026-12-06T20:31:50.139Z",
+    "id": "EaLu1nsWvfraLCa36EAW",
+    "slug": "tormenta-invernal-en-colorado-y-wyoming-denver-espera-3-a-6-pulgadas-mas-en-palmer-divide-con-rafagas-de-50-mph"
+  },
+  {
+    "title": "El río St. Johns sigue en inundación mayor en Florida: DeLand y Sanford, sobre su récord, bajan muy lento",
+    "titleHtml": "El río St. Johns sigue en inundación mayor en Florida: DeLand y Sanford, sobre su récord, bajan muy lento",
+    "tags": [
+      "Inundaciones"
+    ],
+    "categories": [
+      "Fenómenos USA"
+    ],
+    "tag": "Inundaciones",
+    "excerpt": "El St. Johns sigue en etapa mayor en Florida: DeLand en 6,5 pies y Sanford en 9,2, ambos sobre récord, con bajada muy lenta durante semanas.",
+    "excerptHtml": "El St. Johns sigue en etapa mayor en Florida: DeLand en 6,5 pies y Sanford en 9,2, ambos sobre récord, con bajada muy lenta durante semanas.",
+    "cover": "/img/articulos/a5c205f786467105488d.jpg",
+    "author": "Fenómenos Media",
+    "sources": [
+      "NWS Melbourne, declaraciones fluviales del río St. Johns del 5 de diciembre en la noche, vigentes a las 06:00 EST del 6 de diciembre de 2026: DeLand 6,5 pies y Sanford 9,2 pies, ambos sobre récord, con bajada muy lenta durante semanas; Astor 4,2 pies; Cocoa en etapa mayor tras cresta récord de 18,77 pies; cinco tramos en etapa MAYOR.",
+      "Barrido USA del mediodía, 6 de diciembre de 2026, 13:00 EST: declaraciones del St. Johns reemitidas 10:35–10:45 a. m. EST, niveles sin cambio material.",
+      "Contexto de seguridad: guías estándar del NWS sobre inundación fluvial (contexto general)."
+    ],
+    "createdAt": "2026-12-06T20:07:25.781Z",
+    "footerHtml": "Imagen de portada: Tramos del río St. Johns en etapa mayor verificados esta mañana. Crédito: Fenómenos Media, sobre datos oficiales del NWS Melbourne.",
+    "footer": "Imagen de portada: Tramos del río St. Johns en etapa mayor verificados esta mañana. Crédito: Fenómenos Media, sobre datos oficiales del NWS Melbourne.",
+    "publishedAt": "2026-12-06T20:19:04.860Z",
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Una inundación que no termina en un día",
+        "size": "md",
+        "html": "Una inundación que no termina en un día"
+      },
+      {
+        "type": "text",
+        "html": "El río St. Johns, en el centro y el noreste de Florida, sigue este domingo 6 de diciembre en inundación mayor. No es un aviso nuevo ni una crecida repentina de esta mañana: es la continuación de un evento largo, en el que el agua subió a niveles récord y ahora baja muy lento, durante semanas. Esa lentitud es justamente lo que hace peligroso a este río: cuando el nivel no cede, las casas, carreteras y terrenos que quedaron junto al agua siguen expuestos día tras día, y cualquier lluvia adicional encuentra un sistema que ya no tiene margen."
+      },
+      {
+        "type": "text",
+        "html": "Las declaraciones del Servicio Meteorológico Nacional (NWS) en Melbourne, vigentes a las 6:00 a. m. EST de hoy y reemitidas a media mañana — entre las 10:35 y las 10:45 a. m. EST, sin cambio material en los niveles —, mantienen en etapa mayor cinco tramos del St. Johns: DeLand, Sanford, Above Lake Harney, Cocoa y Astor. En el barrido del mediodía, la oficina de Fenómenos USA verificó de nuevo el tramo: sin cambio material. Es decir, entre la mañana y el mediodía el río no dio la señal de alivio que muchos vecinos esperan."
+      },
+      {
+        "type": "heading",
+        "text": "Los números verificados de hoy",
+        "size": "md",
+        "html": "Los números verificados de hoy"
+      },
+      {
+        "type": "text",
+        "html": "Dos estaciones resumen la magnitud del evento. DeLand marca 6,5 pies y Sanford marca 9,2 pies, y en ambos casos el nivel está sobre su récord registrado. No son cifras de un modelo ni una estimación de la redacción: son los valores que el NWS Melbourne reporta en sus declaraciones fluviales del 5 de diciembre en la noche, vigentes esta mañana del 6 de diciembre."
+      },
+      {
+        "type": "text",
+        "html": "A esos dos tramos se suman otros tres en la misma categoría. Astor marca 4,2 pies, también en etapa mayor. Cocoa sigue en etapa mayor tras su cresta récord de 18,77 pies. Y el tramo Above Lake Harney completa el grupo de cinco estaciones en etapa mayor. Que cinco puntos de un mismo río estén a la vez en su categoría más alta de inundación no es un detalle menor: describe un sistema completo bajo presión, no un problema aislado en un solo puente o en una sola comunidad."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/335847c494c068350f2c.jpg",
+        "caption": "Los cinco tramos en etapa mayor — DeLand, Sanford, Above Lake Harney, Cocoa y Astor. Crédito: Fenómenos Media, sobre datos oficiales del NWS.",
+        "captionHtml": "Los cinco tramos en etapa mayor — DeLand, Sanford, Above Lake Harney, Cocoa y Astor. Crédito: Fenómenos Media, sobre datos oficiales del NWS."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa «etapa mayor»",
+        "size": "md",
+        "html": "Qué significa «etapa mayor»"
+      },
+      {
+        "type": "text",
+        "html": "El NWS clasifica la inundación de un río en etapas: menor, moderada y mayor. La etapa mayor es la más grave de las tres. En la práctica significa que el agua ya no está solo en las orillas bajas o en zonas que normalmente se inundan primero: alcanza — o amenaza — estructuras, carreteras y áreas habitadas, y puede obligar a evacuaciones en los puntos más bajos. Cada estación tiene sus propios umbrales, porque cada tramo del río tiene una topografía distinta; por eso no se comparan los pies de DeLand con los pies de Cocoa como si fueran la misma medida. Lo que sí se compara es la categoría: en los cinco tramos, la categoría de hoy es la máxima."
+      },
+      {
+        "type": "text",
+        "html": "También importa entender qué es una «cresta». La cresta es el nivel más alto que alcanza el río en un evento. Cocoa ya crestó — en récord, 18,77 pies — y aun así sigue en etapa mayor: crestar no significa que la inundación terminó, significa que el punto más alto ya pasó y que desde ahí empieza una bajada que, en el St. Johns, se mide en semanas, no en horas."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué el St. Johns baja tan lento",
+        "size": "md",
+        "html": "Por qué el St. Johns baja tan lento"
+      },
+      {
+        "type": "text",
+        "html": "El St. Johns es un río particular. Fluye hacia el norte, su pendiente es muy suave y su cauce atraviesa una cadena de lagos que actúan como esponjas conectadas. Cuando entra mucha agua al sistema — por lluvias prolongadas río arriba —, esa agua no sale corriendo hacia el mar: se reparte entre lagos, planicies y tramos anchos, y el nivel general sube como sube el agua en una bañera grande. Por la misma razón, bajar también toma tiempo: todo ese volumen tiene que drenar por un cauce de pendiente mínima."
+      },
+      {
+        "type": "text",
+        "html": "A eso se suma un factor que la costa de Florida conoce bien: cuando el viento y la marea empujan agua hacia la desembocadura, el drenaje se frena todavía más. El resultado es el patrón que describen las declaraciones de esta semana: niveles sobre récord, meseta larga y bajada muy lenta durante semanas. Para quien vive junto al río, eso se traduce en una emergencia de desgaste: no un golpe de una noche, sino agua presente todos los días, con caminos cortados, pozos y sistemas sépticos bajo presión y estructuras con humedad permanente."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/0736062ab1d8e9bb8625.jpg",
+        "caption": "Diagrama explicativo del perfil del St. Johns. Ilustración de Fenómenos Media; no es salida de un modelo.",
+        "captionHtml": "Diagrama explicativo del perfil del St. Johns. Ilustración de Fenómenos Media; no es salida de un modelo."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer si vives junto al río",
+        "size": "md",
+        "html": "Qué hacer si vives junto al río"
+      },
+      {
+        "type": "text",
+        "html": "Recomendaciones estándar del NWS para inundación fluvial prolongada (contexto general):"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Nunca cruces una carretera inundada, aunque el agua parezca baja y aunque conozcas el camino: la corriente puede haber socavado el pavimento y pocos centímetros de agua en movimiento bastan para arrastrar un vehículo.",
+          "No regreses a una vivienda inundada hasta que las autoridades locales confirmen que es seguro; corta la electricidad solo si puedes hacerlo sin pisar agua.",
+          "Evita el contacto prolongado con el agua de inundación: puede arrastrar combustible, químicos y aguas residuales, especialmente cuando la inundación dura días.",
+          "Sigue las declaraciones fluviales del NWS Melbourne, no el aspecto del río en un momento dado: en un sistema que baja por semanas, un tramo puede verse «mejor» al mediodía y seguir en etapa mayor.",
+          "Documenta daños con fotos antes de limpiar, si las autoridades y tu seguro lo requieren, y conserva los reportes oficiales del evento."
+        ],
+        "itemsHtml": [
+          "Nunca cruces una carretera inundada, aunque el agua parezca baja y aunque conozcas el camino: la corriente puede haber socavado el pavimento y pocos centímetros de agua en movimiento bastan para arrastrar un vehículo.",
+          "No regreses a una vivienda inundada hasta que las autoridades locales confirmen que es seguro; corta la electricidad solo si puedes hacerlo sin pisar agua.",
+          "Evita el contacto prolongado con el agua de inundación: puede arrastrar combustible, químicos y aguas residuales, especialmente cuando la inundación dura días.",
+          "Sigue las declaraciones fluviales del NWS Melbourne, no el aspecto del río en un momento dado: en un sistema que baja por semanas, un tramo puede verse «mejor» al mediodía y seguir en etapa mayor.",
+          "Documenta daños con fotos antes de limpiar, si las autoridades y tu seguro lo requieren, y conserva los reportes oficiales del evento."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Lo que vigilamos ahora",
+        "size": "md",
+        "html": "Lo que vigilamos ahora"
+      },
+      {
+        "type": "text",
+        "html": "Seguimos las próximas declaraciones del NWS Melbourne para los cinco tramos en etapa mayor. La señal que cambiaría esta historia no es una bajada pequeña de un día, sino que DeLand y Sanford salgan de sus niveles de récord y, después, que los tramos empiecen a abandonar la etapa mayor uno por uno. Hasta que eso ocurra, el St. Johns sigue siendo un evento en curso, no un recuerdo."
+      },
+      {
+        "type": "text",
+        "html": "Sigue la cobertura completa en la página de Facebook de Fenómenos Media y en Fenómenos USA."
+      }
+    ],
+    "status": "published",
+    "updatedAt": "2026-12-06T20:19:04.860Z",
+    "id": "e44auVUGbYH2wgtlD6IL",
+    "slug": "el-rio-st-johns-sigue-en-inundacion-mayor-en-florida-deland-y-sanford-sobre-su-record-bajan-muy-lento"
+  },
+  {
     "title": "Los ríos de Arizona siguen en inundación este domingo: desembalses de más de 10.000 pies cúbicos por segundo en el Salt y avisos hasta el martes en el Little Colorado",
     "titleHtml": "Los ríos de Arizona siguen en inundación este domingo: desembalses de más de 10.000 pies cúbicos por segundo en el Salt y avisos hasta el martes en el Little Colorado",
     "tags": [
