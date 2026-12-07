@@ -6,7 +6,7 @@
    Laboratorio: lluvia (PLS V0.1) más viento, calor y frío (V0.1-borrador). Tormentas y oleaje aparecen como «pronto» hasta que el Laboratorio
    los publique dentro de cada división como { peligros: { calor: {...}, viento: {...} } }.
    En local se puede apuntar a otra fuente con ?pls_base=outputs/pls-local/ */
-import { cargarSerie, dibujarSerie } from "./sala-serie.js?v=6";
+import { cargarSerie, dibujarSerie } from "./sala-serie.js?v=20";
 const LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname) && new URLSearchParams(location.search).get("pls_base");
 const BASE = LOCAL || "https://150.230.24.24/severe-weather/pls/";
 const DIAS_WEB = 3;
@@ -73,13 +73,16 @@ function porNivel(x) {
   exacto[0] = Math.max(0, 100 - suma); acum[0] = 100;
   return { exacto, acum };
 }
-/* Nivel con el que se pinta la división (regla del 10 %) y qué parte cubre ese nivel o peor. */
+/* Nivel con el que se pinta la división: el que cubre más del 10 % o al menos ~2.500 km² (4 celdas de 0,25°), para
+   que cuenten las lluvias y los vientos localizados en divisiones grandes. Devuelve también qué parte cubre. */
+const MIN_CELDAS = 4;
 function visible(x) {
   const { acum } = porNivel(x);
-  for (let n = 6; n >= 1; n--) if (acum[n] > UMBRAL) return { n, pct: acum[n] };
+  for (let n = 6; n >= 1; n--) if (acum[n] > UMBRAL || (x?.celdas && (acum[n] * x.celdas) / 100 >= MIN_CELDAS - 1e-6)) return { n, pct: acum[n] };
   return { n: 0, pct: 0 };
 }
-const porc = v => (v < 1 ? "menos del 1 %" : `el ${Math.round(v)} %`);
+// Cerca del 10 % (la regla del mapa) se da un decimal: «9,6 %» y no «10 %», que parecería contradecir la regla.
+const porc = v => (v < 1 ? "menos del 1 %" : v >= 9.5 && v < 10.5 ? `el ${v.toFixed(1).replace(".", ",")} %` : `el ${Math.round(v)} %`);
 const pctCorto = v => (v < 1 ? "<1 %" : `${Math.round(v)} %`);
 
 /* Peligros de una división: el formato nuevo trae {peligros: {...}}; el de la PLS V0.1 es directamente la lluvia. */
@@ -151,17 +154,18 @@ async function cargar(sala) {
   if (!validas.length) aviso = leidas[0].aviso || "El Laboratorio no trae datos para esta sala en la última edición.";
   else {
     // Un registro por división y día con todos los peligros: { peligros: { lluvia: {...}, viento: {...} } }.
-    const dias = {}, ventanas = {};
+    const dias = {}, ventanas = {}, contornos = {};
     for (const { id, p } of validas) {
       for (const [d, dd] of Object.entries(p.salas[sala].dias)) {
         const destino = dias[d] ||= { divisiones: {} };
         if (id === "lluvia" || !destino.valida_desde) Object.assign(destino, { valida_desde: dd.valida_desde, valida_hasta: dd.valida_hasta, sistemas: dd.sistemas ?? 4 });
         (ventanas[id] ||= {})[d] = { desde: dd.valida_desde, hasta: dd.valida_hasta };
+        if (dd.contornos) (contornos[id] ||= {})[d] = dd.contornos;
         for (const [div, x] of Object.entries(dd.divisiones)) ((destino.divisiones[div] ||= { peligros: {} }).peligros)[id] = x;
       }
     }
     const lluvia = validas.find(r => r.id === "lluvia");
-    datos = { dias, ventanas, peligros: validas.map(r => r.id), emitida: (lluvia || validas[0]).u.emitida, edicion: (lluvia || validas[0]).u.edicion };
+    datos = { dias, ventanas, contornos, peligros: validas.map(r => r.id), emitida: (lluvia || validas[0]).u.emitida, edicion: (lluvia || validas[0]).u.edicion };
   }
   return { geo, datos, aviso };
 }
@@ -199,6 +203,27 @@ function montar(root, { geo, datos, aviso }) {
     svg.append(fronteras);
   }
 
+  // Contornos de riesgo (opcional): las zonas de cada nivel tal como salen del cálculo, encima de las divisiones.
+  const capaContornos = document.createElementNS(SVG, "g"); capaContornos.setAttribute("class", "riesgo__contornos");
+  capaContornos.setAttribute("aria-hidden", "true");
+  svg.append(capaContornos);
+  let conContornos = false;
+  const hayContornos = Object.keys(datos?.contornos || {}).length > 0;
+  function pintarContornos() {
+    capaContornos.replaceChildren();
+    svg.classList.toggle("con-contornos", conContornos);
+    if (!conContornos || !datos) return;
+    const ids = peligroSel === "todos" ? Object.keys(datos.contornos) : [peligroSel];
+    for (const pid of ids) {
+      const c = datos.contornos[pid]?.[String(diaSel)]; if (!c) continue;
+      for (const k of Object.keys(c).map(Number).sort((a, b) => a - b)) {
+        const p = document.createElementNS(SVG, "path"); p.setAttribute("d", c[String(k)]);
+        p.setAttribute("class", "riesgo__contorno" + (peligroSel === "todos" ? " es-linea" : ""));
+        p.style.setProperty("--c", COLOR[k]); p.dataset.n = String(k);
+        capaContornos.append(p);
+      }
+    }
+  }
   const mapa = el("figure", "riesgo__mapa");
   mapa.append(svg, tooltip);
   const panel = el("div", "riesgo__panel");
@@ -207,7 +232,7 @@ function montar(root, { geo, datos, aviso }) {
   const leyenda = el("ul", "riesgo__leyenda");
   NIVELES.forEach((n, i) => { const li = el("li"); li.append(muestra(i), el("span", null, n)); leyenda.append(li); });
   leyenda.append(el("li", "riesgo__leyenda-nota",
-    `Cada ${singular} se pinta con el nivel más alto que cubre más del ${UMBRAL} % de su territorio.`));
+    `Cada ${singular} se pinta con el nivel más alto que cubre más del ${UMBRAL} % de su territorio o al menos unos 2.500 km² (así cuentan las lluvias y vientos localizados).`));
   const meta = el("p", "riesgo__meta");
   const serieBox = el("section", "serie"); serieBox.hidden = true; serieBox.setAttribute("aria-live", "polite");
 
@@ -224,6 +249,7 @@ function montar(root, { geo, datos, aviso }) {
   }
 
   function pintar() {
+    pintarContornos();
     formas.forEach(({ dv, p }, id) => {
       const { id: pid, v } = registro(id);
       p.style.fill = COLOR[v.n];
@@ -235,7 +261,7 @@ function montar(root, { geo, datos, aviso }) {
     });
     if (selec) capa.append(formas.get(selec).p);          // el borde de la seleccionada por encima de los vecinos
     [...dias.children].forEach(b => b.setAttribute("aria-pressed", String(Number(b.dataset.dia) === diaSel)));
-    [...peligrosBar.children].forEach(b => b.setAttribute("aria-pressed", String(b.dataset.peligro === peligroSel)));
+    [...peligrosBar.children].filter(b => b.dataset.peligro).forEach(b => b.setAttribute("aria-pressed", String(b.dataset.peligro === peligroSel)));
     if (datos && diaSel) {
       const d = datos.dias[String(diaSel)];
       const ids = peligroSel === "todos" ? datos.peligros : [peligroSel];
@@ -255,7 +281,16 @@ function montar(root, { geo, datos, aviso }) {
     if (selec) {
       const id = selec;
       serieBox.replaceChildren(el("p", "serie__vacio", "Cargando la serie cada 6 horas…"));
-      cargarSerie(`${SERIE_BASE}${geo.sala}.json`).then(serie => { if (selec === id) dibujarSerie(serieBox, serie, id); });
+      // Riesgo de 24 h de cada peligro y día, para dibujarlo encima de los bloques de 6 h.
+      const diario = {};
+      // Todos los días de la edición (no solo los 3 del mapa): la serie llega más lejos.
+      const todosDias = Object.keys(datos?.dias || {}).map(Number).sort((a, b) => a - b);
+      for (const pid of datos?.peligros || []) diario[pid] = todosDias.map(d => {
+        const w = datos.ventanas[pid]?.[d]; if (!w) return null;
+        return { desde: w.desde, hasta: w.hasta, n: visible(peligrosDe(crudo(id, d))[pid] || null).n,
+                 etiqueta: dia(datos.dias[String(d)].valida_desde) };   // el mismo nombre de día que los botones del mapa
+      }).filter(Boolean);
+      cargarSerie(`${SERIE_BASE}${geo.sala}.json`).then(serie => { if (selec === id) dibujarSerie(serieBox, serie, id, diario); });
     }
   }
 
@@ -387,7 +422,7 @@ function montar(root, { geo, datos, aviso }) {
       const frase = `Nivel ${partes.join(", ")} ${art}` + (exacto[0] > 0 ? `; el resto (${pctCorto(exacto[0])}), sin categoría.` : ".");
       reparto.append(el("p", "ficha__reparto-txt", frase), barraT);
       if (x.n > v.n) reparto.append(el("p", "riesgo__nota",
-        `Hay zonas de nivel ${NIVELES[x.n]} en ${porc(porNivel(x).acum[x.n])} ${art}, pero no llegan al ${UMBRAL} %: por eso no cambian el color del mapa.`));
+        `Hay zonas de nivel ${NIVELES[x.n]} en ${porc(porNivel(x).acum[x.n])} ${art}, pero no llegan al ${UMBRAL} % ni a unos 2.500 km²: por eso no cambian el color del mapa.`));
       box.append(reparto);
     }
 
@@ -443,6 +478,13 @@ function montar(root, { geo, datos, aviso }) {
     b.addEventListener("click", () => { peligroSel = pl.id; pintar(); });
     peligrosBar.append(b);
   });
+  if (hayContornos) {
+    const t = el("button", "riesgo__peligro riesgo__toggle"); t.type = "button"; t.setAttribute("aria-pressed", "false");
+    t.title = "Dibuja encima del mapa las zonas de cada nivel tal como salen del cálculo";
+    t.append(el("span", null, "Contornos"));
+    t.addEventListener("click", () => { conContornos = !conContornos; t.setAttribute("aria-pressed", String(conContornos)); pintarContornos(); });
+    peligrosBar.append(t);
+  }
   listaDias.forEach(d => {
     const b = el("button", "riesgo__dia"); b.type = "button"; b.dataset.dia = String(d);
     b.append(el("strong", null, `Día ${d}`), el("span", null, dia(datos.dias[String(d)].valida_desde)));

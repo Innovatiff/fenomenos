@@ -3,9 +3,17 @@
    (caja y bigotes) y la probabilidad de superar el umbral. Datos: series/<sala>.json del Laboratorio (6 dic 2026). */
 
 const SVGNS = "http://www.w3.org/2000/svg";
-const NIVELES = ["Sin categoría", "Mínimo", "Leve", "Elevado", "Alto", "Muy alto", "Extremo"];
-const COLOR = ["#f5f0e6", "#7cc47f", "#fcd05a", "#f5a046", "#e0524b", "#c64fae", "#2b2b2b"];
-const TINTA = ["#10243a", "#10243a", "#10243a", "#10243a", "#ffffff", "#ffffff", "#ffffff"];
+/* Las celdas son bloques de 6 h: se colorean por la probabilidad de superar el umbral del bloque, no con los niveles
+   de riesgo 1–6, que son para el día completo (mapa). */
+const PROB_CORTES = [10, 20, 40, 60, 80];
+const PROB_TXT = ["menos de 10 %", "10–20 %", "20–40 %", "40–60 %", "60–80 %", "80 % o más"];
+// Mismos colores que el mapa de riesgo (crema, verde, amarillo, naranja, rojo, morado), por probabilidad del bloque.
+const PCOLOR = ["#f5f0e6", "#7cc47f", "#fcd05a", "#f5a046", "#e0524b", "#c64fae"];
+const PTINTA = ["#10243a", "#10243a", "#10243a", "#10243a", "#ffffff", "#ffffff"];
+const clase = p => PROB_CORTES.filter(c => (p || 0) >= c).length;
+/* Tormentas: el NBM da ventanas de 12 h (00Z–12Z, 12Z–00Z). Bloques que empiezan una ventana y la comparten con el
+   siguiente: se dibujan como una sola celda o barra de doble ancho. */
+const ancho12 = (pasos, pr, k, vh = 6) => (vh === 12 && new Date(pasos[k]).getUTCHours() % 12 === 6 && k + 1 < pasos.length && pr[k + 1] === pr[k] ? 2 : 1);
 const INFO = {
   lluvia: { icono: "🌧️", nombre: "Lluvia", que: "Lluvia en 6 horas", umbralTxt: u => `${u} mm o más en 6 h` },
   viento: { icono: "💨", nombre: "Viento", que: "Viento sostenido (el más fuerte del bloque)", umbralTxt: u => `${u} km/h o más` },
@@ -58,7 +66,7 @@ function relojes(tz) {
   };
 }
 
-export function dibujarSerie(caja, serie, id) {
+export function dibujarSerie(caja, serie, id, diario = {}) {
   const dv = serie?.divisiones?.[id];
   if (!serie) { caja.hidden = true; caja.replaceChildren(); return; }   // la serie aún no está publicada: no mostrar nada
   if (!dv) { caja.replaceChildren(el("p", "serie__vacio", "Todavía no hay datos hora a hora para esta zona.")); return; }
@@ -76,7 +84,7 @@ export function dibujarSerie(caja, serie, id) {
   const ahora = Date.now();
   const peligros = ORDEN.filter(p => dv[p]);
   // El peligro que se abre primero: el de nivel más alto; a igual nivel, el de mayor probabilidad.
-  const puntaje = p => Math.max(...dv[p].n) * 1000 + Math.max(...dv[p].p.map(v => v || 0));
+  const puntaje = p => Math.max(...dv[p].p.map(v => v || 0));
   let sel = [...peligros].sort((a, b) => puntaje(b) - puntaje(a))[0];
 
   const cab = el("div", "serie__cab");
@@ -91,12 +99,13 @@ export function dibujarSerie(caja, serie, id) {
     return N;
   })();
 
-  function ejeTiempo(svg, y0, alto, conDias) {
-    // Separadores de día (medianoche en RD) y etiquetas de hora.
+  function ejeTiempo(svg, y0, alto, conDias, yDia = 14) {
+    // Separadores de día: el día de riesgo va de 12Z a 12Z (8 a. m. en RD, 6 a. m. en el centro de México), igual en
+    // todos los peligros; así las bandas del día y los bloques empiezan juntos.
     pasos.forEach((t, k) => {
-      if (conDias && (k === 0 || reloj.clave(inicio(k)) !== reloj.clave(inicio(k - 1)))) {
-        svg.append(s("text", { x: x(k) + 4, y: 14, class: "serie__dia" }, diaCorto(inicio(k))));
-        if (k) svg.append(s("line", { x1: x(k), x2: x(k), y1: 0, y2: y0 + alto, class: "serie__sep" }));
+      if (k === 0 || new Date(inicio(k)).getUTCHours() === 12) {
+        svg.append(s("text", { x: x(k) + 4, y: yDia, class: "serie__dia" }, diaCorto(inicio(k))));
+        if (k) svg.append(s("line", { x1: x(k), x2: x(k), y1: conDias ? 0 : y0 === 0 ? 0 : y0, y2: Math.max(y0 + alto, yDia - 10), class: "serie__sep" }));
       }
     });
     if (ahoraK > 0 && ahoraK < N) {
@@ -107,23 +116,46 @@ export function dibujarSerie(caja, serie, id) {
   }
 
   // ── 1 · Severidad: una fila por peligro, una celda por bloque de 6 h. ──
-  const filaH = 34, top = 50;
+  // Cada peligro: una banda fina con su riesgo de 24 h (el del mapa) y debajo sus bloques de 6 h.
+  const RIESGO = ["#f5f0e6", "#7cc47f", "#fcd05a", "#f5a046", "#e0524b", "#c64fae", "#2b2b2b"];
+  const RTINTA = ["#10243a", "#10243a", "#10243a", "#10243a", "#ffffff", "#ffffff", "#ffffff"];
+  const RNOMBRE = ["Sin categoría", "Mínimo", "Leve", "Elevado", "Alto", "Muy alto", "Extremo"];
+  const iso = v => Date.parse(String(v).replace(/T(\d\d)Z$/, "T$1:00Z"));
+  const col = t => (t - (Date.parse(pasos[0]) - 6 * 3600e3)) / (6 * 3600e3);   // tiempo → columna (fracción)
+  const BANDA = 16, filaH = 34 + BANDA, top = 50;
   const sev = s("svg", { viewBox: `0 0 ${W} ${top + peligros.length * filaH + 6}`, class: "serie__svg", role: "img",
     "aria-label": `Severidad cada 6 horas en ${dv.nombre}` });
   horasEnBordes(sev, top - 8);
   peligros.forEach((p, r) => {
     const y = top + r * filaH;
     const fila = s("g", { class: "serie__fila" + (p === sel ? " es-sel" : ""), tabindex: "0", role: "button", "data-peligro": p });
-    fila.append(s("text", { x: 0, y: y + filaH / 2 + 5, class: "serie__fila-txt" }, `${INFO[p].icono} ${INFO[p].nombre}`));
-    dv[p].n.forEach((n, k) => {
-      const pasado = Date.parse(pasos[k]) < ahora;
-      const c = s("rect", { x: x(k) + 1.5, y: y + 2, width: colW - 3, height: filaH - 4, rx: 6, fill: COLOR[n],
+    fila.append(s("text", { x: 0, y: y + BANDA + (filaH - BANDA) / 2 + 5, class: "serie__fila-txt" }, `${INFO[p].icono} ${INFO[p].nombre}`));
+    for (const dd of diario[p] || []) {
+      const a = Math.max(0, col(iso(dd.desde))), b = Math.min(N, col(iso(dd.hasta)));
+      if (b <= a) continue;
+      const bx = x(a) + 1.5, bw = x(b) - x(a) - 3;
+      const r = s("rect", { x: bx, y: y + 1, width: bw, height: BANDA - 3, rx: 4, fill: dd.n ? RIESGO[dd.n] : "rgba(255,255,255,.07)",
+        class: "serie__dia-banda" });
+      r.append(s("title", {}, `Riesgo del día (24 h, como el mapa): ${dd.n ? `nivel ${dd.n} · ${RNOMBRE[dd.n]}` : "sin categoría"} · ${diaCorto(new Date(iso(dd.desde)).toISOString())} ${horaCorta(new Date(iso(dd.desde)).toISOString())} → ${diaCorto(new Date(iso(dd.hasta)).toISOString())} ${horaCorta(new Date(iso(dd.hasta)).toISOString())}`));
+      fila.append(r);
+      if (bw > 90) fila.append(s("text", { x: bx + 6, y: y + BANDA - 5, class: "serie__dia-banda-txt", fill: dd.n ? RTINTA[dd.n] : "rgba(255,255,255,.45)" },
+        `${dd.etiqueta || diaCorto(new Date(iso(dd.desde)).toISOString())} · ${dd.n ? `nivel ${dd.n} · ${RNOMBRE[dd.n]}` : "sin categoría"}`));
+    }
+    const pr = dv[p].p, umb = INFO[p].umbralTxt(dv[p].umbral ?? serie.peligros[p].umbral);
+    for (let k = 0; k < N; k++) {
+      // Tormentas: el NBM da ventanas de 12 h (00Z–12Z, 12Z–00Z): una sola celda que cubre sus dos bloques.
+      const ancho = p === "tormentas" ? ancho12(pasos, pr, k, dv[p].ventana_h) : 1;
+      // Tormentas: la probabilidad de rayos solo es cobertura, así que su color no pasa de amarillo (nivel 2).
+      const fin = pasos[k + ancho - 1], c0 = p === "tormentas" ? (dv[p].n[k] || 0) : clase(pr[k]);
+      const pasado = Date.parse(fin) < ahora;
+      const c = s("rect", { x: x(k) + 1.5, y: y + BANDA + 1, width: colW * ancho - 3, height: filaH - BANDA - 4, rx: 6, fill: PCOLOR[c0],
         class: "serie__celda" + (pasado ? " es-pasado" : "") });
-      c.append(s("title", {}, `${INFO[p].nombre} · ${diaCorto(inicio(k))}, de ${rango(k)}${dv[p].p[k] == null ? " · sin dato" : ""}: ${NIVELES[n]} · ${dv[p].p[k] ?? 0} % de ${INFO[p].umbralTxt(dv[p].umbral ?? serie.peligros[p].umbral)}`));
+      c.append(s("title", {}, `${INFO[p].nombre} · ${diaCorto(inicio(k))}, de ${horaCorta(inicio(k))} a ${horaCorta(fin)}${pr[k] == null ? " · sin dato" : ""}: ${pr[k] ?? 0} % de ${umb}`));
       fila.append(c);
-      if ((dv[p].p[k] || 0) >= 10) fila.append(s("text", { x: x(k) + colW / 2, y: y + filaH / 2 + 4, "text-anchor": "middle",
-        class: "serie__celda-txt", fill: TINTA[n] }, `${dv[p].p[k]}%`));
-    });
+      if ((pr[k] || 0) >= 10) fila.append(s("text", { x: x(k) + (colW * ancho) / 2, y: y + BANDA + (filaH - BANDA) / 2 + 3, "text-anchor": "middle",
+        class: "serie__celda-txt", fill: PTINTA[c0] }, `${pr[k]}%`));
+      k += ancho - 1;
+    }
     fila.addEventListener("click", () => { sel = p; pintarDetalle(); });
     fila.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); sel = p; pintarDetalle(); } });
     sev.append(fila);
@@ -131,8 +163,9 @@ export function dibujarSerie(caja, serie, id) {
   ejeTiempo(sev, top, peligros.length * filaH, true);
 
   const leyenda = el("ul", "serie__leyenda");
-  NIVELES.forEach((n, i) => { const li = el("li"); const m = el("span", "serie__muestra"); m.style.background = COLOR[i]; li.append(m, el("span", null, n)); leyenda.append(li); });
-  leyenda.append(el("li", "serie__leyenda-nota", "El número es la probabilidad. Toca un peligro para ver su detalle."));
+  leyenda.append(el("li", "serie__leyenda-titulo", "Probabilidad en cada bloque:"));
+  PROB_TXT.forEach((t, i) => { const li = el("li"); const m = el("span", "serie__muestra"); m.style.background = PCOLOR[i]; li.append(m, el("span", null, t)); leyenda.append(li); });
+  leyenda.append(el("li", "serie__leyenda-nota", "Cada fila tiene dos partes. Arriba, la banda fina: el nivel de riesgo del día, el mismo del mapa. Debajo, los cuadros de 6 horas: el número es la probabilidad de que pase en ese rato. El nivel del día puede ser más alto que los cuadros: un escenario que lo supera por la tarde y otro que lo supera de noche cuentan los dos para el día, pero cada uno solo en su cuadro. Tormentas: verde desde 40 % y amarillo desde 70 %, porque solo dicen cuántas habrá, no qué tan fuertes. Toca un peligro para ver su detalle."));
 
   // ── 2 · Detalle del peligro elegido: distribución de la intensidad + probabilidad. ──
   const pestanas = el("div", "serie__pestanas"); pestanas.setAttribute("role", "tablist");
@@ -154,9 +187,9 @@ export function dibujarSerie(caja, serie, id) {
     if (sel === "lluvia" || sel === "viento") lo = 0;
     if (hi - lo < 1) hi = lo + 1;
     const pad = (hi - lo) * 0.12; hi += pad; if (lo !== 0) lo -= pad;
-    const H = 200, T = 24, B = T + H, PH = conQ ? 60 : 140, PT = conQ ? B + 34 : 24;
+    const H = 200, T = 24, B = T + H, PH = conQ ? (Array.isArray(d.pa) ? 110 : 60) : 140, PT = conQ ? B + 34 : 24;
     const y = v => T + H - ((v - lo) / (hi - lo)) * H;
-    const svg = s("svg", { viewBox: `0 0 ${W} ${PT + PH + 26}`, class: "serie__svg", role: "img",
+    const svg = s("svg", { viewBox: `0 0 ${W} ${PT + PH + 46}`, class: "serie__svg", role: "img",
       "aria-label": `${info.que} y probabilidad cada 6 horas en ${dv.nombre}` });
     if (conQ) {
     // Rejilla y eje Y.
@@ -178,13 +211,13 @@ export function dibujarSerie(caja, serie, id) {
     // Cajas: bigote p10–p90, caja p25–p75, mediana.
     const med = [];
     q.forEach((v, k) => {
-      const cx = x(k) + colW / 2, w = Math.min(26, colW * 0.42), n = d.n[k];
+      const cx = x(k) + colW / 2, w = Math.min(26, colW * 0.42), c0 = clase(d.p[k]);
       const g = s("g", { class: "serie__caja" + (Date.parse(pasos[k]) < ahora ? " es-pasado" : "") });
       g.append(s("line", { x1: cx, x2: cx, y1: y(v[4]), y2: y(v[0]), class: "serie__bigote" }),
         s("line", { x1: cx - w / 3, x2: cx + w / 3, y1: y(v[4]), y2: y(v[4]), class: "serie__bigote" }),
         s("line", { x1: cx - w / 3, x2: cx + w / 3, y1: y(v[0]), y2: y(v[0]), class: "serie__bigote" }),
         s("rect", { x: cx - w / 2, y: y(v[3]), width: w, height: Math.max(1.5, y(v[1]) - y(v[3])), rx: 4,
-          fill: n ? COLOR[n] : "rgba(255,255,255,.18)", class: "serie__iqr" }));
+          fill: c0 ? PCOLOR[c0] : "rgba(255,255,255,.18)", class: "serie__iqr" }));
       g.append(s("title", {}, `${diaCorto(inicio(k))}, de ${rango(k)} · mediana ${v[2]} ${u} · la mitad de los escenarios entre ${v[1]} y ${v[3]} ${u} · 8 de cada 10 entre ${v[0]} y ${v[4]} ${u}`));
       svg.append(g);
       med.push(`${cx},${y(v[2])}`);
@@ -196,30 +229,56 @@ export function dibujarSerie(caja, serie, id) {
     svg.append(s("text", { x: 0, y: PT + 12, class: "serie__eje-titulo" }, "Probabilidad"),
       s("text", { x: 0, y: PT + 28, class: "serie__eje" }, info.umbralTxt(umbral)));
     svg.append(s("line", { x1: IZQ, x2: W - DER, y1: PT + PH, y2: PT + PH, class: "serie__rejilla" }));
-    d.p.forEach((p0, k) => {
-      const p = p0 || 0, h = (p / 100) * PH, bx = x(k) + colW * 0.2;
-      svg.append(s("rect", { x: bx, y: PT + PH - h, width: colW * 0.6, height: Math.max(h, p ? 1.5 : 0), rx: 3,
-        fill: COLOR[d.n[k]] === COLOR[0] ? "rgba(255,255,255,.25)" : COLOR[d.n[k]], class: "serie__barra" }));
-      svg.append(s("text", { x: x(k) + colW / 2, y: PT + PH - h - 5, "text-anchor": "middle", class: "serie__barra-txt" }, `${p}%`));
-    });
+    for (let k = 0; k < N; k++) {
+      const a = conQ ? 1 : ancho12(pasos, d.p, k, d.ventana_h);
+      const p = d.p[k] || 0, h = (p / 100) * PH, bx = x(k) + colW * 0.2;
+      svg.append(s("rect", { x: bx, y: PT + PH - h, width: colW * (a - 0.4), height: Math.max(h, p ? 1.5 : 0), rx: 3,
+        fill: (conQ ? clase(p) : d.n[k]) ? PCOLOR[conQ ? clase(p) : d.n[k]] : "rgba(255,255,255,.25)", class: "serie__barra" }));
+      svg.append(s("text", { x: x(k) + (colW * a) / 2, y: PT + PH - h - 5, "text-anchor": "middle", class: "serie__barra-txt" }, `${p}%`));
+      k += a - 1;
+    }
+    // Acumulada: escenarios que lo superan al menos una vez desde el primer bloque (línea escalonada, solo sube).
+    // Lluvia: acumulada dentro del día de riesgo (se reinicia cada día; al final del día es «25 mm o más en 24 h»,
+    // la misma pregunta que el nivel del mapa). Resto: al menos una vez desde ahora.
+    const acum = sel === "lluvia" && Array.isArray(d.pd) ? d.pd : d.pa;
+    if (Array.isArray(acum)) {
+      const yp = v => PT + PH - (v / 100) * PH;
+      let pts = "";
+      acum.forEach((v, k) => { pts += `${x(k)},${yp(v)} ${x(k + 1)},${yp(v)} `; });
+      svg.append(s("polyline", { points: pts.trim(), class: "serie__acum" }));
+      svg.append(s("line", { x1: 0, x2: 18, y1: PT + 46, y2: PT + 46, class: "serie__acum" }),
+        s("text", { x: 22, y: PT + 50, class: "serie__acum-txt" }, sel === "lluvia" ? "lluvia del día:" : "acumulada:"),
+        s("text", { x: 0, y: PT + 64, class: "serie__acum-txt" }, sel === "lluvia" ? `${umbral} mm o más` : "al menos una vez"),
+        s("text", { x: 0, y: PT + 78, class: "serie__acum-txt" }, sel === "lluvia" ? "sumando el día" : "desde ahora"));
+      acum.forEach((v, k) => { if (v >= 3 && (k === N - 1 || (k && Math.abs(v - acum[k - 1]) >= 3)))
+        svg.append(s("text", { x: x(k) + colW / 2, y: yp(v) - 4, "text-anchor": "middle", class: "serie__acum-num" }, `${v}%`)); });
+    }
     horasEnBordes(svg, PT + PH + 18);
-    ejeTiempo(svg, 0, PT + PH, false);
+    ejeTiempo(svg, 0, PT + PH, false, PT + PH + 40);
 
-    // Frase resumen: el bloque más severo.
-    let kmax = 0; d.n.forEach((n, k) => { if (n > d.n[kmax] || (n === d.n[kmax] && d.p[k] > d.p[kmax])) kmax = k; });
-    const fin = pasos[kmax], ini = new Date(Date.parse(fin) - 6 * 3600e3).toISOString();
+    // Frase resumen: el bloque más severo de los que aún no terminan (los ya pasados no cuentan).
+    const vienen = pasos.map((f, k) => k).filter(k => Date.parse(pasos[k]) > ahora);
+    const cand = vienen.length ? vienen : pasos.map((f, k) => k);
+    const med = k => (conQ ? q[k][2] : 0) * (sel === "frio" ? -1 : 1);
+    let kmax = cand[0]; cand.forEach(k => { if ((d.p[k] || 0) > (d.p[kmax] || 0) || (d.p[k] === d.p[kmax] && med(k) > med(kmax))) kmax = k; });
+    // Tormentas: la frase da la ventana de 12 h completa.
+    if (!conQ && kmax > 0 && ancho12(pasos, d.p, kmax - 1, d.ventana_h) === 2) kmax -= 1;
+    const fin = pasos[conQ ? kmax : kmax + ancho12(pasos, d.p, kmax, d.ventana_h) - 1], ini = new Date(Date.parse(pasos[kmax]) - 6 * 3600e3).toISOString();
+    const cuando = reloj.clave(ini) === reloj.clave(new Date(Date.parse(fin) - 1).toISOString())
+      ? `${diaCorto(ini)}, de ${horaCorta(ini)} a ${horaCorta(fin)}` : `${diaCorto(ini)}, ${horaCorta(ini)} → ${diaCorto(fin)}, ${horaCorta(fin)}`;
     const frase = d.p[kmax] > 0
-      ? !conQ ? `Lo más probable: ${diaCorto(ini)}, de ${horaCorta(ini)} a ${horaCorta(fin)} · ${d.p[kmax]} % de que caiga al menos un rayo cerca.`
-      : `Lo más fuerte: ${diaCorto(ini)}, de ${horaCorta(ini)} a ${horaCorta(fin)} · ${d.p[kmax]} % de ${info.umbralTxt(umbral)} · valor típico ${q[kmax][2]} ${u} (8 de cada 10 escenarios entre ${q[kmax][0]} y ${q[kmax][4]} ${u}).`
-      : `Sin señal de ${info.umbralTxt(umbral)} en los próximos 3 días (0 % en todos los bloques).`;
+      ? !conQ ? `Lo más probable: ${cuando} · ${d.p[kmax]} % de que caiga al menos un rayo cerca.`
+      : `Lo más fuerte: ${cuando} · ${d.p[kmax]} % de ${info.umbralTxt(umbral)} · valor típico ${q[kmax][2]} ${u} (8 de cada 10 escenarios entre ${q[kmax][0]} y ${q[kmax][4]} ${u}).`
+      : `Sin señal de ${info.umbralTxt(umbral)} en los próximos días (0 % en todos los bloques que vienen).`;
     const resumen = el("p", "serie__resumen"); resumen.append(el("strong", null, frase));
     const ayuda = el("p", "serie__ayuda",
       "Cómo leerlo: cada columna es un bloque de 6 horas, entre las dos horas de sus bordes. " +
-      (sel === "tormentas" ? "Tormentas: probabilidad calibrada del NBM (NOAA) de al menos un rayo cerca, en ventanas de 12 horas (dos bloques seguidos comparten la cifra). No hay intensidad ni distribución. " :
+      (sel === "tormentas" ? "Tormentas: probabilidad calibrada del NBM (NOAA) de al menos un rayo cerca, en el mismo bloque de 6 horas. Esa probabilidad dice cuántas tormentas habrá, no qué tan fuertes; la intensidad llegará con datos de tormenta severa. " :
         sel === "lluvia" ? "Lluvia: el total del bloque. " : sel === "viento" ? "Viento: el más fuerte del bloque. " :
         sel === "calor" ? "Temperatura: la más alta del bloque. " : "Temperatura: la más baja del bloque. ") +
       (conQ ? "El punto es la mediana; la caja, la mitad central de los escenarios; la línea vertical, 8 de cada 10. " : "") +
-      (sel === "frio" ? "Se toman los valores más bajos dentro de la zona." : "Se toman los valores más altos dentro de la zona."));
+      (sel === "lluvia" ? "La línea discontinua suma la lluvia de cada día de riesgo (desde la misma hora del mapa): al final del día es la probabilidad de 25 mm o más en 24 h, la de la ficha. " : "") +
+      (sel === "frio" ? "Todo se mide en el punto más frío de la zona, como en «En números»." : "Todo se mide en el punto más afectado de la zona, como en «En números»."));
     detalle.replaceChildren(resumen, svg, ayuda);
   }
 

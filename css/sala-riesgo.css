@@ -198,3 +198,15 @@
 /* Fronteras de país más sutiles (6 dic 2026). */
 .riesgo__frontera-halo { stroke: rgba(255,255,255,.45); stroke-width: 2.2; }
 .riesgo__frontera { stroke: rgba(16,36,58,.7); stroke-width: 1.1; }
+.serie__leyenda-titulo { font-weight: 700; }
+.serie__dia-banda-txt { font-size: 10px; font-weight: 700; pointer-events: none; }
+.serie__acum { fill: none; stroke: #8fd3ff; stroke-width: 2; stroke-dasharray: 5 3; }
+.serie__acum-txt { fill: #8fd3ff; font-size: 11px; font-weight: 700; }
+.serie__acum-num { fill: #8fd3ff; font-size: 10px; font-weight: 700; }
+/* Contornos de riesgo (opcional). Con contornos, las divisiones se apagan para que se lean las zonas. */
+.riesgo__contornos { pointer-events: none; }
+.riesgo__contorno { fill: var(--c); fill-opacity: .55; stroke: var(--c); stroke-width: 1.6; stroke-linejoin: round; filter: brightness(.85); }
+.riesgo__contorno.es-linea { fill-opacity: .18; stroke-width: 2; }
+svg.con-contornos .riesgo__divisiones path { fill-opacity: .35; }
+.riesgo__toggle { margin-left: auto; }
+.riesgo__toggle[aria-pressed="true"] { background: #8fd3ff; color: #06203a; border-color: #8fd3ff; }

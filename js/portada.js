@@ -219,7 +219,11 @@ function renderizar(ul, paises, salaDe) {
     anuncio.innerHTML = `<span class="ahora__anuncio-icono" aria-hidden="true">✓</span><span class="ahora__anuncio-texto"><strong>Sin peligros inminentes</strong>` +
       `<span>El gran ensamble no ve eventos significativos en ${zonaActual === 'usa' ? 'Estados Unidos' : 'el Caribe, Centroamérica ni México'} en las próximas 24 horas. Abajo, el riesgo de los próximos días.</span></span>`;
   }
-  ul.replaceChildren(...(todos.length ? [tarjetas] : [anuncio]), ...(todos.length > 3 ? [resto] : []), lista);  // riesgos al final, separados
+  // «Busca tu país» va entre los peligros inminentes y el riesgo por región (sin JS queda debajo, tal cual en el HTML).
+  const buscar = document.getElementById('buscar-pais');
+  let buscarLi = null;
+  if (buscar) { buscarLi = buscar.closest('li') || document.createElement('li'); buscarLi.className = 'ahora__buscar-li'; buscarLi.append(buscar); }
+  ul.replaceChildren(...(todos.length ? [tarjetas] : [anuncio]), ...(todos.length > 3 ? [resto] : []), ...(buscarLi ? [buscarLi] : []), lista);  // riesgos al final, separados
 }
 
 
