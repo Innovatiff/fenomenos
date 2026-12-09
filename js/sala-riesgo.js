@@ -332,7 +332,7 @@ function montar(root, { geo, datos, aviso }) {
   }
   function pintarSub() {
     const grupo = grupoDe(selec);
-    if (!grupo) { capaSub.replaceChildren(); zoomCtx.replaceChildren(); zoomBorde.removeAttribute("d"); capaZoom.dataset.grupo = ""; svg.classList.remove("es-detalle"); return; }
+    if (!grupo) { capaSub.replaceChildren(); zoomCtx.replaceChildren(); zoomBorde.removeAttribute("d"); capaZoom.dataset.grupo = ""; svg.classList.remove("es-detalle", "vecinos-finos"); return; }
     const g = listos.geo.get(grupo);
     if (!g || (tieneSub(selec) && !datos.peligros.every(pid => listos.niv.has(pid)))) {
       Promise.all([cargarSubGeo(grupo), ...(tieneSub(selec) ? datos.peligros.map(pid => cargarSubNiv(pid).then(v => listos.niv.set(pid, v))) : [])])
@@ -355,6 +355,11 @@ function montar(root, { geo, datos, aviso }) {
       capaZoom.dataset.grupo = grupo;
     }
     svg.classList.add("es-detalle");
+    // Con el mapa por municipios cargado, los estados vecinos también se ven por municipios (la capa nacional queda
+    // visible debajo del zoom y se ocultan sus siluetas de estado completo).
+    const finos = !!fina && tieneSub(selec);
+    svg.classList.toggle("vecinos-finos", finos);
+    if (finos) { const conFina = new Set(fina.municipios.map(m => m.e)); [...zoomCtx.children].forEach(p => p.classList.toggle("tiene-fina", conFina.has(p.dataset.id))); }
     // Vecinos con su propio nivel (estados, provincias o departamentos de la sala); fuera de la sala, gris.
     [...zoomCtx.children].forEach(p => { if (p.dataset.id) p.style.fill = COLOR[registro(p.dataset.id).v.n]; });
     const porPais = !tieneSub(selec);

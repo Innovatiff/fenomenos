@@ -255,3 +255,10 @@ svg.con-contornos .riesgo__fina path { fill-opacity: .35; }
 .riesgo__divisiones path.tiene-fina { fill-opacity: 0; stroke-opacity: 0; }
 .riesgo__svg.es-cerca .riesgo__divisiones path.tiene-fina { fill-opacity: 1; stroke-opacity: 1; }
 .riesgo__fina-lineas { stroke: rgba(16, 36, 58, .28); stroke-width: .35; }
+/* Zoom a un estado de México: los vecinos se siguen viendo por municipios. */
+.riesgo__svg.es-detalle.vecinos-finos .riesgo__fina, .riesgo__svg.es-detalle.vecinos-finos .riesgo__fina-bordes { display: inline; }
+.riesgo__svg.es-detalle.vecinos-finos .riesgo__fina path { vector-effect: non-scaling-stroke; stroke-width: .8; }
+.riesgo__svg.es-detalle.vecinos-finos .riesgo__fina path.es-atenuada { opacity: .6; }
+.riesgo__svg.es-detalle.vecinos-finos .riesgo__fina path:hover { opacity: .85; }
+.riesgo__svg.es-detalle.vecinos-finos .riesgo__fina-bordes path.es-seleccionada { display: none; }
+.riesgo__svg.vecinos-finos .riesgo__zoom-contexto path.tiene-fina { display: none; }
