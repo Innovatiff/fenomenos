@@ -239,11 +239,12 @@ svg.con-contornos .riesgo__divisiones path { fill-opacity: .35; }
 .riesgo__subdiv path:focus-visible { stroke: #10243a; stroke-width: 2.4; }
 /* Mapa completo por subdivisiones: relleno sin borde marcado y fronteras de estado con halo para separar. */
 /* Sin borde por municipio (2.457 formas): se dibuja mucho más rápido; los estados llevan su propia línea. */
-.riesgo__fina path { stroke: none; cursor: pointer; }
+/* Borde del mismo color que el relleno: tapa las rendijas de antialias entre municipios (si no, asoma el mar). */
+.riesgo__fina path { stroke-width: .7; stroke-linejoin: round; cursor: pointer; }
 .riesgo__svg.es-zoomable .riesgo__fina path { vector-effect: none; }
 /* Durante el zoom no se dibuja la capa nacional: la animación va fluida y debajo aparece la capa detallada. */
 .riesgo__svg.es-cerca .riesgo__fina, .riesgo__svg.es-cerca .riesgo__fina-bordes { display: none; }
-.riesgo__fina path:hover { stroke: #10243a; stroke-width: 1.2; }
+.riesgo__fina path:hover { stroke: #10243a !important; stroke-width: 1.2; }
 .riesgo__fina path.es-atenuada { opacity: .3; }
 .riesgo__fina-bordes path { fill: none; pointer-events: none; stroke-linejoin: round; }
 .riesgo__fina-halo { stroke: rgba(255, 255, 255, .85); stroke-width: 2.2; }
@@ -253,3 +254,4 @@ svg.con-contornos .riesgo__fina path { fill-opacity: .35; }
 .riesgo__svg.es-detalle .riesgo__fina, .riesgo__svg.es-detalle .riesgo__fina-bordes { display: none; }
 .riesgo__divisiones path.tiene-fina { fill-opacity: 0; stroke-opacity: 0; }
 .riesgo__svg.es-cerca .riesgo__divisiones path.tiene-fina { fill-opacity: 1; stroke-opacity: 1; }
+.riesgo__fina-lineas { stroke: rgba(16, 36, 58, .28); stroke-width: .35; }

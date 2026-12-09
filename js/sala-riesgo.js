@@ -6,7 +6,7 @@
    Laboratorio: lluvia (PLS V0.1) más viento, calor y frío (V0.1-borrador). Tormentas y oleaje aparecen como «pronto» hasta que el Laboratorio
    los publique dentro de cada división como { peligros: { calor: {...}, viento: {...} } }.
    En local se puede apuntar a otra fuente con ?pls_base=outputs/pls-local/ */
-import { cargarSerie, dibujarSerie } from "./sala-serie.js?v=21";
+import { cargarSerie, dibujarSerie } from "./sala-serie.js?v=22";
 const LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname) && new URLSearchParams(location.search).get("pls_base");
 const BASE = LOCAL || "https://150.230.24.24/severe-weather/pls/";
 const DIAS_WEB = 3;
@@ -153,7 +153,7 @@ async function edicion(base) {
 }
 
 async function cargar(sala) {
-  const geo = await json(`data/pls-geo-${sala}.json?v=3`);
+  const geo = await json(`data/pls-geo-${sala}.json?v=4`);
   let datos = null, aviso = null;
   const fuentes = [["lluvia", BASE], ...OTROS.map(id => [id, `${RAIZ}${id}/`])];
   const leidas = await Promise.all(fuentes.map(([id, base]) => edicion(base).then(r => ({ id, ...r })).catch(e => {
@@ -259,8 +259,9 @@ function montar(root, { geo, datos, aviso }) {
   const dias = el("div", "riesgo__dias"); dias.setAttribute("role", "group"); dias.setAttribute("aria-label", "Día");
   const leyenda = el("ul", "riesgo__leyenda");
   NIVELES.forEach((n, i) => { const li = el("li"); li.append(muestra(i), el("span", null, n)); leyenda.append(li); });
-  leyenda.append(el("li", "riesgo__leyenda-nota",
-    `Cada ${singular} se pinta con el nivel más alto que cubre más del ${UMBRAL} % de su territorio o al menos unos 2.500 km² (así cuentan las lluvias y vientos localizados).`));
+  const notaLeyenda = el("li", "riesgo__leyenda-nota",
+    `Cada ${singular} se pinta con el nivel más alto que cubre más del ${UMBRAL} % de su territorio o al menos unos 2.500 km² (así cuentan las lluvias y vientos localizados).`);
+  leyenda.append(notaLeyenda);
   const meta = el("p", "riesgo__meta");
   const serieBox = el("section", "serie"); serieBox.hidden = true; serieBox.setAttribute("aria-live", "polite");
 
@@ -367,8 +368,8 @@ function montar(root, { geo, datos, aviso }) {
 
   function pintarFina() {
     if (!fina) return;
-    [...capaFina.children].forEach(p => { p.style.fill = COLOR[nivelSub(p.dataset.sub, diaSel, p.dataset.e).n]; p.classList.toggle("es-atenuada", selec != null && p.dataset.e !== selec); });
-    [...capaFinaBordes.children].forEach(p => p.classList.toggle("es-seleccionada", p.dataset.e === selec));
+    [...capaFina.children].forEach(p => { p.style.fill = p.style.stroke = COLOR[nivelSub(p.dataset.sub, diaSel, p.dataset.e).n]; p.classList.toggle("es-atenuada", selec != null && p.dataset.e !== selec); });
+    [...capaFinaBordes.children].forEach(p => p.dataset.e && p.classList.toggle("es-seleccionada", p.dataset.e === selec));
   }
   async function cargarFina() {
     const g = await json(`data/subdiv/${geo.sala}/_nacional.json?v=1`).catch(() => null);
@@ -378,10 +379,16 @@ function montar(root, { geo, datos, aviso }) {
       const p = document.createElementNS(SVG, "path"); p.setAttribute("d", m.d); p.dataset.sub = m.id; p.dataset.e = m.e; p.dataset.n = m.n;
       capaFina.append(p);
     });
+    // Líneas finas de los municipios en un único trazado (barato de dibujar), debajo de las fronteras de estado.
+    const lineas = document.createElementNS(SVG, "path"); lineas.setAttribute("class", "riesgo__fina-lineas");
+    lineas.setAttribute("d", g.municipios.map(m => m.d).join("")); capaFinaBordes.append(lineas);
     for (const cls of ["riesgo__fina-halo", "riesgo__fina-borde"])
       g.estados.forEach(e => { const p = document.createElementNS(SVG, "path"); p.setAttribute("d", e.d); p.dataset.e = e.id; p.setAttribute("class", cls); capaFinaBordes.append(p); });
     // Las divisiones que ya se ven por subdivisiones quedan debajo sin relleno (otra fuente, otra costa).
     new Set(g.municipios.map(m => m.e)).forEach(e => formas.get(e)?.p.classList.add("tiene-fina"));
+    const unidad = geo.sala === "mexico" ? "municipio" : "zona del NWS de Puerto Rico";
+    if (geo.sala === "mexico") notaLeyenda.textContent = `El mapa se pinta por municipios: cada ${unidad} toma el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km². La lista de abajo va por ${singular}: más del ${UMBRAL} % de su territorio o unos 2.500 km².`;
+    else notaLeyenda.textContent += ` Puerto Rico se pinta por zonas del NWS, con el 25 % de su superficie o unos 2.500 km².`;
     fina = g; svg.classList.add("con-fina"); pintar();
   }
 
