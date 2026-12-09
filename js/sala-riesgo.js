@@ -59,6 +59,15 @@ const PAIS = {
 const MES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
 const SEM = ["dom", "lun", "mar", "mié", "jue", "vie", "sáb"];
 const SVG = "http://www.w3.org/2000/svg";
+/* Zoom al tocar una división: México y Puerto Rico se acercan y se pintan por subdivisiones (municipios; zonas
+   oficiales del NWS en Puerto Rico), con data/subdiv/<sala>/<id>.json y subdivisiones.json de cada edición. Estos países
+   se acercan con sus provincias o departamentos (data/subdiv/<sala>/pais-<ISO3>.json). Al acercarse, el mapa usa solo
+   esa geometría detallada (subdivisiones, contorno y tierra de alrededor, todo de la misma fuente y sin huecos).
+   Las islas pequeñas no tienen zoom. */
+const ZOOM_PAIS = new Set(["DOM", "CUB", "HTI", "JAM", "GTM", "HND", "NIC", "SLV", "PAN", "CRI", "BLZ"]);
+const CON_SUB = { mexico: () => true, caribe: id => id === "PRI-5260" };
+const TIPO_SUB = { mexico: ["municipio", "Municipios"], caribe: ["zona del NWS", "Zonas del NWS"] };
+const MOVIMIENTO = !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
 const PLURAL = { caribe: ["Provincias", "provincia"], centroamerica: ["Departamentos", "departamento"], mexico: ["Estados", "estado"] };
 
 /* % del territorio en cada nivel (exacto) y en ese nivel o peor (acumulado). */
@@ -132,7 +141,7 @@ async function json(url, opciones) {
 const RAIZ = BASE.replace(/pls\/$/, "");
 // Serie cada 6 horas por provincia (series/<sala>.json). En local se puede probar con ?serie_base=<url>.
 const SERIE_BASE = (["localhost", "127.0.0.1"].includes(location.hostname) && new URLSearchParams(location.search).get("serie_base")) || RAIZ + "series/";
-const OTROS = ["viento", "calor", "frio"];
+const OTROS = ["viento", "calor", "frio", "tormentas"];
 
 async function edicion(base) {
   const u = await json(base + "ultima.json", { cache: "no-cache" });
@@ -146,7 +155,7 @@ async function edicion(base) {
 async function cargar(sala) {
   const geo = await json(`data/pls-geo-${sala}.json?v=3`);
   let datos = null, aviso = null;
-  const fuentes = [["lluvia", BASE], ...(LOCAL ? [] : OTROS.map(id => [id, `${RAIZ}${id}/`]))];
+  const fuentes = [["lluvia", BASE], ...OTROS.map(id => [id, `${RAIZ}${id}/`])];
   const leidas = await Promise.all(fuentes.map(([id, base]) => edicion(base).then(r => ({ id, ...r })).catch(e => {
     console.warn("Riesgo no disponible", id, e); return { id, aviso: "No se pudo leer el Laboratorio ahora mismo." };
   })));
@@ -154,8 +163,9 @@ async function cargar(sala) {
   if (!validas.length) aviso = leidas[0].aviso || "El Laboratorio no trae datos para esta sala en la última edición.";
   else {
     // Un registro por división y día con todos los peligros: { peligros: { lluvia: {...}, viento: {...} } }.
-    const dias = {}, ventanas = {}, contornos = {};
-    for (const { id, p } of validas) {
+    const dias = {}, ventanas = {}, contornos = {}, bases = {};
+    for (const { id, p, u } of validas) {
+      bases[id] = (id === "lluvia" ? BASE : `${RAIZ}${id}/`) + u.edicion + "/";
       for (const [d, dd] of Object.entries(p.salas[sala].dias)) {
         const destino = dias[d] ||= { divisiones: {} };
         if (id === "lluvia" || !destino.valida_desde) Object.assign(destino, { valida_desde: dd.valida_desde, valida_hasta: dd.valida_hasta, sistemas: dd.sistemas ?? 4 });
@@ -165,7 +175,7 @@ async function cargar(sala) {
       }
     }
     const lluvia = validas.find(r => r.id === "lluvia");
-    datos = { dias, ventanas, contornos, peligros: validas.map(r => r.id), emitida: (lluvia || validas[0]).u.emitida, edicion: (lluvia || validas[0]).u.edicion };
+    datos = { dias, ventanas, contornos, bases, peligros: validas.map(r => r.id), emitida: (lluvia || validas[0]).u.emitida, edicion: (lluvia || validas[0]).u.edicion };
   }
   return { geo, datos, aviso };
 }
@@ -195,6 +205,12 @@ function montar(root, { geo, datos, aviso }) {
     capa.append(p); formas.set(dv.id, { dv, p });
   });
   svg.append(capa);
+  // Mapa completo por subdivisiones (municipios de México, zonas del NWS de Puerto Rico), con las fronteras de sus
+  // estados encima; se carga después y, mientras tanto (o si falla), se ven las divisiones de siempre.
+  const capaFina = document.createElementNS(SVG, "g"); capaFina.setAttribute("class", "riesgo__fina");
+  const capaFinaBordes = document.createElementNS(SVG, "g"); capaFinaBordes.setAttribute("class", "riesgo__fina-bordes"); capaFinaBordes.setAttribute("aria-hidden", "true");
+  svg.append(capaFina, capaFinaBordes);
+  let fina = null;
   // Fronteras de país encima de las divisiones (línea gruesa con halo blanco), sin captar el ratón.
   if (geo.paises?.length) {
     const fronteras = document.createElementNS(SVG, "g"); fronteras.setAttribute("class", "riesgo__fronteras"); fronteras.setAttribute("aria-hidden", "true");
@@ -203,6 +219,13 @@ function montar(root, { geo, datos, aviso }) {
     svg.append(fronteras);
   }
 
+  // Zoom detallado: tierra de alrededor, subdivisiones y contorno del grupo, encima del mapa regional.
+  const capaZoom = document.createElementNS(SVG, "g"); capaZoom.setAttribute("class", "riesgo__zoom");
+  const zoomCtx = document.createElementNS(SVG, "g"); zoomCtx.setAttribute("class", "riesgo__zoom-contexto");
+  const capaSub = document.createElementNS(SVG, "g"); capaSub.setAttribute("class", "riesgo__subdiv");
+  const zoomBorde = document.createElementNS(SVG, "path"); zoomBorde.setAttribute("class", "riesgo__zoom-borde");
+  capaZoom.append(zoomCtx, capaSub, zoomBorde);
+  svg.append(capaZoom);
   // Contornos de riesgo (opcional): las zonas de cada nivel tal como salen del cálculo, encima de las divisiones.
   const capaContornos = document.createElementNS(SVG, "g"); capaContornos.setAttribute("class", "riesgo__contornos");
   capaContornos.setAttribute("aria-hidden", "true");
@@ -225,7 +248,12 @@ function montar(root, { geo, datos, aviso }) {
     }
   }
   const mapa = el("figure", "riesgo__mapa");
-  mapa.append(svg, tooltip);
+  // Salir del zoom: botón encima del mapa (también Esc y el botón «atrás» del navegador).
+  const salir = el("button", "riesgo__salir", `← Mapa completo`); salir.type = "button"; salir.hidden = true;
+  salir.title = "Volver al mapa completo (Esc)";
+  salir.addEventListener("click", () => seleccionar(null));
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && selec) seleccionar(null); });
+  mapa.append(svg, tooltip, salir);
   const panel = el("div", "riesgo__panel");
   const peligrosBar = el("div", "riesgo__peligros"); peligrosBar.setAttribute("role", "group"); peligrosBar.setAttribute("aria-label", "Peligro");
   const dias = el("div", "riesgo__dias"); dias.setAttribute("role", "group"); dias.setAttribute("aria-label", "Día");
@@ -248,10 +276,125 @@ function montar(root, { geo, datos, aviso }) {
     return { id: peligroSel, x, v: visible(x) };
   }
 
+  // ── Zoom ──
+  const completo = [0, 0, geo.ancho, geo.alto];
+  let vista = completo.slice(), zoomDe = null, anim = 0;
+  const tieneSub = id => !!CON_SUB[geo.sala]?.(id);
+  const iso = id => id.split("-")[0];
+  const paisZoom = id => (formas.has(id) && !tieneSub(id) && ZOOM_PAIS.has(iso(id)) ? iso(id) : null);
+  const grupoDe = id => (!id ? null : tieneSub(id) ? id : paisZoom(id) ? `pais-${paisZoom(id)}` : null);
+  function cajaDe(id) {
+    if (!id) return completo;
+    let cajas;
+    if (tieneSub(id)) cajas = [formas.get(id).p.getBBox()];
+    else if (paisZoom(id)) cajas = [...formas.keys()].filter(k => iso(k) === paisZoom(id)).map(k => formas.get(k).p.getBBox());
+    else return completo;
+    let x0 = Math.min(...cajas.map(b => b.x)), y0 = Math.min(...cajas.map(b => b.y));
+    let x1 = Math.max(...cajas.map(b => b.x + b.width)), y1 = Math.max(...cajas.map(b => b.y + b.height));
+    const pad = 0.08 * Math.max(x1 - x0, y1 - y0, 60);
+    x0 -= pad; y0 -= pad; x1 += pad; y1 += pad;
+    // Misma proporción que el mapa, para que llene el recuadro sin deformarse.
+    const r = geo.ancho / geo.alto; let w = x1 - x0, h = y1 - y0;
+    if (w / h < r) { const nw = h * r; x0 -= (nw - w) / 2; w = nw; } else { const nh = w / r; y0 -= (nh - h) / 2; h = nh; }
+    return [x0, y0, w, h];
+  }
+  function animar(destino) {
+    cancelAnimationFrame(anim);
+    const desde = vista.slice(), t0 = performance.now(), dur = MOVIMIENTO ? 450 : 0;
+    const paso = t => {
+      const k = dur ? Math.min(1, (t - t0) / dur) : 1, e = 1 - Math.pow(1 - k, 3);
+      vista = desde.map((v, i) => v + (destino[i] - v) * e);
+      svg.setAttribute("viewBox", vista.map(v => v.toFixed(1)).join(" "));
+      if (k < 1) anim = requestAnimationFrame(paso);
+    };
+    anim = requestAnimationFrame(paso);
+  }
+  svg.classList.add("es-zoomable");
+
+  // ── Subdivisiones (municipios / zonas del NWS) ──
+  const subGeo = new Map(), subNiv = new Map();
+  const cargarSubGeo = id => (subGeo.has(id) ? subGeo.get(id) : (subGeo.set(id, json(`data/subdiv/${geo.sala}/${id}.json?v=3`).catch(() => null)), subGeo.get(id)));
+  const cargarSubNiv = pid => (subNiv.has(pid) ? subNiv.get(pid) : (subNiv.set(pid, json(datos.bases[pid] + "subdivisiones.json", { cache: "no-cache" })
+    .then(x => x.salas?.[geo.sala]?.dias || {}).catch(() => null)), subNiv.get(pid)));
+  const listos = { geo: new Map(), niv: new Map() };
+  // estado: si un peligro aún no trae datos por subdivisión, la subdivisión toma el nivel de su estado o división.
+  function nivelSub(sid, d = diaSel, estado = null) {
+    const ids = peligroSel === "todos" ? datos.peligros : [peligroSel];
+    let mejor = { n: 0, pid: null };
+    for (const pid of ids) {
+      const tabla = listos.niv.get(pid);
+      const v = tabla ? tabla[String(d)]?.[sid] : estado ? [visible(peligrosDe(crudo(estado, d))[pid] || null).n, null] : 0;
+      const n = Array.isArray(v) ? v[0] : v || 0;
+      if (n > mejor.n) mejor = { n, pid, pct: Array.isArray(v) ? v[1] : null };
+    }
+    return mejor;
+  }
+  function pintarSub() {
+    const grupo = grupoDe(selec);
+    if (!grupo) { capaSub.replaceChildren(); zoomCtx.replaceChildren(); zoomBorde.removeAttribute("d"); capaZoom.dataset.grupo = ""; svg.classList.remove("es-detalle"); return; }
+    const g = listos.geo.get(grupo);
+    if (!g || (tieneSub(selec) && !datos.peligros.every(pid => listos.niv.has(pid)))) {
+      Promise.all([cargarSubGeo(grupo), ...(tieneSub(selec) ? datos.peligros.map(pid => cargarSubNiv(pid).then(v => listos.niv.set(pid, v))) : [])])
+        .then(([gg]) => { if (gg) { listos.geo.set(grupo, gg); if (grupoDe(selec) === grupo) pintar(); } });
+      return;
+    }
+    if (capaZoom.dataset.grupo !== grupo) {
+      capaSub.replaceChildren(); zoomCtx.replaceChildren();
+      g.contexto.forEach(c => {
+        const p = document.createElementNS(SVG, "path"); p.setAttribute("d", typeof c === "string" ? c : c.d);
+        if (c.id && formas.has(c.id)) { p.dataset.id = c.id; p.setAttribute("role", "button"); p.setAttribute("aria-label", formas.get(c.id).dv.nombre); }
+        zoomCtx.append(p);
+      });
+      g.subdivisiones.forEach(sd => {
+        const p = document.createElementNS(SVG, "path"); p.setAttribute("d", sd.d); p.dataset.sub = sd.id;
+        if (!tieneSub(selec)) { p.dataset.id = sd.id; p.setAttribute("tabindex", "0"); p.setAttribute("role", "button"); p.setAttribute("aria-label", sd.nombre); }
+        capaSub.append(p);
+      });
+      zoomBorde.setAttribute("d", g.contorno || "");
+      capaZoom.dataset.grupo = grupo;
+    }
+    svg.classList.add("es-detalle");
+    // Vecinos con su propio nivel (estados, provincias o departamentos de la sala); fuera de la sala, gris.
+    [...zoomCtx.children].forEach(p => { if (p.dataset.id) p.style.fill = COLOR[registro(p.dataset.id).v.n]; });
+    const porPais = !tieneSub(selec);
+    [...capaSub.children].forEach(p => {
+      const n = porPais ? registro(p.dataset.sub).v.n : nivelSub(p.dataset.sub, diaSel, selec).n;
+      p.style.fill = COLOR[n];
+      p.classList.toggle("es-seleccionada", porPais && p.dataset.sub === selec);
+    });
+    if (porPais) { const sel = capaSub.querySelector(".es-seleccionada"); if (sel) capaSub.append(sel); }
+  }
+
+  function pintarFina() {
+    if (!fina) return;
+    [...capaFina.children].forEach(p => { p.style.fill = COLOR[nivelSub(p.dataset.sub, diaSel, p.dataset.e).n]; p.classList.toggle("es-atenuada", selec != null && p.dataset.e !== selec); });
+    [...capaFinaBordes.children].forEach(p => p.classList.toggle("es-seleccionada", p.dataset.e === selec));
+  }
+  async function cargarFina() {
+    const g = await json(`data/subdiv/${geo.sala}/_nacional.json?v=1`).catch(() => null);
+    if (!g) return;
+    await Promise.all(datos.peligros.map(pid => cargarSubNiv(pid).then(v => listos.niv.set(pid, v))));
+    g.municipios.forEach(m => {
+      const p = document.createElementNS(SVG, "path"); p.setAttribute("d", m.d); p.dataset.sub = m.id; p.dataset.e = m.e; p.dataset.n = m.n;
+      capaFina.append(p);
+    });
+    for (const cls of ["riesgo__fina-halo", "riesgo__fina-borde"])
+      g.estados.forEach(e => { const p = document.createElementNS(SVG, "path"); p.setAttribute("d", e.d); p.dataset.e = e.id; p.setAttribute("class", cls); capaFinaBordes.append(p); });
+    // Las divisiones que ya se ven por subdivisiones quedan debajo sin relleno (otra fuente, otra costa).
+    new Set(g.municipios.map(m => m.e)).forEach(e => formas.get(e)?.p.classList.add("tiene-fina"));
+    fina = g; svg.classList.add("con-fina"); pintar();
+  }
+
   function pintar() {
     pintarContornos();
+    pintarSub();
+    pintarFina();
+    if (zoomDe !== grupoDe(selec)) { zoomDe = grupoDe(selec); animar(cajaDe(zoomDe ? selec : null)); }
+    svg.classList.toggle("es-cerca", !!zoomDe);
+    salir.hidden = !selec;
     formas.forEach(({ dv, p }, id) => {
       const { id: pid, v } = registro(id);
+      // Con subdivisiones a la vista, la división de fondo queda neutra: los huecos no deben parecer un nivel.
       p.style.fill = COLOR[v.n];
       p.classList.toggle("es-atenuada", selec != null && selec !== id);
       p.classList.toggle("es-seleccionada", selec === id);
@@ -375,6 +518,7 @@ function montar(root, { geo, datos, aviso }) {
     viento: { nombre: "Viento", valor: "viento más fuerte esperado", unidad: "km/h" },
     calor: { nombre: "Calor", valor: "máxima más alta esperada", unidad: "°C" },
     frio: { nombre: "Frío", valor: "mínima más baja esperada", unidad: "°C" },
+    tormentas: { nombre: "Tormentas", valor: "", unidad: "" },
   };
   function cifrasOtro(box, pid, x) {
     const t = CIFRAS[pid]; if (!t || !x) return;
@@ -463,13 +607,33 @@ function montar(root, { geo, datos, aviso }) {
       b.addEventListener("click", () => { diaSel = d; pintar(); });
       li.append(b); evol.append(li);
     });
+    // 6 · Municipios o zonas del NWS con nivel (resolución de unos 25 km).
+    const g = listos.geo.get(id);
+    if (g && tieneSub(id)) {
+      const [uno, varios] = TIPO_SUB[geo.sala];
+      const filas = g.subdivisiones.map(sd => ({ sd, ...nivelSub(sd.id) })).filter(r => r.n > 0).sort((a, b) => b.n - a.n || a.sd.nombre.localeCompare(b.sd.nombre, "es"));
+      const lista = el("ul", "ficha__subs");
+      filas.slice(0, 40).forEach(r => {
+        const li = el("li"); li.append(muestra(r.n), el("span", null, r.sd.nombre), el("small", null, `${NIVELES[r.n]}${peligroSel === "todos" && r.pid ? " · " + PELIGROS.find(p => p.id === r.pid).corto.toLowerCase() : ""}`));
+        lista.append(li);
+      });
+      der.append(el("h4", "riesgo__subtitulo", `${varios} con nivel · ${filas.length} de ${g.subdivisiones.length}`),
+        filas.length ? lista : el("p", "riesgo__ayuda", `Ningún ${uno} con nivel este día.`),
+        ...(filas.length > 40 ? [el("p", "riesgo__ayuda", `Y ${filas.length - 40} más en el mapa.`)] : []),
+        el("p", "riesgo__ayuda", `Cada ${uno} se pinta con el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km² (los ${plural.toLowerCase()} usan el 10 %: en un ${uno} no basta con rozar el borde de una zona). Cada celda del modelo (unos 25 km) cuenta por la parte exacta de su área que cae dentro. Es orientativo: no es más preciso que el modelo.`));
+    }
     der.append(el("h4", "riesgo__subtitulo", "Los próximos días"), evol,
       el("p", "riesgo__ayuda", `Las cifras son los valores más altos dentro ${art}. Es un cálculo automático: sigue siempre los avisos oficiales de tu país.`));
     box.append(der);
     return box;
   }
 
-  function seleccionar(id) { selec = selec === id ? null : id; pintar(); }
+  function seleccionar(id, historial = true) {
+    selec = selec === id ? null : id;
+    if (historial) history.pushState({ sel: selec }, "", selec ? `#${selec}` : location.pathname + location.search);
+    pintar();
+  }
+  window.addEventListener("popstate", () => { const h = location.hash.slice(1); selec = formas.has(h) ? h : null; pintar(); });
 
   [{ id: "todos", corto: "Todos", nombre: "Nivel más alto entre todos los peligros" }, ...PELIGROS].forEach(pl => {
     const b = el("button", "riesgo__peligro"); b.type = "button"; b.dataset.peligro = pl.id; b.title = pl.nombre;
@@ -507,6 +671,52 @@ function montar(root, { geo, datos, aviso }) {
     tooltip.hidden = false;
   });
   capa.addEventListener("pointerleave", () => { tooltip.hidden = true; });
+  zoomCtx.addEventListener("click", e => { const id = e.target.dataset?.id; if (id && formas.has(id)) seleccionar(id); });
+  zoomCtx.addEventListener("pointermove", e => {
+    const id = e.target.dataset?.id; if (!id || !formas.has(id)) { tooltip.hidden = true; return; }
+    const { dv } = formas.get(id), { id: pid, v } = registro(id);
+    tooltip.replaceChildren(el("strong", null, dv.nombre), el("span", null, ` · ${PAIS[dv.pais] || dv.pais}`), el("br"), chip(v.n),
+      ...(v.n && pid && peligroSel === "todos" ? [el("span", "riesgo__tooltip-pct", ` · ${NOMBRE_PELIGRO[pid]}`)] : []));
+    const r = mapa.getBoundingClientRect();
+    tooltip.style.left = `${Math.min(e.clientX - r.left + 14, r.width - 220)}px`; tooltip.style.top = `${e.clientY - r.top + 14}px`;
+    tooltip.hidden = false;
+  });
+  zoomCtx.addEventListener("pointerleave", () => { tooltip.hidden = true; });
+  capaFina.addEventListener("click", e => { const id = e.target.dataset?.e; if (id && formas.has(id)) seleccionar(id); });
+  capaFina.addEventListener("pointermove", e => {
+    const t = e.target.dataset; if (!t?.sub) { tooltip.hidden = true; return; }
+    const { n, pid, pct } = nivelSub(t.sub), dv = formas.get(t.e)?.dv;
+    const extra = n ? (pct != null ? ` en ${porc(pct)}` : "") + (pid && peligroSel === "todos" ? ` · ${NOMBRE_PELIGRO[pid]}` : "") : "";
+    tooltip.replaceChildren(el("strong", null, t.n), el("span", null, dv ? ` · ${dv.nombre}` : ""), el("br"), chip(n),
+      ...(extra ? [el("span", "riesgo__tooltip-pct", extra)] : []));
+    const r = mapa.getBoundingClientRect();
+    tooltip.style.left = `${Math.min(e.clientX - r.left + 14, r.width - 220)}px`; tooltip.style.top = `${e.clientY - r.top + 14}px`;
+    tooltip.hidden = false;
+  });
+  capaFina.addEventListener("pointerleave", () => { tooltip.hidden = true; });
+  capaSub.addEventListener("click", e => { const id = e.target.dataset?.id; if (id && formas.has(id)) seleccionar(id); });
+  capaSub.addEventListener("keydown", e => { const id = e.target.dataset?.id; if (id && formas.has(id) && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); seleccionar(id); } });
+  capaSub.addEventListener("pointermove", e => {
+    if (e.target.dataset?.id && formas.has(e.target.dataset.id)) {     // país: la provincia, como en el mapa regional
+      const id = e.target.dataset.id, { dv } = formas.get(id), { id: pid, v } = registro(id);
+      tooltip.replaceChildren(el("strong", null, dv.nombre), el("br"), chip(v.n),
+        ...(v.n && pid && peligroSel === "todos" ? [el("span", "riesgo__tooltip-pct", ` · ${NOMBRE_PELIGRO[pid]}`)] : []));
+      const r = mapa.getBoundingClientRect();
+      tooltip.style.left = `${Math.min(e.clientX - r.left + 14, r.width - 220)}px`; tooltip.style.top = `${e.clientY - r.top + 14}px`;
+      tooltip.hidden = false; return;
+    }
+    const sid = e.target.dataset?.sub; const g = sid && listos.geo.get(capaZoom.dataset.grupo);
+    const sd = g?.subdivisiones.find(x => x.id === sid); if (!sd) { tooltip.hidden = true; return; }
+    const { n, pid, pct } = nivelSub(sid);
+    const extra = n ? (pct != null ? ` en ${porc(pct)}` : "") + (pid && peligroSel === "todos" ? ` · ${NOMBRE_PELIGRO[pid]}` : "") : "";
+    tooltip.replaceChildren(el("strong", null, sd.nombre), el("span", null, ` · ${TIPO_SUB[geo.sala][0]}`), el("br"), chip(n),
+      ...(extra ? [el("span", "riesgo__tooltip-pct", extra)] : []));
+    const r = mapa.getBoundingClientRect();
+    tooltip.style.left = `${Math.min(e.clientX - r.left + 14, r.width - 220)}px`;
+    tooltip.style.top = `${e.clientY - r.top + 14}px`;
+    tooltip.hidden = false;
+  });
+  capaSub.addEventListener("pointerleave", () => { tooltip.hidden = true; });
 
   const cuerpo = root.querySelector(".riesgo__cuerpo");
   const grid = el("div", "riesgo__grid");
@@ -519,7 +729,10 @@ function montar(root, { geo, datos, aviso }) {
   const que = el("a", null, "Cómo se calcula la lluvia →"); que.href = "perspectiva-lluvias-significativas.html"; pie.append(que);
   cuerpo.replaceChildren(peligrosBar, dias, meta, grid, serieBox, pie);
   if (!datos) { dias.hidden = true; meta.hidden = true; peligrosBar.hidden = true; }
+  const inicial = location.hash.slice(1);
+  if (datos && formas.has(inicial)) selec = inicial;
   pintar();
+  if (datos) cargarFina();
 }
 
 const root = document.querySelector("[data-riesgo]");

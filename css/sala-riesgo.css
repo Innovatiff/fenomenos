@@ -210,3 +210,46 @@
 svg.con-contornos .riesgo__divisiones path { fill-opacity: .35; }
 .riesgo__toggle { margin-left: auto; }
 .riesgo__toggle[aria-pressed="true"] { background: #8fd3ff; color: #06203a; border-color: #8fd3ff; }
+
+/* Zoom: las líneas mantienen su grosor en pantalla al acercarse. Con la capa detallada cargada, el mapa regional
+   (más grueso) queda debajo, invisible pero aún se puede tocar a través del fondo para saltar a otra división. */
+.riesgo__svg.es-zoomable path { vector-effect: non-scaling-stroke; }
+.riesgo__svg.es-detalle .riesgo__contexto, .riesgo__svg.es-detalle .riesgo__fronteras { display: none; }
+.riesgo__svg.es-detalle .riesgo__divisiones path { fill-opacity: 0; stroke-opacity: 0; }
+.riesgo__zoom-contexto path { fill: #c9c2b4; stroke: rgba(255, 255, 255, .8); stroke-width: .9; stroke-linejoin: round; pointer-events: none; }
+/* Vecinos de la sala: con su nivel pero atenuados, para que el grupo elegido destaque; se pueden tocar. */
+.riesgo__zoom-contexto path[data-id] { opacity: .6; pointer-events: auto; cursor: pointer; }
+.riesgo__zoom-contexto path[data-id]:hover { opacity: .85; }
+.riesgo__subdiv path { stroke: rgba(16, 36, 58, .35); stroke-width: .5; stroke-linejoin: round; }
+.riesgo__subdiv path[data-id] { stroke: #ffffff; stroke-width: .9; cursor: pointer; }
+.riesgo__subdiv path:hover { stroke: #10243a; stroke-width: 1.4; }
+.riesgo__subdiv path.es-seleccionada { stroke: #10243a; stroke-width: 2.4; }
+/* Borde del grupo con halo blanco: separa con claridad el estado o país elegido de sus vecinos. */
+.riesgo__zoom-borde { fill: none; stroke: #10243a; stroke-width: 2.6; stroke-linejoin: round; pointer-events: none; paint-order: stroke; filter: drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1.5px #fff); }
+.ficha__subs { list-style: none; margin: .3rem 0 .4rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: .25rem .8rem; font-size: .85rem; }
+.ficha__subs li { display: flex; align-items: center; gap: .4rem; min-width: 0; }
+.ficha__subs li span:not(.riesgo__muestra) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ficha__subs small { opacity: .7; margin-left: auto; white-space: nowrap; }
+.riesgo__mapa { position: relative; }
+.riesgo__salir { position: absolute; top: .6rem; left: .6rem; z-index: 2; padding: .45rem .8rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .35);
+  background: rgba(10, 22, 38, .85); color: #fff; font: inherit; font-size: .85rem; font-weight: 600; cursor: pointer; backdrop-filter: blur(4px); }
+.riesgo__salir:hover, .riesgo__salir:focus-visible { background: #f2c14e; color: #10243a; outline: none; }
+/* Sin el rectángulo de foco del navegador en las formas del zoom: el foco con teclado se marca con el borde. */
+.riesgo__subdiv path:focus, .riesgo__zoom-contexto path:focus { outline: none; }
+.riesgo__subdiv path:focus-visible { stroke: #10243a; stroke-width: 2.4; }
+/* Mapa completo por subdivisiones: relleno sin borde marcado y fronteras de estado con halo para separar. */
+/* Sin borde por municipio (2.457 formas): se dibuja mucho más rápido; los estados llevan su propia línea. */
+.riesgo__fina path { stroke: none; cursor: pointer; }
+.riesgo__svg.es-zoomable .riesgo__fina path { vector-effect: none; }
+/* Durante el zoom no se dibuja la capa nacional: la animación va fluida y debajo aparece la capa detallada. */
+.riesgo__svg.es-cerca .riesgo__fina, .riesgo__svg.es-cerca .riesgo__fina-bordes { display: none; }
+.riesgo__fina path:hover { stroke: #10243a; stroke-width: 1.2; }
+.riesgo__fina path.es-atenuada { opacity: .3; }
+.riesgo__fina-bordes path { fill: none; pointer-events: none; stroke-linejoin: round; }
+.riesgo__fina-halo { stroke: rgba(255, 255, 255, .85); stroke-width: 2.2; }
+.riesgo__fina-borde { stroke: rgba(16, 36, 58, .75); stroke-width: .9; }
+.riesgo__fina-borde.es-seleccionada { stroke: #10243a; stroke-width: 2.4; }
+svg.con-contornos .riesgo__fina path { fill-opacity: .35; }
+.riesgo__svg.es-detalle .riesgo__fina, .riesgo__svg.es-detalle .riesgo__fina-bordes { display: none; }
+.riesgo__divisiones path.tiene-fina { fill-opacity: 0; stroke-opacity: 0; }
+.riesgo__svg.es-cerca .riesgo__divisiones path.tiene-fina { fill-opacity: 1; stroke-opacity: 1; }
