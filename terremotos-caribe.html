@@ -2,6 +2,7 @@
 <html lang="es">
   <head>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5012752012707398" crossorigin="anonymous"></script>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <script>
       document.documentElement.classList.add("js");
     </script>
@@ -9,18 +10,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#000b33" />
     <meta name="fdc-category" content="Terremotos Caribe" />
-    <meta
-      name="description"
-      content="Monitoreo sísmico, alertas y análisis de actividad tectónica relevante en la región."
-      id="meta-description"
-    />
+    <meta name="description" content="Sismos en el Caribe y la placa del Caribe: noticias, análisis de actividad sísmica en República Dominicana, Puerto Rico, Cuba y Centroamérica, y cómo prepararse." id="meta-description" />
 
-    <title>Terremotos Caribe | Fenómenos Media</title>
+    <title>Terremotos en el Caribe: noticias y análisis | Fenómenos Media</title>
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Fenómenos Media">
     <meta property="og:locale" content="es_419">
-    <meta property="og:title" content="Terremotos Caribe | Fenómenos Media">
-    <meta property="og:description" content="Monitoreo sísmico, alertas y análisis de actividad tectónica relevante en la región.">
+    <meta property="og:title" content="Terremotos en el Caribe: noticias y análisis | Fenómenos Media" />
+    <meta property="og:description" content="Sismos en el Caribe y la placa del Caribe: noticias, análisis de actividad sísmica en República Dominicana, Puerto Rico, Cuba y Centroamérica, y cómo prepararse." />
     <meta property="og:url" content="https://fenomenosmedia.org/terremotos-caribe">
     <meta property="og:image" content="https://fenomenosmedia.org/img/regions/terremotos.png">
     <meta property="og:image:width" content="1320">
@@ -48,6 +45,8 @@
     <script src="js/analytics.js" defer></script>
 <link rel="canonical" href="https://fenomenosmedia.org/terremotos-caribe" />
 <link rel="stylesheet" href="/css/brand.css" />
+<link rel="stylesheet" href="/css/monitor.css" />
+<script type="module" src="/js/monitor-page.js?v=14"></script>
 </head>
 
   <body>
@@ -67,7 +66,7 @@
       <div class="header__container">
         <a href="index.html" class="header__left">
           <img
-            src="img/logo.png"
+            src="img/logo-192.png"
             alt=""
             class="header__logo"
             width="44"
@@ -276,15 +275,22 @@
           <p class="post__excerpt">Monitoreo sísmico, alertas y análisis de actividad tectónica relevante en la región.</p>
           <aside class="category-note" aria-label="Sobre este listado">
             <span class="category-note__label">En esta página</span>
-            <p>Todos los artículos de Terremotos Caribe, del más reciente al más antiguo. Para la guía de la región y los pronósticos, visita la sala.</p>
+            <p>Todos los artículos de Terremotos Caribe, del más reciente al más antiguo, y el resumen de los últimos sismos. El mapa en vivo y el análisis están en el laboratorio de Terremotos Caribe.</p>
             <nav class="category-note__links" aria-label="Explorar publicaciones">
-              <a href="/sala-terremotos-caribe.html">Sala Terremotos Caribe <span aria-hidden="true">→</span></a>
+              <a href="/laboratorio-terremotos">Laboratorio Terremotos Caribe <span aria-hidden="true">→</span></a>
               <a href="/articulos/">Todos los artículos <span aria-hidden="true">→</span></a>
               <a href="/archivo/">Archivo histórico <span aria-hidden="true">→</span></a>
               <a href="https://www.facebook.com/terremotoscaribe" rel="noopener" target="_blank">Facebook <span aria-hidden="true">↗</span></a>
             </nav>
           </aside>
         </header>
+        <section class="monitor monitor--resumen" aria-labelledby="monitor-sismos-title">
+          <h2 class="monitor__title" id="monitor-sismos-title">Sismos ahora en el Caribe</h2>
+          <div class="monitor__body" data-monitor="resumen-sismos" aria-live="polite"><!-- monitor:resumen-sismos -->
+<p class="monitor__answer">Último sismo: <strong>M 2,5</strong> frente a la costa de Nicaragua, jue 10 dic, 9:39 a. m. (hora de RD y PR). En las últimas 24 horas: <strong>19</strong> sismos de magnitud 2,5 o más en el Caribe y Centroamérica.</p>
+<!-- /monitor:resumen-sismos --></div>
+          <a class="btn btn--primary" href="/laboratorio-terremotos">Abrir el laboratorio: mapa en vivo y análisis</a>
+        </section>
         <section class="region-list" aria-labelledby="region-list-title">
           <h2 class="region-list__title" id="region-list-title">Artículos de Terremotos Caribe</h2>
           <ul class="grid catalog__grid grid--3" id="region-articles">
@@ -311,7 +317,7 @@
     <!-- ══════════════════════════════ FOOTER ═════════════════════════════ -->
     <footer class="footer">
       <div class="container footer__container">
-<nav class="footer__institutional" aria-label="Información del sitio" style="display:flex;flex-wrap:wrap;gap:1rem;margin-block:1.5rem"><a class="footer__link" href="/index.html">Inicio</a><a class="footer__link" href="/articulos.html">Artículos</a><a class="footer__link" href="/radar.html">Radar</a><a class="footer__link" href="/p/acerca-de.html">Acerca de</a><a class="footer__link" href="/p/privacy.html">Privacidad</a><a class="footer__link" href="/p/contacto.html">Contacto</a></nav>
+<nav class="footer__institutional" aria-label="Información del sitio" style="display:flex;flex-wrap:wrap;gap:1rem;margin-block:1.5rem"><a class="footer__link" href="/index.html">Inicio</a><a class="footer__link" href="/articulos.html">Artículos</a><a class="footer__link" href="/radar.html">Radar</a><a class="footer__link" href="/p/acerca-de.html">Acerca de</a><a class="footer__link" href="/p/como-trabajamos.html">Cómo trabajamos</a><a class="footer__link" href="/p/privacy.html">Privacidad</a><a class="footer__link" href="/p/contacto.html">Contacto</a></nav>
         <div class="footer__bottom" style="margin-top: 0; border-top: 0">
           <p class="footer__copy">
             © <span id="year">2026</span> Fenómenos Media. Todos los

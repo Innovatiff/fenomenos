@@ -9,7 +9,7 @@
   "use strict";
   // En vista previa local (localhost) se puede apuntar a una copia local: ?obs_base=http://localhost:8021/
   const LOCAL_BASE = ["localhost", "127.0.0.1"].includes(location.hostname) && new URLSearchParams(location.search).get("obs_base");
-  const BASE = LOCAL_BASE || "https://150.230.24.24/severe-weather/";
+  const BASE = LOCAL_BASE || "/datos-lab/";
   const INDEX = BASE + "observaciones/imerg/indice.json";
   const REGIONS = { caribbean: "Caribe", mexico: "México", united_states: "Estados Unidos" };
   const PERIODS = ["24", "48", "72"];

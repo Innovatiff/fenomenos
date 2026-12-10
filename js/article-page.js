@@ -275,8 +275,11 @@ function buildShare(article) {
 /* Otros artículos publicados */
 async function buildMore(article, currentId) {
   try {
+    // Solo artículos con página propia, enlazados a su URL limpia /articulos/<slug>/.
+    const routes = await fetch("/data/article-routes.json").then((r) => r.ok ? r.json() : []).catch(() => []);
+    const slugs = new Map(routes.map((route) => [route.id, route.slug]));
     const others = (await fetchPublished())
-      .filter((a) => a.id !== currentId)
+      .filter((a) => a.id !== currentId && slugs.has(a.id))
       .slice(0, 4);
     if (!others.length) return;
 
@@ -287,7 +290,7 @@ async function buildMore(article, currentId) {
     others.forEach((a) => {
       const item = document.createElement("a");
       item.className = "aside-more__item";
-      item.href = "articulo.html?id=" + encodeURIComponent(a.id);
+      item.href = "/articulos/" + encodeURIComponent(slugs.get(a.id)) + "/";
 
       const title = document.createElement("span");
       title.className = "aside-more__title";

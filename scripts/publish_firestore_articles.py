@@ -31,6 +31,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PROJECT = "fenomenos-61255"
 CONFIG = ROOT / "config/site-migration.json"
 REGIONS = ROOT / "config/regions.json"
+POLICY = ROOT / "config/indexing-policy.json"
 CONFIG_ORIGIN = json.loads(CONFIG.read_text()).get("targetOrigin", "https://fenomenosmedia.org") if CONFIG.exists() else "https://fenomenosmedia.org"
 ORIGIN = os.environ.get("SITE_ORIGIN", CONFIG_ORIGIN).rstrip("/")
 ALLOWED = {"p", "div", "br", "b", "strong", "i", "em", "u", "mark", "span"}
@@ -325,7 +326,7 @@ def set_indexable(text: str, indexable: bool) -> str:
     """Index and monetize a region page only when it has enough real content."""
     text = re.sub(r'\n?[ \t]*<script async src="https://pagead2\.googlesyndication\.com/pagead/js/adsbygoogle\.js[^"]*"[^>]*></script>', "", text, flags=re.I)
     text = re.sub(r'\n?[ \t]*<meta name="robots"[^>]*>', "", text, flags=re.I)
-    marker = ADS_TAG if indexable else '<meta name="robots" content="noindex, follow" />'
+    marker = ADS_TAG + '\n    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />' if indexable else '<meta name="robots" content="noindex, follow" />'
     return text.replace("<head>", f"<head>\n    {marker}", 1)
 
 
@@ -383,7 +384,18 @@ def update_indexes(manifest):
     home.write_text(home_text)
 
 
-def render_page(template: str, article: dict, slug: str) -> str:
+def load_policy() -> dict:
+    return json.loads(POLICY.read_text()) if POLICY.exists() else {}
+
+
+def article_indexable(slug: str, policy: dict) -> bool:
+    """Templated series (one page per region and edition) stay readable but out of Google."""
+    if slug in policy.get("noindexSlugs", []):
+        return False
+    return not any(slug.startswith(prefix) for prefix in policy.get("noindexSlugPrefixes", []))
+
+
+def render_page(template: str, article: dict, slug: str, indexable: bool = True) -> str:
     title = article.get("title") or plain(article.get("titleHtml")) or "Artículo"
     excerpt = article.get("excerpt") or plain(article.get("excerptHtml"))
     canonical = f"{ORIGIN}/articulos/{slug}/"
@@ -391,19 +403,33 @@ def render_page(template: str, article: dict, slug: str) -> str:
     page = re.sub(r'<title>.*?</title>', f'<title>{html.escape(title)} | Fenómenos Media</title>', page, count=1, flags=re.S)
     page = re.sub(r'<meta\s+name="description"[^>]*>', f'<meta name="description" content="{html.escape(excerpt, quote=True)}">', page, count=1, flags=re.I)
     page = re.sub(r'<link rel="canonical"[^>]*>\s*', "", page, flags=re.I)
-    schema = {"@context": "https://schema.org", "@type": "Article", "headline": title, "mainEntityOfPage": canonical}
+    publisher = {"@type": "Organization", "@id": f"{ORIGIN}/#organization", "name": "Fenómenos Media", "url": f"{ORIGIN}/", "logo": {"@type": "ImageObject", "url": f"{ORIGIN}/img/logo.png"}}
+    schema = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": title[:110], "mainEntityOfPage": canonical, "inLanguage": "es", "publisher": publisher}
+    if excerpt:
+        schema["description"] = excerpt
     if date_value(article.get("publishedAt") or article.get("createdAt")):
         schema["datePublished"] = date_value(article.get("publishedAt") or article.get("createdAt")).isoformat().replace("+00:00", "Z")
     if date_value(article.get("updatedAt")):
         schema["dateModified"] = date_value(article["updatedAt"]).isoformat().replace("+00:00", "Z")
-    if author_name(article):
-        schema["author"] = {"@type": "Person", "name": author_name(article)}
+    name = author_name(article)
+    if name and "fenómenos media" not in name.lower():
+        schema["author"] = {"@type": "Person", "name": name}
+    elif name:
+        # La firma es la propia redacción: es una organización, no una persona.
+        schema["author"] = {"@type": "Organization", "name": name, "url": f"{ORIGIN}/p/acerca-de.html"}
+    else:
+        schema["author"] = {"@id": f"{ORIGIN}/#organization"}
     og_image = ""
     if article.get("cover") and not str(article["cover"]).startswith("data:"):
         schema["image"] = absolute_url(article["cover"])
         og_image = f'<meta property="og:image" content="{html.escape(schema["image"], quote=True)}"><meta name="twitter:card" content="summary_large_image">'
-    head = f'<link rel="canonical" href="{canonical}"><meta property="og:type" content="article"><meta property="og:title" content="{html.escape(title, quote=True)}"><meta property="og:url" content="{canonical}">{og_image}<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>'
-    page = page.replace('    <meta name="robots" content="noindex, follow" />\n', '')
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Inicio", "item": f"{ORIGIN}/"},
+        {"@type": "ListItem", "position": 2, "name": "Artículos", "item": f"{ORIGIN}/articulos"},
+        {"@type": "ListItem", "position": 3, "name": title[:110], "item": canonical}]}
+    head = f'<script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script><link rel="canonical" href="{canonical}"><meta property="og:type" content="article"><meta property="og:title" content="{html.escape(title, quote=True)}"><meta property="og:url" content="{canonical}">{og_image}<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>'
+    if indexable:
+        page = page.replace('    <meta name="robots" content="noindex, follow" />\n', '    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />\n')
     page = page.replace('</head>', head + '</head>', 1)
     page = page.replace('<div id="post-root">', f'<div id="post-root" data-article-id="{html.escape(article["id"], quote=True)}">', 1)
     page = re.sub(r'<div id="post-root"[^>]*>.*?</div>\s*<!-- ═══════════════════ COMENTARIOS', lambda m: m.group(0).split('<!-- ═══════════════════ COMENTARIOS')[0].rsplit('</div>', 1)[0] + static_root(article) + '</div>\n\n            <!-- ═══════════════════ COMENTARIOS', page, count=1, flags=re.S)
@@ -438,6 +464,63 @@ def update_slug_redirects(previous_routes, manifest):
     redirects_file.write_text(text)
 
 
+def page_noindexed(path: str) -> bool:
+    page = ROOT / path.lstrip("/")
+    if page.is_dir() or path.endswith("/"):
+        page = page / "index.html"
+    elif not page.exists() and Path(str(page) + ".html").exists():
+        page = Path(str(page) + ".html")
+    return page.exists() and bool(re.search(r'<meta name="robots" content="[^"]*noindex', page.read_text(errors="ignore"), re.I))
+
+
+def write_sitemap(manifest, region_indexable, policy):
+    """Site pages first, then current articles, then the Blogger archive; only indexable URLs."""
+    sitemap = ROOT / "sitemap.xml"
+    ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+    old = ET.parse(sitemap).getroot() if sitemap.exists() else ET.Element(f"{ns}urlset")
+    site, archive, seen = [], [], set()
+    for node in old:
+        loc = (node.findtext(f"{ns}loc") or "").replace("https://fenomenosdelcaribe.org", ORIGIN)
+        path = loc.removeprefix(ORIGIN) or "/"
+        if path.rstrip("/") == "/articulos" or path.startswith("/articulos/") or path.lstrip("/") in region_indexable:
+            continue
+        if re.match(r"^/\d{4}/\d{2}/", path):
+            archive.append(path)
+        else:
+            site.append(path)
+    site += [f"/{page}" for page, ok in region_indexable.items() if ok]
+    articles = ["/articulos"] + [f"/articulos/{x['slug']}/" for x in manifest if article_indexable(x["slug"], policy)]
+    root = ET.Element(f"{ns}urlset")
+    for path in site + articles + archive:
+        if path in seen or page_noindexed(path if path != "/articulos" else "/articulos.html"):
+            continue
+        seen.add(path)
+        ET.SubElement(ET.SubElement(root, f"{ns}url"), f"{ns}loc").text = ORIGIN + path
+    ET.register_namespace("", "http://www.sitemaps.org/schemas/sitemap/0.9")
+    ET.ElementTree(root).write(sitemap, encoding="utf-8", xml_declaration=True)
+
+
+def write_news_sitemap(manifest, policy, now=None):
+    """Google News: solo artículos indexables de las últimas 48 horas."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    rows = []
+    for article in manifest:
+        published = date_value(article.get("publishedAt") or article.get("createdAt"))
+        if not published or not article_indexable(article["slug"], policy) or now - published > dt.timedelta(hours=48):
+            continue
+        title = article.get("title") or plain(article.get("titleHtml")) or "Artículo"
+        rows.append(
+            f"<url><loc>{ORIGIN}/articulos/{article['slug']}/</loc><news:news><news:publication>"
+            "<news:name>Fenómenos Media</news:name><news:language>es</news:language></news:publication>"
+            f"<news:publication_date>{published.isoformat().replace('+00:00', 'Z')}</news:publication_date>"
+            f"<news:title>{html.escape(title, quote=False)}</news:title></news:news></url>"
+        )
+    (ROOT / "news-sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">' + "".join(rows) + "</urlset>\n"
+    )
+
+
 def _generate():
     global ORIGIN
     parser = argparse.ArgumentParser()
@@ -462,6 +545,7 @@ def _generate():
         raw = normalized
     articles = [x for x in raw if x.get("status") == "published"]
     articles.sort(key=lambda x: date_value(x.get("publishedAt") or x.get("createdAt")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
+    policy = load_policy()
     used = set()
     images = set()
     manifest = []
@@ -478,7 +562,7 @@ def _generate():
         manifest.append(article)
         destination = ROOT / "articulos" / slug / "index.html"
         destination.parent.mkdir(parents=True, exist_ok=True)
-        destination.write_text(render_page((ROOT / "articulo.html").read_text(), article, slug))
+        destination.write_text(render_page((ROOT / "articulo.html").read_text(), article, slug, article_indexable(slug, policy)))
     generated_root = ROOT / "articulos"
     obsolete = set(previous_routes.values()) - used
     for old_page in generated_root.glob("*/index.html"):
@@ -495,25 +579,8 @@ def _generate():
     update_slug_redirects(previous_routes, manifest)
     update_indexes(manifest)
     region_indexable = update_regions(manifest)
-    # Keep existing app/maps/archive URLs, replace any previous generated article routes.
-    sitemap = ROOT / "sitemap.xml"
-    old = ET.parse(sitemap).getroot() if sitemap.exists() else ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
-    ns = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
-    for node in list(old):
-        loc = node.findtext(f"{ns}loc") or ""
-        if loc.startswith("https://fenomenosdelcaribe.org"):
-            node.find(f"{ns}loc").text = ORIGIN + loc.removeprefix("https://fenomenosdelcaribe.org")
-            loc = node.findtext(f"{ns}loc") or ""
-        if "/articulos/" in loc or loc.rstrip("/").endswith("/articulos"):
-            old.remove(node)
-        elif loc.removeprefix(ORIGIN + "/") in region_indexable:
-            old.remove(node)
-    region_paths = [f"/{page}" for page, ok in region_indexable.items() if ok]
-    for path in region_paths + ["/articulos/"] + [f"/articulos/{x['slug']}/" for x in manifest]:
-        node = ET.SubElement(old, f"{ns}url")
-        ET.SubElement(node, f"{ns}loc").text = ORIGIN + path
-    ET.register_namespace("", "http://www.sitemaps.org/schemas/sitemap/0.9")
-    ET.ElementTree(old).write(sitemap, encoding="utf-8", xml_declaration=True)
+    write_sitemap(manifest, region_indexable, policy)
+    write_news_sitemap(manifest, policy)
     print(json.dumps({"published": len(manifest), "routes": [x["slug"] for x in manifest], "origin": ORIGIN}, ensure_ascii=False))
 
 
@@ -525,7 +592,7 @@ def main():
             fcntl.flock(lock.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError as exc:
             raise SystemExit("Another Firestore publication is already running") from exc
-        targets = [ROOT / "articulos.html", ROOT / "index.html", ROOT / "sitemap.xml", ROOT / "_redirects", ROOT / "data/published-articles.json", ROOT / "data/article-routes.json", ROOT / "data/article-redirects.json"]
+        targets = [ROOT / "articulos.html", ROOT / "index.html", ROOT / "sitemap.xml", ROOT / "news-sitemap.xml", ROOT / "_redirects", ROOT / "data/published-articles.json", ROOT / "data/article-routes.json", ROOT / "data/article-redirects.json"]
         for region in json.loads(REGIONS.read_text())["regions"]:
             targets += [ROOT / f'{region["page"]}.html', ROOT / f'{region["sala"]}.html']
         with tempfile.TemporaryDirectory(prefix="firestore-publish-backup-") as backup:

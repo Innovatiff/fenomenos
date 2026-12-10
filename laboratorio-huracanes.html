@@ -7,19 +7,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#000b33" />
-    <meta
-      name="description"
-      content="Ciclones tropicales en el Caribe y el Atlántico. La temporada va del 1 de junio al 30 de noviembre, con el pico entre agosto y octubre."
-      id="meta-description"
-    />
+    <meta name="description" content="¿Hay huracanes activos? Ciclones tropicales en el Atlántico, el Caribe y el golfo, con vientos, posición y movimiento, y la perspectiva de formación del NHC para 7 días." id="meta-description" />
 
-    <title>Laboratorio de Huracanes | Fenómenos Media</title>
+    <title>Huracanes activos hoy en el Atlántico y el Caribe</title>
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Fenómenos Media">
     <meta property="og:locale" content="es_419">
-    <meta property="og:title" content="Laboratorio de Huracanes | Fenómenos Media">
-    <meta property="og:description" content="Ciclones tropicales en el Caribe y el Atlántico. La temporada va del 1 de junio al 30 de noviembre, con el pico entre agosto y octubre.">
-    <meta property="og:url" content="https://fenomenosmedia.org/sala-huracanes-caribe">
+    <meta property="og:title" content="Huracanes Caribe: ciclones en vivo | Fenómenos Media" />
+    <meta property="og:description" content="¿Hay huracanes activos? Ciclones tropicales en el Atlántico, el Caribe y el golfo, con vientos, posición y movimiento, y la perspectiva de formación del NHC para 7 días." />
+    <meta property="og:url" content="https://fenomenosmedia.org/laboratorio-huracanes">
     <meta property="og:image" content="https://fenomenosmedia.org/img/regions/huracanes.png">
     <meta property="og:image:width" content="1320">
     <meta property="og:image:height" content="1320">
@@ -44,7 +40,10 @@
     ></script>
     <script defer src="js/script.js"></script>
     <script src="js/analytics.js" defer></script>
-<meta name="robots" content="noindex, follow" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+<link rel="canonical" href="https://fenomenosmedia.org/laboratorio-huracanes" />
+<link rel="stylesheet" href="/css/monitor.css" />
+<script type="module" src="/js/monitor-page.js?v=14"></script>
 <link rel="stylesheet" href="/css/brand.css" />
 </head>
 
@@ -65,7 +64,7 @@
       <div class="header__container">
         <a href="index.html" class="header__left">
           <img
-            src="img/logo.png"
+            src="img/logo-192.png"
             alt=""
             class="header__logo"
             width="44"
@@ -266,10 +265,60 @@
       <div class="post-shell">
         <header class="post__head">
           <p class="sala__eyebrow">Laboratorio</p>
-          <h1 class="heading__primary post__title">Laboratorio de Huracanes</h1>
+          <h1 class="heading__primary post__title">Huracanes Caribe</h1>
           <p class="post__excerpt">Ciclones tropicales en el Caribe y el Atlántico. La temporada va del 1 de junio al 30 de noviembre, con el pico entre agosto y octubre.</p>
         </header>
 
+        <section class="monitor mapa" id="mapa-ciclones" aria-labelledby="mapa-ciclones-title" data-mapa-ciclones>
+          <h2 class="monitor__title" id="mapa-ciclones-title">Mapa tropical en vivo</h2>
+          <p class="monitor__intro" data-mapa-estado>Ciclones activos, conos, avisos, radios de viento, bajas e invests («L») y zonas de posible formación del Centro Nacional de Huracanes. Toca cualquier sistema para ver su ficha.</p>
+          <div class="mapa__controles mapa__controles--arriba" role="group" aria-label="Ejemplos del archivo">
+            <div class="mapa__grupo"><span>Momento</span><button type="button" data-momento="ahora" aria-pressed="true">Ahora</button><button type="button" data-momento="ep96-2026" aria-pressed="false">Ejemplo: baja EP96 (8 nov 2026)</button><button type="button" data-momento="al98-2025" aria-pressed="false">Ejemplo: invest AL98 (21 oct 2025)</button><button type="button" data-momento="melissa-2025" aria-pressed="false">Ejemplo: huracán Melissa (28 oct 2025)</button></div>
+          </div>
+          <p class="mapa__archivo" data-mapa-archivo hidden></p>
+          <div class="mapa__lienzo" role="region" aria-label="Mapa interactivo del trópico"><noscript><p>El mapa necesita JavaScript. La situación y el texto del NHC están más abajo.</p></noscript></div>
+          <div class="mapa__pie"><span class="mapa__leyenda" data-mapa-leyenda></span></div>
+          <div class="mapa__controles" role="group" aria-label="Opciones del mapa">
+            <div class="mapa__grupo"><span>Zona</span><button type="button" data-mapa="vista:atlantico" aria-pressed="true">Atlántico</button><button type="button" data-mapa="vista:caribe" aria-pressed="false">Caribe</button><button type="button" data-mapa="vista:pacifico" aria-pressed="false">Pacífico oriental</button></div>
+            <div class="mapa__grupo"><span>Capas</span><button type="button" data-capa="zonas" aria-pressed="true">Formación (TWO)</button><button type="button" data-capa="ciclones" aria-pressed="true">Ciclones y avisos</button><button type="button" data-capa="radios" aria-pressed="true">Radios de viento</button><button type="button" data-capa="temporada" aria-pressed="true">Temporada 2026</button></div>
+          </div>
+        </section>
+        <section class="monitor" id="situacion-tropical" aria-labelledby="situacion-tropical-title">
+          <h2 class="monitor__title" id="situacion-tropical-title">¿Hay huracanes activos? La situación ahora</h2>
+          <div class="monitor__body" data-tropico aria-live="polite"><!-- monitor:tropico -->
+<p class="monitor__answer"><strong>Todo tranquilo.</strong> No hay ciclones activos ni zonas de posible formación en el Atlántico ni en el Pacífico oriental para los próximos 7 días.</p>
+
+<!-- /monitor:tropico --></div>
+        </section>
+        <section class="monitor" id="two" aria-labelledby="two-title">
+          <h2 class="monitor__title" id="two-title">Perspectiva tropical del NHC (TWO), próximos 7 días</h2>
+          <p class="monitor__intro">El TWO es el boletín con el que el Centro Nacional de Huracanes dice dónde podría formarse un ciclón: la ✕ marca la perturbación y el área sombreada, dónde podría formarse. Sale cada 6 horas en temporada.</p>
+          <div class="monitor__body" data-two-textos><!-- monitor:two -->
+<details class="two__texto" open><summary>Atlántico, mar Caribe y golfo · 700 PM EST lunes 30 de noviembre de 2026</summary><div class="monitor__quote"><p>Para el Atlántico Norte...Mar Caribe y el Golfo de América</p><p>No se espera la formación de ciclones tropicales durante los próximos 7 días.</p><p>Esta es la última Perspectiva de Tiempo Tropical regularmente programada de la Temporada de Huracanes del Atlántico 2026. La emisión de rutina de la Perspectiva de Tiempo Tropical se reanudará el 15 de mayo de 2027. Durante la baja temporada, se emitirán Perspectivas de Tiempo Tropical cuando las condiciones lo justifiquen.</p></div></details><details class="two__texto"><summary>Pacífico oriental · 1000 PM PST lunes 30 de noviembre de 2026</summary><div class="monitor__quote"><p>Para el Pacífico Norte oriental y central al este de 180 longitud</p><p>No se espera la formación de ciclones tropicales durante los próximos 7 días.</p><p>Esta es la última Perspectiva de Tiempo Tropical regularmente programada de la Temporada de Huracanes 2026. La emisión de rutina de la Perspectiva de Tiempo Tropical se reanudará el 15 de mayo de 2027. Durante la baja temporada, se emitirán Perspectivas de Tiempo Tropical cuando las condiciones lo justifiquen.</p></div></details><p class="monitor__note">Texto oficial del NHC en español, traducido automáticamente por el propio NHC; ante cualquier duda manda la versión en inglés.</p>
+<!-- /monitor:two --></div>
+        </section>
+        <section class="monitor analisis" id="como-leer" aria-labelledby="como-leer-title">
+          <h2 class="monitor__title" id="como-leer-title">Cómo leer el mapa</h2>
+          <dl class="leer">
+            <div><dt>✕ y área sombreada</dt><dd>Perturbación vigilada y zona donde podría formarse un ciclón. Amarillo: probabilidad baja (menos de 40 %); naranja: media (40–60 %); rojo: alta (más de 60 %). La flecha indica hacia dónde se movería.</dd></div>
+            <div><dt>Invest (AL90 a AL99)</dt><dd>Número que el NHC da a una perturbación para correr modelos especiales sobre ella. No es un ciclón todavía; puede formarse o deshacerse.</dd></div>
+            <div><dt>Símbolo del ciclón</dt><dd>Posición actual; el color y la letra o número indican la fuerza (D depresión, T tormenta, 1 a 5 categoría de huracán). La línea de colores detrás es por dónde pasó.</dd></div>
+            <div><dt>Cono blanco</dt><dd>Por dónde puede pasar el centro en 5 días (acierta en dos de cada tres casos). Los vientos, la lluvia y el oleaje llegan también fuera del cono.</dd></div>
+            <div><dt>Radios de viento</dt><dd>Áreas con vientos de tormenta (63 km/h o más, amarillo), de 93 km/h o más (naranja) y de huracán (119 km/h o más, rojo) ahora mismo.</dd></div>
+            <div><dt>Costas en color</dt><dd>Avisos y vigilancias vigentes. Un aviso significa que esas condiciones se esperan; una vigilancia, que son posibles. Los emite cada país: sigue siempre a tu servicio meteorológico y a protección civil.</dd></div>
+          </dl>
+        </section>
+        <section class="monitor analisis" id="temporada-ciclones" aria-labelledby="temporada-ciclones-title">
+          <h2 class="monitor__title" id="temporada-ciclones-title">Balance de la temporada 2026</h2>
+          <div class="monitor__body"><!-- monitor:temporada -->
+<ul class="monitor__counts monitor__counts--fila"><li><strong>10</strong> tormentas con nombre</li><li><strong>1</strong> huracán</li><li><strong>1</strong> huracán mayor</li></ul>
+<p class="monitor__answer">La temporada 2026 del Atlántico fue más tranquila que el promedio (14 tormentas, 7 huracanes y 3 mayores en 1991-2020). El ciclón más fuerte fue <strong>Isaías</strong>, con vientos de 195 km/h (huracán categoría 3).</p>
+<div class="monitor__table-wrap"><table class="monitor__table"><thead><tr><th scope="col">Nombre</th><th scope="col">Fechas</th><th scope="col">Máximo</th><th scope="col">Viento</th><th scope="col">Presión mín.</th></tr></thead><tbody>
+<tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Arthur</th><td>15 jun – 18 jun</td><td>Tormenta tropical</td><td>75 km/h</td><td>999 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Bertha</th><td>17 jul – 24 jul</td><td>Tormenta tropical</td><td>95 km/h</td><td>995 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Cristóbal</th><td>10 ago – 13 ago</td><td>Tormenta tropical</td><td>75 km/h</td><td>1008 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Dolly</th><td>24 ago – 31 ago</td><td>Tormenta tropical</td><td>65 km/h</td><td>1007 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Edouard</th><td>28 ago – 3 sep</td><td>Tormenta tropical</td><td>95 km/h</td><td>998 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Fay</th><td>17 sep – 29 sep</td><td>Tormenta tropical</td><td>110 km/h</td><td>995 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Gonzalo</th><td>22 sep – 26 sep</td><td>Tormenta tropical</td><td>85 km/h</td><td>1000 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Hanna</th><td>26 sep – 30 sep</td><td>Tormenta tropical</td><td>75 km/h</td><td>1002 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#ef4444"></span>Isaías</th><td>4 oct – 11 oct</td><td>Huracán categoría 3</td><td>195 km/h</td><td>959 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Josephine</th><td>18 oct – 22 oct</td><td>Tormenta tropical</td><td>100 km/h</td><td>988 hPa</td></tr>
+</tbody></table></div>
+<p class="monitor__note">Mejor trayectoria provisional del NHC, publicada en IBTrACS (NOAA). Los datos finales llegan con los informes de cada ciclón.</p>
+<!-- /monitor:temporada --></div>
+        </section>
         <!-- Pronósticos finales (imágenes de Muse). Se muestra cuando exista el
              flujo de publicación de imágenes; mientras tanto queda oculto. -->
         <section class="sala-forecast" id="sala-pronosticos" aria-labelledby="sala-pronosticos-title" hidden>
@@ -304,7 +353,7 @@
     </main>
     <footer class="footer">
       <div class="container footer__container">
-<nav class="footer__institutional" aria-label="Información del sitio" style="display:flex;flex-wrap:wrap;gap:1rem;margin-block:1.5rem"><a class="footer__link" href="/index.html">Inicio</a><a class="footer__link" href="/articulos.html">Artículos</a><a class="footer__link" href="/radar.html">Radar</a><a class="footer__link" href="/p/acerca-de.html">Acerca de</a><a class="footer__link" href="/p/privacy.html">Privacidad</a><a class="footer__link" href="/p/contacto.html">Contacto</a></nav>
+<nav class="footer__institutional" aria-label="Información del sitio" style="display:flex;flex-wrap:wrap;gap:1rem;margin-block:1.5rem"><a class="footer__link" href="/index.html">Inicio</a><a class="footer__link" href="/articulos.html">Artículos</a><a class="footer__link" href="/radar.html">Radar</a><a class="footer__link" href="/p/acerca-de.html">Acerca de</a><a class="footer__link" href="/p/como-trabajamos.html">Cómo trabajamos</a><a class="footer__link" href="/p/privacy.html">Privacidad</a><a class="footer__link" href="/p/contacto.html">Contacto</a></nav>
         <div class="footer__bottom" style="margin-top: 0; border-top: 0">
           <p class="footer__copy">
             © <span id="year">2026</span> Fenómenos Media. Todos los

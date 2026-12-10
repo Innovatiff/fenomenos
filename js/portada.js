@@ -37,7 +37,7 @@ async function sismo() {
   const a = todos.filter(x => [...(x.categories || []), ...(x.tags || [])].some(c => /terremotos caribe|temblores|sismo/i.test(String(c))))
     .sort((x, y) => new Date(y.publishedAt || y.createdAt || 0) - new Date(x.publishedAt || x.createdAt || 0))[0];
   li.classList.remove('ahora__item--cargando');
-  if (!a) { val.textContent = 'Sin reportes recientes'; det.textContent = 'Laboratorio de Terremotos'; li.innerHTML = `<a href="laboratorio-terremotos.html">${li.innerHTML}</a>`; return; }
+  if (!a) { val.textContent = 'Sin reportes recientes'; det.textContent = 'Terremotos Caribe'; li.innerHTML = `<a href="laboratorio-terremotos.html">${li.innerHTML}</a>`; return; }
   const m = /M\s?(\d(?:[.,]\d)?)/.exec(a.title || '');
   val.textContent = m ? `M${m[1].replace(',', '.')}` : fecha(a.publishedAt || a.createdAt);
   det.textContent = a.title;
@@ -47,7 +47,7 @@ async function sismo() {
 
 // Países en riesgo de lluvia fuerte (próximos 3 días): resumen del gran ensamble del Laboratorio, en nuestro servidor.
 const OBS_LOCAL = ['localhost', '127.0.0.1'].includes(location.hostname) && new URLSearchParams(location.search).get('obs_base');
-const RIESGO_URL = (OBS_LOCAL || 'https://150.230.24.24/severe-weather/') + 'datos/v1/riesgo-paises.json';  // ?obs_base= solo en local
+const RIESGO_URL = (OBS_LOCAL || '/datos-lab/') + 'datos/v1/riesgo-paises.json';  // ?obs_base= solo en local
 const SALA = { 'Fenómenos México': 'sala-mexico.html', 'Fenómenos Centroamérica': 'sala-centroamerica.html', 'Fenómenos Caribe': 'sala-caribe.html' };
 const NIVEL_TXT = { muy_probable: 'Muy probable', probable: 'Probable', posible: 'Posible', atencion: 'Atención' };
 const DIAS = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'], MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
@@ -57,7 +57,7 @@ function renderizar(ul, paises, salaDe) {
   // Titular + 3 tarjetas con lo más importante; «Ver todos» despliega las filas por evento.
   const ORDEN = ['muy_probable', 'probable', 'posible', 'atencion'];
   const RANGO = n => ORDEN.length - ORDEN.indexOf(n);
-  const TIPOS = [['lluvia', '🌧️', 'Lluvia fuerte'], ['nieve', '❄️', 'Nieve'], ['calor', '🌡️', 'Calor'], ['frio', '🥶', 'Frío'], ['viento', '💨', 'Viento / ráfagas']];
+  const TIPOS = [['tormentas', '⛈️', 'Tormentas'], ['lluvia', '🌧️', 'Lluvia fuerte'], ['nieve', '❄️', 'Nieve'], ['calor', '🌡️', 'Calor'], ['frio', '🥶', 'Frío'], ['viento', '💨', 'Viento / ráfagas']];
   const DIA_LARGO = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
   // Peligros inminentes: solo lo que cae en las próximas 12–24 horas (decisión del 6 dic 2026). Cada evento trae su
   // ventana (lluvia de la PLS: 12Z–12Z; calor, frío y viento: 00Z–00Z). Cuenta la ventana en curso y la siguiente si
@@ -180,35 +180,38 @@ function renderizar(ul, paises, salaDe) {
     `<li><a class="riesgo-cuadro" ${estilo} href="${href}" title="${detalle}" aria-label="${region}: ${nivel}. ${detalle}">
       <span class="riesgo-cuadro__region">${region}</span><span class="riesgo-cuadro__num">${num}</span><span class="riesgo-cuadro__nivel">${nivel}</span>${extra}</a></li>`;
   const oficial = zonaActual === 'usa' && oficialActual;
+  // Un bloque por región («Niveles de riesgo en el Caribe»), con un cuadro por día (hoy, mañana, pasado).
+  const EN = { 'Caribe': 'el Caribe', 'Centroamérica': 'Centroamérica', 'México': 'México' };
+  const enRegion = r => EN[r] || `el ${r}`;
+  const rotuloDia = (f, k) => `${nombreDia(f || hoy, k)}${f ? ` · ${dia(f).split(' ').slice(1).join(' ')}` : ''}`;
   let bloques, escala, nota;
   if (oficial) {
     // EE. UU.: niveles OFICIALES del NWS (SPC tormentas 1–5, WPC lluvia excesiva 1–4), con sus colores.
     const ICONO = { spc: '⛈️', ero: '🌧️' };
-    bloques = [0, 1, 2].map(k => {
-      const f = oficialActual.regiones[0]?.dias[k]?.fecha || DIAS3[k] || '';
-      return { titulo: nombreDia(f || hoy, k), fecha: f ? dia(f) : '', items: oficialActual.regiones.map(r => {
-        const x = r.dias[k];
-        if (!x) return cuadro('sala-usa.html', r.region, '–', 'Sin riesgo', 'data-oficial data-n="0"', 'Sin riesgo en las perspectivas del SPC y el WPC');
-        return cuadro('sala-usa.html', r.region, x.n, x.categoria, `data-oficial style="--oc:${x.color}"`,
+    bloques = oficialActual.regiones.map(r => ({ titulo: `Niveles de riesgo en ${enRegion(r.region)}`, href: 'sala-usa.html',
+      items: [0, 1, 2].map(k => {
+        const x = r.dias[k], f = x?.fecha || oficialActual.regiones[0]?.dias[k]?.fecha || DIAS3[k] || '';
+        if (!x) return cuadro('sala-usa.html', rotuloDia(f, k), '–', 'Sin riesgo', 'data-oficial data-n="0"', 'Sin riesgo en las perspectivas del SPC y el WPC');
+        return cuadro('sala-usa.html', rotuloDia(f, k), x.n, x.categoria, `data-oficial style="--oc:${x.color}"`,
           `${x.riesgo} · ${x.categoria} (${x.categoria_en}) ${x.n} de ${x.de} · ${x.centro}`,
           `<span class="riesgo-cuadro__fuente">${ICONO[x.producto]} ${x.centro} ${x.n}/${x.de}</span>`);
-      }) };
-    });
+      }) }));
     escala = '<span class="riesgo-oficial">Niveles oficiales del NWS · <abbr title="Centro de Predicción de Tormentas: tormentas severas, 1–5">SPC</abbr> y <abbr title="Centro de Predicción del Tiempo: lluvia excesiva, 1–4">WPC</abbr></span>';
-    nota = 'Fuente: NOAA/NWS. Perspectivas de tormentas severas del SPC (1 Marginal – 5 Alto) y de lluvia excesiva del WPC (1 Marginal – 4 Alto); en cada región se muestra la más alta del día. Toca una región para ver el detalle en su sala.';
+    nota = 'Fuente: NOAA/NWS. Perspectivas de tormentas severas del SPC (1 Marginal – 5 Alto) y de lluvia excesiva del WPC (1 Marginal – 4 Alto); en cada día se muestra la más alta. Toca un día para ver el detalle en la sala.';
   } else {
-    bloques = DIAS3.map((f, k) => ({ titulo: nombreDia(f, k), fecha: dia(f), items: regiones.map(([id, etiqueta]) => {
-      let top = { n: 1 };
-      for (const [tipo] of tipos) { const r = nivelDe(id, etiqueta, tipo, f); if (r.n > top.n) top = r; }
-      const por = top.n >= 2 ? `${top.evento}${top.donde ? ` · ${top.donde}` : ''}` : 'Sin riesgos destacados';
-      return cuadro(salaDe({ division: id, zona: id }), etiqueta, top.n, RIESGO_TXT[top.n], `data-n="${top.n}"`, por,
-        top.n >= 2 ? `<span class="riesgo-cuadro__fuente">${(TIPOS.find(([t]) => t === top.tipo) || [])[1] || ''} ${top.evento}</span>` : '');
-    }) }));
+    bloques = regiones.map(([id, etiqueta]) => ({ titulo: `Niveles de riesgo en ${enRegion(etiqueta)}`, href: salaDe({ division: id, zona: id }),
+      items: DIAS3.map((f, k) => {
+        let top = { n: 1 };
+        for (const [tipo] of tipos) { const r = nivelDe(id, etiqueta, tipo, f); if (r.n > top.n) top = r; }
+        const por = top.n >= 2 ? `${top.evento}${top.donde ? ` · ${top.donde}` : ''}` : 'Sin riesgos destacados';
+        return cuadro(salaDe({ division: id, zona: id }), rotuloDia(f, k), top.n, RIESGO_TXT[top.n], `data-n="${top.n}"`, por,
+          top.n >= 2 ? `<span class="riesgo-cuadro__fuente">${(TIPOS.find(([t]) => t === top.tipo) || [])[1] || ''} ${top.evento}${top.donde ? ` · ${top.donde}` : ''}</span>` : '');
+      }) }));
     escala = `<span class="riesgo-escala" aria-label="Escala de riesgo de 1 a 6">${[1, 2, 3, 4, 5, 6].map(n => `<span data-n="${n}" title="${n} · ${RIESGO_TXT[n]}">${n}</span>`).join('')}<em>1 mínimo · 6 extremo</em></span>`;
-    nota = `${zonaActual === 'usa' ? 'Automático según los modelos (lluvia, calor, frío, nieve y viento)' : 'Perspectivas automáticas del Laboratorio por provincia: lluvia (PLS), viento, calor y frío'}. Costas y tormentas severas, próximamente. Toca una región para ver el detalle en su sala.`;
+    nota = `${zonaActual === 'usa' ? 'Automático según los modelos (lluvia, calor, frío, nieve y viento)' : 'Perspectivas automáticas del Laboratorio por provincia: tormentas, lluvia (PLS), viento, calor y frío'}. Costas, próximamente. Toca un día para ver el detalle en la sala.`;
   }
-  lista.innerHTML = `<div class="riesgos__cabeza"><p class="ahora__seccion">Riesgo más alto del día por región</p>${escala}</div>
-    <div class="riesgo-dias">${bloques.map(b => `<section class="riesgo-dia" aria-label="${b.titulo}"><h3 class="riesgo-dia__titulo">${b.titulo} <span>${b.fecha}</span></h3><ul class="riesgo-cuadros">${b.items.join('')}</ul></section>`).join('')}</div>
+  lista.innerHTML = `<div class="riesgos__cabeza"><p class="ahora__seccion">Riesgo más alto de cada día</p>${escala}</div>
+    <div class="riesgo-dias">${bloques.map(b => `<section class="riesgo-dia" aria-label="${b.titulo}"><h3 class="riesgo-dia__titulo">${b.titulo}</h3><ul class="riesgo-cuadros">${b.items.join('')}</ul></section>`).join('')}</div>
     <p class="riesgos__nota">${nota}</p>`;
   if (!todos.length) titular.classList.add('ahora__titular--tranquilo');
   // Sin peligros inminentes: un anuncio claro en lugar de las tarjetas.
@@ -229,9 +232,9 @@ function renderizar(ul, paises, salaDe) {
 
 // Pestañas: Caribe · Centroamérica · México | Estados Unidos. La primera que se abre depende de la zona
 // horaria del visitante (sin pedir permisos) y luego se recuerda su elección.
-const RIESGO_OFICIAL_URL = (OBS_LOCAL || 'https://150.230.24.24/severe-weather/') + 'datos/v1/riesgo-usa-oficial.json';  // niveles SPC/WPC
+const RIESGO_OFICIAL_URL = (OBS_LOCAL || '/datos-lab/') + 'datos/v1/riesgo-usa-oficial.json';  // niveles SPC/WPC
 let oficialActual = null;
-const RIESGO_USA_URL = (OBS_LOCAL || 'https://150.230.24.24/severe-weather/') + 'datos/v1/riesgo-usa.json';
+const RIESGO_USA_URL = (OBS_LOCAL || '/datos-lab/') + 'datos/v1/riesgo-usa.json';
 const TZ_USA = /^(America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise|Juneau|Sitka|Nome|Yakutat|Metlakatla|Menominee|Adak|Indiana|Kentucky|North_Dakota)|Pacific\/Honolulu)/;
 let zonaTxt = n => n === 1 ? 'país' : 'países';
 let zonaActual = 'caribe';

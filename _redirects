@@ -8,6 +8,21 @@
 /radar/belice/ /radar.html 200
 /radar/* http://150.230.24.24/output/radar-web/:splat 200
 /articulos/ /articulos.html 200
+# Datos del Laboratorio servidos desde nuestro dominio: el visitante nunca ve la IP del servidor.
+/datos-lab/datos/* https://150.230.24.24/severe-weather/datos/:splat 200
+/datos-lab/pls/* https://150.230.24.24/severe-weather/pls/:splat 200
+/datos-lab/observaciones/* https://150.230.24.24/severe-weather/observaciones/:splat 200
+/datos-lab/series/* https://150.230.24.24/severe-weather/series/:splat 200
+/datos-lab/viento/* https://150.230.24.24/severe-weather/viento/:splat 200
+/datos-lab/calor/* https://150.230.24.24/severe-weather/calor/:splat 200
+/datos-lab/frio/* https://150.230.24.24/severe-weather/frio/:splat 200
+/datos-lab/tormentas/* https://150.230.24.24/severe-weather/tormentas/:splat 200
+/datos-lab/* /404.html 404
+# Datos públicos del NHC desde nuestro dominio (su servidor no permite leerlos desde otra web).
+/datos-nhc/CurrentStorms.json https://www.nhc.noaa.gov/CurrentStorms.json 200
+/datos-nhc/xml/TWOSAT.xml https://www.nhc.noaa.gov/xml/TWOSAT.xml 200
+/datos-nhc/xml/TWOSEP.xml https://www.nhc.noaa.gov/xml/TWOSEP.xml 200
+/datos-nhc/atcf/btk/* https://ftp.nhc.noaa.gov/atcf/btk/:splat 200
 
 # Salas especiales convertidas en laboratorios (dic 2026)
 /sala-terremotos-caribe.html /laboratorio-terremotos.html 301
