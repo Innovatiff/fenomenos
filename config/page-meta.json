@@ -24,20 +24,20 @@
     "description": "Mapa diario de dónde es probable que caigan lluvias importantes en las próximas 24 horas en el Caribe, Centroamérica y México, en seis niveles, y cómo se calcula."
   },
   "fenomenos-caribe.html": {
-    "title": "Noticias del tiempo en el Caribe | Fenómenos Media",
-    "description": "Noticias y análisis del tiempo en República Dominicana, Cuba, Puerto Rico y las Antillas: lluvias, vaguadas, ondas tropicales, frentes fríos y sus impactos."
+    "title": "Pronóstico y noticias del tiempo en el Caribe | Fenómenos Caribe",
+    "description": "Riesgo por provincia para los próximos 3 días en República Dominicana, Cuba, Puerto Rico y las Antillas, lluvia observada y las noticias y análisis del tiempo en la región."
   },
   "fenomenos-centroamerica.html": {
-    "title": "Noticias del tiempo en Centroamérica | Fenómenos Media",
-    "description": "Noticias y análisis del tiempo en Guatemala, Belice, El Salvador, Honduras, Nicaragua, Costa Rica y Panamá: lluvias, temporales, ciclones y sus impactos."
+    "title": "Pronóstico y noticias del tiempo en Centroamérica | Fenómenos Centroamérica",
+    "description": "Riesgo por departamento para los próximos 3 días en Guatemala, Belice, El Salvador, Honduras, Nicaragua, Costa Rica y Panamá, lluvia observada y las noticias del tiempo en la región."
   },
   "fenomenos-mexico.html": {
-    "title": "Noticias del tiempo en México | Fenómenos Media",
-    "description": "Noticias y análisis del tiempo en México: frentes fríos, lluvias intensas, ciclones del Pacífico y del Atlántico, calor y heladas, estado por estado."
+    "title": "Pronóstico y noticias del tiempo en México | Fenómenos México",
+    "description": "Riesgo por estado para los próximos 3 días en México, lluvia observada y las noticias y análisis de frentes fríos, lluvias intensas, ciclones, calor y heladas."
   },
   "fenomenos-usa.html": {
-    "title": "Tiempo severo en Estados Unidos, en español | Fenómenos Media",
-    "description": "Tormentas severas, tornados, tormentas invernales, inundaciones y calor extremo en Estados Unidos, explicados en español a partir de los avisos del SPC, el WPC y el NWS."
+    "title": "Tiempo severo en Estados Unidos, en español | Fenómenos USA",
+    "description": "Perspectivas oficiales del SPC y el WPC, lluvia observada y las noticias de tormentas severas, tornados, tormentas invernales e inundaciones en Estados Unidos, en español."
   },
   "huracanes-caribe.html": {
     "title": "Huracanes en el Caribe y el Atlántico | Fenómenos Media",
@@ -46,22 +46,6 @@
   "terremotos-caribe.html": {
     "title": "Terremotos en el Caribe: noticias y análisis | Fenómenos Media",
     "description": "Sismos en el Caribe y la placa del Caribe: noticias, análisis de actividad sísmica en República Dominicana, Puerto Rico, Cuba y Centroamérica, y cómo prepararse."
-  },
-  "sala-caribe.html": {
-    "title": "Pronóstico del tiempo en el Caribe: riesgo por provincia",
-    "description": "Nivel de riesgo por provincia para los próximos 3 días en República Dominicana, Cuba, Puerto Rico y las Antillas: lluvias, calor, frío, viento, tormentas y oleaje."
-  },
-  "sala-centroamerica.html": {
-    "title": "Pronóstico del tiempo en Centroamérica por departamento",
-    "description": "Nivel de riesgo por departamento para los próximos 3 días en Guatemala, Belice, El Salvador, Honduras, Nicaragua, Costa Rica y Panamá: lluvias, calor, viento y más."
-  },
-  "sala-mexico.html": {
-    "title": "Pronóstico del tiempo en México: riesgo por estado",
-    "description": "Nivel de riesgo por estado para los próximos 3 días en México: lluvias, calor, frío, viento, tormentas y oleaje, con lluvia observada y los últimos análisis."
-  },
-  "sala-usa.html": {
-    "title": "Sala Estados Unidos: perspectivas de tiempo severo | Fenómenos Media",
-    "description": "Perspectivas oficiales de tiempo severo, lluvia excesiva e invierno en Estados Unidos, explicadas en español."
   },
   "laboratorio-terremotos.html": {
     "title": "Temblor hoy en el Caribe: mapa de sismos en vivo en RD y Puerto Rico",

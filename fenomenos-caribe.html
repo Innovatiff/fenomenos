@@ -10,14 +10,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#000b33" />
     <meta name="fdc-category" content="Fenómenos Caribe" />
-    <meta name="description" content="Noticias y análisis del tiempo en República Dominicana, Cuba, Puerto Rico y las Antillas: lluvias, vaguadas, ondas tropicales, frentes fríos y sus impactos." id="meta-description" />
+    <meta name="description" content="Riesgo por provincia para los próximos 3 días en República Dominicana, Cuba, Puerto Rico y las Antillas, lluvia observada y las noticias y análisis del tiempo en la región." id="meta-description" />
 
-    <title>Noticias del tiempo en el Caribe | Fenómenos Media</title>
+    <title>Pronóstico y noticias del tiempo en el Caribe | Fenómenos Caribe</title>
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Fenómenos Media">
     <meta property="og:locale" content="es_419">
-    <meta property="og:title" content="Noticias del tiempo en el Caribe | Fenómenos Media" />
-    <meta property="og:description" content="Noticias y análisis del tiempo en República Dominicana, Cuba, Puerto Rico y las Antillas: lluvias, vaguadas, ondas tropicales, frentes fríos y sus impactos." />
+    <meta property="og:title" content="Pronóstico y noticias del tiempo en el Caribe | Fenómenos Caribe" />
+    <meta property="og:description" content="Riesgo por provincia para los próximos 3 días en República Dominicana, Cuba, Puerto Rico y las Antillas, lluvia observada y las noticias y análisis del tiempo en la región." />
     <meta property="og:url" content="https://fenomenosmedia.org/fenomenos-caribe">
     <meta property="og:image" content="https://fenomenosmedia.org/img/regions/caribe.png">
     <meta property="og:image:width" content="1600">
@@ -31,7 +31,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/articles.css?v=category-note-1" />
+    <link rel="stylesheet" href="css/articles.css?v=region-2" />
+    <link rel="stylesheet" href="css/sala-riesgo.css?v=57" />
 
     <script
       type="module"
@@ -261,7 +262,7 @@
 
     <div class="read-progress" id="read-progress" aria-hidden="true"></div>
 
-    <main id="contenido" class="post-page">
+    <main id="contenido" class="post-page sala region">
       <div class="post-shell">
         <a href="articulos.html" class="post__back">
           <ion-icon name="arrow-back-outline"></ion-icon>
@@ -271,19 +272,61 @@
         <header class="post__head" id="category-intro">
           <h1 class="heading__primary post__title">Fenómenos Caribe</h1>
           <p class="post__excerpt">Información actualizada sobre todos los fenómenos significativos para la región del Caribe, así como sus impactos y riesgos asociados. Cubrimos República Dominicana, Cuba, Puerto Rico, entre otros.</p>
-          <aside class="category-note" aria-label="Sobre este listado">
-            <span class="category-note__label">En esta página</span>
-            <p>Todos los artículos de Fenómenos Caribe, del más reciente al más antiguo. Para la guía de la región y los pronósticos, visita la sala.</p>
-            <nav class="category-note__links" aria-label="Explorar publicaciones">
-              <a href="/sala-caribe.html">Pronósticos de la región <span aria-hidden="true">→</span></a>
-              <a href="/articulos/">Todos los artículos <span aria-hidden="true">→</span></a>
-              <a href="/archivo/">Archivo histórico <span aria-hidden="true">→</span></a>
-              <a href="https://www.facebook.com/FenomenosCaribe" rel="noopener" target="_blank">Facebook <span aria-hidden="true">↗</span></a>
-            </nav>
-          </aside>
+          <nav class="region-indice" aria-label="En esta página">
+            <a href="#pronostico"><span aria-hidden="true">1</span>Pronóstico</a>
+            <a href="#noticias"><span aria-hidden="true">2</span>Noticias y análisis</a>
+          </nav>
         </header>
+
+        <section class="region-parte region-parte--pronostico" id="pronostico" aria-labelledby="parte-pronostico">
+          <header class="region-parte__cabeza">
+            <p class="region-parte__num" aria-hidden="true">1</p>
+            <div>
+              <h2 class="region-parte__titulo" id="parte-pronostico">Pronóstico</h2>
+              <p class="region-parte__sub">Niveles de riesgo para los próximos días en el Caribe y la lluvia que ya cayó.</p>
+            </div>
+          </header>
+          <section class="riesgo" data-riesgo="caribe" aria-labelledby="riesgo-titulo">
+          <div class="riesgo__cabeza">
+            <div>
+              <h3 class="riesgo__titulo" id="riesgo-titulo">Riesgo de eventos significativos</h3>
+              <p class="riesgo__sub">Nivel por provincia para los próximos tres días en el Caribe: lluvias, calor, frío, viento, tormentas y oleaje. Toca una provincia para ver su ficha.</p>
+            </div>
+          </div>
+          <div class="riesgo__cuerpo"><p class="riesgo__vacio">Cargando el mapa…</p></div>
+        </section>
+
+
+        <section class="sala-obs" data-obs-region="caribbean" data-obs-salas="caribe" aria-labelledby="sala-obs-title" hidden>
+          <h3 class="region-list__title" id="sala-obs-title">Lluvia observada</h3>
+          <div data-obs-slot></div>
+        </section>
+          <aside class="sala-guia" aria-labelledby="sala-guia-titulo">
+          <h3 class="sala-guia__titulo" id="sala-guia-titulo">Guía rápida de la región</h3>
+          <div class="sala-guia__cols">
+            <div class="sala-guia__col">
+              <h3 class="sala-guia__sub">Qué vigilar en el año</h3>
+              <dl class="sala-guia__temporadas"><div><dt>Jun–nov</dt><dd>Ondas tropicales, tormentas y huracanes</dd></div><div><dt>Jun–ago</dt><dd>Polvo del Sahara, con cielos brumosos y menos lluvia</dd></div><div><dt>Nov–abr</dt><dd>Frentes fríos y vaguadas, con lluvias en la costa norte y oleaje</dd></div><div><dt>Todo el año</dt><dd>Crecidas repentinas de ríos y cañadas tras aguaceros fuertes</dd></div></dl>
+            </div>
+            <div class="sala-guia__col">
+              <h3 class="sala-guia__sub">Fuentes oficiales</h3>
+              <ul class="sala-guia__fuentes"><li><a href="https://www.nhc.noaa.gov/?lang=es" rel="noopener" target="_blank">Centro Nacional de Huracanes (NHC)</a></li><li><a href="https://www.weather.gov/sju/" rel="noopener" target="_blank">Servicio Nacional de Meteorología en San Juan</a>, para Puerto Rico</li><li>INDOMET en República Dominicana e INSMET en Cuba</li></ul>
+            </div>
+          </div>
+          <p class="sala-guia__nota">Esta guía no sustituye los avisos oficiales de tu país.</p>
+        </aside>
+        </section>
+
+        <section class="region-parte region-parte--noticias" id="noticias" aria-labelledby="parte-noticias">
+          <header class="region-parte__cabeza">
+            <p class="region-parte__num" aria-hidden="true">2</p>
+            <div>
+              <h2 class="region-parte__titulo" id="parte-noticias">Noticias y análisis</h2>
+              <p class="region-parte__sub">Lo que hemos publicado sobre el Caribe, del más reciente al más antiguo.</p>
+            </div>
+          </header>
         <section class="region-list" aria-labelledby="region-list-title">
-          <h2 class="region-list__title" id="region-list-title">Artículos de Fenómenos Caribe</h2>
+          <h3 class="region-list__title" id="region-list-title">Todos los artículos</h3>
           <ul class="grid catalog__grid grid--3" id="region-articles">
 <li class="card card--article"><a class="card__inner" href="/articulos/perspectiva-de-lluvias-significativas-caribe-jueves-3-de-diciembre-edicion-de-la-noche/"><span class="article__media"><img src="/img/articulos/8e3aae599e88cc2f18ed.jpg" alt="" loading="lazy" decoding="async"></span><span class="article__meta">Pronósticos · <time datetime="2026-12-04">2026-12-04</time></span><h3 class="card__title">Perspectiva de Lluvias Significativas — Caribe · jueves 3 de diciembre (edición de la noche)</h3><p class="card__text">Perspectiva de lluvias significativas, edición de la noche: el Caribe sigue en el piso de la escala (Mínimo, 1 de 6) según la tabla V0.1, con datos del superensamble y del REFS.</p><span class="card__link">Leer más →</span></a></li>
 <li class="card card--article"><a class="card__inner" href="/articulos/perspectiva-de-lluvias-significativas-caribe-miercoles-2-de-diciembre-edicion-de-la-manana/"><span class="article__media"><img src="/img/articulos/8dfe770da86b499939e6.jpg" alt="" loading="lazy" decoding="async"></span><span class="article__meta"><time datetime="2026-12-02">2026-12-02</time></span><h3 class="card__title">Perspectiva de Lluvias Significativas — Caribe · miércoles 2 de diciembre (edición de la mañana)</h3><p class="card__text"></p><span class="card__link">Leer más →</span></a></li>
@@ -302,6 +345,7 @@
             >Ver todos los artículos</a
           >
         </div>
+        </section>
       </div>
     </main>
 
@@ -417,5 +461,8 @@
             "<p>Revisa tu conexión y recarga la página.</p>";
       }, 10000);
     </script>
+
+      <script defer src="js/lluvia-observada.js?v=5"></script>
+      <script type="module" src="js/sala-riesgo.js?v=94"></script>
   </body>
 </html>

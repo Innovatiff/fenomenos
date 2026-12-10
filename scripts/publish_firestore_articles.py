@@ -338,7 +338,7 @@ def replace_list(text: str, list_id: str, items: str, page: Path) -> str:
 
 
 def update_regions(manifest):
-    """Render each region page and its sala from the build, without Firestore at runtime."""
+    """Render each region page (and each lab's latest list) from the build, without Firestore at runtime."""
     config = json.loads(REGIONS.read_text())
     minimum, sala_limit = config.get("minIndexable", 3), config.get("salaArticles", 6)
     live, archive = live_rows_from(manifest), load_archive_rows()
@@ -356,8 +356,11 @@ def update_regions(manifest):
         indexable[region["page"]] = ok
         page = ROOT / f'{region["page"]}.html'
         page.write_text(set_indexable(replace_list(page.read_text(), "region-articles", cards, page), ok))
-        sala = ROOT / f'{region["sala"]}.html'
-        sala.write_text(replace_list(sala.read_text(), "sala-articles", sala_cards, sala))
+        # Los laboratorios muestran los últimos artículos; las regiones ya los
+        # llevan en su propia página (parte «Noticias y análisis»).
+        if region.get("sala"):
+            sala = ROOT / f'{region["sala"]}.html'
+            sala.write_text(replace_list(sala.read_text(), "sala-articles", sala_cards, sala))
     return indexable
 
 
@@ -594,7 +597,7 @@ def main():
             raise SystemExit("Another Firestore publication is already running") from exc
         targets = [ROOT / "articulos.html", ROOT / "index.html", ROOT / "sitemap.xml", ROOT / "news-sitemap.xml", ROOT / "_redirects", ROOT / "data/published-articles.json", ROOT / "data/article-routes.json", ROOT / "data/article-redirects.json"]
         for region in json.loads(REGIONS.read_text())["regions"]:
-            targets += [ROOT / f'{region["page"]}.html', ROOT / f'{region["sala"]}.html']
+            targets += [ROOT / f'{region["page"]}.html'] + ([ROOT / f'{region["sala"]}.html'] if region.get("sala") else [])
         with tempfile.TemporaryDirectory(prefix="firestore-publish-backup-") as backup:
             backup_path = Path(backup)
             for target in targets:

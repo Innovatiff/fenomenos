@@ -4,7 +4,6 @@
   "regions": [
     {
       "page": "fenomenos-caribe",
-      "sala": "sala-caribe",
       "name": "Fenómenos Caribe",
       "category": "Fenómenos Caribe",
       "aliases": [
@@ -15,7 +14,6 @@
     },
     {
       "page": "fenomenos-centroamerica",
-      "sala": "sala-centroamerica",
       "name": "Fenómenos Centroamérica",
       "category": "Fenómenos Centroamérica",
       "aliases": [],
@@ -24,7 +22,6 @@
     },
     {
       "page": "fenomenos-mexico",
-      "sala": "sala-mexico",
       "name": "Fenómenos México",
       "category": "Fenómenos México",
       "aliases": [],
@@ -33,7 +30,6 @@
     },
     {
       "page": "fenomenos-usa",
-      "sala": "sala-usa",
       "name": "Fenómenos USA",
       "category": "Fenómenos USA",
       "aliases": [],

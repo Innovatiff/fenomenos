@@ -48,7 +48,7 @@ async function sismo() {
 // Países en riesgo de lluvia fuerte (próximos 3 días): resumen del gran ensamble del Laboratorio, en nuestro servidor.
 const OBS_LOCAL = ['localhost', '127.0.0.1'].includes(location.hostname) && new URLSearchParams(location.search).get('obs_base');
 const RIESGO_URL = (OBS_LOCAL || '/datos-lab/') + 'datos/v1/riesgo-paises.json';  // ?obs_base= solo en local
-const SALA = { 'Fenómenos México': 'sala-mexico.html', 'Fenómenos Centroamérica': 'sala-centroamerica.html', 'Fenómenos Caribe': 'sala-caribe.html' };
+const SALA = { 'Fenómenos México': 'fenomenos-mexico.html', 'Fenómenos Centroamérica': 'fenomenos-centroamerica.html', 'Fenómenos Caribe': 'fenomenos-caribe.html' };
 const NIVEL_TXT = { muy_probable: 'Muy probable', probable: 'Probable', posible: 'Posible', atencion: 'Atención' };
 const DIAS = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'], MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
 const dia = iso => { const d = new Date(iso + 'T12:00:00Z'); return `${DIAS[d.getUTCDay()]} ${d.getUTCDate()} ${MESES[d.getUTCMonth()]}`; };
@@ -188,11 +188,11 @@ function renderizar(ul, paises, salaDe) {
   if (oficial) {
     // EE. UU.: niveles OFICIALES del NWS (SPC tormentas 1–5, WPC lluvia excesiva 1–4), con sus colores.
     const ICONO = { spc: '⛈️', ero: '🌧️' };
-    bloques = oficialActual.regiones.map(r => ({ titulo: `Niveles de riesgo en ${enRegion(r.region)}`, href: 'sala-usa.html',
+    bloques = oficialActual.regiones.map(r => ({ titulo: `Niveles de riesgo en ${enRegion(r.region)}`, href: 'fenomenos-usa.html',
       items: [0, 1, 2].map(k => {
         const x = r.dias[k], f = x?.fecha || oficialActual.regiones[0]?.dias[k]?.fecha || DIAS3[k] || '';
-        if (!x) return cuadro('sala-usa.html', rotuloDia(f, k), '–', 'Sin riesgo', 'data-oficial data-n="0"', 'Sin riesgo en las perspectivas del SPC y el WPC');
-        return cuadro('sala-usa.html', rotuloDia(f, k), x.n, x.categoria, `data-oficial style="--oc:${x.color}"`,
+        if (!x) return cuadro('fenomenos-usa.html', rotuloDia(f, k), '–', 'Sin riesgo', 'data-oficial data-n="0"', 'Sin riesgo en las perspectivas del SPC y el WPC');
+        return cuadro('fenomenos-usa.html', rotuloDia(f, k), x.n, x.categoria, `data-oficial style="--oc:${x.color}"`,
           `${x.riesgo} · ${x.categoria} (${x.categoria_en}) ${x.n} de ${x.de} · ${x.centro}`,
           `<span class="riesgo-cuadro__fuente">${ICONO[x.producto]} ${x.centro} ${x.n}/${x.de}</span>`);
       }) }));
@@ -259,7 +259,7 @@ async function riesgo() {
   };
   if (!caribe && !usa) { ul.hidden = true; document.querySelector('.ahora__pestanas')?.setAttribute('hidden', ''); return; }
   const datos = { caribe, usa };
-  const salaDe = { caribe: p => SALA[p.division] || 'lluvia-observada.html', usa: () => 'sala-usa.html' };
+  const salaDe = { caribe: p => SALA[p.division] || 'lluvia-observada.html', usa: () => 'fenomenos-usa.html' };
   const mostrar = zona => {
     if (!datos[zona]) zona = zona === 'usa' ? 'caribe' : 'usa';
     tabs.forEach(t => t.setAttribute('aria-selected', String(t.dataset.zona === zona)));

@@ -10,14 +10,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#000b33" />
     <meta name="fdc-category" content="Fenómenos México" />
-    <meta name="description" content="Noticias y análisis del tiempo en México: frentes fríos, lluvias intensas, ciclones del Pacífico y del Atlántico, calor y heladas, estado por estado." id="meta-description" />
+    <meta name="description" content="Riesgo por estado para los próximos 3 días en México, lluvia observada y las noticias y análisis de frentes fríos, lluvias intensas, ciclones, calor y heladas." id="meta-description" />
 
-    <title>Noticias del tiempo en México | Fenómenos Media</title>
+    <title>Pronóstico y noticias del tiempo en México | Fenómenos México</title>
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Fenómenos Media">
     <meta property="og:locale" content="es_419">
-    <meta property="og:title" content="Noticias del tiempo en México | Fenómenos Media" />
-    <meta property="og:description" content="Noticias y análisis del tiempo en México: frentes fríos, lluvias intensas, ciclones del Pacífico y del Atlántico, calor y heladas, estado por estado." />
+    <meta property="og:title" content="Pronóstico y noticias del tiempo en México | Fenómenos México" />
+    <meta property="og:description" content="Riesgo por estado para los próximos 3 días en México, lluvia observada y las noticias y análisis de frentes fríos, lluvias intensas, ciclones, calor y heladas." />
     <meta property="og:url" content="https://fenomenosmedia.org/fenomenos-mexico">
     <meta property="og:image" content="https://fenomenosmedia.org/img/regions/mexico.png">
     <meta property="og:image:width" content="1600">
@@ -31,7 +31,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/articles.css?v=category-note-1" />
+    <link rel="stylesheet" href="css/articles.css?v=region-2" />
+    <link rel="stylesheet" href="css/sala-riesgo.css?v=57" />
 
     <script
       type="module"
@@ -261,7 +262,7 @@
 
     <div class="read-progress" id="read-progress" aria-hidden="true"></div>
 
-    <main id="contenido" class="post-page">
+    <main id="contenido" class="post-page sala region">
       <div class="post-shell">
         <a href="articulos.html" class="post__back">
           <ion-icon name="arrow-back-outline"></ion-icon>
@@ -271,19 +272,61 @@
         <header class="post__head" id="category-intro">
           <h1 class="heading__primary post__title">Fenómenos México</h1>
           <p class="post__excerpt">Información actualizada sobre todos los fenómenos significativos en México, así como sus impactos y riesgos asociados.</p>
-          <aside class="category-note" aria-label="Sobre este listado">
-            <span class="category-note__label">En esta página</span>
-            <p>Todos los artículos de Fenómenos México, del más reciente al más antiguo. Para la guía de la región y los pronósticos, visita la sala.</p>
-            <nav class="category-note__links" aria-label="Explorar publicaciones">
-              <a href="/sala-mexico.html">Pronósticos de la región <span aria-hidden="true">→</span></a>
-              <a href="/articulos/">Todos los artículos <span aria-hidden="true">→</span></a>
-              <a href="/archivo/">Archivo histórico <span aria-hidden="true">→</span></a>
-              <a href="https://www.facebook.com/FenomenosMexico" rel="noopener" target="_blank">Facebook <span aria-hidden="true">↗</span></a>
-            </nav>
-          </aside>
+          <nav class="region-indice" aria-label="En esta página">
+            <a href="#pronostico"><span aria-hidden="true">1</span>Pronóstico</a>
+            <a href="#noticias"><span aria-hidden="true">2</span>Noticias y análisis</a>
+          </nav>
         </header>
+
+        <section class="region-parte region-parte--pronostico" id="pronostico" aria-labelledby="parte-pronostico">
+          <header class="region-parte__cabeza">
+            <p class="region-parte__num" aria-hidden="true">1</p>
+            <div>
+              <h2 class="region-parte__titulo" id="parte-pronostico">Pronóstico</h2>
+              <p class="region-parte__sub">Niveles de riesgo para los próximos días en México y la lluvia que ya cayó.</p>
+            </div>
+          </header>
+          <section class="riesgo" data-riesgo="mexico" aria-labelledby="riesgo-titulo">
+          <div class="riesgo__cabeza">
+            <div>
+              <h3 class="riesgo__titulo" id="riesgo-titulo">Riesgo de eventos significativos</h3>
+              <p class="riesgo__sub">Nivel por estado para los próximos tres días en México: lluvias, calor, frío, viento, tormentas y oleaje. Toca un estado para ver su ficha.</p>
+            </div>
+          </div>
+          <div class="riesgo__cuerpo"><p class="riesgo__vacio">Cargando el mapa…</p></div>
+        </section>
+
+
+        <section class="sala-obs" data-obs-region="mexico" data-obs-salas="mexico" aria-labelledby="sala-obs-title" hidden>
+          <h3 class="region-list__title" id="sala-obs-title">Lluvia observada</h3>
+          <div data-obs-slot></div>
+        </section>
+          <aside class="sala-guia" aria-labelledby="sala-guia-titulo">
+          <h3 class="sala-guia__titulo" id="sala-guia-titulo">Guía rápida de la región</h3>
+          <div class="sala-guia__cols">
+            <div class="sala-guia__col">
+              <h3 class="sala-guia__sub">Qué vigilar en el año</h3>
+              <dl class="sala-guia__temporadas"><div><dt>May–nov</dt><dd>Ciclones en el Pacífico y en el Atlántico</dd></div><div><dt>Jul–sep</dt><dd>Monzón, con tormentas en el noroeste y el occidente</dd></div><div><dt>Oct–abr</dt><dd>Frentes fríos y «nortes» en el Golfo y el istmo de Tehuantepec</dd></div><div><dt>Abr–jun</dt><dd>Ondas de calor</dd></div></dl>
+            </div>
+            <div class="sala-guia__col">
+              <h3 class="sala-guia__sub">Fuentes oficiales</h3>
+              <ul class="sala-guia__fuentes"><li><a href="https://smn.conagua.gob.mx/" rel="noopener" target="_blank">Servicio Meteorológico Nacional (SMN)</a></li><li><a href="https://www.nhc.noaa.gov/?lang=es" rel="noopener" target="_blank">Centro Nacional de Huracanes (NHC)</a></li><li>Protección Civil y el semáforo de alerta para ciclones (SIAT-CT)</li></ul>
+            </div>
+          </div>
+          <p class="sala-guia__nota">Esta guía no sustituye los avisos oficiales de tu país.</p>
+        </aside>
+        </section>
+
+        <section class="region-parte region-parte--noticias" id="noticias" aria-labelledby="parte-noticias">
+          <header class="region-parte__cabeza">
+            <p class="region-parte__num" aria-hidden="true">2</p>
+            <div>
+              <h2 class="region-parte__titulo" id="parte-noticias">Noticias y análisis</h2>
+              <p class="region-parte__sub">Lo que hemos publicado sobre México, del más reciente al más antiguo.</p>
+            </div>
+          </header>
         <section class="region-list" aria-labelledby="region-list-title">
-          <h2 class="region-list__title" id="region-list-title">Artículos de Fenómenos México</h2>
+          <h3 class="region-list__title" id="region-list-title">Todos los artículos</h3>
           <ul class="grid catalog__grid grid--3" id="region-articles">
 <li class="card card--article"><a class="card__inner" href="/articulos/frio-significativo-en-el-norte-de-mexico-chihuahua-marca-el-nivel-mas-alto-de-la-region-hoy-y-sonora-le-sigue/"><span class="article__media"></span><span class="article__meta">Prevención · <time datetime="2026-12-07">2026-12-07</time></span><h3 class="card__title">Frío significativo en el norte de México: Chihuahua marca el nivel más alto de la región hoy y Sonora le sigue</h3><p class="card__text">El sistema automático de riesgo marca frío nivel 3 en Chihuahua y nivel 2 en Sonora este 7 de diciembre. Qué significa y cómo protegerse ante las heladas.</p><span class="card__link">Leer más →</span></a></li>
 <li class="card card--article"><a class="card__inner" href="/articulos/lluvia-de-nivel-leve-el-lunes-en-tabasco-y-el-norte-de-chiapas-hoy-el-sureste-de-mexico-sigue-seco/"><span class="article__media"><img src="/img/articulos/417321a927c71774390f.jpg" alt="" loading="lazy" decoding="async"></span><span class="article__meta">Pronósticos · <time datetime="2026-12-06">2026-12-06</time></span><h3 class="card__title">Lluvia de nivel Leve el lunes en Tabasco y el norte de Chiapas: hoy el sureste de México sigue seco</h3><p class="card__text">Nivel Leve firmado para el lunes en Tabasco y el norte de Chiapas: las familias del laboratorio coinciden en 12–35 mm en 24 horas. Hoy, seco.</p><span class="card__link">Leer más →</span></a></li>
@@ -300,6 +343,7 @@
             >Ver todos los artículos</a
           >
         </div>
+        </section>
       </div>
     </main>
 
@@ -415,5 +459,8 @@
             "<p>Revisa tu conexión y recarga la página.</p>";
       }, 10000);
     </script>
+
+      <script defer src="js/lluvia-observada.js?v=5"></script>
+      <script type="module" src="js/sala-riesgo.js?v=94"></script>
   </body>
 </html>

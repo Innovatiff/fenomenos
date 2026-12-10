@@ -10,14 +10,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#000b33" />
     <meta name="fdc-category" content="Fenómenos Centroamérica" />
-    <meta name="description" content="Noticias y análisis del tiempo en Guatemala, Belice, El Salvador, Honduras, Nicaragua, Costa Rica y Panamá: lluvias, temporales, ciclones y sus impactos." id="meta-description" />
+    <meta name="description" content="Riesgo por departamento para los próximos 3 días en Guatemala, Belice, El Salvador, Honduras, Nicaragua, Costa Rica y Panamá, lluvia observada y las noticias del tiempo en la región." id="meta-description" />
 
-    <title>Noticias del tiempo en Centroamérica | Fenómenos Media</title>
+    <title>Pronóstico y noticias del tiempo en Centroamérica | Fenómenos Centroamérica</title>
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Fenómenos Media">
     <meta property="og:locale" content="es_419">
-    <meta property="og:title" content="Noticias del tiempo en Centroamérica | Fenómenos Media" />
-    <meta property="og:description" content="Noticias y análisis del tiempo en Guatemala, Belice, El Salvador, Honduras, Nicaragua, Costa Rica y Panamá: lluvias, temporales, ciclones y sus impactos." />
+    <meta property="og:title" content="Pronóstico y noticias del tiempo en Centroamérica | Fenómenos Centroamérica" />
+    <meta property="og:description" content="Riesgo por departamento para los próximos 3 días en Guatemala, Belice, El Salvador, Honduras, Nicaragua, Costa Rica y Panamá, lluvia observada y las noticias del tiempo en la región." />
     <meta property="og:url" content="https://fenomenosmedia.org/fenomenos-centroamerica">
     <meta property="og:image" content="https://fenomenosmedia.org/img/regions/centroamerica.png">
     <meta property="og:image:width" content="1600">
@@ -31,7 +31,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/articles.css?v=category-note-1" />
+    <link rel="stylesheet" href="css/articles.css?v=region-2" />
+    <link rel="stylesheet" href="css/sala-riesgo.css?v=57" />
 
     <script
       type="module"
@@ -261,7 +262,7 @@
 
     <div class="read-progress" id="read-progress" aria-hidden="true"></div>
 
-    <main id="contenido" class="post-page">
+    <main id="contenido" class="post-page sala region">
       <div class="post-shell">
         <a href="articulos.html" class="post__back">
           <ion-icon name="arrow-back-outline"></ion-icon>
@@ -271,19 +272,61 @@
         <header class="post__head" id="category-intro">
           <h1 class="heading__primary post__title">Fenómenos Centroamérica</h1>
           <p class="post__excerpt">Información actualizada sobre todos los fenómenos significativos para la región de Centroamérica, así como sus impactos y riesgos asociados. Cubrimos Guatemala, El Salvador, Honduras, Nicaragua, entre otros.</p>
-          <aside class="category-note" aria-label="Sobre este listado">
-            <span class="category-note__label">En esta página</span>
-            <p>Todos los artículos de Fenómenos Centroamérica, del más reciente al más antiguo. Para la guía de la región y los pronósticos, visita la sala.</p>
-            <nav class="category-note__links" aria-label="Explorar publicaciones">
-              <a href="/sala-centroamerica.html">Pronósticos de la región <span aria-hidden="true">→</span></a>
-              <a href="/articulos/">Todos los artículos <span aria-hidden="true">→</span></a>
-              <a href="/archivo/">Archivo histórico <span aria-hidden="true">→</span></a>
-              <a href="https://www.facebook.com/FenomenosCAmerica" rel="noopener" target="_blank">Facebook <span aria-hidden="true">↗</span></a>
-            </nav>
-          </aside>
+          <nav class="region-indice" aria-label="En esta página">
+            <a href="#pronostico"><span aria-hidden="true">1</span>Pronóstico</a>
+            <a href="#noticias"><span aria-hidden="true">2</span>Noticias y análisis</a>
+          </nav>
         </header>
+
+        <section class="region-parte region-parte--pronostico" id="pronostico" aria-labelledby="parte-pronostico">
+          <header class="region-parte__cabeza">
+            <p class="region-parte__num" aria-hidden="true">1</p>
+            <div>
+              <h2 class="region-parte__titulo" id="parte-pronostico">Pronóstico</h2>
+              <p class="region-parte__sub">Niveles de riesgo para los próximos días en Centroamérica y la lluvia que ya cayó.</p>
+            </div>
+          </header>
+          <section class="riesgo" data-riesgo="centroamerica" aria-labelledby="riesgo-titulo">
+          <div class="riesgo__cabeza">
+            <div>
+              <h3 class="riesgo__titulo" id="riesgo-titulo">Riesgo de eventos significativos</h3>
+              <p class="riesgo__sub">Nivel por departamento para los próximos tres días en Centroamérica: lluvias, calor, frío, viento, tormentas y oleaje. Toca un departamento para ver su ficha.</p>
+            </div>
+          </div>
+          <div class="riesgo__cuerpo"><p class="riesgo__vacio">Cargando el mapa…</p></div>
+        </section>
+
+
+        <section class="sala-obs" data-obs-region="caribbean" data-obs-salas="centroamerica" aria-labelledby="sala-obs-title" hidden>
+          <h3 class="region-list__title" id="sala-obs-title">Lluvia observada</h3>
+          <div data-obs-slot></div>
+        </section>
+          <aside class="sala-guia" aria-labelledby="sala-guia-titulo">
+          <h3 class="sala-guia__titulo" id="sala-guia-titulo">Guía rápida de la región</h3>
+          <div class="sala-guia__cols">
+            <div class="sala-guia__col">
+              <h3 class="sala-guia__sub">Qué vigilar en el año</h3>
+              <dl class="sala-guia__temporadas"><div><dt>May–oct</dt><dd>Temporada lluviosa, con la canícula entre julio y agosto</dd></div><div><dt>May–nov</dt><dd>Ciclones del Pacífico y del Atlántico</dd></div><div><dt>Nov–mar</dt><dd>Frentes fríos y «nortes» en la costa caribeña</dd></div><div><dt>Siempre</dt><dd>Varios días de lluvia pueden causar deslizamientos e inundaciones, aunque el sistema sea débil</dd></div></dl>
+            </div>
+            <div class="sala-guia__col">
+              <h3 class="sala-guia__sub">Fuentes oficiales</h3>
+              <ul class="sala-guia__fuentes"><li><a href="https://www.nhc.noaa.gov/?lang=es" rel="noopener" target="_blank">Centro Nacional de Huracanes (NHC)</a></li><li>INSIVUMEH (Guatemala), MARN (El Salvador), COPECO (Honduras), INETER (Nicaragua), IMN (Costa Rica) e IMHPA (Panamá)</li></ul>
+            </div>
+          </div>
+          <p class="sala-guia__nota">Esta guía no sustituye los avisos oficiales de tu país.</p>
+        </aside>
+        </section>
+
+        <section class="region-parte region-parte--noticias" id="noticias" aria-labelledby="parte-noticias">
+          <header class="region-parte__cabeza">
+            <p class="region-parte__num" aria-hidden="true">2</p>
+            <div>
+              <h2 class="region-parte__titulo" id="parte-noticias">Noticias y análisis</h2>
+              <p class="region-parte__sub">Lo que hemos publicado sobre Centroamérica, del más reciente al más antiguo.</p>
+            </div>
+          </header>
         <section class="region-list" aria-labelledby="region-list-title">
-          <h2 class="region-list__title" id="region-list-title">Artículos de Fenómenos Centroamérica</h2>
+          <h3 class="region-list__title" id="region-list-title">Todos los artículos</h3>
           <ul class="grid catalog__grid grid--3" id="region-articles">
 <li class="card card--article"><a class="card__inner" href="/articulos/perspectiva-de-lluvias-significativas-centroamerica-jueves-3-de-diciembre-edicion-de-la-noche/"><span class="article__media"><img src="/img/articulos/ef567a4e0b697ae14873.jpg" alt="" loading="lazy" decoding="async"></span><span class="article__meta">Pronósticos · <time datetime="2026-12-04">2026-12-04</time></span><h3 class="card__title">Perspectiva de Lluvias Significativas — Centroamérica · jueves 3 de diciembre (edición de la noche)</h3><p class="card__text">Perspectiva de lluvias significativas, edición de la noche: Centroamérica queda en Mínimo (1 de 6) según la tabla V0.1; el Caribe de Nicaragua y Limón mantienen su Leve firmado en la tabla de bandas de la División.</p><span class="card__link">Leer más →</span></a></li>
 <li class="card card--article"><a class="card__inner" href="/articulos/centroamerica-el-caribe-de-nicaragua-cumple-hoy-su-dia-leve-y-el-viernes-la-lluvia-moderada-se-extiende-a-limon-en-costa-rica/"><span class="article__media"><img src="/img/articulos/1232acc4f0e4e6928d9e.jpg" alt="" loading="lazy" decoding="async"></span><span class="article__meta">Pronósticos · <time datetime="2026-12-03">2026-12-03</time></span><h3 class="card__title">Centroamérica: el Caribe de Nicaragua cumple hoy su día Leve y el viernes la lluvia moderada se extiende a Limón, en Costa Rica</h3><p class="card__text">Nicaragua Caribe firma Leve hoy y el viernes con 12 a 25 mm; Costa Rica Caribe firma Leve el viernes en Limón. Panamá cierra hoy en Mínimo.</p><span class="card__link">Leer más →</span></a></li>
@@ -302,6 +345,7 @@
             >Ver todos los artículos</a
           >
         </div>
+        </section>
       </div>
     </main>
 
@@ -417,5 +461,8 @@
             "<p>Revisa tu conexión y recarga la página.</p>";
       }, 10000);
     </script>
+
+      <script defer src="js/lluvia-observada.js?v=5"></script>
+      <script type="module" src="js/sala-riesgo.js?v=94"></script>
   </body>
 </html>

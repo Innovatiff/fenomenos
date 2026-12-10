@@ -61,7 +61,7 @@
 
     heading.style.fontSize = REF + "px";
     const widest = Math.max(
-      ...lines.map((l) => l.getBoundingClientRect().width)
+      ...lines.map((l) => l.offsetWidth)
     );
     if (!widest) return;
 
@@ -89,9 +89,13 @@
 
     const cell = desktop.matches ? 70 : 56; // matches the CSS track sizes
     const gap = 2;
+    // On iPhone the hero can measure 0 px tall when this runs, which left only
+    // one row of cells. Never count on less than the screen size.
     const rect = grid.getBoundingClientRect();
-    const cols = Math.ceil(rect.width / (cell + gap));
-    const rows = Math.ceil(rect.height / (cell + gap)) + 1;
+    const w = Math.max(rect.width, window.innerWidth, 320);
+    const h = Math.max(rect.height, window.innerHeight, (window.screen && screen.height) || 0, 700);
+    const cols = Math.ceil(w / (cell + gap));
+    const rows = Math.ceil(h / (cell + gap)) + 1;
     const total = Math.min(cols * rows, 800);
 
     const frag = document.createDocumentFragment();
@@ -109,6 +113,13 @@
   }
 
   buildGrid();
+  // Rebuild if the hero turns out taller than the cells drawn (late CSS or fonts).
+  if (grid && "ResizeObserver" in window) {
+    new ResizeObserver(() => {
+      const last = grid.lastElementChild;
+      if (!last || last.getBoundingClientRect().bottom < grid.getBoundingClientRect().bottom) buildGrid();
+    }).observe(grid);
+  }
 
   let lastW = window.innerWidth;
   let resizeTimer;

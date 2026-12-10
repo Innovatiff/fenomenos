@@ -57,3 +57,24 @@
 /* JS overrides only travel and rotation; CSS keeps the formation stages. */
 .fc-drift--random .fc-traveler { animation: none; left: 0; top: 0; will-change: transform; }
 .fc-drift--random .fc-spin { animation: none; will-change: transform; }
+
+/* El huracán, visible a propósito: encima del velo de los bordes; se mueve
+   por los lados, no detrás del título. */
+.fc-drift { z-index: 5; }
+@media (max-width: 47.99em) { .fc-sys { font-size: 130px; } }
+
+/* Title lines in solid near-white (the old clipped gradient was almost white
+   and Safari misdraws clipped text while it moves with the gusts). */
+.hero__heading { background-image: none; }
+.hero__heading--line {
+  background: none;
+  color: #fbfcfe;
+  -webkit-text-fill-color: #fbfcfe;
+}
+
+/* The system is drawn fully opaque (dimmed a little instead of made
+   transparent), so the grid does not show through it, and with no glow or disc
+   around it. */
+.fc-drift, .fc-drift--random { opacity: 1; }
+.fc-sys { filter: brightness(.78) saturate(.9); }
+@media (max-width: 47.99em) { .fc-sys { filter: brightness(.85) saturate(.9); } }
