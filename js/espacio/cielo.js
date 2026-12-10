@@ -102,8 +102,18 @@ function dibujarCupula(svg, t, obs, sel) {
     return `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}"/>`;
   })).join("");
 
+  // Etiquetas de planetas, Luna y Sol: si dos quedan juntas, la siguiente baja una línea.
+  const ocupadas = [];
+  const bajar = (x, y) => {
+    let dy = 0;
+    while (ocupadas.some(([ox, oy]) => Math.abs(ox - x) < 70 && Math.abs(oy - (y + dy)) < 16)) dy += 17;
+    ocupadas.push([x, y + dy]);
+    return dy;
+  };
+  objetos.sort((a, b) => (a.tipo === "estrella") - (b.tipo === "estrella"));
   const marcas = objetos.map((o) => {
     const [x, y] = proyectar(o);
+    const dy = o.tipo === "estrella" ? 0 : bajar(x, y);
     const act = sel === o.k ? " is-sel" : "";
     let forma = "", etiqueta = "";
     if (o.tipo === "estrella") {
@@ -111,13 +121,13 @@ function dibujarCupula(svg, t, obs, sel) {
       if (CON_NOMBRE.has(o.k)) etiqueta = `<text x="6" y="-5" class="cielo__nombre">${esc(o.n.replace(/ \(.*/, ""))}</text>`;
     } else if (o.tipo === "planeta") {
       forma = `<circle r="${Math.max(3.5, 5.5 - 0.6 * o.m).toFixed(1)}" fill="${o.c}" class="cielo__planeta"/>`;
-      etiqueta = `<text x="9" y="4" class="cielo__nombre cielo__nombre--planeta">${esc(o.n)}</text>`;
+      etiqueta = `<text x="9" y="${4 + dy}" class="cielo__nombre cielo__nombre--planeta">${esc(o.n)}</text>`;
     } else if (o.tipo === "luna") {
       forma = `<circle r="11" fill="#2a3150"/><path d="${lunaPath(0, 0, 11, o.fase.ilum, o.fase.creciente)}" fill="#f4f1e6"/>`;
-      etiqueta = `<text x="15" y="4" class="cielo__nombre cielo__nombre--planeta">Luna</text>`;
+      etiqueta = `<text x="15" y="${4 + dy}" class="cielo__nombre cielo__nombre--planeta">Luna</text>`;
     } else {
       forma = `<circle r="13" fill="#ffd34d"/>`;
-      etiqueta = `<text x="17" y="4" class="cielo__nombre cielo__nombre--planeta">Sol</text>`;
+      etiqueta = `<text x="17" y="${4 + dy}" class="cielo__nombre cielo__nombre--planeta">Sol</text>`;
     }
     return `<g class="cielo__obj${act}" data-k="${o.k}" transform="translate(${x.toFixed(1)},${y.toFixed(1)})" tabindex="0" role="button" aria-label="${esc(o.n)}"><circle r="14" fill="transparent"/>${forma}${etiqueta}</g>`;
   }).join("");
