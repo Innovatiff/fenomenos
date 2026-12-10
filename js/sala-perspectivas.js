@@ -35,7 +35,7 @@ function nivel(a) {
 
 /* PLS V0.1 del Laboratorio: mapa automático por sala. La rutina hace Día 1–5; la web enseña solo Día 1–3. En local: ?pls_base=http://localhost:8030/ */
 const PLS_LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname) && new URLSearchParams(location.search).get("pls_base");
-const PLS_BASE = PLS_LOCAL || "https://150.230.24.24/severe-weather/pls/";
+const PLS_BASE = PLS_LOCAL || "/datos-lab/pls/";
 const PLS_DIAS_WEB = 3;
 const PLS_NIVELES = ["Mínimo", "Leve", "Elevado", "Alto", "Muy alto", "Extremo"];
 const MES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];

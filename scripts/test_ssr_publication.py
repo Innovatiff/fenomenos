@@ -10,6 +10,10 @@ from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
+import sys
+sys.path.insert(0, str(ROOT / "scripts"))
+from publish_firestore_articles import article_indexable, load_policy
+POLICY = load_policy()
 
 
 class SSRPublication(unittest.TestCase):
@@ -27,7 +31,10 @@ class SSRPublication(unittest.TestCase):
             text = page.read_text()
             self.assertIn(f'data-article-id="{article["id"]}"', text)
             self.assertIn("application/ld+json", text)
-            self.assertNotIn('name="robots" content="noindex', text)
+            if article_indexable(article["slug"], POLICY):
+                self.assertNotIn('name="robots" content="noindex', text)
+            else:
+                self.assertIn('name="robots" content="noindex, follow"', text)
             self.assertIn(f'https://fenomenosmedia.org/articulos/{article["slug"]}/', text)
             self.assertNotIn("googlesyndication.com/pagead/js/adsbygoogle.js", text)
             self.assertRegex(text, r'<h1\b[^>]*>[^<\n].*</h1>')
@@ -40,7 +47,17 @@ class SSRPublication(unittest.TestCase):
         self.assertEqual(seed_ids, {x["id"] for x in self.articles})
         sitemap = (ROOT / "sitemap.xml").read_text()
         for article in self.articles:
-            self.assertIn(f'<loc>https://fenomenosmedia.org/articulos/{article["slug"]}/</loc>', sitemap)
+            loc = f'<loc>https://fenomenosmedia.org/articulos/{article["slug"]}/</loc>'
+            if article_indexable(article["slug"], POLICY):
+                self.assertIn(loc, sitemap)
+            else:
+                self.assertNotIn(loc, sitemap)
+
+    def test_sitemap_has_no_noindexed_archive_posts(self):
+        sitemap = (ROOT / "sitemap.xml").read_text()
+        for item in json.loads((ROOT / "archivo/catalog.json").read_text()):
+            noindex = 'name="robots" content="noindex' in (ROOT / item["path"].lstrip("/")).read_text()
+            self.assertEqual(f'<loc>https://fenomenosmedia.org{item["path"]}</loc>' in sitemap, not noindex, item["path"])
 
     def test_six_historical_archive_entries_remain_real_html(self):
         catalog = json.loads((ROOT / "archivo/catalog.json").read_text())

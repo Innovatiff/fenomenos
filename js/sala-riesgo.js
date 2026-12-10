@@ -8,7 +8,7 @@
    En local se puede apuntar a otra fuente con ?pls_base=outputs/pls-local/ */
 import { cargarSerie, dibujarSerie } from "./sala-serie.js?v=40";
 const LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname) && new URLSearchParams(location.search).get("pls_base");
-const BASE = LOCAL || "https://150.230.24.24/severe-weather/pls/";
+const BASE = LOCAL || "/datos-lab/pls/";
 const DIAS_WEB = 3;
 const MAX_EDAD_H = 36;
 const UMBRAL = 10;   // % del territorio que debe cubrir un nivel (o peor) para pintar la división de ese color
