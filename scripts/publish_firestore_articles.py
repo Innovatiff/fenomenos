@@ -326,7 +326,7 @@ def set_indexable(text: str, indexable: bool) -> str:
     """Index and monetize a region page only when it has enough real content."""
     text = re.sub(r'\n?[ \t]*<script async src="https://pagead2\.googlesyndication\.com/pagead/js/adsbygoogle\.js[^"]*"[^>]*></script>', "", text, flags=re.I)
     text = re.sub(r'\n?[ \t]*<meta name="robots"[^>]*>', "", text, flags=re.I)
-    marker = ADS_TAG if indexable else '<meta name="robots" content="noindex, follow" />'
+    marker = ADS_TAG + '\n    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />' if indexable else '<meta name="robots" content="noindex, follow" />'
     return text.replace("<head>", f"<head>\n    {marker}", 1)
 
 
@@ -423,9 +423,13 @@ def render_page(template: str, article: dict, slug: str, indexable: bool = True)
     if article.get("cover") and not str(article["cover"]).startswith("data:"):
         schema["image"] = absolute_url(article["cover"])
         og_image = f'<meta property="og:image" content="{html.escape(schema["image"], quote=True)}"><meta name="twitter:card" content="summary_large_image">'
-    head = f'<link rel="canonical" href="{canonical}"><meta property="og:type" content="article"><meta property="og:title" content="{html.escape(title, quote=True)}"><meta property="og:url" content="{canonical}">{og_image}<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>'
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Inicio", "item": f"{ORIGIN}/"},
+        {"@type": "ListItem", "position": 2, "name": "Artículos", "item": f"{ORIGIN}/articulos"},
+        {"@type": "ListItem", "position": 3, "name": title[:110], "item": canonical}]}
+    head = f'<script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script><link rel="canonical" href="{canonical}"><meta property="og:type" content="article"><meta property="og:title" content="{html.escape(title, quote=True)}"><meta property="og:url" content="{canonical}">{og_image}<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>'
     if indexable:
-        page = page.replace('    <meta name="robots" content="noindex, follow" />\n', '')
+        page = page.replace('    <meta name="robots" content="noindex, follow" />\n', '    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />\n')
     page = page.replace('</head>', head + '</head>', 1)
     page = page.replace('<div id="post-root">', f'<div id="post-root" data-article-id="{html.escape(article["id"], quote=True)}">', 1)
     page = re.sub(r'<div id="post-root"[^>]*>.*?</div>\s*<!-- ═══════════════════ COMENTARIOS', lambda m: m.group(0).split('<!-- ═══════════════════ COMENTARIOS')[0].rsplit('</div>', 1)[0] + static_root(article) + '</div>\n\n            <!-- ═══════════════════ COMENTARIOS', page, count=1, flags=re.S)
