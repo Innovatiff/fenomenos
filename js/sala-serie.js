@@ -81,12 +81,6 @@ function fuerzaTxt(dd) {
   if (!filas.length) return dd.tron ? "Tronadas comunes, sin señal de tormentas fuertes" : "Sin señal de tormentas fuertes";
   return filas.map(c => `${c}: ${dd.sev[c]} %`).join("\n");
 }
-function sevDelBloque(dias, ini) {
-  const fecha = v => Date.parse(String(v).replace(/T(\d\d)Z$/, "T$1:00Z"));
-  const t = Date.parse(ini), dd = (dias || []).find(x => t >= fecha(x.desde) && t < fecha(x.hasta));
-  if (!dd?.sev) return "";
-  return "\nFuerza de las tormentas en el día (24 h):\n" + fuerzaTxt(dd);
-}
 
 export function dibujarSerie(caja, serie, id, diario = {}) {
   const dv = serie?.divisiones?.[id];
@@ -175,7 +169,7 @@ export function dibujarSerie(caja, serie, id, diario = {}) {
       const c = s("rect", { x: x(k) + 1.5, y: y + BANDA + 1, width: colW * ancho - 3, height: filaH - BANDA - 4, rx: 6, fill: PCOLOR[c0],
         class: "serie__celda" + (pasado ? " es-pasado" : "") });
       // Al pasar el ratón: también la probabilidad de los umbrales más altos (pu), en el mismo punto más afectado.
-      const mas = (dv[p].pu || []).map(u => `\n${u.p[k] ?? 0} % de ${u.u}`).join("") + (p === "tormentas" ? sevDelBloque(diario.tormentas, inicio(k)) : "");
+      const mas = (dv[p].pu || []).map(u => `\n${u.p[k] ?? 0} % de ${u.u}`).join("");   // la fuerza de tormentas es de 24 h: va en la banda del día, no en los cuadros de 6 h
       c.append(s("title", {}, `${INFO[p].nombre} · ${diaCorto(inicio(k))}, de ${horaCorta(inicio(k))} a ${horaCorta(fin)}${pr[k] == null ? " · sin dato" : ""}:\n${pr[k] ?? 0} % de ${umb}${mas}`));
       fila.append(c);
       if ((pr[k] || 0) >= 10) fila.append(s("text", { x: x(k) + (colW * ancho) / 2, y: y + BANDA + (filaH - BANDA) / 2 + 3, "text-anchor": "middle",
@@ -299,7 +293,7 @@ export function dibujarSerie(caja, serie, id, diario = {}) {
     const resumen = el("p", "serie__resumen"); resumen.append(el("strong", null, frase));
     const ayuda = el("p", "serie__ayuda",
       "Cómo leerlo: cada columna es un bloque de 6 horas, entre las dos horas de sus bordes. " +
-      (sel === "tormentas" ? "Tormentas: probabilidad calibrada del NBM (NOAA) de al menos un rayo cerca, en el mismo bloque de 6 horas. Esa probabilidad dice cuántas tormentas habrá, no qué tan fuertes. La fuerza va en la banda del día: el nivel de tormentas del mapa y, al tocar un cuadro o la banda, la probabilidad de cada clase en la zona (tronadas, tronadas fuertes, severas aisladas, severas y severas intensas). " :
+      (sel === "tormentas" ? "Tormentas: probabilidad calibrada del NBM (NOAA) de al menos un rayo cerca, en el mismo bloque de 6 horas. Esa probabilidad dice cuántas tormentas habrá, no qué tan fuertes. La fuerza va en la banda del día (24 h): el nivel de tormentas del mapa y, al tocar la banda, la probabilidad de tronadas fuertes y tormentas severas en la zona. " :
         sel === "lluvia" ? "Lluvia: el total del bloque. " : sel === "viento" ? "Viento: el más fuerte del bloque. " :
         sel === "calor" ? "Temperatura: la más alta del bloque. " : "Temperatura: la más baja del bloque. ") +
       (conQ ? "El punto es la mediana; la caja, la mitad central de los escenarios; la línea vertical, 8 de cada 10. " : "") +
