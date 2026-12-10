@@ -6,7 +6,7 @@
    Laboratorio: lluvia (PLS V0.1) más viento, calor y frío (V0.1-borrador). Tormentas y oleaje aparecen como «pronto» hasta que el Laboratorio
    los publique dentro de cada división como { peligros: { calor: {...}, viento: {...} } }.
    En local se puede apuntar a otra fuente con ?pls_base=outputs/pls-local/ */
-import { cargarSerie, dibujarSerie } from "./sala-serie.js?v=38";
+import { cargarSerie, dibujarSerie } from "./sala-serie.js?v=40";
 const LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname) && new URLSearchParams(location.search).get("pls_base");
 const BASE = LOCAL || "https://150.230.24.24/severe-weather/pls/";
 const DIAS_WEB = 3;
@@ -161,7 +161,7 @@ async function edicion(base) {
 }
 
 async function cargar(sala) {
-  const geo = await json(`data/pls-geo-${sala}.json?v=5`);
+  const geo = await json(`data/pls-geo-${sala}.json?v=7`);
   let datos = null, aviso = null;
   const fuentes = [["lluvia", BASE], ...OTROS.map(id => [id, `${RAIZ}${id}/`])];
   const leidas = await Promise.all(fuentes.map(([id, base]) => edicion(base).then(r => ({ id, ...r })).catch(e => {
@@ -181,6 +181,15 @@ async function cargar(sala) {
         if (dd.contornos) (contornos[id] ||= {})[d] = dd.contornos;
         for (const [div, x] of Object.entries(dd.divisiones)) ((destino.divisiones[div] ||= { peligros: {} }).peligros)[id] = x;
       }
+    }
+    // Islas pequeñas enteras (geo con «miembros»): mientras una edición siga viniendo por parroquias, la isla toma
+    // el registro de la parroquia de nivel más alto de cada peligro (transición; las nuevas ya traen la isla).
+    const unidas = geo.divisiones.filter(dv => dv.miembros);
+    for (const dd of Object.values(dias)) for (const dv of unidas) for (const { id } of validas) {
+      const reg = (dd.divisiones[dv.id] ||= { peligros: {} });
+      if (reg.peligros[id]) continue;
+      const xs = dv.miembros.map(m => dd.divisiones[m]?.peligros[id]).filter(Boolean);
+      if (xs.length) reg.peligros[id] = xs.reduce((a, x) => ((x.n || 0) > (a.n || 0) || ((x.n || 0) === (a.n || 0) && (x.pct || 0) > (a.pct || 0)) ? x : a));
     }
     const lluvia = validas.find(r => r.id === "lluvia");
     datos = { dias, ventanas, contornos, bases, peligros: validas.map(r => r.id), emitida: (lluvia || validas[0]).u.emitida, edicion: (lluvia || validas[0]).u.edicion };
@@ -244,7 +253,8 @@ function montar(root, { geo, datos, aviso }) {
     capaContornos.replaceChildren();
     svg.classList.toggle("con-contornos", conContornos);
     if (!conContornos || !datos) return;
-    const ids = peligroSel === "todos" ? Object.keys(datos.contornos) : [peligroSel];
+    if (peligroSel === "todos") return contornosUnidos();
+    const ids = [peligroSel];
     for (const pid of ids) {
       const c = datos.contornos[pid]?.[String(diaSel)]; if (!c) continue;
       // Las zonas están anidadas (la de nivel 3 cae dentro de la de 2…): cada relleno cubre solo su franja (la zona
@@ -264,11 +274,40 @@ function montar(root, { geo, datos, aviso }) {
       });
     }
   }
+  /* «Todos»: los contornos de todos los peligros unidos, tomando el nivel más alto. Relleno: un grupo con opacidad
+     común y rellenos opacos de menor a mayor nivel (el más alto tapa al de debajo; no se suman). Línea: el borde de la
+     unión de cada nivel, con el truco de la máscara (trazo doble de ancho, tapado por el interior de todas las zonas
+     de ese nivel: solo queda la mitad de fuera, y las líneas internas entre peligros desaparecen). */
+  function contornosUnidos() {
+    const porNivel = {};
+    for (const pid of Object.keys(datos.contornos)) {
+      const c = datos.contornos[pid]?.[String(diaSel)]; if (!c) continue;
+      for (const [k, d] of Object.entries(c)) if (Number(k) > 0 && d) (porNivel[k] ||= []).push(d);
+    }
+    const ks = Object.keys(porNivel).map(Number).sort((a, b) => a - b);
+    if (!ks.length) return;
+    const ns = SVG, nuevo = (t, at = {}) => { const e = document.createElementNS(ns, t); for (const [k, v] of Object.entries(at)) e.setAttribute(k, v); return e; };
+    const rellenos = nuevo("g", { class: "riesgo__contorno-unido" });
+    ks.forEach(k => rellenos.append(nuevo("path", { d: porNivel[k].join(""), fill: COLOR[k], "fill-rule": "nonzero" })));
+    capaContornos.append(rellenos);
+    const defs = nuevo("defs"); capaContornos.append(defs);
+    const vb = svg.viewBox.baseVal, caja = { x: vb.x - vb.width, y: vb.y - vb.height, width: vb.width * 3, height: vb.height * 3 };
+    ks.forEach(k => {
+      const id = `contorno-mascara-${k}-${Math.random().toString(36).slice(2, 8)}`;
+      const m = nuevo("mask", { id, maskUnits: "userSpaceOnUse", ...caja });
+      m.append(nuevo("rect", { ...caja, fill: "#fff" }), nuevo("path", { d: porNivel[k].join(""), fill: "#000", "fill-rule": "nonzero" }));
+      defs.append(m);
+      const g = nuevo("g", { mask: `url(#${id})` });
+      const linea = nuevo("path", { d: porNivel[k].join(""), class: "riesgo__contorno es-unido" });
+      linea.style.setProperty("--c", COLOR[k]); linea.dataset.n = String(k);
+      g.append(linea); capaContornos.append(g);
+    });
+  }
   const mapa = el("figure", "riesgo__mapa");
   // Salir del zoom: botón encima del mapa (también Esc y el botón «atrás» del navegador).
   const salir = el("button", "riesgo__salir", `← Mapa completo`); salir.type = "button"; salir.hidden = true;
   salir.title = "Volver al mapa completo (Esc)";
-  salir.addEventListener("click", () => seleccionar(null));
+  salir.addEventListener("click", () => { const mano = aMano; marcarMano(false); if (selec) seleccionar(null); else if (mano) animar(completo); });
   document.addEventListener("keydown", e => { if (e.key === "Escape" && selec) seleccionar(null); });
   mapa.append(svg, tooltip, salir);
   const panel = el("div", "riesgo__panel");
@@ -347,13 +386,78 @@ function montar(root, { geo, datos, aviso }) {
   }
   svg.classList.add("es-zoomable");
 
+  /* Acercar con los dedos (teléfonos): dos dedos pellizcan y mueven; ya acercado, un dedo arrastra el mapa. Sin
+     acercar, un dedo sigue desplazando la página. «← Mapa completo» vuelve a la vista entera. */
+  let aMano = false, gesto = null, sinToque = 0;
+  const puntoSvg = (x, y, v, r) => [v[0] + (x - r.left) / r.width * v[2], v[1] + (y - r.top) / r.height * v[3]];
+  const encajar = v => {
+    const [cx0, cy0, cw, ch] = completo, k = v[3] / v[2];
+    let w = Math.min(cw, Math.max(cw / 60, v[2])), h = w * k;
+    let x = Math.min(Math.max(v[0], cx0 - w * .25), cx0 + cw - w * .75), y = Math.min(Math.max(v[1], cy0 - h * .25), cy0 + ch - h * .75);
+    if (w >= cw) { x = cx0; y = cy0; h = ch; }
+    return [x, y, w, h];
+  };
+  const fijar = v => { vista = v; svg.setAttribute("viewBox", v.map(n => n.toFixed(1)).join(" ")); };
+  const marcarMano = on => { aMano = on; svg.classList.toggle("es-a-mano", on); salir.hidden = !selec && !on; };
+  svg.addEventListener("touchstart", e => {
+    const r = svg.getBoundingClientRect();
+    if (e.touches.length === 2) {
+      cancelAnimationFrame(anim);
+      const [a, b2] = e.touches, mx = (a.clientX + b2.clientX) / 2, my = (a.clientY + b2.clientY) / 2;
+      gesto = { tipo: "pellizco", v0: vista.slice(), d0: Math.hypot(a.clientX - b2.clientX, a.clientY - b2.clientY) || 1, p0: puntoSvg(mx, my, vista, r) };
+      e.preventDefault();
+    } else if (e.touches.length === 1 && aMano) {
+      cancelAnimationFrame(anim);
+      gesto = { tipo: "arrastre", v0: vista.slice(), x0: e.touches[0].clientX, y0: e.touches[0].clientY, movido: false };
+    }
+  }, { passive: false });
+  svg.addEventListener("touchmove", e => {
+    if (!gesto) return;
+    const r = svg.getBoundingClientRect();
+    if (gesto.tipo === "pellizco" && e.touches.length === 2) {
+      const [a, b2] = e.touches, mx = (a.clientX + b2.clientX) / 2, my = (a.clientY + b2.clientY) / 2;
+      const f = gesto.d0 / (Math.hypot(a.clientX - b2.clientX, a.clientY - b2.clientY) || 1);
+      const w = gesto.v0[2] * f, h = gesto.v0[3] * f;
+      // El punto del mapa que estaba bajo los dedos sigue bajo los dedos.
+      fijar(encajar([gesto.p0[0] - (mx - r.left) / r.width * w, gesto.p0[1] - (my - r.top) / r.height * h, w, h]));
+      marcarMano(vista[2] < completo[2] * .999); sinToque = Date.now() + 400;
+      e.preventDefault();
+    } else if (gesto.tipo === "arrastre" && e.touches.length === 1) {
+      const t = e.touches[0], dx = t.clientX - gesto.x0, dy = t.clientY - gesto.y0;
+      if (!gesto.movido && Math.hypot(dx, dy) < 6) return;
+      gesto.movido = true; sinToque = Date.now() + 400;
+      const v = gesto.v0;
+      fijar(encajar([v[0] - dx / r.width * v[2], v[1] - dy / r.height * v[3], v[2], v[3]]));
+      e.preventDefault();
+    }
+  }, { passive: false });
+  svg.addEventListener("touchend", e => { if (e.touches.length === 0) gesto = null; else if (e.touches.length === 1 && gesto?.tipo === "pellizco") gesto = null; });
+  // Tras pellizcar o arrastrar, el toque no selecciona nada.
+  svg.addEventListener("click", e => { if (Date.now() < sinToque) { e.stopPropagation(); e.preventDefault(); } }, true);
+
   // ── Subdivisiones (municipios / zonas del NWS) ──
   const subGeo = new Map(), subNiv = new Map();
-  const cargarSubGeo = id => (subGeo.has(id) ? subGeo.get(id) : (subGeo.set(id, json(`data/subdiv/${geo.sala}/${id}.json?v=6`).catch(() => null)), subGeo.get(id)));
+  const cargarSubGeo = id => (subGeo.has(id) ? subGeo.get(id) : (subGeo.set(id, json(`data/subdiv/${geo.sala}/${id}.json?v=7`).catch(() => null)), subGeo.get(id)));
   const cargarSubNiv = pid => (subNiv.has(pid) ? subNiv.get(pid) : (subNiv.set(pid, json(datos.bases[pid] + "subdivisiones.json", { cache: "no-cache" })
     .then(x => { const sa = x.salas?.[geo.sala]; if (sa?.tronadas) tronSub.set(pid, sa.tronadas); return sa?.dias || {}; }).catch(() => null)), subNiv.get(pid)));
   const tronSub = new Map();
   // Tronadas de una subdivisión: de subdivisiones.json si las trae; si no, las de su estado o división.
+  // «Todos»: niveles de cada peligro (división o subdivisión) para el globo: un chip «número + peligro» por peligro.
+  const nivelesDiv = id => { const ps = peligrosDe(crudo(id));
+    return { lista: datos.peligros.map(pid => ({ pid, n: visible(ps[pid] || null).n })), tron: !!ps.tormentas?.tronadas }; };
+  const nivelesSub = (sid, estado) => {
+    const lista = datos.peligros.map(pid => { const t = listos.niv.get(pid), v = t ? t[String(diaSel)]?.[sid] : null;
+      return { pid, n: t ? (Array.isArray(v) ? v[0] : v || 0) : estado ? visible(peligrosDe(crudo(estado))[pid] || null).n : 0 }; });
+    const t = tronSub.get("tormentas");
+    return { lista, tron: t ? !!t[String(diaSel)]?.[sid] : estado ? !!peligrosDe(crudo(estado)).tormentas?.tronadas : false };
+  };
+  const chipsTodos = ({ lista, tron }) => {
+    const con = lista.filter(x => x.n > 0).sort((a, b) => b.n - a.n);
+    const out = con.map(({ pid, n }) => { const c = el("span", "riesgo__chip riesgo__chip-peligro", `${n} ${PELIGROS.find(p => p.id === pid).corto}`);
+      c.style.background = COLOR[n]; c.style.color = TEXTO[n]; return c; });
+    if (tron && !con.some(x => x.pid === "tormentas")) { const c = el("span", "riesgo__chip riesgo__chip-peligro", "Tronadas"); c.style.background = TRONADAS; c.style.color = TEXTO[0]; out.push(c); }
+    return out.length ? out : [chip(0)];
+  };
   const tronDe = (sid, d = diaSel, estado = null) => {
     if (peligroSel !== "tormentas") return false;
     const t = tronSub.get("tormentas");
@@ -408,7 +512,8 @@ function montar(root, { geo, datos, aviso }) {
     if (finos) { const conFina = new Set(fina.municipios.map(m => m.e)); [...zoomCtx.children].forEach(p => p.classList.toggle("tiene-fina", conFina.has(p.dataset.id))); }
     // Vecinos con su propio nivel (estados, provincias o departamentos de la sala); fuera de la sala, gris.
     [...zoomCtx.children].forEach(p => {
-      if (p.dataset.miembros) p.dataset.id = p.dataset.miembros.split(" ").filter(m => formas.has(m)).reduce((a, m) => (registro(m).v.n > registro(a).v.n ? m : a));
+      if (p.dataset.miembros) { const ms = p.dataset.miembros.split(" ").filter(m => formas.has(m));
+        if (ms.length) p.dataset.id = ms.reduce((a, m) => (registro(m).v.n > registro(a).v.n ? m : a)); }
       if (p.dataset.id) p.style.fill = tinte(registro(p.dataset.id).v.n, tronDiv(p.dataset.id));
     });
     const porPais = !tieneSub(selec);
@@ -467,10 +572,10 @@ function montar(root, { geo, datos, aviso }) {
     pintarContornos();
     pintarSub();
     pintarFina();
-    if (zoomDe !== grupoDe(selec)) { zoomDe = grupoDe(selec); animar(cajaDe(zoomDe ? selec : null)); }
+    if (zoomDe !== grupoDe(selec)) { zoomDe = grupoDe(selec); marcarMano(false); animar(cajaDe(zoomDe ? selec : null)); }
     svg.classList.toggle("es-cerca", !!zoomDe);
     leyenda.querySelector(".riesgo__leyenda-tronadas").hidden = peligroSel !== "tormentas";
-    salir.hidden = !selec;
+    salir.hidden = !selec && !aMano;
     formas.forEach(({ dv, p }, id) => {
       const { id: pid, v } = registro(id);
       // Con subdivisiones a la vista, la división de fondo queda neutra: los huecos no deben parecer un nivel.
@@ -535,16 +640,47 @@ function montar(root, { geo, datos, aviso }) {
       box.append(el("p", "riesgo__vacio", peligroSel === "lluvia" ? `Ninguna ${singular === "provincia" ? "provincia" : singular} con lluvia significativa en más del ${UMBRAL} % de su territorio este día.`
         : `Sin eventos significativos en más del ${UMBRAL} % de ninguna ${singular === "provincia" ? "provincia" : singular} este día.`));
     } else {
-      const ul = el("ul", "riesgo__lista");
-      filas.forEach(({ dv, id: pid, v }) => {
+      // Varias naciones (Caribe, Centroamérica): la lista va agrupada por país, el de nivel más alto primero.
+      // Varias naciones (Caribe, Centroamérica): la lista va agrupada por país; México, por región. El grupo de nivel
+      // más alto primero.
+      const REGION_MX = { "MEX-2706": "Noroeste", "MEX-2707": "Noroeste", "MEX-2712": "Noroeste", "MEX-2711": "Noroeste", "MEX-2709": "Norte", "MEX-2710": "Norte", "MEX-2708": "Norte", "MEX-2713": "Norte", "MEX-2714": "Noreste", "MEX-2716": "Noreste", "MEX-2719": "Occidente", "MEX-2718": "Occidente", "MEX-2721": "Occidente", "MEX-2720": "Occidente", "MEX-2717": "Occidente", "MEX-2727": "Centro", "MEX-2731": "Centro", "MEX-2732": "Centro", "MEX-2724": "Centro", "MEX-2726": "Centro", "MEX-2730": "Centro", "MEX-2733": "Centro", "MEX-2728": "Centro", "MEX-2715": "Centro", "MEX-2734": "Golfo", "MEX-2725": "Golfo", "MEX-2729": "Sur", "MEX-2723": "Sur", "MEX-2735": "Sur", "MEX-2722": "Península", "MEX-2737": "Península", "MEX-2736": "Península" };
+      const grupoDe = dv => geo.sala === "mexico" ? REGION_MX[dv.id] || (dv.id.startsWith("MEX+") ? "Península" : "Otras") : dv.pais;
+      const nombreGrupo = g => geo.sala === "mexico" ? g : PAIS[g] || g;
+      const paises = [...new Set(filas.map(f => grupoDe(f.dv)))];
+      const porPais = paises.length > 1;
+      if (porPais) {
+        const maxDe = g => Math.max(...filas.filter(f => grupoDe(f.dv) === g).map(f => f.v.n));
+        paises.sort((a, b2) => maxDe(b2) - maxDe(a) || nombreGrupo(a).localeCompare(nombreGrupo(b2), "es"));
+        const orden = new Map(paises.map((x, i) => [x, i]));
+        filas.sort((a, b2) => orden.get(grupoDe(a.dv)) - orden.get(grupoDe(b2.dv)));
+      }
+      const fila = ({ dv, v }) => {
         const b = el("button", "riesgo__fila"); b.type = "button";
-        const pais = (PAIS[dv.pais] || dv.pais) + (peligroSel === "todos" && pid ? ` · ${PELIGROS.find(p => p.id === pid).corto}` : "");
-        b.append(muestra(v.n), el("span", "riesgo__fila-nombre", dv.nombre), el("span", "riesgo__fila-pais", pais),
-          el("span", "riesgo__fila-nivel", `${NIVELES[v.n]} · ${pctCorto(v.pct)}`));
+        const pais = porPais && geo.sala !== "mexico" ? "" : porPais ? "" : PAIS[dv.pais] || dv.pais;
+        // «Todos»: en vez de «Alto · 7 %» y el peligro aparte, un chip «número + peligro» por cada peligro con nivel.
+        const nivelTxt = peligroSel === "todos" ? (() => { const sp = el("span", "riesgo__fila-nivel riesgo__fila-chips"); sp.append(...chipsTodos(nivelesDiv(dv.id))); return sp; })()
+          : el("span", "riesgo__fila-nivel", `${NIVELES[v.n]} · ${pctCorto(v.pct)}`);
+        b.append(muestra(v.n), el("span", "riesgo__fila-nombre", dv.nombre), el("span", "riesgo__fila-pais", pais), nivelTxt);
         b.addEventListener("click", () => seleccionar(dv.id));
-        const li = el("li"); li.append(b); ul.append(li);
-      });
-      box.append(ul);
+        const li = el("li"); li.append(b); return li;
+      };
+      if (!porPais) { const ul = el("ul", "riesgo__lista"); filas.forEach(f => ul.append(fila(f))); box.append(ul); }
+      else {
+        // Un desplegable por país (cerrado; el de nivel más alto, abierto): país, cuántas y el nivel más alto por peligro.
+        paises.forEach((pa, i) => {
+          const suyas = filas.filter(f => grupoDe(f.dv) === pa);
+          const det = el("details", "riesgo__pais"); if (i === 0) det.open = true;
+          const sum = el("summary", "riesgo__pais-cab");
+          const peor = {};   // nivel más alto de cada peligro en el país
+          suyas.forEach(f => { const ps = peligrosDe(crudo(f.dv.id));
+            (peligroSel === "todos" ? datos.peligros : [peligroSel]).forEach(pid => { peor[pid] = Math.max(peor[pid] || 0, visible(ps[pid] || null).n); }); });
+          const chips = el("span", "riesgo__fila-chips");
+          chips.append(...chipsTodos({ lista: Object.entries(peor).map(([pid, n]) => ({ pid, n })), tron: false }));
+          sum.append(el("span", "riesgo__pais-nombre", nombreGrupo(pa)), el("span", "riesgo__pais-n", `${suyas.length}`), chips);
+          const ul = el("ul", "riesgo__lista"); suyas.forEach(f => ul.append(fila(f)));
+          det.append(sum, ul); box.append(det);
+        });
+      }
     }
     // Tormentas: las divisiones sin nivel pero con tronadas, en una línea (como en el mapa, en verde claro).
     const conTron = peligroSel === "tormentas" ? todas.filter(f => f.v.n === 0 && tronDiv(f.dv.id)).sort((a, b) => a.dv.nombre.localeCompare(b.dv.nombre, "es")) : [];
@@ -613,19 +749,19 @@ function montar(root, { geo, datos, aviso }) {
     frio: { nombre: "Frío", valor: "mínima más baja esperada", unidad: "°C" },
     tormentas: { nombre: "Tormentas", valor: "", unidad: "" },
   };
-  // Tormentas: rayos del día en grande y, debajo, qué peligros, qué tipo de tormenta y qué fuerza (todo en %).
+  // Tormentas: rayos del día en grande y, debajo, qué peligros, qué tipo de tormenta y qué intensidad (todo en %).
   function cifrasTormentas(box, x) {
     const c = x.cifras || {}, sec = el("section", "ficha__cifras");
     sec.append(el("h4", "ficha__cifras-titulo", `${ICONO.tormentas} Tormentas`));
     if (c.p_tronadas != null) {
       const g = el("p", "ficha__grande"); g.append(el("strong", null, `${c.p_tronadas} %`), el("span", null, "probabilidad de rayos en el día")); sec.append(g);
     }
-    // Tres columnas compactas (peligros · tipo · fuerza): nombre corto, barra fina y %, sin filas en 0 %.
+    // Tres columnas compactas (peligros · tipo · intensidad): nombre corto, barra fina y %, sin filas en 0 %.
     const p = x.prob || {};
     const grupos = [
       ["Peligros", [["Viento dañino", c.p_viento], ["Granizo", c.p_granizo], ["Tornado", c.p_tornado]]],
       ["Tipo", [["Pulso", c.p_pulsos], ["Organizadas", c.p_organizado], ["Supercélulas", c.p_supercelular]]],
-      ["Fuerza", [["Fuertes", p["Tronadas fuertes"]], ["Sev. aisladas", p["Severas aisladas"]], ["Severas", p["Severas"]], ["Sev. intensas", p["Severas intensas"]]]],
+      ["Intensidad", [["Fuertes", p["Tronadas fuertes"]], ["Sev. aisladas", p["Severas aisladas"]], ["Severas", p["Severas"]], ["Sev. intensas", p["Severas intensas"]]]],
     ];
     const rejilla = el("div", "ficha__tor");
     grupos.forEach(([titulo, filas]) => {
@@ -797,8 +933,8 @@ function montar(root, { geo, datos, aviso }) {
     const { dv } = formas.get(id); const { id: pid, x, v } = registro(id);
     const extra = v.n ? ` en ${porc(v.pct)}` + (peligroSel === "todos" && pid ? ` · ${NOMBRE_PELIGRO[pid]}` : "")
       : x?.n ? ` · puntual ${NIVELES[x.n]}` : "";
-    tooltip.replaceChildren(el("strong", null, dv.nombre), el("span", null, ` · ${PAIS[dv.pais] || dv.pais}`), el("br"), chip(v.n, tronDiv(id)),
-      ...(extra ? [el("span", "riesgo__tooltip-pct", extra)] : []));
+    tooltip.replaceChildren(el("strong", null, dv.nombre), el("span", null, ` · ${PAIS[dv.pais] || dv.pais}`), el("br"),
+      ...(peligroSel === "todos" ? chipsTodos(nivelesDiv(id)) : [chip(v.n, tronDiv(id)), ...(extra ? [el("span", "riesgo__tooltip-pct", extra)] : [])]));
     const r = mapa.getBoundingClientRect();
     tooltip.style.left = `${Math.min(e.clientX - r.left + 14, r.width - 220)}px`;
     tooltip.style.top = `${e.clientY - r.top + 14}px`;
@@ -810,8 +946,8 @@ function montar(root, { geo, datos, aviso }) {
     const id = e.target.dataset?.id; if (!id || !formas.has(id)) { tooltip.hidden = true; return; }
     const { dv } = formas.get(id), { id: pid, v } = registro(id);
     const isla = e.target.dataset.isla ? e.target.getAttribute("aria-label") : null;
-    tooltip.replaceChildren(el("strong", null, isla || dv.nombre), ...(isla ? [] : [el("span", null, ` · ${PAIS[dv.pais] || dv.pais}`)]), el("br"), chip(v.n, tronDiv(id)),
-      ...(v.n && pid && peligroSel === "todos" ? [el("span", "riesgo__tooltip-pct", ` · ${NOMBRE_PELIGRO[pid]}`)] : []));
+    tooltip.replaceChildren(el("strong", null, isla || dv.nombre), ...(isla ? [] : [el("span", null, ` · ${PAIS[dv.pais] || dv.pais}`)]), el("br"),
+      ...(peligroSel === "todos" ? chipsTodos(nivelesDiv(id)) : [chip(v.n, tronDiv(id))]));
     const r = mapa.getBoundingClientRect();
     tooltip.style.left = `${Math.min(e.clientX - r.left + 14, r.width - 220)}px`; tooltip.style.top = `${e.clientY - r.top + 14}px`;
     tooltip.hidden = false;
@@ -822,8 +958,8 @@ function montar(root, { geo, datos, aviso }) {
     const t = e.target.dataset; if (!t?.sub) { tooltip.hidden = true; return; }
     const { n, pid, pct } = nivelSub(t.sub), dv = formas.get(t.e)?.dv;
     const extra = n ? (pct != null ? ` en ${porc(pct)}` : "") + (pid && peligroSel === "todos" ? ` · ${NOMBRE_PELIGRO[pid]}` : "") : "";
-    tooltip.replaceChildren(el("strong", null, t.n), el("span", null, dv ? ` · ${dv.nombre}` : ""), el("br"), chip(n, tronDe(t.sub, diaSel, t.e)),
-      ...(extra ? [el("span", "riesgo__tooltip-pct", extra)] : []));
+    tooltip.replaceChildren(el("strong", null, t.n), el("span", null, dv ? ` · ${dv.nombre}` : ""), el("br"),
+      ...(peligroSel === "todos" ? chipsTodos(nivelesSub(t.sub, t.e)) : [chip(n, tronDe(t.sub, diaSel, t.e)), ...(extra ? [el("span", "riesgo__tooltip-pct", extra)] : [])]));
     const r = mapa.getBoundingClientRect();
     tooltip.style.left = `${Math.min(e.clientX - r.left + 14, r.width - 220)}px`; tooltip.style.top = `${e.clientY - r.top + 14}px`;
     tooltip.hidden = false;
@@ -834,8 +970,8 @@ function montar(root, { geo, datos, aviso }) {
   capaSub.addEventListener("pointermove", e => {
     if (e.target.dataset?.id && formas.has(e.target.dataset.id)) {     // país: la provincia, como en el mapa regional
       const id = e.target.dataset.id, { dv } = formas.get(id), { id: pid, v } = registro(id);
-      tooltip.replaceChildren(el("strong", null, e.target.dataset.isla ? e.target.getAttribute("aria-label") : dv.nombre), el("br"), chip(v.n, tronDiv(id)),
-        ...(v.n && pid && peligroSel === "todos" ? [el("span", "riesgo__tooltip-pct", ` · ${NOMBRE_PELIGRO[pid]}`)] : []));
+      tooltip.replaceChildren(el("strong", null, e.target.dataset.isla ? e.target.getAttribute("aria-label") : dv.nombre), el("br"),
+        ...(peligroSel === "todos" ? chipsTodos(nivelesDiv(id)) : [chip(v.n, tronDiv(id))]));
       const r = mapa.getBoundingClientRect();
       tooltip.style.left = `${Math.min(e.clientX - r.left + 14, r.width - 220)}px`; tooltip.style.top = `${e.clientY - r.top + 14}px`;
       tooltip.hidden = false; return;
@@ -844,8 +980,8 @@ function montar(root, { geo, datos, aviso }) {
     const sd = g?.subdivisiones.find(x => x.id === sid); if (!sd) { tooltip.hidden = true; return; }
     const { n, pid, pct } = nivelSub(sid);
     const extra = n ? (pct != null ? ` en ${porc(pct)}` : "") + (pid && peligroSel === "todos" ? ` · ${NOMBRE_PELIGRO[pid]}` : "") : "";
-    tooltip.replaceChildren(el("strong", null, sd.nombre), el("span", null, ` · ${TIPO_SUB[geo.sala][0]}`), el("br"), chip(n, tronDe(sid, diaSel, selec)),
-      ...(extra ? [el("span", "riesgo__tooltip-pct", extra)] : []));
+    tooltip.replaceChildren(el("strong", null, sd.nombre), el("span", null, ` · ${TIPO_SUB[geo.sala][0]}`), el("br"),
+      ...(peligroSel === "todos" ? chipsTodos(nivelesSub(sid, selec)) : [chip(n, tronDe(sid, diaSel, selec)), ...(extra ? [el("span", "riesgo__tooltip-pct", extra)] : [])]));
     const r = mapa.getBoundingClientRect();
     tooltip.style.left = `${Math.min(e.clientX - r.left + 14, r.width - 220)}px`;
     tooltip.style.top = `${e.clientY - r.top + 14}px`;

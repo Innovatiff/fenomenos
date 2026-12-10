@@ -74,8 +74,14 @@ function sevPrincipal(sev) {
   const c = SEV_ORDEN.find(k => (sev[k] || 0) >= 5);
   return c ? `${c} ${sev[c]} %` : null;
 }
-// Clases de fuerza del día; si todas son 0 %, una sola línea en lugar de una lista de ceros.
-function fuerzaTxt(dd) {
+// Clases de intensidad del día; si todas son 0 %, una sola línea en lugar de una lista de ceros.
+// Tormentas: intensidad en este bloque de 6 h (serie «int»), la más severa primero y solo las que tienen señal.
+function intensidadBloque(d, k) {
+  if (!Array.isArray(d.int)) return "";
+  const filas = [...d.int].reverse().filter(c => (c.p[k] || 0) > 0);
+  return "\nIntensidad en este bloque:\n" + (filas.length ? filas.map(c => `${c.u}: ${c.p[k]} %`).join("\n") : "Sin señal de tormentas intensas");
+}
+function intensidadTxt(dd) {
   // Solo las clases con señal, la más severa primero (el globo enseña 3: así nunca se corta «Severas intensas»).
   const filas = SEV_ORDEN.filter(c => (dd.sev[c] || 0) > 0);
   if (!filas.length) return dd.tron ? "Tronadas comunes, sin señal de tormentas fuertes" : "Sin señal de tormentas fuertes";
@@ -153,8 +159,8 @@ export function dibujarSerie(caja, serie, id, diario = {}) {
       const bx = x(a) + 1.5, bw = x(b) - x(a) - 3;
       const r = s("rect", { x: bx, y: y + 1, width: bw, height: BANDA - 3, rx: 4, fill: dd.n ? RIESGO[dd.n] : dd.tron ? "#d3ebc9" : "rgba(255,255,255,.07)",
         class: "serie__dia-banda" });
-      const sevTxt = dd.sev ? "\n" + fuerzaTxt(dd) : "";
-      r.append(s("title", {}, `Riesgo del día (24 h, como el mapa): ${dd.n ? `nivel ${dd.n} · ${RNOMBRE[dd.n]}` : dd.tron ? "Tronadas" : "sin categoría"}${sevTxt ? " · fuerza de las tormentas en el día:" : ""}${sevTxt}\n${diaCorto(new Date(iso(dd.desde)).toISOString())} ${horaCorta(new Date(iso(dd.desde)).toISOString())} → ${diaCorto(new Date(iso(dd.hasta)).toISOString())} ${horaCorta(new Date(iso(dd.hasta)).toISOString())}`));
+      const sevTxt = dd.sev ? "\n" + intensidadTxt(dd) : "";
+      r.append(s("title", {}, `Riesgo del día (24 h, como el mapa): ${dd.n ? `nivel ${dd.n} · ${RNOMBRE[dd.n]}` : dd.tron ? "Tronadas" : "sin categoría"}${sevTxt ? " · intensidad de las tormentas en el día:" : ""}${sevTxt}\n${diaCorto(new Date(iso(dd.desde)).toISOString())} ${horaCorta(new Date(iso(dd.desde)).toISOString())} → ${diaCorto(new Date(iso(dd.hasta)).toISOString())} ${horaCorta(new Date(iso(dd.hasta)).toISOString())}`));
       fila.append(r);
       const top1 = dd.sev ? sevPrincipal(dd.sev) : null;
       if (bw > 90) fila.append(s("text", { x: bx + 6, y: y + BANDA - 5, class: "serie__dia-banda-txt", fill: dd.n ? RTINTA[dd.n] : dd.tron ? "#1f3a24" : "rgba(255,255,255,.45)" },
@@ -169,7 +175,7 @@ export function dibujarSerie(caja, serie, id, diario = {}) {
       const c = s("rect", { x: x(k) + 1.5, y: y + BANDA + 1, width: colW * ancho - 3, height: filaH - BANDA - 4, rx: 6, fill: PCOLOR[c0],
         class: "serie__celda" + (pasado ? " es-pasado" : "") });
       // Al pasar el ratón: también la probabilidad de los umbrales más altos (pu), en el mismo punto más afectado.
-      const mas = (dv[p].pu || []).map(u => `\n${u.p[k] ?? 0} % de ${u.u}`).join("");   // la fuerza de tormentas es de 24 h: va en la banda del día, no en los cuadros de 6 h
+      const mas = (dv[p].pu || []).map(u => `\n${u.p[k] ?? 0} % de ${u.u}`).join("") + (p === "tormentas" ? intensidadBloque(dv[p], k) : "");
       c.append(s("title", {}, `${INFO[p].nombre} · ${diaCorto(inicio(k))}, de ${horaCorta(inicio(k))} a ${horaCorta(fin)}${pr[k] == null ? " · sin dato" : ""}:\n${pr[k] ?? 0} % de ${umb}${mas}`));
       fila.append(c);
       if ((pr[k] || 0) >= 10) fila.append(s("text", { x: x(k) + (colW * ancho) / 2, y: y + BANDA + (filaH - BANDA) / 2 + 3, "text-anchor": "middle",
@@ -260,16 +266,18 @@ export function dibujarSerie(caja, serie, id, diario = {}) {
     // Acumulada: escenarios que lo superan al menos una vez desde el primer bloque (línea escalonada, solo sube).
     // Lluvia: acumulada dentro del día de riesgo (se reinicia cada día; al final del día es «25 mm o más en 24 h»,
     // la misma pregunta que el nivel del mapa). Resto: al menos una vez desde ahora.
-    const acum = sel === "lluvia" && Array.isArray(d.pd) ? d.pd : d.pa;
+    // Tormentas: la línea es el primer umbral de intensidad (tronadas fuertes) en cada bloque, como «pa» en los demás.
+    const fuerte1 = sel === "tormentas" && Array.isArray(d.int) ? d.int[0] : null;
+    const acum = fuerte1 ? fuerte1.p.map(v => v ?? 0) : sel === "lluvia" && Array.isArray(d.pd) ? d.pd : d.pa;
     if (Array.isArray(acum)) {
       const yp = v => PT + PH - (v / 100) * PH;
       let pts = "";
       acum.forEach((v, k) => { pts += `${x(k)},${yp(v)} ${x(k + 1)},${yp(v)} `; });
       svg.append(s("polyline", { points: pts.trim(), class: "serie__acum" }));
       svg.append(s("line", { x1: 0, x2: 18, y1: PT + 46, y2: PT + 46, class: "serie__acum" }),
-        s("text", { x: 22, y: PT + 50, class: "serie__acum-txt" }, sel === "lluvia" ? "lluvia del día:" : "acumulada:"),
-        s("text", { x: 0, y: PT + 64, class: "serie__acum-txt" }, sel === "lluvia" ? `${umbral} mm o más` : "al menos una vez"),
-        s("text", { x: 0, y: PT + 78, class: "serie__acum-txt" }, sel === "lluvia" ? "sumando el día" : "desde ahora"));
+        s("text", { x: 22, y: PT + 50, class: "serie__acum-txt" }, fuerte1 ? "intensidad:" : sel === "lluvia" ? "lluvia del día:" : "acumulada:"),
+        s("text", { x: 0, y: PT + 64, class: "serie__acum-txt" }, fuerte1 ? fuerte1.u.toLowerCase() : sel === "lluvia" ? `${umbral} mm o más` : "al menos una vez"),
+        s("text", { x: 0, y: PT + 78, class: "serie__acum-txt" }, fuerte1 ? "en el bloque" : sel === "lluvia" ? "sumando el día" : "desde ahora"));
       acum.forEach((v, k) => { if (v >= 3 && (k === N - 1 || (k && Math.abs(v - acum[k - 1]) >= 3)))
         svg.append(s("text", { x: x(k) + colW / 2, y: yp(v) - 4, "text-anchor": "middle", class: "serie__acum-num" }, `${v}%`)); });
     }
@@ -281,19 +289,23 @@ export function dibujarSerie(caja, serie, id, diario = {}) {
     const cand = vienen.length ? vienen : pasos.map((f, k) => k);
     const med = k => (conQ ? q[k][2] : 0) * (sel === "frio" ? -1 : 1);
     let kmax = cand[0]; cand.forEach(k => { if ((d.p[k] || 0) > (d.p[kmax] || 0) || (d.p[k] === d.p[kmax] && med(k) > med(kmax))) kmax = k; });
+    // Tormentas: si hay señal de tronadas fuertes, manda el bloque con más probabilidad de ese primer umbral.
+    const pf = fuerte1 ? k => fuerte1.p[k] || 0 : null;
+    if (pf && cand.some(k => pf(k) > 0)) { kmax = cand[0]; cand.forEach(k => { if (pf(k) > pf(kmax) || (pf(k) === pf(kmax) && (d.p[k] || 0) > (d.p[kmax] || 0))) kmax = k; }); }
     // Tormentas: la frase da la ventana de 12 h completa.
-    if (!conQ && kmax > 0 && ancho12(pasos, d.p, kmax - 1, d.ventana_h) === 2) kmax -= 1;
+    if (!conQ && !pf && kmax > 0 && ancho12(pasos, d.p, kmax - 1, d.ventana_h) === 2) kmax -= 1;
     const fin = pasos[conQ ? kmax : kmax + ancho12(pasos, d.p, kmax, d.ventana_h) - 1], ini = new Date(Date.parse(pasos[kmax]) - 6 * 3600e3).toISOString();
     const cuando = reloj.clave(ini) === reloj.clave(new Date(Date.parse(fin) - 1).toISOString())
       ? `${diaCorto(ini)}, de ${horaCorta(ini)} a ${horaCorta(fin)}` : `${diaCorto(ini)}, ${horaCorta(ini)} → ${diaCorto(fin)}, ${horaCorta(fin)}`;
     const frase = d.p[kmax] > 0
-      ? !conQ ? `Lo más probable: ${cuando} · ${d.p[kmax]} % de que caiga al menos un rayo cerca.`
+      ? !conQ ? (pf && pf(kmax) > 0 ? `Lo más fuerte: ${cuando} · ${d.p[kmax]} % de al menos un rayo cerca · ${pf(kmax)} % de ${fuerte1.u.toLowerCase()}.`
+        : `Lo más probable: ${cuando} · ${d.p[kmax]} % de que caiga al menos un rayo cerca${pf ? " · sin señal de tronadas fuertes" : ""}.`)
       : `Lo más fuerte: ${cuando} · ${d.p[kmax]} % de ${info.umbralTxt(umbral)} · valor típico ${q[kmax][2]} ${u} (8 de cada 10 escenarios entre ${q[kmax][0]} y ${q[kmax][4]} ${u}).`
       : `Sin señal de ${info.umbralTxt(umbral)} en los próximos días (0 % en todos los bloques que vienen).`;
     const resumen = el("p", "serie__resumen"); resumen.append(el("strong", null, frase));
     const ayuda = el("p", "serie__ayuda",
       "Cómo leerlo: cada columna es un bloque de 6 horas, entre las dos horas de sus bordes. " +
-      (sel === "tormentas" ? "Tormentas: probabilidad calibrada del NBM (NOAA) de al menos un rayo cerca, en el mismo bloque de 6 horas. Esa probabilidad dice cuántas tormentas habrá, no qué tan fuertes. La fuerza va en la banda del día (24 h): el nivel de tormentas del mapa y, al tocar la banda, la probabilidad de tronadas fuertes y tormentas severas en la zona. " :
+      (sel === "tormentas" ? "Tormentas: probabilidad calibrada del NBM (NOAA) de al menos un rayo cerca, en el mismo bloque de 6 horas. Esa probabilidad dice cuántas tormentas habrá, no qué tan intensas. La intensidad (tronadas fuertes y tormentas severas) sale al tocar cada cuadro, para ese bloque, y en la banda del día, para las 24 h. " :
         sel === "lluvia" ? "Lluvia: el total del bloque. " : sel === "viento" ? "Viento: el más fuerte del bloque. " :
         sel === "calor" ? "Temperatura: la más alta del bloque. " : "Temperatura: la más baja del bloque. ") +
       (conQ ? "El punto es la mediana; la caja, la mitad central de los escenarios; la línea vertical, 8 de cada 10. " : "") +

@@ -316,3 +316,23 @@ svg.con-contornos.solo-contornos .riesgo__subdiv path { stroke: rgba(16, 36, 58,
 .ficha__tor-pista i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, #f4c542, #f5a046); }
 .ficha__tor-nada { font-size: 1.2rem; color: rgba(233, 238, 245, .5); }
 @media (max-width: 30em) { .ficha__tor { grid-template-columns: 1fr 1fr; } }
+/* «Todos»: contornos unidos (el nivel más alto manda). */
+.riesgo__contorno-unido { opacity: .4; }
+.riesgo__contorno.es-unido { stroke-width: 4; }
+.riesgo__chip-peligro { margin: .3rem .3rem 0 0; display: inline-block; }
+.riesgo__fila-chips { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .25rem; } .riesgo__fila-chips .riesgo__chip-peligro { margin: 0; font-size: 1.1rem; }
+.riesgo__lista-pais { grid-column: 1 / -1; margin: .8rem 0 .1rem; font-size: 1.15rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: #f4c542; list-style: none; }
+.riesgo__lista-pais:first-child { margin-top: 0; }
+.riesgo__pais { border-top: 1px solid rgba(255, 255, 255, .08); }
+.riesgo__pais:last-of-type { border-bottom: 1px solid rgba(255, 255, 255, .08); }
+.riesgo__pais-cab { display: flex; align-items: center; gap: .7rem; padding: .7rem .2rem; cursor: pointer; list-style: none; }
+.riesgo__pais-cab::-webkit-details-marker { display: none; }
+.riesgo__pais-cab::before { content: "▸"; color: #f4c542; transition: transform .15s; }
+.riesgo__pais[open] > .riesgo__pais-cab::before { transform: rotate(90deg); }
+.riesgo__pais-nombre { font-weight: 700; }
+.riesgo__pais-n { font-size: 1.1rem; color: rgba(233, 238, 245, .55); }
+.riesgo__pais-cab .riesgo__fila-chips { margin-left: auto; }
+.riesgo__pais > .riesgo__lista { padding: 0 0 .8rem; }
+/* Teléfonos: el mapa se acerca con dos dedos; sin acercar, un dedo desplaza la página; acercado, arrastra el mapa. */
+.riesgo__svg { touch-action: pan-x pan-y; }
+.riesgo__svg.es-a-mano { touch-action: none; }
