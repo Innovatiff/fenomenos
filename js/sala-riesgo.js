@@ -95,6 +95,11 @@ function porNivel(x) {
 const MIN_CELDAS = 4;
 function visible(x) {
   const { acum } = porNivel(x);
+  // Con municipios (México) o zonas del NWS (Puerto Rico): el estado nunca queda por debajo de su municipio más alto.
+  if (x?.max_sub) { const b = visibleArea(x, acum); return x.max_sub > b.n ? { n: x.max_sub, pct: acum[x.max_sub], porSub: true } : b; }
+  return visibleArea(x, acum);
+}
+function visibleArea(x, acum) {
   for (let n = 6; n >= 1; n--) if (acum[n] > UMBRAL || (x?.celdas && (acum[n] * x.celdas) / 100 >= MIN_CELDAS - 1e-6)) return { n, pct: acum[n] };
   return { n: 0, pct: 0 };
 }
@@ -551,6 +556,20 @@ function montar(root, { geo, datos, aviso }) {
     const g = await json(`data/subdiv/${geo.sala}/_nacional.json?v=1`).catch(() => null);
     if (!g) return;
     await Promise.all(datos.peligros.map(pid => cargarSubNiv(pid).then(v => listos.niv.set(pid, v))));
+    // Nivel del estado = el más alto de sus municipios (decisión del usuario, 10 dic): se guarda en cada registro.
+    const estadoDe = new Map(g.municipios.map(m => [m.id, m.e]));
+    for (const pid of datos.peligros) {
+      const tabla = listos.niv.get(pid); if (!tabla) continue;
+      for (const [d, subs] of Object.entries(tabla)) {
+        const dd = datos.dias[d]; if (!dd) continue;
+        const max = {};
+        for (const [sid, v] of Object.entries(subs)) { const e = estadoDe.get(sid), n = Array.isArray(v) ? v[0] : v || 0; if (e && n > (max[e] || 0)) max[e] = n; }
+        for (const [e, n] of Object.entries(max)) {
+          const reg = (dd.divisiones[e] ||= { peligros: {} });
+          (reg.peligros[pid] ||= { n: 0, celdas: 0, por_nivel: {} }).max_sub = n;
+        }
+      }
+    }
     g.municipios.forEach(m => {
       const p = document.createElementNS(SVG, "path"); p.setAttribute("d", m.d); p.dataset.sub = m.id; p.dataset.e = m.e; p.dataset.n = m.n;
       capaFina.append(p);
@@ -563,7 +582,7 @@ function montar(root, { geo, datos, aviso }) {
     // Las divisiones que ya se ven por subdivisiones quedan debajo sin relleno (otra fuente, otra costa).
     new Set(g.municipios.map(m => m.e)).forEach(e => formas.get(e)?.p.classList.add("tiene-fina"));
     const unidad = geo.sala === "mexico" ? "municipio" : "zona del NWS de Puerto Rico";
-    if (geo.sala === "mexico") notaLeyenda.textContent = `El mapa se pinta por municipios: cada ${unidad} toma el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km². La lista de abajo va por ${singular}: más del ${UMBRAL} % de su territorio o unos 2.500 km².`;
+    if (geo.sala === "mexico") notaLeyenda.textContent = `El mapa se pinta por municipios: cada ${unidad} toma el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km². Cada ${singular} toma el nivel de su municipio más alto.`;
     else notaLeyenda.textContent += ` Puerto Rico se pinta por zonas del NWS, con el 25 % de su superficie o unos 2.500 km².`;
     fina = g; svg.classList.add("con-fina"); pintar();
   }
@@ -583,7 +602,7 @@ function montar(root, { geo, datos, aviso }) {
       p.classList.toggle("es-atenuada", selec != null && selec !== id);
       p.classList.toggle("es-seleccionada", selec === id);
       p.setAttribute("aria-label", `${dv.nombre}, ${PAIS[dv.pais] || dv.pais}: ${NIVELES[v.n]}` +
-        (v.n && pid ? ` por ${NOMBRE_PELIGRO[pid].toLowerCase()}, en ${porc(v.pct)} del territorio` : ""));
+        (v.n && pid ? ` por ${NOMBRE_PELIGRO[pid].toLowerCase()}, ${v.porSub ? "en alguno de sus municipios" : `en ${porc(v.pct)} del territorio`}` : ""));
       p.setAttribute("aria-pressed", String(selec === id));
     });
     if (selec) capa.append(formas.get(selec).p);          // el borde de la seleccionada por encima de los vecinos
@@ -659,7 +678,7 @@ function montar(root, { geo, datos, aviso }) {
         const pais = porPais && geo.sala !== "mexico" ? "" : porPais ? "" : PAIS[dv.pais] || dv.pais;
         // «Todos»: en vez de «Alto · 7 %» y el peligro aparte, un chip «número + peligro» por cada peligro con nivel.
         const nivelTxt = peligroSel === "todos" ? (() => { const sp = el("span", "riesgo__fila-nivel riesgo__fila-chips"); sp.append(...chipsTodos(nivelesDiv(dv.id))); return sp; })()
-          : el("span", "riesgo__fila-nivel", `${NIVELES[v.n]} · ${pctCorto(v.pct)}`);
+          : el("span", "riesgo__fila-nivel", v.porSub ? `${NIVELES[v.n]} · en municipios` : `${NIVELES[v.n]} · ${pctCorto(v.pct)}`);
         b.append(muestra(v.n), el("span", "riesgo__fila-nombre", dv.nombre), el("span", "riesgo__fila-pais", pais), nivelTxt);
         b.addEventListener("click", () => seleccionar(dv.id));
         const li = el("li"); li.append(b); return li;
@@ -931,7 +950,7 @@ function montar(root, { geo, datos, aviso }) {
   capa.addEventListener("pointermove", e => {
     const id = e.target.dataset?.id; if (!id) { tooltip.hidden = true; return; }
     const { dv } = formas.get(id); const { id: pid, x, v } = registro(id);
-    const extra = v.n ? ` en ${porc(v.pct)}` + (peligroSel === "todos" && pid ? ` · ${NOMBRE_PELIGRO[pid]}` : "")
+    const extra = v.n ? (v.porSub ? " en algún municipio" : ` en ${porc(v.pct)}`) + (peligroSel === "todos" && pid ? ` · ${NOMBRE_PELIGRO[pid]}` : "")
       : x?.n ? ` · puntual ${NIVELES[x.n]}` : "";
     tooltip.replaceChildren(el("strong", null, dv.nombre), el("span", null, ` · ${PAIS[dv.pais] || dv.pais}`), el("br"),
       ...(peligroSel === "todos" ? chipsTodos(nivelesDiv(id)) : [chip(v.n, tronDiv(id)), ...(extra ? [el("span", "riesgo__tooltip-pct", extra)] : [])]));
