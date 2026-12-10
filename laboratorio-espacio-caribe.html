@@ -7,18 +7,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#000b33" />
-    <meta
-      name="description"
-      content="Lluvias de meteoros, eclipses y otros fenómenos del cielo, vistos desde el Caribe."
-      id="meta-description"
-    />
+    <meta name="description" content="Qué planetas se ven esta noche desde tu ciudad del Caribe, cuándo pasa la Estación Espacial, el clima espacial de la NOAA en vivo y los próximos eclipses y lluvias de meteoros." id="meta-description" />
 
-    <title>Espacio Caribe: laboratorio | Fenómenos Media</title>
+    <title>El cielo esta noche en el Caribe: planetas, Estación Espacial y clima espacial</title>
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Fenómenos Media">
     <meta property="og:locale" content="es_419">
-    <meta property="og:title" content="Espacio Caribe: laboratorio | Fenómenos Media">
-    <meta property="og:description" content="Lluvias de meteoros, eclipses y otros fenómenos del cielo, vistos desde el Caribe.">
+    <meta property="og:title" content="Espacio Caribe: el cielo en vivo | Fenómenos Media" />
+    <meta property="og:description" content="Qué planetas se ven esta noche desde tu ciudad del Caribe, cuándo pasa la Estación Espacial, el clima espacial de la NOAA en vivo y los próximos eclipses y lluvias de meteoros." />
     <meta property="og:url" content="https://fenomenosmedia.org/laboratorio-espacio-caribe">
     <meta property="og:image" content="https://fenomenosmedia.org/img/regions/especiales.png">
     <meta property="og:image:width" content="1320">
@@ -44,7 +40,11 @@
     ></script>
     <script defer src="js/script.js"></script>
     <script src="js/analytics.js" defer></script>
-<meta name="robots" content="noindex, follow" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+<link rel="canonical" href="https://fenomenosmedia.org/laboratorio-espacio-caribe" />
+<link rel="stylesheet" href="/css/monitor.css" />
+<link rel="stylesheet" href="/css/espacio.css?v=3" />
+<script type="module" src="/js/espacio-caribe.js?v=3"></script>
 <link rel="stylesheet" href="/css/brand.css" />
 </head>
 
@@ -262,28 +262,95 @@
 
     <div class="read-progress" id="read-progress" aria-hidden="true"></div>
 
-    <main id="contenido" class="post-page sala">
+    <main id="contenido" class="post-page sala espacio">
       <div class="post-shell">
         <header class="post__head">
           <p class="sala__eyebrow">Laboratorio</p>
           <h1 class="heading__primary post__title">Espacio Caribe</h1>
-          <p class="post__excerpt">Lluvias de meteoros, eclipses y otros fenómenos del cielo, vistos desde el Caribe.</p>
+          <p class="post__excerpt">El cielo de esta noche, la Estación Espacial, el clima espacial y los próximos eclipses y lluvias de meteoros, calculados para tu ciudad del Caribe.</p>
         </header>
 
-        <!-- Pronósticos finales (imágenes de Muse). Se muestra cuando exista el
-             flujo de publicación de imágenes; mientras tanto queda oculto. -->
-        <section class="sala-forecast" id="sala-pronosticos" aria-labelledby="sala-pronosticos-title" hidden>
-          <h2 class="region-list__title" id="sala-pronosticos-title">Pronósticos vigentes</h2>
-          <div class="sala-forecast__grid" id="sala-forecast-grid"></div>
+        <div class="espacio__ciudad">
+          <label for="espacio-ciudad">Ver desde</label>
+          <select id="espacio-ciudad" data-ciudad></select>
+          <button type="button" class="espacio__ubicacion" data-mi-ubicacion>Usar mi ubicación</button>
+          <nav class="espacio__indice" aria-label="Secciones del laboratorio">
+            <a href="#cielo">Cielo</a><a href="#eei">Estación Espacial</a><a href="#clima-espacial">Clima espacial</a><a href="#calendario">Calendario</a><a href="#lanzamientos">Lanzamientos</a>
+          </nav>
+        </div>
+
+        <section class="monitor" id="cielo" aria-labelledby="cielo-title">
+          <h2 class="monitor__title" id="cielo-title">El cielo esta noche</h2>
+          <p class="monitor__intro" data-cielo-titulo>Calculando…</p>
+          <div class="monitor__grid" data-cielo-resumen></div>
+          <div class="cielo">
+            <div class="cielo__mapa">
+              <svg viewBox="-30 -40 660 690" data-cielo-svg role="group" aria-label="Mapa del cielo: el centro es el punto sobre tu cabeza y el borde, el horizonte"></svg>
+            </div>
+            <div class="cielo__lado">
+              <label class="cielo__hora"><span>Hora</span><strong data-cielo-hora-texto></strong>
+                <input type="range" min="0" max="720" step="10" value="0" data-cielo-hora aria-label="Hora de la noche"></label>
+              <div class="mapa__grupo"><button type="button" data-cielo-salto="ahora">Ahora</button><button type="button" data-cielo-salto="oscuro">Anochecer</button><button type="button" data-cielo-salto="medianoche">Medianoche</button><button type="button" data-cielo-salto="alba">Antes del alba</button></div>
+              <div class="cielo__ficha" data-cielo-ficha aria-live="polite"></div>
+              <p class="monitor__note cielo__leer">Cómo usarlo: el centro es el punto justo encima de tu cabeza y el borde, el horizonte. Ponte de cara al sur y sostén el mapa sobre tu cabeza: el norte queda detrás de ti, el este a tu izquierda y el oeste a tu derecha. Los círculos marcan 30° y 60° de altura.</p>
+            </div>
+          </div>
+          <h3 class="monitor__h3">Planetas esta noche</h3>
+          <div class="monitor__table-wrap" data-cielo-planetas></div>
+          <p class="monitor__disclaimer">Cálculos propios con el motor astronómico Astronomy Engine (precisión de alrededor de un minuto de arco). Las horas son las de la ciudad elegida.</p>
         </section>
 
-        <!-- Guía breve de la región. -->
-        <article class="post sala-guide">
-          <div class="post__body">
-            <h2 class="post__heading">Fechas para anotar</h2><ul class="post__list"><li><strong>Perseidas:</strong> hacia el 12 y 13 de agosto.</li><li><strong>Gemínidas:</strong> hacia el 13 y 14 de diciembre.</li><li><strong>Eta Acuáridas:</strong> a principios de mayo, muy buenas desde el trópico.</li></ul><div class="post__paragraph"><p>Nunca mires el Sol sin un filtro que cumpla la norma ISO 12312-2.</p></div><h2 class="post__heading">Fuentes</h2><ul class="post__list"><li><a href="https://science.nasa.gov/sky-at-night/" rel="noopener" target="_blank">NASA</a>.</li><li><a href="https://www.imo.net/" rel="noopener" target="_blank">Organización Internacional de Meteoros (IMO)</a>.</li></ul>
+        <section class="monitor mapa" id="eei" aria-labelledby="eei-title">
+          <h2 class="monitor__title" id="eei-title">La Estación Espacial sobre el Caribe</h2>
+          <p class="monitor__intro">La Estación Espacial Internacional (EEI) es lo más brillante del cielo después de la Luna y Venus. Se ve como una estrella que cruza sin parpadear en unos minutos, poco después del anochecer o antes del alba.</p>
+          <div data-orb-pasos aria-live="polite"><p class="monitor__note">Calculando los pasos…</p></div>
+          <div data-orb-mapa>
+            <div class="mapa__controles"><div class="mapa__grupo"><span>Mapa</span><button type="button" data-orb="caribe">Caribe</button><button type="button" data-orb="seguir">Seguir a la EEI</button><button type="button" data-orb="bolidos" aria-pressed="true">Bólidos</button></div></div>
+            <div class="mapa__lienzo" tabindex="0" aria-label="Mapa con la posición de la Estación Espacial y los bólidos registrados"></div>
+            <div class="mapa__pie"><span data-orb-pie>Cargando la órbita…</span><span class="mapa__leyenda"><span style="--c:#ffd166">Próxima vuelta</span><span style="--c:#7aa2ff">Recorrido anterior</span><span style="--c:#ff7a3c">Bólido</span><span style="--c:#3fb6ff">Tu ciudad</span></span></div>
           </div>
-          <p class="sala-guide__note">Esta guía no sustituye los avisos oficiales de tu país.</p>
-        </article>
+          <h3 class="monitor__h3">Bólidos sobre el Caribe</h3>
+          <div data-orb-bolidos><p class="monitor__note">Cargando…</p></div>
+          <p class="monitor__disclaimer">Órbita: elementos orbitales de CelesTrak, actualizados cada pocas horas. Un paso es visible cuando tu ciudad ya está a oscuras y la EEI todavía recibe luz del Sol. Bólidos: registro de bolas de fuego de la NASA (CNEOS), con datos de sensores del gobierno de EE. UU.</p>
+        </section>
+
+        <section class="monitor" id="clima-espacial" aria-labelledby="clima-espacial-title">
+          <h2 class="monitor__title" id="clima-espacial-title">Clima espacial ahora</h2>
+          <p class="monitor__intro">Lo que hace el Sol y cómo llega a la Tierra: fulguraciones, tormentas de radiación y tormentas geomagnéticas, en las escalas oficiales de la NOAA, con lo que significan para el Caribe.</p>
+          <div data-sol aria-live="polite"><p class="monitor__note">Cargando los datos del SWPC…</p></div>
+        </section>
+
+        <section class="monitor" id="calendario" aria-labelledby="calendario-title">
+          <h2 class="monitor__title" id="calendario-title">Próximos fenómenos del cielo</h2>
+          <h3 class="monitor__h3">Lluvias de meteoros</h3>
+          <div data-cal-lluvias><p class="monitor__note">Calculando…</p></div>
+          <h3 class="monitor__h3">Eclipses</h3>
+          <div data-cal-eclipses></div>
+          <h3 class="monitor__h3">Fases de la Luna</h3>
+          <div data-cal-fases></div>
+        </section>
+
+        <section class="monitor" id="lanzamientos" aria-labelledby="lanzamientos-title">
+          <h2 class="monitor__title" id="lanzamientos-title">Lanzamientos y asteroides</h2>
+          <h3 class="monitor__h3">Próximos lanzamientos cerca del Caribe</h3>
+          <div data-lanzamientos><p class="monitor__note">Cargando…</p></div>
+          <h3 class="monitor__h3">Asteroides que se acercan a la Tierra</h3>
+          <div data-asteroides><p class="monitor__note">Cargando…</p></div>
+        </section>
+
+        <section class="monitor analisis" id="como-observar" aria-labelledby="como-observar-title">
+          <h2 class="monitor__title" id="como-observar-title">Cómo observar desde el Caribe</h2>
+          <div class="monitor__body">
+            <ul class="post__list">
+              <li><strong>Busca cielo oscuro:</strong> playas y campos lejos de las ciudades. Deja que tus ojos se acostumbren 20 minutos y no mires el celular, o ponlo en luz roja.</li>
+              <li><strong>Ventaja del trópico:</strong> desde el Caribe se ven estrellas del sur que nunca salen en EE. UU. o Europa, como la Cruz del Sur (de enero a junio, baja hacia el sur) y Canopo, la segunda estrella más brillante.</li>
+              <li><strong>Meteoros:</strong> túmbate mirando hacia arriba, no hacia el radiante. Sin binoculares: se ven mejor a simple vista.</li>
+              <li><strong>El Sol, nunca sin filtro:</strong> ni en un eclipse parcial. Solo con gafas o filtros que cumplan la norma ISO 12312-2.</li>
+              <li><strong>Las nubes:</strong> la temporada seca (diciembre a abril) trae los cielos más limpios. Revisa la lluvia prevista en <a href="/fenomenos-caribe">Fenómenos Caribe</a>.</li>
+            </ul>
+            <p class="monitor__note">Fuentes: NOAA SWPC, NASA/JPL, CelesTrak, The Space Devs, Organización Internacional de Meteoros (IMO). Esta guía no sustituye los avisos oficiales de tu país.</p>
+          </div>
+        </section>
 
         <section class="region-list" aria-labelledby="sala-articles-title">
           <h2 class="region-list__title" id="sala-articles-title">Últimos artículos de Fenómenos Espaciales Caribe</h2>
@@ -291,7 +358,7 @@
 <li class="region-list__empty">Aún no hay artículos de Fenómenos Espaciales Caribe. En cuanto se publique el primero aparecerá aquí.</li>
 </ul>
           <nav class="sala-links" aria-label="Más de Fenómenos Espaciales Caribe">
-            <a class="btn btn--primary" href="/fenomenos-espaciales-caribe">Ver todos los artículos de Fenómenos Espaciales Caribe</a>
+            <a class="btn btn--primary" href="/fenomenos-espaciales-caribe">Ver todos los artículos de espacio</a>
             <a class="btn btn--ghost" href="https://www.facebook.com/FenomenosCaribe" rel="noopener" target="_blank">Síguenos en Facebook ↗</a>
           </nav>
         </section>
