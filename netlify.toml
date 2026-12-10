@@ -1,5 +1,5 @@
 [build]
-  command = "python3 scripts/publish_firestore_articles.py"
+  command = "python3 scripts/publish_firestore_articles.py && node scripts/monitores.mjs"
   publish = "."
   functions = "netlify/functions"
 

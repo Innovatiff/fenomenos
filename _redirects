@@ -18,6 +18,9 @@
 /datos-lab/frio/* https://150.230.24.24/severe-weather/frio/:splat 200
 /datos-lab/tormentas/* https://150.230.24.24/severe-weather/tormentas/:splat 200
 /datos-lab/* /404.html 404
+# Datos públicos del NHC desde nuestro dominio (su servidor no permite leerlos desde otra web).
+/datos-nhc/CurrentStorms.json https://www.nhc.noaa.gov/CurrentStorms.json 200
+/datos-nhc/xml/TWOSAT.xml https://www.nhc.noaa.gov/xml/TWOSAT.xml 200
 
 # Salas especiales convertidas en laboratorios (dic 2026)
 /sala-terremotos-caribe.html /laboratorio-terremotos.html 301

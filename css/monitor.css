@@ -1,0 +1,31 @@
+/* Monitores de sismos y ciclones (páginas de Terremotos Caribe y Huracanes Caribe) */
+.monitor { margin-top: 4rem; padding: 2.4rem; border: 1px solid var(--line-2, #2a3754); border-radius: 1.6rem; background: linear-gradient(160deg, #0b1430, #060b1a); }
+.monitor__title { font-size: 2.4rem; line-height: 1.25; margin: 0 0 1rem; color: #fff; }
+.monitor__intro, .monitor__disclaimer, .monitor__note, .monitor__updated { color: var(--text-3, #b9becc); font-size: 1.45rem; line-height: 1.6; }
+.monitor__disclaimer { margin-top: 2rem; padding-top: 1.6rem; border-top: 1px solid var(--line-2, #2a3754); font-size: 1.35rem; }
+.monitor__disclaimer a, .monitor__note a, .monitor__table a, .monitor__facts a { color: #b8caff; text-decoration: underline; }
+.monitor__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(26rem, 1fr)); gap: 1.4rem; margin: 2rem 0; }
+.monitor__card { padding: 1.8rem; border-radius: 1.2rem; background: #0f1a3a; border: 1px solid #2c3b5d; }
+.monitor__card--main { background: linear-gradient(140deg, #18264d, #0f1a3a); }
+.monitor__label { display: block; font-size: 1.15rem; letter-spacing: .12em; text-transform: uppercase; color: #a7b8e2; font-weight: 700; margin-bottom: .6rem; }
+.monitor__big { font-size: 3.2rem; font-weight: 700; color: #fff; margin: 0 0 1rem; line-height: 1.1; }
+.monitor__tag { font-size: 1.3rem; font-weight: 600; color: #0b1631; background: #ffb020; border-radius: 99px; padding: .2rem 1rem; vertical-align: middle; }
+.monitor__facts { display: grid; gap: .6rem; margin: 0; }
+.monitor__facts div { display: grid; grid-template-columns: 11rem 1fr; gap: 1rem; font-size: 1.45rem; }
+.monitor__facts dt { color: #8b92aa; }
+.monitor__facts dd { margin: 0; color: #e2e8f8; }
+.monitor__counts { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .4rem; font-size: 1.5rem; color: #ccd2e0; }
+.monitor__counts strong { font-size: 2.2rem; color: #fff; margin-right: .6rem; }
+.monitor__answer { font-size: 1.7rem; line-height: 1.6; color: #e9eefb; margin: 1.4rem 0 2rem; }
+.monitor__h3 { font-size: 1.8rem; color: #fff; margin: 2.4rem 0 1rem; }
+.monitor__table-wrap { overflow-x: auto; }
+.monitor__table { width: 100%; border-collapse: collapse; font-size: 1.4rem; color: #ccd2e0; }
+.monitor__table th, .monitor__table td { text-align: left; padding: .8rem 1rem; border-bottom: 1px solid #1f2b48; vertical-align: top; }
+.monitor__table thead th { color: #8b92aa; font-weight: 600; font-size: 1.2rem; text-transform: uppercase; letter-spacing: .06em; }
+.monitor__table tbody th { color: #fff; font-weight: 600; }
+.monitor__mag { font-weight: 700; color: #fff; white-space: nowrap; }
+.monitor__mag--ligero { color: #ffd166; }
+.monitor__mag--moderado, .monitor__mag--fuerte, .monitor__mag--mayor, .monitor__mag--gran-terremoto { color: #ff7a59; }
+.monitor__quote { border-left: 3px solid #ffb020; padding: .4rem 0 .4rem 1.6rem; color: #e2e8f8; font-size: 1.5rem; line-height: 1.6; }
+.monitor__quote p { margin: 0 0 1rem; }
+@media (max-width: 640px) { .monitor { padding: 1.6rem; } .monitor__title { font-size: 2rem; } .monitor__facts div { grid-template-columns: 9rem 1fr; } }
