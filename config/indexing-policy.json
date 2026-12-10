@@ -1,0 +1,8 @@
+{
+  "_nota": "Qué piezas no se ofrecen a Google. Siguen publicadas y enlazadas, pero llevan noindex y no entran en el sitemap.",
+  "noindexSlugPrefixes": [
+    "perspectiva-de-lluvias-significativas-"
+  ],
+  "noindexSlugs": [],
+  "archiveMinWords": 300
+}
