@@ -21,6 +21,8 @@
 # Datos públicos del NHC desde nuestro dominio (su servidor no permite leerlos desde otra web).
 /datos-nhc/CurrentStorms.json https://www.nhc.noaa.gov/CurrentStorms.json 200
 /datos-nhc/xml/TWOSAT.xml https://www.nhc.noaa.gov/xml/TWOSAT.xml 200
+/datos-nhc/xml/TWOSEP.xml https://www.nhc.noaa.gov/xml/TWOSEP.xml 200
+/datos-nhc/atcf/btk/* https://ftp.nhc.noaa.gov/atcf/btk/:splat 200
 
 # Salas especiales convertidas en laboratorios (dic 2026)
 /sala-terremotos-caribe.html /laboratorio-terremotos.html 301

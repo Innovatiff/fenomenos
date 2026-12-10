@@ -6,7 +6,8 @@ import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { renderSismos, renderResumenSismos, renderAnalisisSismos, cargarSismos } from "../js/monitores/sismos.js";
-import { renderCiclones, renderResumenCiclones, renderTemporada, extraerCDATA } from "../js/monitores/ciclones.js";
+import { renderResumenCiclones, renderTemporada } from "../js/monitores/ciclones.js";
+import { cargarTropico, renderSituacion, renderTextosTWO } from "../js/monitores/tropico.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -34,10 +35,14 @@ const tareas = [
     await inyectar("terremotos-caribe.html", "resumen-sismos", renderResumenSismos(g));
   }],
   ["ciclones", async () => {
-    const [storms, two] = await Promise.all([get("https://www.nhc.noaa.gov/CurrentStorms.json"), get("https://www.nhc.noaa.gov/xml/TWOSAT.xml", "text")]);
-    const datos = { storms, twoEs: extraerCDATA(two) };
-    await inyectar("laboratorio-huracanes.html", "ciclones", renderCiclones(datos));
-    await inyectar("huracanes-caribe.html", "resumen-ciclones", renderResumenCiclones(datos));
+    // Las rutas /datos-nhc/ son proxies de Netlify; aquí se piden directo al NHC.
+    const directo = (u, o) => fetch(u.replace("/datos-nhc/atcf/", "https://ftp.nhc.noaa.gov/atcf/").replace(/^\/datos-nhc\//, "https://www.nhc.noaa.gov/"),
+      { signal: AbortSignal.timeout(25000), headers: { "User-Agent": "FenomenosMedia-build (fenomenosmedia.org)" }, ...o });
+    const s = await cargarTropico(directo);
+    await inyectar("laboratorio-huracanes.html", "tropico", renderSituacion(s));
+    await inyectar("laboratorio-huracanes.html", "two", renderTextosTWO(s.textos));
+    const storms = await get("https://www.nhc.noaa.gov/CurrentStorms.json");
+    await inyectar("huracanes-caribe.html", "resumen-ciclones", renderResumenCiclones({ storms }));
   }],
 ];
 

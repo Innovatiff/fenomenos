@@ -53,3 +53,19 @@ test("combina USGS y EMSC sin duplicar", () => {
   assert.equal(lista[1].lugar, "Panamá");
   assert.equal(traducirRegion("OFFSHORE GUATEMALA").lugar, "frente a la costa de Guatemala");
 });
+
+// Laboratorio Huracanes Caribe: situación tropical
+{
+  const t = await import("../js/monitores/tropico.js");
+  const fs = await import("node:fs");
+  const d = JSON.parse(fs.readFileSync(new URL("../data/tropico-ejemplos.json", import.meta.url)));
+  const al98 = d.ejemplos.find((e) => e.clave === "al98-2025");
+  const inv = t.investsEnTexto(al98.textos);
+  if (inv[0]?.id !== "AL98" || inv[0].p7 !== 90) throw new Error("invest AL98 no detectado en el TWO");
+  if (!t.renderSituacion({ ...al98, invests: inv }).includes("Invest AL98")) throw new Error("tarjeta del invest");
+  const mel = d.ejemplos.find((e) => e.clave === "melissa-2025").ciclones[0];
+  const h = t.tarjetaCiclon(mel);
+  if (!h.includes("categoría 5") || !h.includes("nor-noreste a 11 km/h")) throw new Error("ficha de Melissa");
+  if (!t.renderSituacion({ zonas: [], ciclones: [], invests: [] }).includes("Todo tranquilo")) throw new Error("estado tranquilo");
+  console.log("ok tropico");
+}

@@ -43,7 +43,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
 <link rel="canonical" href="https://fenomenosmedia.org/laboratorio-huracanes" />
 <link rel="stylesheet" href="/css/monitor.css" />
-<script type="module" src="/js/monitor-page.js?v=6"></script>
+<script type="module" src="/js/monitor-page.js?v=9"></script>
 <link rel="stylesheet" href="/css/brand.css" />
 </head>
 
@@ -270,26 +270,41 @@
         </header>
 
         <section class="monitor mapa" id="mapa-ciclones" aria-labelledby="mapa-ciclones-title" data-mapa-ciclones>
-          <h2 class="monitor__title" id="mapa-ciclones-title">Mapa de ciclones en vivo</h2>
-          <p class="monitor__intro" data-mapa-estado>Ciclones activos, conos, avisos y zonas de formación del NHC. Toca una trayectoria para ver su ficha.</p>
+          <h2 class="monitor__title" id="mapa-ciclones-title">Mapa tropical en vivo</h2>
+          <p class="monitor__intro" data-mapa-estado>Ciclones activos, conos, avisos, radios de viento, invests y zonas de posible formación (✕) del Centro Nacional de Huracanes. Toca cualquier sistema para ver su ficha.</p>
+          <p class="mapa__archivo" data-mapa-archivo hidden></p>
+          <div class="mapa__lienzo" role="region" aria-label="Mapa interactivo del trópico"><noscript><p>El mapa necesita JavaScript. La situación y el texto del NHC están más abajo.</p></noscript></div>
+          <div class="mapa__pie"><span class="mapa__leyenda" data-mapa-leyenda></span></div>
           <div class="mapa__controles" role="group" aria-label="Opciones del mapa">
-            <div class="mapa__grupo"><span>Zona</span><button type="button" data-mapa="vista:atlantico" aria-pressed="true">Atlántico</button><button type="button" data-mapa="vista:caribe" aria-pressed="false">Caribe</button></div>
-            <div class="mapa__grupo"><span>Capas</span><button type="button" data-mapa="temporada" aria-pressed="true">Temporada 2026</button></div>
+            <div class="mapa__grupo"><span>Momento</span><button type="button" data-momento="ahora" aria-pressed="true">Ahora</button><button type="button" data-momento="al98-2025" aria-pressed="false">Ejemplo: invest AL98 (21 oct 2025)</button><button type="button" data-momento="melissa-2025" aria-pressed="false">Ejemplo: huracán Melissa (28 oct 2025)</button></div>
+            <div class="mapa__grupo"><span>Zona</span><button type="button" data-mapa="vista:atlantico" aria-pressed="true">Atlántico</button><button type="button" data-mapa="vista:caribe" aria-pressed="false">Caribe</button><button type="button" data-mapa="vista:pacifico" aria-pressed="false">Pacífico oriental</button></div>
+            <div class="mapa__grupo"><span>Capas</span><button type="button" data-capa="zonas" aria-pressed="true">Formación (TWO)</button><button type="button" data-capa="ciclones" aria-pressed="true">Ciclones y avisos</button><button type="button" data-capa="radios" aria-pressed="true">Radios de viento</button><button type="button" data-capa="temporada" aria-pressed="true">Temporada 2026</button></div>
           </div>
-          <div class="mapa__lienzo" role="region" aria-label="Mapa interactivo de ciclones"><noscript><p>El mapa necesita JavaScript.</p></noscript></div>
-          <div class="mapa__pie"><span>Color según la fuerza en cada punto</span><span class="mapa__leyenda" data-mapa-leyenda></span></div>
         </section>
-        <section class="monitor" id="monitor-ciclones" aria-labelledby="monitor-ciclones-title">
-          <h2 class="monitor__title" id="monitor-ciclones-title">¿Hay huracanes activos? Ciclones en el Atlántico y el Caribe</h2>
-          <p class="monitor__intro">Los ciclones tropicales activos en el Atlántico, el mar Caribe y el golfo, y la perspectiva oficial de formación para los próximos 7 días del Centro Nacional de Huracanes (NHC). Se actualiza solo.</p>
-          <div class="monitor__body" data-monitor="ciclones" aria-live="polite"><!-- monitor:ciclones -->
+        <section class="monitor" id="situacion-tropical" aria-labelledby="situacion-tropical-title">
+          <h2 class="monitor__title" id="situacion-tropical-title">¿Hay huracanes activos? La situación ahora</h2>
+          <div class="monitor__body" data-tropico aria-live="polite"><!-- monitor:tropico -->
+<p class="monitor__answer"><strong>Todo tranquilo.</strong> No hay ciclones activos ni zonas de posible formación en el Atlántico ni en el Pacífico oriental para los próximos 7 días.</p>
 
-<p class="monitor__answer"><strong>No.</strong> Ahora mismo no hay ciclones tropicales activos en el Atlántico, el mar Caribe ni el golfo. La temporada de huracanes 2027 empieza el 1 de junio: faltan <strong>173</strong> días.</p>
-<h3 class="monitor__h3">Perspectiva tropical del NHC (próximos 7 días)</h3><p class="monitor__note">Emitida: 700 PM EST lunes 30 de noviembre de 2026 (hora de Miami).</p><div class="monitor__quote"><p>Para el Atlántico Norte...Mar Caribe y el Golfo de América</p><p>No se espera la formación de ciclones tropicales durante los próximos 7 días.</p><p>Esta es la última Perspectiva de Tiempo Tropical regularmente programada de la Temporada de Huracanes del Atlántico 2026. La emisión de rutina de la Perspectiva de Tiempo Tropical se reanudará el 15 de mayo de 2027. Durante la baja temporada, se emitirán Perspectivas de Tiempo Tropical cuando las condiciones lo justifiquen.</p></div>
-<p class="monitor__note">Texto oficial del Centro Nacional de Huracanes en español, traducido automáticamente por el propio NHC; ante cualquier duda manda la versión en inglés.</p>
-<p class="monitor__updated" data-monitor-updated>Datos del NHC consultados el jue 10 dic, 10:53 a. m. (hora de RD y PR).</p>
-<!-- /monitor:ciclones --></div>
-          <p class="monitor__disclaimer">La temporada de huracanes del Atlántico va del 1 de junio al 30 de noviembre, aunque puede haber ciclones fuera de ella. Para avisos, vigilancias y evacuaciones manda el servicio meteorológico y la protección civil de tu país. Más abajo, la guía explica el cono, las categorías y la diferencia entre vigilancia y aviso.</p>
+<!-- /monitor:tropico --></div>
+        </section>
+        <section class="monitor" id="two" aria-labelledby="two-title">
+          <h2 class="monitor__title" id="two-title">Perspectiva tropical del NHC (TWO), próximos 7 días</h2>
+          <p class="monitor__intro">El TWO es el boletín con el que el Centro Nacional de Huracanes dice dónde podría formarse un ciclón: la ✕ marca la perturbación y el área sombreada, dónde podría formarse. Sale cada 6 horas en temporada.</p>
+          <div class="monitor__body" data-two-textos><!-- monitor:two -->
+<details class="two__texto" open><summary>Atlántico, mar Caribe y golfo · 700 PM EST lunes 30 de noviembre de 2026</summary><div class="monitor__quote"><p>Para el Atlántico Norte...Mar Caribe y el Golfo de América</p><p>No se espera la formación de ciclones tropicales durante los próximos 7 días.</p><p>Esta es la última Perspectiva de Tiempo Tropical regularmente programada de la Temporada de Huracanes del Atlántico 2026. La emisión de rutina de la Perspectiva de Tiempo Tropical se reanudará el 15 de mayo de 2027. Durante la baja temporada, se emitirán Perspectivas de Tiempo Tropical cuando las condiciones lo justifiquen.</p></div></details><details class="two__texto"><summary>Pacífico oriental · 1000 PM PST lunes 30 de noviembre de 2026</summary><div class="monitor__quote"><p>Para el Pacífico Norte oriental y central al este de 180 longitud</p><p>No se espera la formación de ciclones tropicales durante los próximos 7 días.</p><p>Esta es la última Perspectiva de Tiempo Tropical regularmente programada de la Temporada de Huracanes 2026. La emisión de rutina de la Perspectiva de Tiempo Tropical se reanudará el 15 de mayo de 2027. Durante la baja temporada, se emitirán Perspectivas de Tiempo Tropical cuando las condiciones lo justifiquen.</p></div></details><p class="monitor__note">Texto oficial del NHC en español, traducido automáticamente por el propio NHC; ante cualquier duda manda la versión en inglés.</p>
+<!-- /monitor:two --></div>
+        </section>
+        <section class="monitor analisis" id="como-leer" aria-labelledby="como-leer-title">
+          <h2 class="monitor__title" id="como-leer-title">Cómo leer el mapa</h2>
+          <dl class="leer">
+            <div><dt>✕ y área sombreada</dt><dd>Perturbación vigilada y zona donde podría formarse un ciclón. Amarillo: probabilidad baja (menos de 40 %); naranja: media (40–60 %); rojo: alta (más de 60 %). La flecha indica hacia dónde se movería.</dd></div>
+            <div><dt>Invest (AL90 a AL99)</dt><dd>Número que el NHC da a una perturbación para correr modelos especiales sobre ella. No es un ciclón todavía; puede formarse o deshacerse.</dd></div>
+            <div><dt>Símbolo del ciclón</dt><dd>Posición actual; el color y la letra o número indican la fuerza (D depresión, T tormenta, 1 a 5 categoría de huracán). La línea de colores detrás es por dónde pasó.</dd></div>
+            <div><dt>Cono blanco</dt><dd>Por dónde puede pasar el centro en 5 días (acierta en dos de cada tres casos). Los vientos, la lluvia y el oleaje llegan también fuera del cono.</dd></div>
+            <div><dt>Radios de viento</dt><dd>Áreas con vientos de tormenta (63 km/h o más, amarillo), de 93 km/h o más (naranja) y de huracán (119 km/h o más, rojo) ahora mismo.</dd></div>
+            <div><dt>Costas en color</dt><dd>Avisos y vigilancias vigentes. Un aviso significa que esas condiciones se esperan; una vigilancia, que son posibles. Los emite cada país: sigue siempre a tu servicio meteorológico y a protección civil.</dd></div>
+          </dl>
         </section>
         <section class="monitor analisis" id="temporada-ciclones" aria-labelledby="temporada-ciclones-title">
           <h2 class="monitor__title" id="temporada-ciclones-title">Balance de la temporada 2026</h2>

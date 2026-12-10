@@ -67,3 +67,60 @@
   .mapa .mapa__controles { order: 4; margin-top: 1.6rem; }
   .mapa .monitor__intro { margin-bottom: 1rem; }
 }
+/* Laboratorio Huracanes Caribe */
+.mapa__archivo { margin: 0 0 1rem; padding: .6rem 1.2rem; border-radius: .8rem; background: #ffd166; color: #0b1631; font-weight: 700; font-size: 1.3rem; letter-spacing: .04em; text-transform: uppercase; }
+.sim__wrap, .xmark__wrap, .flecha__wrap { background: none; border: 0; }
+.sim { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%; background: var(--c); border: 2px solid #0b1430; box-shadow: 0 0 0 2px rgba(255,255,255,.75), 0 2px 8px rgba(0,0,0,.6); }
+.sim--hur { border-radius: 50% 0 50% 0; transform: rotate(-20deg); }
+.sim b { color: #0b1430; font-size: 1.2rem; font-weight: 800; line-height: 1; }
+.sim--hur b { transform: rotate(20deg); }
+.sim__nombre { background: rgba(11,20,48,.85); color: #fff; border: 1px solid #2c3b5d; font-weight: 700; font-size: 1.25rem; box-shadow: none; }
+.sim__nombre::before { display: none; }
+.xmark { display: grid; place-items: center; width: 100%; height: 100%; color: var(--c, #b9becc); font-size: 2.6rem; font-weight: 900; line-height: 1; text-shadow: 0 0 3px #000, 0 0 6px #000; }
+.xmark--invest { color: #e2e8f8; font-size: 2rem; }
+.flecha { display: block; width: 0; height: 0; margin: auto; border-left: 9px solid transparent; border-right: 9px solid transparent; border-bottom: 16px solid var(--c); transform-origin: center; }
+.mapa__leyenda .ley__x::before { content: "✕"; background: none; color: var(--c); width: auto; height: auto; font-weight: 900; }
+.mapa__leyenda .ley__l::before { border-radius: 2px; width: 1.6rem; height: .5rem; vertical-align: 2px; }
+.tc__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr)); gap: 1.4rem; margin-top: 1.4rem; }
+.tc, .tz { padding: 1.8rem; border-radius: 1.2rem; background: #0f1a3a; border: 1px solid #2c3b5d; border-top: 4px solid var(--c); color: #e2e8f8; }
+.tc__head { display: flex; gap: 1.2rem; align-items: center; margin-bottom: 1.2rem; }
+.tc__icono { flex: none; width: 3.4rem; height: 3.4rem; border-radius: 50% 0 50% 0; background: var(--c); transform: rotate(-20deg); box-shadow: 0 0 0 2px rgba(255,255,255,.6); }
+.tz__x { flex: none; width: 3.4rem; text-align: center; color: var(--c); font-size: 3rem; font-weight: 900; line-height: 1; }
+.tc__tipo { display: block; font-size: 1.15rem; letter-spacing: .1em; text-transform: uppercase; color: #a7b8e2; font-weight: 700; }
+.tc__nombre { margin: .2rem 0 0; font-size: 2.4rem; color: #fff; line-height: 1.1; }
+.tc__datos { display: grid; gap: .6rem; margin: 0; font-size: 1.45rem; }
+.tc__datos div { display: grid; grid-template-columns: 12rem 1fr; gap: 1rem; }
+.tc__datos dt { color: #8b92aa; }
+.tc__datos dd { margin: 0; }
+.tc__links { display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; align-items: center; margin: 1.4rem 0 0; font-size: 1.4rem; }
+.tc__links a { color: #b8caff; text-decoration: underline; }
+.tc__ver { font: inherit; font-size: 1.35rem; font-weight: 700; color: #0b1631; background: #ffb020; border: 0; border-radius: 99px; padding: .5rem 1.4rem; cursor: pointer; }
+.tz__probs { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .8rem; font-size: 1.4rem; }
+.tz__probs li { display: grid; grid-template-columns: 7rem 1fr 4.6rem; align-items: center; gap: 1rem; }
+.tz__probs strong { text-align: right; color: #fff; }
+.prob { display: block; height: .9rem; border-radius: 99px; background: #1c2a50; overflow: hidden; }
+.prob__fill { display: block; height: 100%; border-radius: 99px; }
+.prob__fill--baja { background: #ffd166; } .prob__fill--media { background: #ff9845; } .prob__fill--alta { background: #ff4d6d; }
+.tz__texto { font-size: 1.45rem; line-height: 1.55; margin: 0; }
+.two__texto { margin: 1.2rem 0; border: 1px solid #2c3b5d; border-radius: 1rem; padding: 1rem 1.4rem; background: #0f1a3a; }
+.two__texto summary { cursor: pointer; font-size: 1.5rem; font-weight: 700; color: #fff; }
+.two__texto .monitor__quote { margin-top: 1rem; }
+.pop .tc { padding: 0; border: 0; background: none; color: #1b2440; }
+.pop .tc__nombre, .pop .tc__datos dd { color: #0b1631; }
+.pop .tc__tipo, .pop .tc__datos dt { color: #4b5578; }
+.pop .tc__datos div { grid-template-columns: 9rem 1fr; }
+.pop .tc__icono { width: 2.4rem; height: 2.4rem; }
+.pop .tc__nombre { font-size: 2rem; }
+.pop__tabla { width: 100%; border-collapse: collapse; margin-top: 1rem; font-size: 1.25rem; }
+.pop__tabla th, .pop__tabla td { text-align: left; padding: .3rem .4rem; border-bottom: 1px solid #dde2ee; }
+.leaflet-popup-content .tz { background: none; border: 0; padding: 0; color: #1b2440; }
+.leaflet-popup-content .tz .tc__nombre { color: #0b1631; font-size: 2rem; }
+.leaflet-popup-content .tz .tc__tipo { color: #4b5578; }
+.leaflet-popup-content .tz .tz__probs strong { color: #0b1631; }
+.leaflet-popup-content .tz .prob { background: #dde2ee; }
+.leaflet-popup-content .monitor__note { color: #4b5578; }
+.leer { display: grid; gap: 1.2rem; margin: 0; }
+.leer div { display: grid; grid-template-columns: 18rem 1fr; gap: 1.4rem; font-size: 1.45rem; line-height: 1.55; }
+.leer dt { color: #fff; font-weight: 700; }
+.leer dd { margin: 0; color: #ccd2e0; }
+@media (max-width: 640px) { .leer div, .tc__datos div { grid-template-columns: 1fr; gap: .2rem; } }
