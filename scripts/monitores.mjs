@@ -8,6 +8,7 @@ import path from "node:path";
 import { renderSismos, renderResumenSismos, renderAnalisisSismos, cargarSismos } from "../js/monitores/sismos.js";
 import { renderResumenCiclones, renderTemporada } from "../js/monitores/ciclones.js";
 import { cargarTropico, renderSituacion, renderTextosTWO } from "../js/monitores/tropico.js";
+import { generarEstaciones } from "./estaciones.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -39,10 +40,17 @@ const tareas = [
     const directo = (u, o) => fetch(u.replace("/datos-nhc/atcf/", "https://ftp.nhc.noaa.gov/atcf/").replace(/^\/datos-nhc\//, "https://www.nhc.noaa.gov/"),
       { signal: AbortSignal.timeout(25000), headers: { "User-Agent": "FenomenosMedia-build (fenomenosmedia.org)" }, ...o });
     const s = await cargarTropico(directo);
+    if (s.incompleto) throw new Error("el servidor de mapas del NHC no respondió");
     await inyectar("laboratorio-huracanes.html", "tropico", renderSituacion(s));
     await inyectar("laboratorio-huracanes.html", "two", renderTextosTWO(s.textos));
     const storms = await get("https://www.nhc.noaa.gov/CurrentStorms.json");
     await inyectar("huracanes-caribe.html", "resumen-ciclones", renderResumenCiclones({ storms }));
+  }],
+  ["estaciones", async () => {
+    // Catálogo de estaciones sísmicas y cuáles transmiten; si algo falla se queda el anterior.
+    const d = await generarEstaciones();
+    if (d.estaciones.filter((e) => e.vivo).length < 20) throw new Error("muy pocas estaciones respondieron");
+    await writeFile(path.join(ROOT, "data/estaciones-caribe.json"), JSON.stringify(d));
   }],
 ];
 

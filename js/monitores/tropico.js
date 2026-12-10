@@ -2,7 +2,7 @@
 // vivo (NHC) como en los ejemplos de archivo. Sin DOM: lo usan el navegador y la
 // publicación.
 import { esc, horaRD } from "./comun.js";
-import { nivel, categoria } from "./ciclones.js";
+import { categoria } from "./ciclones.js";
 
 export const NHC_MAPAS = "https://mapservices.weather.noaa.gov/tropical/rest/services/tropical/NHC_tropical_weather/MapServer";
 const BASE_BIN = { AT: 4, EP: 134, CP: 264 };
@@ -104,6 +104,14 @@ export function zonasDesdeCapas(areas, puntos, lineas) {
   });
 }
 
+// Las fechas del NHC llegan como milisegundos, «2025102806» (ATCF) o texto ISO.
+export function msDe(v) {
+  if (typeof v === "number") return v;
+  const t = String(v ?? "");
+  if (/^\d{10}$/.test(t)) return Date.UTC(+t.slice(0, 4), +t.slice(4, 6) - 1, +t.slice(6, 8), +t.slice(8, 10));
+  return Date.parse(t);
+}
+
 async function cicloneVivo(s, f) {
   const [bin, n] = [String(s.binNumber || "").slice(0, 2), Number(String(s.binNumber || "").slice(2))];
   const base = BASE_BIN[bin] + 26 * (n - 1);
@@ -116,7 +124,9 @@ async function cicloneVivo(s, f) {
     aviso: { num: s.publicAdvisory?.advNum, fecha: s.lastUpdate },
     enlaces: { publico: s.publicAdvisory?.url, discusion: s.forecastDiscussion?.url, grafico: s.forecastGraphics?.url },
     cono: cono[0]?.geometry || null, pronostico: pron,
-    pasado: pasado.map((q) => [q.properties.dtg, q.geometry.coordinates[1], q.geometry.coordinates[0], q.properties.intensity, q.properties.mslp, q.properties.stormtype]),
+    pasado: pasado.filter((q) => Number.isFinite(msDe(q.properties.dtg)))
+      .map((q) => [new Date(msDe(q.properties.dtg)).toISOString(), q.geometry.coordinates[1], q.geometry.coordinates[0], q.properties.intensity, q.properties.mslp, q.properties.stormtype])
+      .sort((a, b) => a[0].localeCompare(b[0])),
     avisos: ww.map((q) => ({ tipo: q.properties.tcww, geometria: q.geometry })),
     radios: radios.map((q) => ({ kt: q.properties.radii, geometria: q.geometry })),
   };
@@ -147,8 +157,8 @@ async function investsVivo(f) {
 
 export async function cargarTropico(f = fetch) {
   const [storms, areas, puntos, lineas, at, ep] = await Promise.all([
-    f("/datos-nhc/CurrentStorms.json").then((r) => (r.ok ? r.json() : { activeStorms: [] })),
-    consulta(3, f), consulta(2, f).catch(() => []), consulta(398, f).catch(() => []),
+    f("/datos-nhc/CurrentStorms.json").then((r) => (r.ok ? r.json() : { activeStorms: [] })).catch(() => ({ activeStorms: [] })),
+    consulta(3, f).catch(() => null), consulta(2, f).catch(() => []), consulta(398, f).catch(() => []),
     f("/datos-nhc/xml/TWOSAT.xml").then((r) => (r.ok ? r.text() : "")).catch(() => ""),
     f("/datos-nhc/xml/TWOSEP.xml").then((r) => (r.ok ? r.text() : "")).catch(() => ""),
   ]);
@@ -157,20 +167,23 @@ export async function cargarTropico(f = fetch) {
   const atcf = await investsVivo(f).catch(() => []);
   const nombrados = investsEnTexto(textos);
   const invests = [...atcf.map((i) => ({ ...i, zona: nombrados.find((n) => n.id === i.id)?.zona })), ...nombrados.filter((n) => !atcf.some((i) => i.id === n.id))];
-  return { vivo: true, fecha: new Date().toISOString(), zonas: zonasDesdeCapas(areas, puntos, lineas), ciclones: await Promise.all(activos.map((s) => cicloneVivo(s, f))), invests, textos };
+  const ciclones = (await Promise.all(activos.map((s) => cicloneVivo(s, f).catch(() => null)))).filter(Boolean);
+  // Si el servidor de mapas del NHC no respondió, se avisa en vez de decir «todo tranquilo».
+  return { vivo: true, fecha: new Date().toISOString(), incompleto: areas === null, zonas: zonasDesdeCapas(areas || [], puntos, lineas), ciclones, invests, textos };
 }
 
 // ---- Textos para la página ----
-const barra = (p) => `<span class="prob"><span class="prob__fill prob__fill--${p >= 60 ? "alta" : p >= 40 ? "media" : "baja"}" style="width:${p}%"></span></span>`;
-export const riesgo = (p) => (p >= 60 ? "alta" : p >= 40 ? "media" : "baja");
-export const colorRiesgo = (p) => (p >= 60 ? "#ff4d6d" : p >= 40 ? "#ff9845" : "#ffd166");
+const barra = (p) => `<span class="prob"><span class="prob__fill prob__fill--${p > 60 ? "alta" : p >= 40 ? "media" : "baja"}" style="width:${p}%"></span></span>`;
+// Mismos cortes y colores que el TWO de Huracanes Caribe: baja < 40 %, media 40–60 %, alta > 60 %.
+export const riesgo = (p) => (p > 60 ? "alta" : p >= 40 ? "media" : "baja");
+export const colorRiesgo = (p) => (p == null ? "#9ca3af" : p > 60 ? "#ef4444" : p >= 40 ? "#ff9845" : "#f6d55c");
 
 export function tarjetaCiclon(c) {
-  const n = nivel(c.kt);
+  const n = { color: PALETA_TW[claseTW(c.kt, c.clase === "PC" ? "PC" : "")] };
   const donde = cercanas(c.lat, c.lon, 2);
   const sig = c.pronostico?.find((p) => p.tau === 24) || c.pronostico?.find((p) => p.tau >= 12);
   return `<article class="tc" data-foco="${esc(c.id)}" style="--c:${n.color}">
-<header class="tc__head"><span class="tc__icono" aria-hidden="true"></span><div><span class="tc__tipo">${esc(tipoTexto(c.clase, c.kt))} · ${esc(CUENCAS[c.cuenca] || c.cuenca)}</span><h3 class="tc__nombre">${esc(c.nombre)}</h3></div></header>
+<header class="tc__head"><span class="tc__icono" aria-hidden="true">${simboloSVG(claseTW(c.kt, c.clase === "PC" ? "PC" : ""), 40)}</span><div><span class="tc__tipo">${esc(tipoTexto(c.clase, c.kt))} · ${esc(CUENCAS[c.cuenca] || c.cuenca)}</span><h3 class="tc__nombre">${esc(c.nombre)}</h3></div></header>
 <dl class="tc__datos"><div><dt>Viento máximo</dt><dd>${kmh(c.kt)} km/h${c.racha ? ` (rachas de ${kmh(c.racha)})` : ""}</dd></div><div><dt>Presión</dt><dd>${esc(c.pres)} hPa</dd></div>
 <div><dt>Movimiento</dt><dd>${Number.isFinite(c.dir) ? `hacia el ${rumboTexto(c.dir)}${c.vel_kmh ? ` a ${c.vel_kmh} km/h` : ""}` : "estacionario"}</dd></div>
 ${donde.length ? `<div><dt>Ubicación</dt><dd>${esc(donde.join("; "))}</dd></div>` : ""}
@@ -200,7 +213,7 @@ export function tarjetaZona(z, invests = []) {
   const mov = z.movimiento?.coordinates;
   const dirMov = mov && mov.length > 1 ? rumboTexto(rumbo([mov[0][1], mov[0][0]], [mov.at(-1)[1], mov.at(-1)[0]])) : null;
   return `<article class="tz" data-foco="zona-${esc(z.cuenca)}-${esc(z.area)}" style="--c:${colorRiesgo(z.p7)}">
-<header class="tc__head"><span class="tz__x" aria-hidden="true">${z.x ? "✕" : "◌"}</span><div><span class="tc__tipo">Zona de posible formación · ${esc(CUENCAS[z.cuenca] || z.cuenca)}</span><h3 class="tc__nombre">${inv ? `Invest ${esc(inv.id)}` : `Área ${esc(z.area)}`}</h3></div></header>
+<header class="tc__head"><span class="tz__x" aria-hidden="true">${simboloSVG(inv ? "INVEST" : "X", 40, colorRiesgo(z.p2))}</span><div><span class="tc__tipo">Zona de posible formación · ${esc(CUENCAS[z.cuenca] || z.cuenca)}</span><h3 class="tc__nombre">${inv ? `Invest ${esc(inv.id)}` : `Área ${esc(z.area)}`}</h3></div></header>
 <ul class="tz__probs"><li><span>48 horas</span>${barra(z.p2)}<strong>${z.p2} %</strong></li><li><span>7 días</span>${barra(z.p7)}<strong>${z.p7} %</strong></li></ul>
 <p class="tz__texto">Probabilidad ${riesgo(z.p7)} de que se forme un ciclón tropical en 7 días.${donde ? ` Perturbación ${esc(donde)}.` : " Aún no hay una perturbación definida: el área marca dónde podría formarse."}${dirMov ? ` Se espera que se mueva hacia el ${dirMov}.` : ""}</p>
 ${inv && Number.isFinite(inv.kt) ? `<p class="monitor__note">Invest ${esc(inv.id)}: vientos de ${kmh(inv.kt)} km/h y ${esc(inv.pres)} hPa (${esc(horaRD(Date.parse(inv.hora)))}, RD y PR). Un invest es un sistema que el NHC vigila con productos especiales de modelos; no es todavía un ciclón.</p>` : ""}
@@ -211,11 +224,12 @@ ${inv && Number.isFinite(inv.kt) ? `<p class="monitor__note">Invest ${esc(inv.id
 export function renderSituacion(s) {
   const ciclones = s.ciclones || [], zonas = [...(s.zonas || [])].sort((a, b) => b.p7 - a.p7);
   const sueltos = (s.invests || []).filter((i) => Number.isFinite(i.lat) && !zonas.some((z) => z.x && km([i.lat, i.lon], z.x) < 500));
+  if (s.incompleto && !ciclones.length) return `<p class="monitor__answer">No se pudo consultar el servidor de mapas del NHC en este momento. El texto oficial de la perspectiva tropical está más abajo; vuelve a intentarlo en unos minutos.</p>`;
   const resumen = ciclones.length || zonas.length
     ? `<p class="monitor__answer">${ciclones.length ? `<strong>${ciclones.length === 1 ? "Un ciclón activo" : `${ciclones.length} ciclones activos`}:</strong> ${ciclones.map((c) => `${esc(tipoTexto(c.clase, c.kt).toLowerCase())} ${esc(c.nombre)}`).join(", ")}. ` : "<strong>Sin ciclones activos.</strong> "}${zonas.length ? `${zonas.length === 1 ? "Una zona" : `${zonas.length} zonas`} de posible formación en 7 días${zonas[0].p7 >= 60 ? `, una con probabilidad alta (${zonas[0].p7} %)` : ""}.` : "Sin zonas de formación en los próximos 7 días."}</p>`
     : `<p class="monitor__answer"><strong>Todo tranquilo.</strong> No hay ciclones activos ni zonas de posible formación en el Atlántico ni en el Pacífico oriental para los próximos 7 días.</p>`;
   return `${resumen}
-${ciclones.length || zonas.length || sueltos.length ? `<div class="tc__grid">${ciclones.map(tarjetaCiclon).join("")}${zonas.map((z) => tarjetaZona(z, s.invests)).join("")}${sueltos.map((i) => `<article class="tz" style="--c:#8b92aa"><header class="tc__head"><span class="tz__x">✕</span><div><span class="tc__tipo">Invest · ${esc(CUENCAS[i.cuenca] || i.cuenca)}</span><h3 class="tc__nombre">Invest ${esc(i.id)}</h3></div></header><p class="tz__texto">Vientos de ${kmh(i.kt)} km/h, ${esc(i.pres)} hPa, ${esc(cercanas(i.lat, i.lon, 1)[0] || "en alta mar")}.</p></article>`).join("")}</div>` : ""}`;
+${ciclones.length || zonas.length || sueltos.length ? `<div class="tc__grid">${ciclones.map(tarjetaCiclon).join("")}${zonas.map((z) => tarjetaZona(z, s.invests)).join("")}${sueltos.map((i) => `<article class="tz" style="--c:#8b92aa"><header class="tc__head"><span class="tz__x">${simboloSVG("INVEST", 40, "#9ca3af")}</span><div><span class="tc__tipo">Invest · ${esc(CUENCAS[i.cuenca] || i.cuenca)}</span><h3 class="tc__nombre">Invest ${esc(i.id)}</h3></div></header><p class="tz__texto">Vientos de ${kmh(i.kt)} km/h, ${esc(i.pres)} hPa, ${esc(cercanas(i.lat, i.lon, 1)[0] || "en alta mar")}.</p></article>`).join("")}</div>` : ""}`;
 }
 
 export function renderTextosTWO(textos) {
@@ -225,4 +239,25 @@ export function renderTextosTWO(textos) {
     return `<details class="two__texto"${k === "AL" ? " open" : ""}><summary>${titulo}${t.emitida ? ` · ${esc(t.emitida)}` : ""}</summary><div class="monitor__quote">${t.parrafos.map((p) => `<p>${esc(p)}</p>`).join("")}</div></details>`;
   }).join("");
   return bloques ? `${bloques}<p class="monitor__note">Texto oficial del NHC en español, traducido automáticamente por el propio NHC; ante cualquier duda manda la versión en inglés.</p>` : "";
+}
+
+// ---- Símbolos con el estilo del TWO de Huracanes Caribe ----
+export const PALETA_TW = { TD: "#7dd3fc", TS: "#22c55e", C1: "#f6d55c", C2: "#ff9845", C3: "#ef4444", C4: "#c6319e", C5: "#976ff7", POST: "#ffffff" };
+export function claseTW(kt, tipo = "") {
+  if (/^(EX|LO|WV|DB|PC|L|X|PT)$/.test(String(tipo).toUpperCase())) return "POST";
+  const c = categoria(Number(kt));
+  if (c) return `C${c}`;
+  return Number(kt) >= 34 ? "TS" : "TD";
+}
+// Símbolo de 48 × 48 (silueta con dos puntas; círculo para depresión y postropical; ✕ para perturbación e invest).
+export function simboloSVG(cls, tam = 34, colorX = "#f6d55c") {
+  const c = PALETA_TW[cls] || colorX;
+  let dentro;
+  if (cls === "X" || cls === "INVEST") {
+    const aspa = (w, tinta) => `<path d="M14 14L34 34M14 34L34 14" stroke="${tinta}" stroke-width="${w}" stroke-linecap="round"/>`;
+    dentro = `${cls === "INVEST" ? `<circle cx="24" cy="24" r="20" fill="#071827" stroke="${colorX}" stroke-width="2.5"/>` : ""}${aspa(8, "#071827")}${aspa(5, colorX)}`;
+  } else if (cls === "POST") dentro = `<circle cx="24" cy="24" r="16" fill="#fff" stroke="#fff" stroke-width="1.2"/><circle cx="24" cy="24" r="8" fill="#000"/><path d="M20 20L28 28M20 28L28 20" stroke="#fff" stroke-width="2" stroke-linecap="round"/>`;
+  else if (cls === "TD") dentro = `<circle cx="24" cy="24" r="14" fill="${c}" stroke="#fff" stroke-width="1.2"/><circle cx="24" cy="24" r="7" fill="#000"/>`;
+  else dentro = `<path d="M44 14C41 13 38 13 36 14C50 38 24 51 4 34C7 35 10 35 12 34C-2 10 24-3 44 14Z" fill="${c}" stroke="#fff" stroke-width="1.1" stroke-linejoin="round"/>${cls === "TS" ? `<circle cx="24" cy="24" r="6.5" fill="#071827" stroke="#fff"/>` : `<text x="24" y="30" text-anchor="middle" font-size="17" font-weight="700" font-family="system-ui,sans-serif" fill="#071827">${cls.slice(1)}</text>`}`;
+  return `<svg viewBox="-2 -2 52 52" width="${tam}" height="${tam}" aria-hidden="true">${dentro}</svg>`;
 }

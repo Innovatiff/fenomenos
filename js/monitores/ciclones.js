@@ -83,13 +83,14 @@ export function renderResumenCiclones({ storms, ahora = Date.now() }) {
 
 // Escala de Saffir-Simpson (y estados por debajo de huracán) a partir del viento en nudos.
 export function nivel(kt, estado = "") {
-  if (/^(EX|LO|WV|DB)$/.test(estado)) return { clave: "post", nombre: "Postropical o remanente", color: "#8b92aa" };
+  if (/^(EX|LO|WV|DB|PC)$/.test(estado)) return { clave: "post", nombre: "Postropical o remanente", color: "#ffffff" };
   const c = categoria(kt);
-  if (c) return { clave: `h${c}`, nombre: `Huracán categoría ${c}`, color: ["", "#ffd166", "#ffb020", "#ff7a3c", "#ff4d6d", "#d94dff"][c] };
-  if (kt >= 34) return { clave: "ts", nombre: "Tormenta tropical", color: "#3fd0a0" };
-  return { clave: "td", nombre: "Depresión tropical", color: "#3fb6ff" };
+  if (c) return { clave: `h${c}`, nombre: `Huracán categoría ${c}`, color: ["", "#f6d55c", "#ff9845", "#ef4444", "#c6319e", "#976ff7"][c] };
+  if (kt >= 34) return { clave: "ts", nombre: "Tormenta tropical", color: "#22c55e" };
+  return { clave: "td", nombre: "Depresión tropical", color: "#7dd3fc" };
 }
-export const NIVELES = [["td", "Depresión", "#3fb6ff"], ["ts", "Tormenta", "#3fd0a0"], ["h1", "Cat. 1", "#ffd166"], ["h2", "Cat. 2", "#ffb020"], ["h3", "Cat. 3", "#ff7a3c"], ["h4", "Cat. 4", "#ff4d6d"], ["h5", "Cat. 5", "#d94dff"]];
+// Misma paleta que los mapas del TWO de Huracanes Caribe.
+export const NIVELES = [["td", "Depresión", "#7dd3fc"], ["ts", "Tormenta", "#22c55e"], ["h1", "C1", "#f6d55c"], ["h2", "C2", "#ff9845"], ["h3", "C3", "#ef4444"], ["h4", "C4", "#c6319e"], ["h5", "C5", "#976ff7"], ["post", "Postropical", "#ffffff"]];
 
 const fecha = (iso) => { const d = new Date(iso); return `${d.getUTCDate()} ${MESES[d.getUTCMonth()]}`; };
 

@@ -69,3 +69,24 @@ test("combina USGS y EMSC sin duplicar", () => {
   if (!t.renderSituacion({ zonas: [], ciclones: [], invests: [] }).includes("Todo tranquilo")) throw new Error("estado tranquilo");
   console.log("ok tropico");
 }
+
+// Laboratorio Terremotos Caribe: sismogramas y sismología
+{
+  const fs = await import("node:fs");
+  const m = await import("../js/monitores/mseed.js");
+  const b = fs.readFileSync(new URL("./fixtures/dr-sdd-bhz.mseed", import.meta.url));
+  const regs = m.leerMiniSEED(b.buffer.slice(b.byteOffset, b.byteOffset + b.length));
+  if (regs.length !== 12 || regs[0].est !== "SDD" || regs[0].sr !== 40) throw new Error("cabeceras miniSEED");
+  for (const r of regs) if (r.datos.xn !== r.datos[r.datos.length - 1]) throw new Error("Steim2 mal decodificado");
+  const t = m.trazas(regs)[0];
+  if (t.datos.some((v) => Number.isNaN(v))) throw new Error("huecos falsos al unir registros");
+  const s = await import("../js/sismologia.js");
+  const a = s.llegadas(82, 140);
+  if (Math.abs(a.p - 22.3) > 1.5) throw new Error(`P de un sismo profundo: ${a.p}`);
+  if (!s.tipoFalla(90).startsWith("inversa") || !s.tipoFalla(-90).startsWith("normal") || !s.tipoFalla(175).startsWith("de desgarre")) throw new Error("tipo de falla");
+  if (!s.pelota(96, 85, 15).includes("<rect")) throw new Error("mecanismo focal");
+  const tr = await import("../js/monitores/tropico.js");
+  if (tr.claseTW(150, "HU") !== "C5" || tr.claseTW(30, "EX") !== "POST" || tr.claseTW(40, "TS") !== "TS") throw new Error("clases del TWO");
+  if (tr.colorRiesgo(60) !== "#ff9845" || tr.colorRiesgo(70) !== "#ef4444") throw new Error("colores del TWO");
+  console.log("ok sismologia");
+}

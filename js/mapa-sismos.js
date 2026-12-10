@@ -1,4 +1,4 @@
-// Mapa interactivo de sismos (Leaflet + teselas de CARTO/OpenStreetMap).
+// Mapa interactivo de sismos (Leaflet + mapa base propio de Natural Earth).
 import { normalizar, clase, fuentesTexto } from "./monitores/sismos.js";
 import { esc, horaRD, numero } from "./monitores/comun.js";
 
@@ -31,7 +31,7 @@ function dibujar() {
       .bindPopup(() => {
         const otras = s.fuentes.filter((f) => Math.abs(f.mag - s.mag) >= 0.1).map((f) => `${f.catalogo}: M ${numero(f.mag)}`).join(" · ");
         const enlaces = s.fuentes.map((f) => `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.catalogo)} ↗</a>`).join(" · ");
-        return `<strong>M ${numero(s.mag)}</strong>${s.escala ? ` (${esc(s.escala)})` : ""} · ${clase(s.mag)}<br>${esc(s.lugar)}<br>${esc(horaRD(s.tiempo))} (RD y PR)<br>Profundidad: ${numero(s.prof)} km<br>Localizó: ${esc(fuentesTexto(s))}${s.revision ? ` · ${s.revision}` : ""}${otras ? `<br>Magnitud según cada catálogo: ${esc(otras)}` : ""}${s.sentido ? `<br>${s.sentido === 1 ? "Lo sintió 1 persona" : `Lo sintieron ${s.sentido} personas`} (reportes al USGS)` : ""}<br>${enlaces}`;
+        return `<strong>M ${numero(s.mag)}</strong>${s.escala ? ` (${esc(s.escala)})` : ""} · ${clase(s.mag)}<br>${esc(s.lugar)}<br>${esc(horaRD(s.tiempo))} (RD y PR)<br>Profundidad: ${numero(s.prof)} km<br>Localizó: ${esc(fuentesTexto(s))}${s.revision ? ` · ${s.revision}` : ""}${otras ? `<br>Magnitud según cada catálogo: ${esc(otras)}` : ""}${s.sentido ? `<br>${s.sentido === 1 ? "Lo sintió 1 persona" : `Lo sintieron ${s.sentido} personas`} (reportes al USGS)` : ""}<br>${enlaces}<br><button type="button" class="tc__ver" data-analizar="${esc(s.id)}">Analizar este sismo</button>`;
       })
       .addTo(capa);
   }
@@ -73,4 +73,5 @@ export async function iniciarMapa(caja, geojson) {
     });
   }
   dibujar();
+  return mapa;
 }
