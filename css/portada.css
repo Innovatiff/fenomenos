@@ -413,3 +413,7 @@ a.nivel:hover,a.nivel:focus-visible{transform:scale(1.12);box-shadow:0 0 0 2px v
 .ahora__buscar{margin:2.4rem auto 0;max-width:72rem}
 .ahora__buscar .maq-paises__titulo{margin:0 0 1rem;text-align:center}
 .ahora__buscar .maq-paises{justify-content:center}
+
+/* Día sin riesgo destacado: cuadro en blanco (sin número ni color), en todas las zonas. */
+.riesgo-cuadro[data-n="0"] .riesgo-cuadro__num{background:rgba(255,255,255,.06);color:transparent;box-shadow:inset 0 0 0 .1rem rgba(255,255,255,.12)}
+.riesgo-cuadro[data-n="0"] .riesgo-cuadro__nivel{color:var(--text-3)}

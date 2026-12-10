@@ -165,7 +165,7 @@ function renderizar(ul, paises, salaDe) {
   // Una tarjeta por región, del color de su nivel más alto (hoy a 3 días): simple y legible en el teléfono.
   const tipos = TIPOS.filter(([t]) => zonaActual === 'usa' || t !== 'nieve');
   const nivelDe = (id, etiqueta, tipo, f) => {
-    let r = { n: 1 };
+    let r = { n: 0 };  // 0 = sin aviso; en tormentas el nivel 1 (Mínimo) ya es riesgo y cuenta
     for (const p of paises.filter(p => regionDe(p) === id)) {
       const e = (p.diario || {})[tipo]?.[f];
       const v = auto(tipo, e);
@@ -191,7 +191,7 @@ function renderizar(ul, paises, salaDe) {
     bloques = oficialActual.regiones.map(r => ({ titulo: `Niveles de riesgo en ${enRegion(r.region)}`, href: 'fenomenos-usa.html',
       items: [0, 1, 2].map(k => {
         const x = r.dias[k], f = x?.fecha || oficialActual.regiones[0]?.dias[k]?.fecha || DIAS3[k] || '';
-        if (!x) return cuadro('fenomenos-usa.html', rotuloDia(f, k), '–', 'Sin riesgo', 'data-oficial data-n="0"', 'Sin riesgo en las perspectivas del SPC y el WPC');
+        if (!x) return cuadro('fenomenos-usa.html', rotuloDia(f, k), '', 'Sin riesgo', 'data-oficial data-n="0"', 'Sin riesgo en las perspectivas del SPC y el WPC');
         return cuadro('fenomenos-usa.html', rotuloDia(f, k), x.n, x.categoria, `data-oficial style="--oc:${x.color}"`,
           `${x.riesgo} · ${x.categoria} (${x.categoria_en}) ${x.n} de ${x.de} · ${x.centro}`,
           `<span class="riesgo-cuadro__fuente">${ICONO[x.producto]} ${x.centro} ${x.n}/${x.de}</span>`);
@@ -201,16 +201,18 @@ function renderizar(ul, paises, salaDe) {
   } else {
     bloques = regiones.map(([id, etiqueta]) => ({ titulo: `Niveles de riesgo en ${enRegion(etiqueta)}`, href: salaDe({ division: id, zona: id }),
       items: DIAS3.map((f, k) => {
-        let top = { n: 1 };
+        let top = { n: 0 };
         for (const [tipo] of tipos) { const r = nivelDe(id, etiqueta, tipo, f); if (r.n > top.n) top = r; }
-        const por = top.n >= 2 ? `${top.evento}${top.donde ? ` · ${top.donde}` : ''}` : 'Sin riesgos destacados';
+        const por = top.n >= 1 ? `${top.evento}${top.donde ? ` · ${top.donde}` : ''}` : 'Sin riesgos destacados';
+        // Sin riesgo destacado: cuadro en blanco (sin número ni color).
+        if (top.n < 1) return cuadro(salaDe({ division: id, zona: id }), rotuloDia(f, k), '', 'Sin riesgo', 'data-n="0"', por);
         return cuadro(salaDe({ division: id, zona: id }), rotuloDia(f, k), top.n, RIESGO_TXT[top.n], `data-n="${top.n}"`, por,
-          top.n >= 2 ? `<span class="riesgo-cuadro__fuente">${(TIPOS.find(([t]) => t === top.tipo) || [])[1] || ''} ${top.evento}${top.donde ? ` · ${top.donde}` : ''}</span>` : '');
+          top.n >= 1 ? `<span class="riesgo-cuadro__fuente">${(TIPOS.find(([t]) => t === top.tipo) || [])[1] || ''} ${top.evento}${top.donde ? ` · ${top.donde}` : ''}</span>` : '');
       }) }));
     escala = `<span class="riesgo-escala" aria-label="Escala de riesgo de 1 a 6">${[1, 2, 3, 4, 5, 6].map(n => `<span data-n="${n}" title="${n} · ${RIESGO_TXT[n]}">${n}</span>`).join('')}<em>1 mínimo · 6 extremo</em></span>`;
     nota = `${zonaActual === 'usa' ? 'Automático según los modelos (lluvia, calor, frío, nieve y viento)' : 'Perspectivas automáticas del Laboratorio por provincia: tormentas, lluvia (PLS), viento, calor y frío'}. Costas, próximamente. Toca un día para ver el detalle en la sala.`;
   }
-  lista.innerHTML = `<div class="riesgos__cabeza"><p class="ahora__seccion">Riesgo más alto de cada día</p>${escala}</div>
+  lista.innerHTML = `<div class="riesgos__cabeza"><p class="ahora__seccion">Riesgo por región</p>${escala}</div>
     <div class="riesgo-dias">${bloques.map(b => `<section class="riesgo-dia" aria-label="${b.titulo}"><h3 class="riesgo-dia__titulo">${b.titulo}</h3><ul class="riesgo-cuadros">${b.items.join('')}</ul></section>`).join('')}</div>
     <p class="riesgos__nota">${nota}</p>`;
   if (!todos.length) titular.classList.add('ahora__titular--tranquilo');
