@@ -12,6 +12,7 @@
 /datos-lab/datos/* https://150.230.24.24/severe-weather/datos/:splat 200
 /datos-lab/pls/* https://150.230.24.24/severe-weather/pls/:splat 200
 /datos-lab/observaciones/* https://150.230.24.24/severe-weather/observaciones/:splat 200
+/datos-jpl/* https://ssd-api.jpl.nasa.gov/:splat 200
 /datos-lab/series/* https://150.230.24.24/severe-weather/series/:splat 200
 /datos-lab/viento/* https://150.230.24.24/severe-weather/viento/:splat 200
 /datos-lab/calor/* https://150.230.24.24/severe-weather/calor/:splat 200

@@ -1,0 +1,86 @@
+/* Espacio Caribe: selector de ciudad, mapa del cielo, gráficos del Sol y calendario. */
+.espacio__ciudad {
+  position: sticky; top: calc(var(--header-h, 7rem) + .8rem); z-index: 20;
+  display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.2rem;
+  margin-top: 2.4rem; padding: 1.2rem 1.6rem; border: 1px solid #2c3b5d; border-radius: 1.4rem;
+  background: rgba(8, 14, 34, .92); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+}
+.espacio__ciudad label { font-size: 1.2rem; letter-spacing: .1em; text-transform: uppercase; color: #a7b8e2; font-weight: 700; }
+.espacio__ciudad select, .espacio__ubicacion {
+  font: inherit; font-size: 1.5rem; color: #fff; background: #0f1a3a; border: 1px solid #3a4b72; border-radius: 99px; padding: .6rem 1.4rem;
+}
+.espacio__ubicacion { cursor: pointer; color: #ccd2e0; }
+.espacio__ubicacion:hover { border-color: #ffb020; }
+.espacio__indice { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-left: auto; font-size: 1.35rem; }
+.espacio__indice a { color: #b8caff; text-decoration: none; }
+.espacio__indice a:hover { color: #ffd166; }
+.espacio .monitor { scroll-margin-top: calc(var(--header-h, 7rem) + 9rem); }
+
+/* Mapa del cielo */
+.cielo { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 2.4rem; align-items: start; margin: 1.6rem 0 1rem; }
+.cielo__mapa svg { width: 100%; height: auto; display: block; }
+.cielo__horizonte { stroke: #3a4b72; stroke-width: 1.5; }
+.cielo__anillo { fill: none; stroke: rgba(255, 255, 255, .09); stroke-dasharray: 3 5; }
+.cielo__figuras line { stroke: rgba(150, 180, 255, .35); stroke-width: 1; }
+.cielo__punto { fill: #ffd166; font-size: 20px; font-weight: 700; text-anchor: middle; }
+.cielo__nombre { fill: rgba(220, 228, 250, .75); font-size: 14px; pointer-events: none; }
+.cielo__nombre--planeta { fill: #fff; font-size: 16px; font-weight: 700; }
+.cielo__planeta { filter: drop-shadow(0 0 4px rgba(255, 240, 200, .7)); }
+.cielo__obj { cursor: pointer; outline: none; }
+.cielo__obj:focus-visible > circle:first-child, .cielo__obj.is-sel > circle:first-child { stroke: #ffb020; stroke-width: 2; }
+.cielo__lado { display: grid; gap: 1.4rem; }
+.cielo__hora { display: grid; gap: .6rem; font-size: 1.4rem; color: #b9becc; }
+.cielo__hora span { font-size: 1.15rem; letter-spacing: .12em; text-transform: uppercase; color: #a7b8e2; font-weight: 700; }
+.cielo__hora strong { font-size: 2.2rem; color: #fff; }
+.cielo__hora input { width: 100%; accent-color: #ffb020; }
+.cielo__ficha { min-height: 9rem; padding: 1.4rem 1.6rem; border-radius: 1.2rem; background: #0f1a3a; border: 1px solid #2c3b5d; font-size: 1.5rem; line-height: 1.6; color: #e2e8f8; }
+.cielo__ficha p { margin: 0; }
+.cielo__ayuda { color: #8b92aa; }
+.cielo__leer { margin: 0; }
+.cielo__punto-color { display: inline-block; width: 1rem; height: 1rem; border-radius: 50%; background: var(--c); margin-right: .6rem; vertical-align: -1px; }
+.monitor__table tr.is-off td { color: #7d849b; }
+
+/* Clima espacial */
+.sol__escala { border-left: 4px solid var(--c); }
+.sol__nivel { font-size: 1.5rem; font-weight: 600; color: var(--c); margin-left: .4rem; }
+.sol__grafico { width: 100%; height: auto; display: block; margin: .8rem 0 1.6rem; }
+.sol__rejilla { stroke: rgba(255, 255, 255, .08); }
+.sol__rejilla--g1 { stroke: rgba(255, 176, 32, .5); stroke-dasharray: 4 4; }
+.sol__eje { fill: #8b92aa; font-size: 11px; }
+.sol__ahora { stroke: #fff; stroke-dasharray: 2 3; opacity: .6; }
+.sol__linea { fill: none; stroke: #ffd166; stroke-width: 1.6; }
+.monitor__big small { font-size: 1.5rem; color: #a7b8e2; font-weight: 600; }
+
+/* Calendario */
+.cal__calidad { display: inline-block; padding: .1rem 1rem; border-radius: 99px; font-size: 1.25rem; font-weight: 700; color: #0b1631; }
+.cal__calidad--buena { background: #3ddc97; }
+.cal__calidad--regular { background: #ffd166; }
+.cal__calidad--pobre { background: #8b92aa; }
+.cal__lista { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: .8rem; }
+.cal__item { padding: 1.2rem 1.4rem; border-radius: 1rem; background: #0f1a3a; border: 1px solid #2c3b5d; font-size: 1.45rem; line-height: 1.55; color: #e2e8f8; }
+.cal__item.is-off { opacity: .6; }
+.cal__fecha { display: block; font-size: 1.2rem; letter-spacing: .06em; text-transform: uppercase; color: #a7b8e2; font-weight: 700; }
+.cal__vis { font-size: 1.2rem; font-weight: 700; color: #ffd166; margin-left: .4rem; }
+.cal__fases { list-style: none; padding: 0; margin: 1rem 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .8rem; }
+.cal__fases li { display: grid; gap: .2rem; justify-items: start; padding: 1.2rem; border-radius: 1rem; background: #0f1a3a; border: 1px solid #2c3b5d; font-size: 1.35rem; color: #b9becc; }
+.cal__fases strong { color: #fff; font-size: 1.45rem; }
+.cal__icono { width: 2.2rem; height: 2.2rem; border-radius: 50%; background: #2a3150; margin-bottom: .4rem; border: 1px solid #4a5478; }
+.cal__icono--1 { background: linear-gradient(90deg, #2a3150 50%, #f4f1e6 50%); }
+.cal__icono--2 { background: #f4f1e6; }
+.cal__icono--3 { background: linear-gradient(90deg, #f4f1e6 50%, #2a3150 50%); }
+
+/* Mapa orbital */
+.orb__eei { display: grid; place-items: center; }
+.orb__eei span { padding: .2rem .7rem; border-radius: 99px; background: #ffd166; color: #0b1631; font-size: 1.15rem; font-weight: 800; box-shadow: 0 0 1.2rem rgba(255, 209, 102, .7); }
+
+@media (max-width: 860px) {
+  .cielo { grid-template-columns: 1fr; }
+  .espacio__indice { margin-left: 0; width: 100%; }
+}
+@media (max-width: 560px) {
+  .espacio__ciudad { position: static; }
+  .espacio__ciudad select { flex: 1; min-width: 0; }
+  .espacio__indice { display: none; }
+}
+
+.espacio .sala-links .btn { white-space: normal; text-align: center; max-width: 100%; }
