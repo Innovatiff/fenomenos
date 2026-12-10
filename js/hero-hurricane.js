@@ -25,6 +25,15 @@
   // it, like letters pushed by the wind, and settle when it calms down.
   const gustLines = [...document.querySelectorAll('.hero__heading--line, .hero__status, .hero__text')];
   let gust = 0, gusting = false;
+  // How visible the system is right now (it forms, shows its eye and fades out
+  // on a CSS cycle): gusts only blow while it can be seen.
+  const sys = document.querySelector('.fc-sys');
+  const eye = document.querySelector('.fc-eye');
+  const cloud = document.querySelector('.fc-cloud');
+  const visible = () => {
+    const o = (el) => (el ? parseFloat(getComputedStyle(el).opacity) || 0 : 0);
+    return o(sys) * Math.min(1, Math.max(o(eye), o(cloud) / .62));
+  };
   let width = field.clientWidth, height = field.clientHeight;
   const resize = new ResizeObserver(() => {
     width = field.clientWidth;
@@ -54,21 +63,25 @@
     speedTime -= dt;
     if (speedTime <= 0) {
       // Equal-duration slots keep fast-spin selection near 10% of elapsed time.
-      fastSpin = Math.random() < .1;
+      fastSpin = visible() > .6 && Math.random() < .1;
       targetSpeed = fastSpin ? random(240, 360) : random(24, 65);
       speedTime = 10;
     }
     speed += (targetSpeed - speed) * (1 - Math.exp(-dt / (fastSpin ? .8 : 1.4)));
     angle = (angle - speed * dt) % 360;
     spin.style.transform = `rotate(${angle}deg)`;
-    const target = Math.max(0, Math.min(1, (speed - 60) / 220));
-    gust += (target - gust) * (1 - Math.exp(-dt / .5));
-    if (gust > .01) {
+    const vis = visible();
+    const target = vis > .5 ? Math.max(0, Math.min(1, (speed - 60) / 220)) * vis : 0;
+    // Rises quickly with the gust, settles slowly and smoothly afterwards.
+    gust += (target - gust) * (1 - Math.exp(-dt / (target > gust ? .45 : .9)));
+    if (gust > .005) {
       const away = position.x < .5 ? 1 : -1;
       gustLines.forEach((el, i) => {
-        const wob = Math.sin(now / 85 + i * 1.9) * .5 + Math.sin(now / 37 + i) * .25;
-        const dx = away * gust * (5 + 4 * wob);
-        const skew = -away * gust * (5 + 3 * wob);
+        // Slow sway only (no fast shiver): big letters read it as a glitch.
+        const wob = Math.sin(now / 260 + i * 1.9);
+        const big = el.classList.contains('hero__heading--line');
+        const dx = away * gust * (big ? 4 + 2 * wob : 5 + 3 * wob);
+        const skew = -away * gust * (big ? 3.5 + 1.5 * wob : 5 + 2 * wob);
         el.style.transform = `translateX(${dx.toFixed(2)}px) skewX(${skew.toFixed(2)}deg)`;
       });
       gusting = true;
