@@ -67,6 +67,27 @@ function relojes(tz) {
   };
 }
 
+/* Tormentas (v4.1): de las probabilidades por clase del día, la más severa que llega al 5 % (o la más probable). */
+// Sin la clase «Tronadas»: la probabilidad de rayos del bloque (NBM) ya lo dice, y dos «tronadas» con cifras distintas confundían.
+const SEV_ORDEN = ["Severas intensas", "Severas", "Severas aisladas", "Tronadas fuertes"];
+function sevPrincipal(sev) {
+  const c = SEV_ORDEN.find(k => (sev[k] || 0) >= 5);
+  return c ? `${c} ${sev[c]} %` : null;
+}
+// Clases de fuerza del día; si todas son 0 %, una sola línea en lugar de una lista de ceros.
+function fuerzaTxt(dd) {
+  // Solo las clases con señal, la más severa primero (el globo enseña 3: así nunca se corta «Severas intensas»).
+  const filas = SEV_ORDEN.filter(c => (dd.sev[c] || 0) > 0);
+  if (!filas.length) return dd.tron ? "Tronadas comunes, sin señal de tormentas fuertes" : "Sin señal de tormentas fuertes";
+  return filas.map(c => `${c}: ${dd.sev[c]} %`).join("\n");
+}
+function sevDelBloque(dias, ini) {
+  const fecha = v => Date.parse(String(v).replace(/T(\d\d)Z$/, "T$1:00Z"));
+  const t = Date.parse(ini), dd = (dias || []).find(x => t >= fecha(x.desde) && t < fecha(x.hasta));
+  if (!dd?.sev) return "";
+  return "\nFuerza de las tormentas en el día (24 h):\n" + fuerzaTxt(dd);
+}
+
 export function dibujarSerie(caja, serie, id, diario = {}) {
   const dv = serie?.divisiones?.[id];
   if (!serie) { caja.hidden = true; caja.replaceChildren(); return; }   // la serie aún no está publicada: no mostrar nada
@@ -90,7 +111,8 @@ export function dibujarSerie(caja, serie, id, diario = {}) {
 
   const cab = el("div", "serie__cab");
   cab.append(el("h3", "serie__titulo", `Hora a hora · ${dv.nombre}`),
-    el("p", "serie__sub", `Cada 6 horas, próximos 3 días · ${serie.miembros} escenarios de los modelos GEFS, IFS-ENS y AIFS-ENS · hora local (${reloj.sigla()})`));
+    el("p", "serie__sub", `Cada 6 horas, próximos 3 días · ${serie.miembros} escenarios de los modelos GEFS, IFS-ENS y AIFS-ENS · hora local (${reloj.sigla()})`),
+    el("p", "serie__sub-nota", "Probabilidades de sobrepasar el umbral mínimo"));
 
   // Geometría común: columnas de tiempo.
   const W = 960, IZQ = 118, DER = 16, colW = (W - IZQ - DER) / N;
@@ -135,23 +157,26 @@ export function dibujarSerie(caja, serie, id, diario = {}) {
       const a = Math.max(0, col(iso(dd.desde))), b = Math.min(N, col(iso(dd.hasta)));
       if (b <= a) continue;
       const bx = x(a) + 1.5, bw = x(b) - x(a) - 3;
-      const r = s("rect", { x: bx, y: y + 1, width: bw, height: BANDA - 3, rx: 4, fill: dd.n ? RIESGO[dd.n] : "rgba(255,255,255,.07)",
+      const r = s("rect", { x: bx, y: y + 1, width: bw, height: BANDA - 3, rx: 4, fill: dd.n ? RIESGO[dd.n] : dd.tron ? "#d3ebc9" : "rgba(255,255,255,.07)",
         class: "serie__dia-banda" });
-      r.append(s("title", {}, `Riesgo del día (24 h, como el mapa): ${dd.n ? `nivel ${dd.n} · ${RNOMBRE[dd.n]}` : "sin categoría"} · ${diaCorto(new Date(iso(dd.desde)).toISOString())} ${horaCorta(new Date(iso(dd.desde)).toISOString())} → ${diaCorto(new Date(iso(dd.hasta)).toISOString())} ${horaCorta(new Date(iso(dd.hasta)).toISOString())}`));
+      const sevTxt = dd.sev ? "\n" + fuerzaTxt(dd) : "";
+      r.append(s("title", {}, `Riesgo del día (24 h, como el mapa): ${dd.n ? `nivel ${dd.n} · ${RNOMBRE[dd.n]}` : dd.tron ? "Tronadas" : "sin categoría"}${sevTxt ? " · fuerza de las tormentas en el día:" : ""}${sevTxt}\n${diaCorto(new Date(iso(dd.desde)).toISOString())} ${horaCorta(new Date(iso(dd.desde)).toISOString())} → ${diaCorto(new Date(iso(dd.hasta)).toISOString())} ${horaCorta(new Date(iso(dd.hasta)).toISOString())}`));
       fila.append(r);
-      if (bw > 90) fila.append(s("text", { x: bx + 6, y: y + BANDA - 5, class: "serie__dia-banda-txt", fill: dd.n ? RTINTA[dd.n] : "rgba(255,255,255,.45)" },
-        `${dd.etiqueta || diaCorto(new Date(iso(dd.desde)).toISOString())} · ${dd.n ? `nivel ${dd.n} · ${RNOMBRE[dd.n]}` : "sin categoría"}`));
+      const top1 = dd.sev ? sevPrincipal(dd.sev) : null;
+      if (bw > 90) fila.append(s("text", { x: bx + 6, y: y + BANDA - 5, class: "serie__dia-banda-txt", fill: dd.n ? RTINTA[dd.n] : dd.tron ? "#1f3a24" : "rgba(255,255,255,.45)" },
+        `${dd.etiqueta || diaCorto(new Date(iso(dd.desde)).toISOString())} · ${dd.n ? `nivel ${dd.n} · ${RNOMBRE[dd.n]}` : dd.tron ? "Tronadas" : "sin categoría"}${top1 && bw > 220 ? ` · ${top1}` : ""}`));
     }
     const pr = dv[p].p, umb = INFO[p].umbralTxt(dv[p].umbral ?? serie.peligros[p].umbral);
     for (let k = 0; k < N; k++) {
       // Tormentas: el NBM da ventanas de 12 h (00Z–12Z, 12Z–00Z): una sola celda que cubre sus dos bloques.
       const ancho = p === "tormentas" ? ancho12(pasos, pr, k, dv[p].ventana_h) : 1;
-      // Tormentas: la probabilidad de rayos solo es cobertura, así que su color no pasa de amarillo (nivel 2).
-      const fin = pasos[k + ancho - 1], c0 = p === "tormentas" ? (dv[p].n[k] || 0) : clase(pr[k]);
+      const fin = pasos[k + ancho - 1], c0 = clase(pr[k]);   // tormentas también: color por la probabilidad, como los demás
       const pasado = Date.parse(fin) < ahora;
       const c = s("rect", { x: x(k) + 1.5, y: y + BANDA + 1, width: colW * ancho - 3, height: filaH - BANDA - 4, rx: 6, fill: PCOLOR[c0],
         class: "serie__celda" + (pasado ? " es-pasado" : "") });
-      c.append(s("title", {}, `${INFO[p].nombre} · ${diaCorto(inicio(k))}, de ${horaCorta(inicio(k))} a ${horaCorta(fin)}${pr[k] == null ? " · sin dato" : ""}: ${pr[k] ?? 0} % de ${umb}`));
+      // Al pasar el ratón: también la probabilidad de los umbrales más altos (pu), en el mismo punto más afectado.
+      const mas = (dv[p].pu || []).map(u => `\n${u.p[k] ?? 0} % de ${u.u}`).join("") + (p === "tormentas" ? sevDelBloque(diario.tormentas, inicio(k)) : "");
+      c.append(s("title", {}, `${INFO[p].nombre} · ${diaCorto(inicio(k))}, de ${horaCorta(inicio(k))} a ${horaCorta(fin)}${pr[k] == null ? " · sin dato" : ""}:\n${pr[k] ?? 0} % de ${umb}${mas}`));
       fila.append(c);
       if ((pr[k] || 0) >= 10) fila.append(s("text", { x: x(k) + (colW * ancho) / 2, y: y + BANDA + (filaH - BANDA) / 2 + 3, "text-anchor": "middle",
         class: "serie__celda-txt", fill: PTINTA[c0] }, `${pr[k]}%`));
@@ -166,7 +191,7 @@ export function dibujarSerie(caja, serie, id, diario = {}) {
   const leyenda = el("ul", "serie__leyenda");
   leyenda.append(el("li", "serie__leyenda-titulo", "Probabilidad de pasar el umbral mínimo en cada bloque:"));
   PROB_TXT.forEach((t, i) => { const li = el("li"); const m = el("span", "serie__muestra"); m.style.background = PCOLOR[i]; li.append(m, el("span", null, t)); leyenda.append(li); });
-  leyenda.append(el("li", "serie__leyenda-nota", "Cada fila tiene dos partes. Arriba, la banda fina: el nivel de riesgo del día, el mismo del mapa. Debajo, los cuadros de 6 horas: el número es la probabilidad de que pase en ese rato. El color de los cuadros es solo la probabilidad de pasar el umbral mínimo del peligro (por ejemplo, 25 mm en 6 h o 37 km/h), no el nivel de riesgo: el nivel del día combina la probabilidad con la intensidad y el área, así que un cuadro rojo no significa riesgo alto. Además, un escenario que lo supera por la tarde y otro de noche cuentan los dos para el día, pero cada uno solo en su cuadro. Tormentas: verde desde 40 % y amarillo desde 70 %, porque solo dicen cuántas habrá, no qué tan fuertes. Toca un peligro para ver su detalle."));
+  leyenda.append(el("li", "serie__leyenda-nota", "Banda fina: nivel de riesgo del día (el del mapa). Cuadros: probabilidad de pasar el umbral mínimo en esas 6 h (p. ej. 25 mm o 37 km/h); un cuadro rojo no es riesgo alto, porque el nivel también mide intensidad y área. Toca un peligro para ver su detalle."));
 
   // ── 2 · Detalle del peligro elegido: distribución de la intensidad + probabilidad. ──
   const pestanas = el("div", "serie__pestanas"); pestanas.setAttribute("role", "tablist");
@@ -274,7 +299,7 @@ export function dibujarSerie(caja, serie, id, diario = {}) {
     const resumen = el("p", "serie__resumen"); resumen.append(el("strong", null, frase));
     const ayuda = el("p", "serie__ayuda",
       "Cómo leerlo: cada columna es un bloque de 6 horas, entre las dos horas de sus bordes. " +
-      (sel === "tormentas" ? "Tormentas: probabilidad calibrada del NBM (NOAA) de al menos un rayo cerca, en el mismo bloque de 6 horas. Esa probabilidad dice cuántas tormentas habrá, no qué tan fuertes; la intensidad llegará con datos de tormenta severa. " :
+      (sel === "tormentas" ? "Tormentas: probabilidad calibrada del NBM (NOAA) de al menos un rayo cerca, en el mismo bloque de 6 horas. Esa probabilidad dice cuántas tormentas habrá, no qué tan fuertes. La fuerza va en la banda del día: el nivel de tormentas del mapa y, al tocar un cuadro o la banda, la probabilidad de cada clase en la zona (tronadas, tronadas fuertes, severas aisladas, severas y severas intensas). " :
         sel === "lluvia" ? "Lluvia: el total del bloque. " : sel === "viento" ? "Viento: el más fuerte del bloque. " :
         sel === "calor" ? "Temperatura: la más alta del bloque. " : "Temperatura: la más baja del bloque. ") +
       (conQ ? "El punto es la mediana; la caja, la mitad central de los escenarios; la línea vertical, 8 de cada 10. " : "") +
@@ -286,4 +311,46 @@ export function dibujarSerie(caja, serie, id, diario = {}) {
   const marco = el("div", "serie__marco"); marco.append(sev);
   caja.replaceChildren(cab, marco, leyenda, pestanas, detalle);
   pintarDetalle();
+  globo(caja, sev);
+}
+
+/* Globo con estilo para los cuadros de 6 h y las bandas del día (ratón y toque en el teléfono): reemplaza el <title>
+   nativo. Primera línea = encabezado; las líneas «Etiqueta: valor» van en dos columnas. */
+function globo(caja, svg) {
+  caja.style.position = "relative";
+  const g = el("div", "serie__globo"); g.hidden = true; g.setAttribute("role", "tooltip"); caja.append(g);
+  svg.querySelectorAll("title").forEach(t => { t.parentNode.dataset.tip = t.textContent; t.remove(); });
+  let fijo = null;
+  const mostrar = (objetivo, ev) => {
+    const lineas = objetivo.dataset.tip.split("\n").filter(Boolean);
+    const [cab0, ...resto] = lineas; const cab = cab0.replace(/:$/, "");
+    const partes = cab.split(/:\s*(?=\d|nivel|sin)/);
+    // Filas «valor %» como barras compactas; de cada sección solo las 3 primeras (los umbrales más bajos).
+    const barra = (etq, val) => {
+      const f = el("div", "serie__globo-barra"), pct = parseFloat(val) || 0;
+      const pista = el("span", "serie__globo-pista"), relleno = el("i"); relleno.style.width = `${Math.min(100, pct)}%`; pista.append(relleno);
+      f.append(el("span", "serie__globo-etq", etq), pista, el("strong", null, val)); return f;
+    };
+    const cuerpo = []; let enSeccion = 0;
+    for (const l of resto) {
+      const m = l.match(/^(.*?):\s*(\d.*)$/), u = l.match(/^(\d+ %) de (.+)$/);
+      if (m || u) { if (enSeccion++ < 3) cuerpo.push(m ? barra(m[1], m[2]) : barra(u[2], u[1])); }
+      else if (/:$/.test(l)) { enSeccion = 0; cuerpo.push(el("div", "serie__globo-sub", l.replace(/:$/, ""))); }
+      else cuerpo.push(el("div", "serie__globo-txt", l));
+    }
+    g.replaceChildren(el("div", "serie__globo-cab", partes[0]), ...(partes[1] ? [el("div", "serie__globo-dato", partes[1])] : []), ...cuerpo);
+    g.hidden = false;
+    const rc = caja.getBoundingClientRect(), ro = objetivo.getBoundingClientRect();
+    const x = (ev?.clientX ?? ro.left + ro.width / 2) - rc.left, yv = ro.bottom - rc.top + 8;
+    const w = g.offsetWidth;
+    g.style.left = `${Math.max(4, Math.min(x - w / 2, rc.width - w - 4))}px`; g.style.top = `${yv}px`;
+  };
+  svg.addEventListener("pointermove", e => { if (fijo || e.pointerType === "touch") return; const o = e.target.closest("[data-tip]"); if (o) mostrar(o, e); else g.hidden = true; });
+  svg.addEventListener("pointerleave", () => { if (!fijo) g.hidden = true; });
+  svg.addEventListener("click", e => {
+    const o = e.target.closest("[data-tip]");
+    if (!o || fijo === o) { fijo = null; g.hidden = true; return; }
+    fijo = o; mostrar(o, e);
+  });
+  document.addEventListener("click", e => { if (fijo && !svg.contains(e.target)) { fijo = null; g.hidden = true; } });
 }

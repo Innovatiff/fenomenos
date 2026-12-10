@@ -205,9 +205,12 @@
 .serie__acum-num { fill: #8fd3ff; font-size: 10px; font-weight: 700; }
 /* Contornos de riesgo (opcional). Con contornos, las divisiones se apagan para que se lean las zonas. */
 .riesgo__contornos { pointer-events: none; }
-.riesgo__contorno { fill: var(--c); fill-opacity: .55; stroke: var(--c); stroke-width: 1.6; stroke-linejoin: round; filter: brightness(.85); }
-.riesgo__contorno.es-linea { fill-opacity: .18; stroke-width: 2; }
-svg.con-contornos .riesgo__divisiones path { fill-opacity: .35; }
+.riesgo__contorno { fill: none; stroke: var(--c); stroke-width: 1.8; stroke-linejoin: round; filter: brightness(.6) saturate(1.3); }
+.riesgo__contorno.es-linea { stroke-width: 2; }
+.riesgo__contorno-banda { fill: var(--c); fill-opacity: .5; stroke: none; }
+.riesgo__contorno-banda.es-linea { fill-opacity: .35; }
+/* Con contornos: los municipios (o divisiones) con riesgo llevan su color; los demás quedan neutros (nivel 0) y los
+   contornos se dibujan encima como líneas, casi sin relleno, para que se vea el color de cada municipio. */
 .riesgo__toggle { margin-left: auto; }
 .riesgo__toggle[aria-pressed="true"] { background: #8fd3ff; color: #06203a; border-color: #8fd3ff; }
 
@@ -231,8 +234,8 @@ svg.con-contornos .riesgo__divisiones path { fill-opacity: .35; }
 .ficha__subs li span:not(.riesgo__muestra) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .ficha__subs small { opacity: .7; margin-left: auto; white-space: nowrap; }
 .riesgo__mapa { position: relative; }
-.riesgo__salir { position: absolute; top: .6rem; left: .6rem; z-index: 2; padding: .45rem .8rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .35);
-  background: rgba(10, 22, 38, .85); color: #fff; font: inherit; font-size: .85rem; font-weight: 600; cursor: pointer; backdrop-filter: blur(4px); }
+.riesgo__salir { position: absolute; top: 10px; left: 10px; z-index: 2; padding: .7rem 1.4rem; min-height: 38px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .35);
+  background: rgba(10, 22, 38, .85); color: #fff; font: inherit; font-size: 1.4rem; font-weight: 600; cursor: pointer; backdrop-filter: blur(4px); }
 .riesgo__salir:hover, .riesgo__salir:focus-visible { background: #f2c14e; color: #10243a; outline: none; }
 /* Sin el rectángulo de foco del navegador en las formas del zoom: el foco con teclado se marca con el borde. */
 .riesgo__subdiv path:focus, .riesgo__zoom-contexto path:focus { outline: none; }
@@ -250,7 +253,6 @@ svg.con-contornos .riesgo__divisiones path { fill-opacity: .35; }
 .riesgo__fina-halo { stroke: rgba(255, 255, 255, .85); stroke-width: 2.2; }
 .riesgo__fina-borde { stroke: rgba(16, 36, 58, .75); stroke-width: .9; }
 .riesgo__fina-borde.es-seleccionada { stroke: #10243a; stroke-width: 2.4; }
-svg.con-contornos .riesgo__fina path { fill-opacity: .35; }
 .riesgo__svg.es-detalle .riesgo__fina, .riesgo__svg.es-detalle .riesgo__fina-bordes { display: none; }
 .riesgo__divisiones path.tiene-fina { fill-opacity: 0; stroke-opacity: 0; }
 .riesgo__svg.es-cerca .riesgo__divisiones path.tiene-fina { fill-opacity: 1; stroke-opacity: 1; }
@@ -262,3 +264,55 @@ svg.con-contornos .riesgo__fina path { fill-opacity: .35; }
 .riesgo__svg.es-detalle.vecinos-finos .riesgo__fina path:hover { opacity: .85; }
 .riesgo__svg.es-detalle.vecinos-finos .riesgo__fina-bordes path.es-seleccionada { display: none; }
 .riesgo__svg.vecinos-finos .riesgo__zoom-contexto path.tiene-fina { display: none; }
+/* Con contornos, los vecinos no se atenúan: así los colores de las zonas se leen igual que en la leyenda. */
+svg.con-contornos .riesgo__fina path.es-atenuada, svg.con-contornos .riesgo__zoom-contexto path[data-id] { opacity: 1 !important; }
+/* Con contornos, los colores de municipios y divisiones se atenúan para que manden las zonas del cálculo. */
+/* Se aclaran hacia el crema (relleno semitransparente sobre un fondo crema), sin agrisar: el amarillo no vira a verde. */
+svg.con-contornos .riesgo__divisiones path.tiene-fina { fill: #f5f0e6 !important; fill-opacity: 1 !important; opacity: 1 !important; }
+/* municipios con contornos: el JS mezcla su color con el crema (sin transparencia, que se veía gris sobre el agua) */
+svg.con-contornos .riesgo__subdiv path { fill-opacity: .45; }
+svg.con-contornos .riesgo__divisiones path:not(.tiene-fina), svg.con-contornos .riesgo__zoom-contexto path[data-id] { fill-opacity: .55; }
+/* «Solo contornos»: municipios, divisiones y vecinos en crema neutro; el color lo ponen solo los contornos. */
+svg.con-contornos.solo-contornos .riesgo__fina path, svg.con-contornos.solo-contornos .riesgo__subdiv path,
+svg.con-contornos.solo-contornos .riesgo__divisiones path:not(.tiene-fina),
+svg.con-contornos.solo-contornos .riesgo__zoom-contexto path[data-id] { fill: #f5f0e6 !important; stroke: #f5f0e6 !important; fill-opacity: 1; stroke-opacity: 1; }
+svg.con-contornos.solo-contornos .riesgo__subdiv path { stroke: rgba(16, 36, 58, .2) !important; }
+/* Opciones de capas dentro del mapa (arriba a la derecha), como el botón «Mapa completo» a la izquierda. */
+.riesgo__capas { position: absolute; top: 10px; right: 10px; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; z-index: 2; }
+.riesgo__capas .riesgo__peligro { font-size: 1.4rem; padding: .7rem 1.4rem; align-items: center; background: rgba(10, 18, 32, .82); backdrop-filter: blur(4px); }
+.riesgo__capas .riesgo__peligro[aria-pressed="true"] { background: #8fd0ff; color: #0b1626; }
+.riesgo__capas .riesgo__peligro[hidden] { display: none; }
+.riesgo__capas .riesgo__toggle { margin-left: 0; min-height: 38px; border: 1px solid rgba(255,255,255,.35); }
+.riesgo__capas .riesgo__peligro span { font-size: 1.4rem; line-height: 1.2; }
+/* Globo de los cuadros de 6 h y bandas del día. */
+.serie__globo { position: absolute; z-index: 5; width: 24rem; padding: .7rem .9rem; border-radius: .8rem;
+  background: rgba(12, 22, 38, .96); border: 1px solid rgba(255, 255, 255, .14); box-shadow: 0 10px 30px rgba(0, 0, 0, .45);
+  color: #e9eef5; font-size: 1.2rem; line-height: 1.3; pointer-events: none; backdrop-filter: blur(6px); }
+.serie__globo-cab { font-weight: 700; font-size: 1.25rem; color: #fff; margin-bottom: .4rem; }
+.serie__globo-dato { color: #f4c542; font-weight: 600; margin-bottom: .5rem; }
+.serie__globo-sub { margin-top: .5rem; padding-top: .4rem; margin-bottom: .2rem; border-top: 1px solid rgba(255, 255, 255, .12); font-size: 1.05rem;
+  text-transform: uppercase; letter-spacing: .05em; color: rgba(233, 238, 245, .6); }
+.serie__globo-fila { display: flex; justify-content: space-between; gap: 1.2rem; padding: .15rem 0; }
+.serie__globo-fila span { color: rgba(233, 238, 245, .78); }
+.serie__globo-fila strong { font-variant-numeric: tabular-nums; color: #fff; }
+.serie__celda, .serie__dia-banda { cursor: pointer; }
+.serie__globo-barra { display: grid; grid-template-columns: 9.5rem 1fr 3.4rem; align-items: center; gap: .6rem; padding: .12rem 0; }
+.serie__globo-etq { color: rgba(233, 238, 245, .8); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 1.1rem; }
+.serie__globo-pista { height: .6rem; border-radius: 99px; background: rgba(255, 255, 255, .1); overflow: hidden; }
+.serie__globo-pista i { display: block; height: 100%; border-radius: 99px; background: #f4c542; }
+.serie__globo-barra strong { text-align: right; font-variant-numeric: tabular-nums; color: #fff; }
+.serie__sub-nota { margin: .4rem 0 0; font-size: 1.45rem; font-weight: 700; color: #f4c542; }
+.riesgo__contorno.es-tronadas { stroke-width: 2; filter: brightness(.72) saturate(1.6); }
+.serie__globo-txt { color: rgba(233, 238, 245, .85); font-size: 1.15rem; }
+.ficha__cifras-sub { margin: .8rem 0 .2rem; font-size: 1.1rem; text-transform: uppercase; letter-spacing: .05em; color: rgba(233, 238, 245, .6); }
+/* Tormentas · En números: tres columnas compactas. */
+.ficha__tor { display: grid; grid-template-columns: repeat(3, 1fr); gap: .4rem 1.2rem; margin-top: .6rem; }
+.ficha__tor-col { display: flex; flex-direction: column; gap: .35rem; min-width: 0; }
+.ficha__tor-tit { font-size: 1.05rem; text-transform: uppercase; letter-spacing: .05em; color: rgba(233, 238, 245, .55); }
+.ficha__tor-fila { display: grid; grid-template-columns: 1fr auto; align-items: baseline; column-gap: .4rem; font-size: 1.2rem; }
+.ficha__tor-k { color: rgba(233, 238, 245, .85); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ficha__tor-fila strong { font-variant-numeric: tabular-nums; }
+.ficha__tor-pista { grid-column: 1 / -1; height: .4rem; border-radius: 99px; background: rgba(255, 255, 255, .1); overflow: hidden; }
+.ficha__tor-pista i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, #f4c542, #f5a046); }
+.ficha__tor-nada { font-size: 1.2rem; color: rgba(233, 238, 245, .5); }
+@media (max-width: 30em) { .ficha__tor { grid-template-columns: 1fr 1fr; } }

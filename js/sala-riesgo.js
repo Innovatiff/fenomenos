@@ -6,7 +6,7 @@
    Laboratorio: lluvia (PLS V0.1) más viento, calor y frío (V0.1-borrador). Tormentas y oleaje aparecen como «pronto» hasta que el Laboratorio
    los publique dentro de cada división como { peligros: { calor: {...}, viento: {...} } }.
    En local se puede apuntar a otra fuente con ?pls_base=outputs/pls-local/ */
-import { cargarSerie, dibujarSerie } from "./sala-serie.js?v=22";
+import { cargarSerie, dibujarSerie } from "./sala-serie.js?v=37";
 const LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname) && new URLSearchParams(location.search).get("pls_base");
 const BASE = LOCAL || "https://150.230.24.24/severe-weather/pls/";
 const DIAS_WEB = 3;
@@ -14,6 +14,14 @@ const MAX_EDAD_H = 36;
 const UMBRAL = 10;   // % del territorio que debe cubrir un nivel (o peor) para pintar la división de ese color
 const NIVELES = ["Sin categoría", "Mínimo", "Leve", "Elevado", "Alto", "Muy alto", "Extremo"];
 const COLOR = ["#f5f0e6", "#7cc47f", "#fcd05a", "#f5a046", "#e0524b", "#c64fae", "#2b2b2b"];
+// Tormentas: «Tronadas» (al menos 10 % de rayos, sin nivel), debajo del Mínimo, como en los mapas en imagen.
+const TRONADAS = "#d3ebc9";
+// Mezcla un color con el crema de «sin categoría» (t = 0 nada, 1 crema).
+function mezclar(hex, t) {
+  if (!t) return hex;
+  const a = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16)), b = [0xf5, 0xf0, 0xe6];
+  return "#" + a.map((v, i) => Math.round(v + (b[i] - v) * t).toString(16).padStart(2, "0")).join("");
+}
 const TEXTO = ["#10243a", "#10243a", "#10243a", "#10243a", "#ffffff", "#ffffff", "#ffffff"];
 
 const PELIGROS = [
@@ -52,7 +60,7 @@ const PAIS = {
   "United States Virgin Islands": "Islas Vírgenes de EE. UU.", "Antigua and Barbuda": "Antigua y Barbuda",
   "Saint Kitts and Nevis": "San Cristóbal y Nieves", "Saint Lucia": "Santa Lucía", "Saint Vincent and the Grenadines": "San Vicente y las Granadinas",
   "Saint Barthelemy": "San Bartolomé", "Saint Martin": "San Martín", "Sint Maarten": "Sint Maarten", "Caribbean Netherlands": "Caribe Neerlandés",
-  Netherlands: "Países Bajos", France: "Francia", "US Naval Base Guantanamo Bay": "Base naval de Guantánamo",
+  Netherlands: "Países Bajos", France: "Francia", Grenada: "Granada", Anguilla: "Anguila", "Curaçao": "Curazao", "US Naval Base Guantanamo Bay": "Base naval de Guantánamo",
   "United States Minor Outlying Islands": "Islas menores de EE. UU.", Belize: "Belice", "Costa Rica": "Costa Rica",
   "El Salvador": "El Salvador", Guatemala: "Guatemala", Honduras: "Honduras", Nicaragua: "Nicaragua", Panama: "Panamá", Mexico: "México",
 };
@@ -123,9 +131,9 @@ function el(tag, cls, text) {
   if (text != null) e.textContent = text;
   return e;
 }
-function chip(n) {
-  const c = el("span", "riesgo__chip", n > 0 ? `${n} · ${NIVELES[n]}` : NIVELES[0]);
-  c.style.background = COLOR[n]; c.style.color = TEXTO[n];
+function chip(n, tron = false) {
+  const c = el("span", "riesgo__chip", n > 0 ? `${n} · ${NIVELES[n]}` : tron ? "Tronadas" : NIVELES[0]);
+  c.style.background = n || !tron ? COLOR[n] : TRONADAS; c.style.color = TEXTO[n];
   return c;
 }
 function muestra(n) { const s = el("span", "riesgo__muestra"); s.style.background = COLOR[n]; return s; }
@@ -153,7 +161,7 @@ async function edicion(base) {
 }
 
 async function cargar(sala) {
-  const geo = await json(`data/pls-geo-${sala}.json?v=4`);
+  const geo = await json(`data/pls-geo-${sala}.json?v=5`);
   let datos = null, aviso = null;
   const fuentes = [["lluvia", BASE], ...OTROS.map(id => [id, `${RAIZ}${id}/`])];
   const leidas = await Promise.all(fuentes.map(([id, base]) => edicion(base).then(r => ({ id, ...r })).catch(e => {
@@ -239,12 +247,21 @@ function montar(root, { geo, datos, aviso }) {
     const ids = peligroSel === "todos" ? Object.keys(datos.contornos) : [peligroSel];
     for (const pid of ids) {
       const c = datos.contornos[pid]?.[String(diaSel)]; if (!c) continue;
-      for (const k of Object.keys(c).map(Number).sort((a, b) => a - b)) {
+      // Las zonas están anidadas (la de nivel 3 cae dentro de la de 2…): cada relleno cubre solo su franja (la zona
+      // menos la del nivel siguiente, con evenodd) para que los colores no se mezclen; las líneas van aparte.
+      // La clave 0 es la zona de tronadas (tormentas): solo con el peligro Tormentas elegido.
+      const ks = Object.keys(c).map(Number).filter(k => k > 0 || peligroSel === "tormentas").sort((a, b) => a - b);
+      ks.forEach((k, i) => {
+        const banda = document.createElementNS(SVG, "path");
+        banda.setAttribute("d", c[String(k)] + (ks[i + 1] != null ? c[String(ks[i + 1])] : ""));
+        banda.setAttribute("fill-rule", "evenodd");
+        banda.setAttribute("class", "riesgo__contorno-banda" + (peligroSel === "todos" ? " es-linea" : ""));
+        banda.style.setProperty("--c", k ? COLOR[k] : TRONADAS);
         const p = document.createElementNS(SVG, "path"); p.setAttribute("d", c[String(k)]);
         p.setAttribute("class", "riesgo__contorno" + (peligroSel === "todos" ? " es-linea" : ""));
-        p.style.setProperty("--c", COLOR[k]); p.dataset.n = String(k);
-        capaContornos.append(p);
-      }
+        p.style.setProperty("--c", k ? COLOR[k] : TRONADAS); p.dataset.n = String(k);
+        capaContornos.append(banda, p);
+      });
     }
   }
   const mapa = el("figure", "riesgo__mapa");
@@ -258,7 +275,11 @@ function montar(root, { geo, datos, aviso }) {
   const peligrosBar = el("div", "riesgo__peligros"); peligrosBar.setAttribute("role", "group"); peligrosBar.setAttribute("aria-label", "Peligro");
   const dias = el("div", "riesgo__dias"); dias.setAttribute("role", "group"); dias.setAttribute("aria-label", "Día");
   const leyenda = el("ul", "riesgo__leyenda");
-  NIVELES.forEach((n, i) => { const li = el("li"); li.append(muestra(i), el("span", null, n)); leyenda.append(li); });
+  NIVELES.forEach((n, i) => {
+    const li = el("li"); li.append(muestra(i), el("span", null, n)); leyenda.append(li);
+    if (i === 0) { const lt = el("li", "riesgo__leyenda-tronadas"); const m = el("span", "riesgo__muestra"); m.style.background = TRONADAS;
+      lt.append(m, el("span", null, "Tronadas (≥ 10 % de rayos)")); lt.hidden = true; leyenda.append(lt); }
+  });
   const notaLeyenda = el("li", "riesgo__leyenda-nota",
     `Cada ${singular} se pinta con el nivel más alto que cubre más del ${UMBRAL} % de su territorio o al menos unos 2.500 km² (así cuentan las lluvias y vientos localizados).`);
   leyenda.append(notaLeyenda);
@@ -270,6 +291,9 @@ function montar(root, { geo, datos, aviso }) {
 
   const crudo = (id, d = diaSel) => (datos && d ? datos.dias[String(d)].divisiones[id] : null);
   /* {id del peligro, registro, nivel visible} para la división: el del peligro elegido o el peor de todos. */
+  // Tronadas (solo con el peligro Tormentas elegido): división sin nivel pero con tronadas.
+  const tronDiv = (id, d = diaSel) => peligroSel === "tormentas" && !!peligrosDe(crudo(id, d)).tormentas?.tronadas;
+  const tinte = (n, tron) => (n ? COLOR[n] : tron ? TRONADAS : COLOR[0]);
   function registro(id, d = diaSel) {
     const ps = peligrosDe(crudo(id, d));
     if (peligroSel === "todos") return peor(ps) || { id: null, x: null, v: { n: 0, pct: 0 } };
@@ -283,18 +307,29 @@ function montar(root, { geo, datos, aviso }) {
   const tieneSub = id => !!CON_SUB[geo.sala]?.(id);
   const iso = id => id.split("-")[0];
   const paisZoom = id => (formas.has(id) && !tieneSub(id) && ZOOM_PAIS.has(iso(id)) ? iso(id) : null);
-  const grupoDe = id => (!id ? null : tieneSub(id) ? id : paisZoom(id) ? `pais-${paisZoom(id)}` : null);
+  // Islas pequeñas: acercamiento a la isla o al país (con sus parroquias o distritos de siempre, sin capa de detalle).
+  // Guadalupe/Martinica y Bonaire/Saba/San Eustaquio están lejos entre sí: ahí se acerca solo a la isla tocada.
+  const isoBase = id => iso(id).replace(/\+.*$/, "");
+  const islaZoom = id => (formas.has(id) && !tieneSub(id) && !paisZoom(id) && !["USG", "UMI"].includes(isoBase(id)) ? isoBase(id) : null);
+  const ISLA_SOLA = new Set(["FRA", "NLD"]);
+  const grupoDe = id => (!id ? null : tieneSub(id) ? id : paisZoom(id) ? `pais-${paisZoom(id)}`
+    : islaZoom(id) ? `isla-${ISLA_SOLA.has(islaZoom(id)) ? id : islaZoom(id)}` : null);
   function cajaDe(id) {
     if (!id) return completo;
     let cajas;
     if (tieneSub(id)) cajas = [formas.get(id).p.getBBox()];
     else if (paisZoom(id)) cajas = [...formas.keys()].filter(k => iso(k) === paisZoom(id)).map(k => formas.get(k).p.getBBox());
+    else if (islaZoom(id)) cajas = (ISLA_SOLA.has(islaZoom(id)) ? [id] : [...formas.keys()].filter(k => isoBase(k) === islaZoom(id))).map(k => formas.get(k).p.getBBox());
     else return completo;
     let x0 = Math.min(...cajas.map(b => b.x)), y0 = Math.min(...cajas.map(b => b.y));
     let x1 = Math.max(...cajas.map(b => b.x + b.width)), y1 = Math.max(...cajas.map(b => b.y + b.height));
     const pad = 0.08 * Math.max(x1 - x0, y1 - y0, 60);
     x0 -= pad; y0 -= pad; x1 += pad; y1 += pad;
     // Misma proporción que el mapa, para que llene el recuadro sin deformarse.
+    // Un mínimo de recuadro: en las islas diminutas se ve la isla entera con algo de mar y vecinas alrededor.
+    const MIN = 0.045 * geo.ancho;
+    if (x1 - x0 < MIN) { const c = (x0 + x1) / 2; x0 = c - MIN / 2; x1 = c + MIN / 2; }
+    if (y1 - y0 < MIN) { const c = (y0 + y1) / 2; y0 = c - MIN / 2; y1 = c + MIN / 2; }
     const r = geo.ancho / geo.alto; let w = x1 - x0, h = y1 - y0;
     if (w / h < r) { const nw = h * r; x0 -= (nw - w) / 2; w = nw; } else { const nh = w / r; y0 -= (nh - h) / 2; h = nh; }
     return [x0, y0, w, h];
@@ -314,9 +349,16 @@ function montar(root, { geo, datos, aviso }) {
 
   // ── Subdivisiones (municipios / zonas del NWS) ──
   const subGeo = new Map(), subNiv = new Map();
-  const cargarSubGeo = id => (subGeo.has(id) ? subGeo.get(id) : (subGeo.set(id, json(`data/subdiv/${geo.sala}/${id}.json?v=3`).catch(() => null)), subGeo.get(id)));
+  const cargarSubGeo = id => (subGeo.has(id) ? subGeo.get(id) : (subGeo.set(id, json(`data/subdiv/${geo.sala}/${id}.json?v=6`).catch(() => null)), subGeo.get(id)));
   const cargarSubNiv = pid => (subNiv.has(pid) ? subNiv.get(pid) : (subNiv.set(pid, json(datos.bases[pid] + "subdivisiones.json", { cache: "no-cache" })
-    .then(x => x.salas?.[geo.sala]?.dias || {}).catch(() => null)), subNiv.get(pid)));
+    .then(x => { const sa = x.salas?.[geo.sala]; if (sa?.tronadas) tronSub.set(pid, sa.tronadas); return sa?.dias || {}; }).catch(() => null)), subNiv.get(pid)));
+  const tronSub = new Map();
+  // Tronadas de una subdivisión: de subdivisiones.json si las trae; si no, las de su estado o división.
+  const tronDe = (sid, d = diaSel, estado = null) => {
+    if (peligroSel !== "tormentas") return false;
+    const t = tronSub.get("tormentas");
+    return t ? !!t[String(d)]?.[sid] : estado ? tronDiv(estado, d) : false;
+  };
   const listos = { geo: new Map(), niv: new Map() };
   // estado: si un peligro aún no trae datos por subdivisión, la subdivisión toma el nivel de su estado o división.
   function nivelSub(sid, d = diaSel, estado = null) {
@@ -344,6 +386,10 @@ function montar(root, { geo, datos, aviso }) {
       g.contexto.forEach(c => {
         const p = document.createElementNS(SVG, "path"); p.setAttribute("d", typeof c === "string" ? c : c.d);
         if (c.id && formas.has(c.id)) { p.dataset.id = c.id; p.setAttribute("role", "button"); p.setAttribute("aria-label", formas.get(c.id).dv.nombre); }
+        if (c.miembros) {                       // isla pequeña vecina: una pieza; nombre de la isla o del país
+          p.dataset.miembros = c.miembros.join(" "); p.dataset.isla = "1";
+          const dv = formas.get(c.id)?.dv; if (dv) p.setAttribute("aria-label", c.miembros.length > 1 ? PAIS[dv.pais] || dv.pais : dv.nombre);
+        }
         zoomCtx.append(p);
       });
       g.subdivisiones.forEach(sd => {
@@ -361,11 +407,23 @@ function montar(root, { geo, datos, aviso }) {
     svg.classList.toggle("vecinos-finos", finos);
     if (finos) { const conFina = new Set(fina.municipios.map(m => m.e)); [...zoomCtx.children].forEach(p => p.classList.toggle("tiene-fina", conFina.has(p.dataset.id))); }
     // Vecinos con su propio nivel (estados, provincias o departamentos de la sala); fuera de la sala, gris.
-    [...zoomCtx.children].forEach(p => { if (p.dataset.id) p.style.fill = COLOR[registro(p.dataset.id).v.n]; });
+    [...zoomCtx.children].forEach(p => {
+      if (p.dataset.miembros) p.dataset.id = p.dataset.miembros.split(" ").filter(m => formas.has(m)).reduce((a, m) => (registro(m).v.n > registro(a).v.n ? m : a));
+      if (p.dataset.id) p.style.fill = tinte(registro(p.dataset.id).v.n, tronDiv(p.dataset.id));
+    });
     const porPais = !tieneSub(selec);
+    // Isla pequeña: una sola pieza con el peor nivel de sus parroquias; tocarla abre la ficha de esa parroquia.
+    if (g.miembros) {
+      const peor1 = g.miembros.filter(m => formas.has(m)).reduce((a, m) => (registro(m).v.n > registro(a).v.n ? m : a), selec);
+      [...capaSub.children].forEach(p => {
+        p.style.fill = tinte(registro(peor1).v.n, tronDiv(peor1)); p.dataset.id = peor1; p.dataset.isla = "1";
+        const dv = formas.get(peor1).dv; p.setAttribute("aria-label", g.miembros.length > 1 ? PAIS[dv.pais] || dv.pais : dv.nombre);
+      });
+      return;
+    }
     [...capaSub.children].forEach(p => {
       const n = porPais ? registro(p.dataset.sub).v.n : nivelSub(p.dataset.sub, diaSel, selec).n;
-      p.style.fill = COLOR[n];
+      p.style.fill = tinte(n, porPais ? tronDiv(p.dataset.sub) : tronDe(p.dataset.sub, diaSel, selec));
       p.classList.toggle("es-seleccionada", porPais && p.dataset.sub === selec);
     });
     if (porPais) { const sel = capaSub.querySelector(".es-seleccionada"); if (sel) capaSub.append(sel); }
@@ -373,7 +431,15 @@ function montar(root, { geo, datos, aviso }) {
 
   function pintarFina() {
     if (!fina) return;
-    [...capaFina.children].forEach(p => { p.style.fill = p.style.stroke = COLOR[nivelSub(p.dataset.sub, diaSel, p.dataset.e).n]; p.classList.toggle("es-atenuada", selec != null && p.dataset.e !== selec); });
+    // Sin transparencias: los polígonos de municipio cubren lagunas y franjas de costa, y con opacidad se veían grises
+    // sobre el mar. Aclarar = mezclar con el crema (contornos encendidos o estado vecino del seleccionado).
+    const zoomFino = svg.classList.contains("vecinos-finos");
+    [...capaFina.children].forEach(p => {
+      const vecino = selec != null && p.dataset.e !== selec;
+      const t = conContornos ? .55 : vecino && zoomFino ? .4 : 0;
+      p.style.fill = p.style.stroke = mezclar(tinte(nivelSub(p.dataset.sub, diaSel, p.dataset.e).n, tronDe(p.dataset.sub, diaSel, p.dataset.e)), t);
+      p.classList.toggle("es-atenuada", vecino && !zoomFino);
+    });
     [...capaFinaBordes.children].forEach(p => p.dataset.e && p.classList.toggle("es-seleccionada", p.dataset.e === selec));
   }
   async function cargarFina() {
@@ -403,11 +469,12 @@ function montar(root, { geo, datos, aviso }) {
     pintarFina();
     if (zoomDe !== grupoDe(selec)) { zoomDe = grupoDe(selec); animar(cajaDe(zoomDe ? selec : null)); }
     svg.classList.toggle("es-cerca", !!zoomDe);
+    leyenda.querySelector(".riesgo__leyenda-tronadas").hidden = peligroSel !== "tormentas";
     salir.hidden = !selec;
     formas.forEach(({ dv, p }, id) => {
       const { id: pid, v } = registro(id);
       // Con subdivisiones a la vista, la división de fondo queda neutra: los huecos no deben parecer un nivel.
-      p.style.fill = COLOR[v.n];
+      p.style.fill = tinte(v.n, tronDiv(id));
       p.classList.toggle("es-atenuada", selec != null && selec !== id);
       p.classList.toggle("es-seleccionada", selec === id);
       p.setAttribute("aria-label", `${dv.nombre}, ${PAIS[dv.pais] || dv.pais}: ${NIVELES[v.n]}` +
@@ -442,7 +509,8 @@ function montar(root, { geo, datos, aviso }) {
       const todosDias = Object.keys(datos?.dias || {}).map(Number).sort((a, b) => a - b);
       for (const pid of datos?.peligros || []) diario[pid] = todosDias.map(d => {
         const w = datos.ventanas[pid]?.[d]; if (!w) return null;
-        return { desde: w.desde, hasta: w.hasta, n: visible(peligrosDe(crudo(id, d))[pid] || null).n,
+        const x = peligrosDe(crudo(id, d))[pid] || null;
+        return { desde: w.desde, hasta: w.hasta, n: visible(x).n, ...(pid === "tormentas" && x?.prob ? { sev: x.prob, tron: !!x.tronadas } : {}),
                  etiqueta: dia(datos.dias[String(d)].valida_desde) };   // el mismo nombre de día que los botones del mapa
       }).filter(Boolean);
       cargarSerie(`${SERIE_BASE}${geo.sala}.json`).then(serie => { if (selec === id) dibujarSerie(serieBox, serie, id, diario); });
@@ -478,6 +546,19 @@ function montar(root, { geo, datos, aviso }) {
       });
       box.append(ul);
     }
+    // Tormentas: las divisiones sin nivel pero con tronadas, en una línea (como en el mapa, en verde claro).
+    const conTron = peligroSel === "tormentas" ? todas.filter(f => f.v.n === 0 && tronDiv(f.dv.id)).sort((a, b) => a.dv.nombre.localeCompare(b.dv.nombre, "es")) : [];
+    if (conTron.length) {
+      const p = el("p", "riesgo__puntuales");
+      const m = el("span", "riesgo__muestra"); m.style.background = TRONADAS;
+      p.append(m, el("strong", null, " Tronadas (sin nivel): "));
+      conTron.forEach(({ dv }, i) => {
+        const b = el("button", "riesgo__enlace", dv.nombre); b.type = "button";
+        b.addEventListener("click", () => seleccionar(dv.id));
+        p.append(b, i < conTron.length - 1 ? ", " : ".");
+      });
+      box.append(p);
+    }
     if (puntuales.length) {
       const p = el("p", "riesgo__puntuales");
       p.append(el("strong", null, "Puntual (menos del 10 %): "));
@@ -496,11 +577,11 @@ function montar(root, { geo, datos, aviso }) {
   const ICONO = { lluvia: "🌧️", calor: "🌡️", frio: "🥶", viento: "💨", tormentas: "⛈️", costa: "🌊" };
 
   /* Barra de probabilidad: etiqueta, barra proporcional y el %. */
-  function barra(lista, etiqueta, valor) {
+  function barra(lista, etiqueta, valor, umbral = true) {
     const li = el("li", "ficha__prob");
     const pista = el("span", "ficha__pista"); const relleno = el("span", "ficha__relleno");
     relleno.style.width = `${Math.max(0, Math.min(100, valor || 0))}%`; pista.append(relleno);
-    li.append(el("span", "ficha__prob-txt", `${etiqueta} o más`), pista, el("strong", null, pct(valor)));
+    li.append(el("span", "ficha__prob-txt", umbral ? `${etiqueta} o más` : etiqueta), pista, el("strong", null, pct(valor)));
     lista.append(li);
   }
   /* Umbrales con probabilidad: los que tienen algo y el primero en 0 %; el resto se resume en una línea. */
@@ -532,7 +613,37 @@ function montar(root, { geo, datos, aviso }) {
     frio: { nombre: "Frío", valor: "mínima más baja esperada", unidad: "°C" },
     tormentas: { nombre: "Tormentas", valor: "", unidad: "" },
   };
+  // Tormentas: rayos del día en grande y, debajo, qué peligros, qué tipo de tormenta y qué fuerza (todo en %).
+  function cifrasTormentas(box, x) {
+    const c = x.cifras || {}, sec = el("section", "ficha__cifras");
+    sec.append(el("h4", "ficha__cifras-titulo", `${ICONO.tormentas} Tormentas`));
+    if (c.p_tronadas != null) {
+      const g = el("p", "ficha__grande"); g.append(el("strong", null, `${c.p_tronadas} %`), el("span", null, "probabilidad de rayos en el día")); sec.append(g);
+    }
+    // Tres columnas compactas (peligros · tipo · fuerza): nombre corto, barra fina y %, sin filas en 0 %.
+    const p = x.prob || {};
+    const grupos = [
+      ["Peligros", [["Viento dañino", c.p_viento], ["Granizo", c.p_granizo], ["Tornado", c.p_tornado]]],
+      ["Tipo", [["Pulso", c.p_pulsos], ["Organizadas", c.p_organizado], ["Supercélulas", c.p_supercelular]]],
+      ["Fuerza", [["Fuertes", p["Tronadas fuertes"]], ["Sev. aisladas", p["Severas aisladas"]], ["Severas", p["Severas"]], ["Sev. intensas", p["Severas intensas"]]]],
+    ];
+    const rejilla = el("div", "ficha__tor");
+    grupos.forEach(([titulo, filas]) => {
+      const col = el("div", "ficha__tor-col"); col.append(el("span", "ficha__tor-tit", titulo));
+      const con = filas.filter(([, v]) => v > 0);
+      if (!con.length) col.append(el("span", "ficha__tor-nada", "0 %"));
+      con.forEach(([k, v]) => {
+        const f = el("div", "ficha__tor-fila"), pista = el("span", "ficha__tor-pista"), r = el("i");
+        r.style.width = `${Math.min(100, v)}%`; pista.append(r);
+        f.append(el("span", "ficha__tor-k", k), el("strong", null, `${v} %`), pista); col.append(f);
+      });
+      rejilla.append(col);
+    });
+    sec.append(rejilla);
+    box.append(sec);
+  }
   function cifrasOtro(box, pid, x) {
+    if (pid === "tormentas" && x) return cifrasTormentas(box, x);
     const t = CIFRAS[pid]; if (!t || !x) return;
     const sec = el("section", "ficha__cifras");
     sec.append(el("h4", "ficha__cifras-titulo", `${ICONO[pid]} ${t.nombre}`));
@@ -589,10 +700,11 @@ function montar(root, { geo, datos, aviso }) {
     PELIGROS.forEach(pl => {
       if (!disponibles.has(pl.id)) { pronto.push(pl.nombre.toLowerCase()); return; }
       const y = ps[pl.id]; const w = visible(y);
-      const li = el("li", "ficha__pp" + (w.n ? " es-activo" : ""));
-      li.style.setProperty("--nivel", COLOR[w.n]);
+      const tron = pl.id === "tormentas" && !w.n && !!y?.tronadas;   // sin nivel, pero con tronadas (≥ 10 % de rayos)
+      const li = el("li", "ficha__pp" + (w.n || tron ? " es-activo" : ""));
+      li.style.setProperty("--nivel", w.n || !tron ? COLOR[w.n] : TRONADAS);
       li.append(el("span", "ficha__pp-icono", ICONO[pl.id] || "⚠️"), el("span", "ficha__pp-nombre", pl.corto),
-        el("span", "ficha__pp-nivel", w.n ? `${w.n} · ${NIVELES[w.n]}` : "Nada"));
+        el("span", "ficha__pp-nivel", w.n ? `${w.n} · ${NIVELES[w.n]}` : tron ? "Tronadas" : "Sin nivel"));
       if (y?.n > w.n) li.append(el("span", "ficha__pp-puntual", `puntual: ${NIVELES[y.n]}`));
       mosaico.append(li);
     });
@@ -614,7 +726,7 @@ function montar(root, { geo, datos, aviso }) {
       const li = el("li"); const b = el("button", "ficha__dia"); b.type = "button";
       b.style.setProperty("--nivel", COLOR[n]); b.style.setProperty("--tinta", TEXTO[n]);
       b.setAttribute("aria-pressed", String(d === diaSel));
-      b.append(el("span", "ficha__dia-fecha", d === 1 ? "Hoy" : dia(datos.dias[String(d)].valida_desde)), el("strong", null, n ? NIVELES[n] : "Nada"));
+      b.append(el("span", "ficha__dia-fecha", d === 1 ? "Hoy" : dia(datos.dias[String(d)].valida_desde)), el("strong", null, n ? NIVELES[n] : "Sin nivel"));
       b.title = `Día ${d} · ${dia(datos.dias[String(d)].valida_desde)}`;
       b.addEventListener("click", () => { diaSel = d; pintar(); });
       li.append(b); evol.append(li);
@@ -658,8 +770,18 @@ function montar(root, { geo, datos, aviso }) {
     const t = el("button", "riesgo__peligro riesgo__toggle"); t.type = "button"; t.setAttribute("aria-pressed", "false");
     t.title = "Dibuja encima del mapa las zonas de cada nivel tal como salen del cálculo";
     t.append(el("span", null, "Contornos"));
-    t.addEventListener("click", () => { conContornos = !conContornos; t.setAttribute("aria-pressed", String(conContornos)); pintarContornos(); });
-    peligrosBar.append(t);
+    // Con contornos, un segundo botón quita los colores de municipios y divisiones de debajo (solo contornos).
+    const sinFondo = el("button", "riesgo__peligro riesgo__toggle"); sinFondo.type = "button"; sinFondo.setAttribute("aria-pressed", "false");
+    sinFondo.title = "Muestra solo los contornos, sin los colores de municipios y divisiones debajo"; sinFondo.hidden = true;
+    sinFondo.append(el("span", null, "Solo contornos"));
+    sinFondo.addEventListener("click", () => { const v = sinFondo.getAttribute("aria-pressed") !== "true"; sinFondo.setAttribute("aria-pressed", String(v)); svg.classList.toggle("solo-contornos", v); });
+    t.addEventListener("click", () => {
+      conContornos = !conContornos; t.setAttribute("aria-pressed", String(conContornos)); sinFondo.hidden = !conContornos;
+      if (!conContornos) { sinFondo.setAttribute("aria-pressed", "false"); svg.classList.remove("solo-contornos"); }
+      pintarContornos(); pintarFina();
+    });
+    const capas = el("div", "riesgo__capas"); capas.setAttribute("role", "group"); capas.setAttribute("aria-label", "Capas del mapa");
+    capas.append(t, sinFondo); mapa.append(capas);
   }
   listaDias.forEach(d => {
     const b = el("button", "riesgo__dia"); b.type = "button"; b.dataset.dia = String(d);
@@ -675,7 +797,7 @@ function montar(root, { geo, datos, aviso }) {
     const { dv } = formas.get(id); const { id: pid, x, v } = registro(id);
     const extra = v.n ? ` en ${porc(v.pct)}` + (peligroSel === "todos" && pid ? ` · ${NOMBRE_PELIGRO[pid]}` : "")
       : x?.n ? ` · puntual ${NIVELES[x.n]}` : "";
-    tooltip.replaceChildren(el("strong", null, dv.nombre), el("span", null, ` · ${PAIS[dv.pais] || dv.pais}`), el("br"), chip(v.n),
+    tooltip.replaceChildren(el("strong", null, dv.nombre), el("span", null, ` · ${PAIS[dv.pais] || dv.pais}`), el("br"), chip(v.n, tronDiv(id)),
       ...(extra ? [el("span", "riesgo__tooltip-pct", extra)] : []));
     const r = mapa.getBoundingClientRect();
     tooltip.style.left = `${Math.min(e.clientX - r.left + 14, r.width - 220)}px`;
@@ -687,7 +809,8 @@ function montar(root, { geo, datos, aviso }) {
   zoomCtx.addEventListener("pointermove", e => {
     const id = e.target.dataset?.id; if (!id || !formas.has(id)) { tooltip.hidden = true; return; }
     const { dv } = formas.get(id), { id: pid, v } = registro(id);
-    tooltip.replaceChildren(el("strong", null, dv.nombre), el("span", null, ` · ${PAIS[dv.pais] || dv.pais}`), el("br"), chip(v.n),
+    const isla = e.target.dataset.isla ? e.target.getAttribute("aria-label") : null;
+    tooltip.replaceChildren(el("strong", null, isla || dv.nombre), ...(isla ? [] : [el("span", null, ` · ${PAIS[dv.pais] || dv.pais}`)]), el("br"), chip(v.n, tronDiv(id)),
       ...(v.n && pid && peligroSel === "todos" ? [el("span", "riesgo__tooltip-pct", ` · ${NOMBRE_PELIGRO[pid]}`)] : []));
     const r = mapa.getBoundingClientRect();
     tooltip.style.left = `${Math.min(e.clientX - r.left + 14, r.width - 220)}px`; tooltip.style.top = `${e.clientY - r.top + 14}px`;
@@ -699,7 +822,7 @@ function montar(root, { geo, datos, aviso }) {
     const t = e.target.dataset; if (!t?.sub) { tooltip.hidden = true; return; }
     const { n, pid, pct } = nivelSub(t.sub), dv = formas.get(t.e)?.dv;
     const extra = n ? (pct != null ? ` en ${porc(pct)}` : "") + (pid && peligroSel === "todos" ? ` · ${NOMBRE_PELIGRO[pid]}` : "") : "";
-    tooltip.replaceChildren(el("strong", null, t.n), el("span", null, dv ? ` · ${dv.nombre}` : ""), el("br"), chip(n),
+    tooltip.replaceChildren(el("strong", null, t.n), el("span", null, dv ? ` · ${dv.nombre}` : ""), el("br"), chip(n, tronDe(t.sub, diaSel, t.e)),
       ...(extra ? [el("span", "riesgo__tooltip-pct", extra)] : []));
     const r = mapa.getBoundingClientRect();
     tooltip.style.left = `${Math.min(e.clientX - r.left + 14, r.width - 220)}px`; tooltip.style.top = `${e.clientY - r.top + 14}px`;
@@ -711,7 +834,7 @@ function montar(root, { geo, datos, aviso }) {
   capaSub.addEventListener("pointermove", e => {
     if (e.target.dataset?.id && formas.has(e.target.dataset.id)) {     // país: la provincia, como en el mapa regional
       const id = e.target.dataset.id, { dv } = formas.get(id), { id: pid, v } = registro(id);
-      tooltip.replaceChildren(el("strong", null, dv.nombre), el("br"), chip(v.n),
+      tooltip.replaceChildren(el("strong", null, e.target.dataset.isla ? e.target.getAttribute("aria-label") : dv.nombre), el("br"), chip(v.n, tronDiv(id)),
         ...(v.n && pid && peligroSel === "todos" ? [el("span", "riesgo__tooltip-pct", ` · ${NOMBRE_PELIGRO[pid]}`)] : []));
       const r = mapa.getBoundingClientRect();
       tooltip.style.left = `${Math.min(e.clientX - r.left + 14, r.width - 220)}px`; tooltip.style.top = `${e.clientY - r.top + 14}px`;
@@ -721,7 +844,7 @@ function montar(root, { geo, datos, aviso }) {
     const sd = g?.subdivisiones.find(x => x.id === sid); if (!sd) { tooltip.hidden = true; return; }
     const { n, pid, pct } = nivelSub(sid);
     const extra = n ? (pct != null ? ` en ${porc(pct)}` : "") + (pid && peligroSel === "todos" ? ` · ${NOMBRE_PELIGRO[pid]}` : "") : "";
-    tooltip.replaceChildren(el("strong", null, sd.nombre), el("span", null, ` · ${TIPO_SUB[geo.sala][0]}`), el("br"), chip(n),
+    tooltip.replaceChildren(el("strong", null, sd.nombre), el("span", null, ` · ${TIPO_SUB[geo.sala][0]}`), el("br"), chip(n, tronDe(sid, diaSel, selec)),
       ...(extra ? [el("span", "riesgo__tooltip-pct", extra)] : []));
     const r = mapa.getBoundingClientRect();
     tooltip.style.left = `${Math.min(e.clientX - r.left + 14, r.width - 220)}px`;
