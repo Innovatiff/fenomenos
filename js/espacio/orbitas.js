@@ -3,6 +3,8 @@
 // También lanzamientos cercanos (Florida, Kourou, Texas) y asteroides que se acercan.
 import { ciudad, json, hora, fecha, fechaHora, rumbo, num, esc, falla } from "./comun.js";
 
+const conAnio = (t) => new Intl.DateTimeFormat("es", { day: "numeric", month: "short", year: "numeric", hour: "numeric", minute: "2-digit", hour12: true, timeZone: ciudad().tz }).format(t);
+
 const LEAFLET = "https://unpkg.com/leaflet@1.9.4/dist/";
 const SATJS = "https://unpkg.com/satellite.js@5.0.0/dist/satellite.min.js";
 const RT = 6371, MIN = 60000;
@@ -134,7 +136,7 @@ function actualizarMapa(pie) {
 }
 
 async function bolidos() {
-  const d = await json("/datos-jpl/fireball.api?req-loc=true&limit=800", { guardar: "espacio-bolidos", minutos: 720 });
+  const d = await json("/datos-jpl/fireball.api?req-loc=true", { guardar: "espacio-bolidos-todos", minutos: 720 });
   const i = Object.fromEntries(d.fields.map((f, k) => [f, k]));
   return d.data.map((r) => ({
     t: new Date(r[i.date].replace(" ", "T") + "Z"),
@@ -148,6 +150,10 @@ async function iniciarMapa(caja, c) {
   await cargarLeaflet();
   const L = window.L;
   mapa = L.map(caja.querySelector(".mapa__lienzo"), { zoomSnap: 0.5, minZoom: 2.5, maxZoom: 8, worldCopyJump: false, scrollWheelZoom: false, maxBounds: [[-25, -140], [62, 15]] }).fitBounds([[2, -100], [33, -52]]);
+  const vistaCaribe = () => mapa.fitBounds([[2, -100], [33, -52]]);
+  // Si el contenedor cambia de tamaño (carga tardía, giro del celular), recoloca la vista.
+  let primera = true;
+  new ResizeObserver(() => { mapa.invalidateSize(); if (primera && caja.querySelector(".mapa__lienzo").clientWidth > 0) { primera = false; vistaCaribe(); } }).observe(caja.querySelector(".mapa__lienzo"));
   mapa.createPane("base").style.zIndex = 300;
   mapa.attributionControl.addAttribution("Mapa base: Natural Earth · Órbita: CelesTrak · Bólidos: NASA/JPL CNEOS");
   fetch("/data/mapa-base-atlantico.json").then((r) => r.json()).then((g) => {
@@ -170,12 +176,12 @@ async function iniciarMapa(caja, c) {
   bolidos().then((lista) => {
     for (const b of lista) {
       L.circleMarker([b.lat, b.lon], { radius: Math.max(4, 4 + Math.log10(Math.max(b.e, 0.01)) * 2.2), color: "#1a0b05", weight: 1, fillColor: "#ff7a3c", fillOpacity: 0.85 })
-        .bindPopup(`<strong>Bólido</strong> · ${esc(fechaHora(b.t))}<br>Energía de impacto: ${num(b.e, 2)} kt (miles de toneladas de TNT)${Number.isFinite(b.alt) && b.alt ? `<br>Estalló a ${num(b.alt, 1)} km de altura` : ""}${Number.isFinite(b.v) && b.v ? `<br>Velocidad: ${num(b.v, 1)} km/s` : ""}`).addTo(capas.bolidos);
+        .bindPopup(`<strong>Bólido</strong> · ${esc(conAnio(b.t))}<br>Energía de impacto: ${num(b.e, 2)} kt (miles de toneladas de TNT)${Number.isFinite(b.alt) && b.alt ? `<br>Estalló a ${num(b.alt, 1)} km de altura` : ""}${Number.isFinite(b.v) && b.v ? `<br>Velocidad: ${num(b.v, 1)} km/s` : ""}`).addTo(capas.bolidos);
     }
     const lst = document.querySelector("[data-orb-bolidos]");
     if (lst) {
       const ult = [...lista].sort((a, b) => b.t - a.t).slice(0, 6);
-      lst.innerHTML = ult.length ? `<p class="monitor__note">${lista.length} bólidos registrados por los sensores del gobierno de EE. UU. sobre el Caribe, el golfo y Centroamérica desde 1988 (puntos naranjas en el mapa). Los más recientes:</p><ul class="cal__lista">${ult.map((b) => `<li class="cal__item"><span class="cal__fecha">${esc(fechaHora(b.t))}</span><strong>${num(b.e, 2)} kt</strong> · ${num(Math.abs(b.lat), 1)}° N, ${num(Math.abs(b.lon), 1)}° O${b.alt ? ` · a ${num(b.alt, 1)} km de altura` : ""}</li>`).join("")}</ul>` : "";
+      lst.innerHTML = ult.length ? `<p class="monitor__note">${lista.length} bólidos registrados por los sensores del gobierno de EE. UU. sobre el Caribe, el golfo y Centroamérica desde 1988 (puntos naranjas en el mapa). Los más recientes:</p><ul class="cal__lista">${ult.map((b) => `<li class="cal__item"><span class="cal__fecha">${esc(conAnio(b.t))}</span><strong>${num(b.e, 2)} kt</strong> · ${num(Math.abs(b.lat), 1)}° N, ${num(Math.abs(b.lon), 1)}° O${b.alt ? ` · a ${num(b.alt, 1)} km de altura` : ""}</li>`).join("")}</ul>` : "";
     }
   }).catch(() => {
     const lst = document.querySelector("[data-orb-bolidos]");
@@ -185,7 +191,7 @@ async function iniciarMapa(caja, c) {
     const b = e.target.closest("[data-orb]");
     if (!b) return;
     if (b.dataset.orb === "seguir") { const s = estado(new Date()); if (s) mapa.setView([s.lat, s.lon], 3.5); }
-    if (b.dataset.orb === "caribe") mapa.fitBounds([[2, -100], [33, -52]]);
+    if (b.dataset.orb === "caribe") vistaCaribe();
     if (b.dataset.orb === "bolidos") { const on = mapa.hasLayer(capas.bolidos); on ? mapa.removeLayer(capas.bolidos) : capas.bolidos.addTo(mapa); b.setAttribute("aria-pressed", String(!on)); }
   });
 }
