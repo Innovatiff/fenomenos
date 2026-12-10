@@ -1,5 +1,319 @@
 [
   {
+    "title": "El frente frío 11 ya dejó daños en el norte de Chiapas: 130 viviendas afectadas y el río Pichucalco desbordado",
+    "titleHtml": "El frente frío 11 ya dejó daños en el norte de Chiapas: 130 viviendas afectadas y el río Pichucalco desbordado",
+    "tags": [],
+    "categories": [
+      "Lluvias significativas"
+    ],
+    "tag": "",
+    "excerpt": "Actualización: el frente frío 11 dejó 130 viviendas afectadas, el río Pichucalco desbordado, deslaves y una carretera cerrada en el norte de Chiapas.",
+    "excerptHtml": "Actualización: el frente frío 11 dejó 130 viviendas afectadas, el río Pichucalco desbordado, deslaves y una carretera cerrada en el norte de Chiapas.",
+    "cover": "/img/articulos/4c0ee6252940252d0fb8.jpg",
+    "footer": "Esquema propio de Fenómenos Media de la zona afectada en el norte de Chiapas. No es una imagen de satélite ni la salida de un modelo. Crédito: Fenómenos Media.",
+    "footerHtml": "Esquema propio de Fenómenos Media de la zona afectada en el norte de Chiapas. No es una imagen de satélite ni la salida de un modelo. Crédito: Fenómenos Media.",
+    "author": "División de Análisis Meteorológico de Fenómenos Media",
+    "sources": [
+      "Protección Civil de Chiapas, vía prensa, 9 de diciembre de 2026 (12:30 UTC)",
+      "Servicio Meteorológico Nacional (SMN)",
+      "División de Análisis Meteorológico de Fenómenos Media: expediente FM-0003"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo que cambió al mediodía",
+        "size": "md",
+        "html": "Lo que cambió al mediodía"
+      },
+      {
+        "type": "text",
+        "html": "Hasta la mañana de este miércoles 9 de diciembre, el episodio del frente frío 11 en el sureste de México era un pronóstico con una firma de riesgo. Al mediodía dejó de serlo: Protección Civil de Chiapas, en información reportada por la prensa a las 12:30 UTC, confirmó impactos en el norte del estado. Son 130 viviendas con inundaciones o encharcamientos, en algunos puntos de hasta un metro, repartidas entre Pichucalco, Ixtacomitán e Ixtapangajoya. El río Pichucalco se desbordó. Hubo deslaves, un hundimiento en una carretera principal y refugios abiertos. Esta es la actualización del artículo que publicamos el 7 de diciembre, cuando la División de Análisis Meteorológico de Fenómenos Media firmó nivel Elevado para el norte de Chiapas: el riesgo firmado se materializó."
+      },
+      {
+        "type": "heading",
+        "text": "Los impactos, uno por uno",
+        "size": "md",
+        "html": "Los impactos, uno por uno"
+      },
+      {
+        "type": "text",
+        "html": "El desbordamiento del río Pichucalco es el centro del episodio. Cuando un río de respuesta rápida sale de su cauce, el agua no llega como una crecida lenta que se puede vigilar hora a hora: entra a las zonas bajas cercanas, anega viviendas y corta caminos en poco tiempo. A eso se sumaron deslaves en los tramos Zapata–Catarina y Zapotillo–Ixtacomitán, y un hundimiento en el kilómetro 86+400 de la carretera Pichucalco–Escopetazo, que quedó con cierre total. En materia de refugio, una familia fue trasladada a un refugio en Ixtapangajoya y se abrieron dos refugios temporales en Pichucalco."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/19f1fa29651560261b6b.jpg",
+        "caption": "Impactos confirmados según Protección Civil de Chiapas, reportados por prensa el 9 de diciembre de 2026 y recogidos en el barrido regional del mediodía de Fenómenos Media. Crédito: Fenómenos Media.",
+        "captionHtml": "Impactos confirmados según Protección Civil de Chiapas, reportados por prensa el 9 de diciembre de 2026 y recogidos en el barrido regional del mediodía de Fenómenos Media. Crédito: Fenómenos Media."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué llueve tanto justo ahí",
+        "size": "md",
+        "html": "Por qué llueve tanto justo ahí"
+      },
+      {
+        "type": "text",
+        "html": "La explicación no cambió desde el lunes, pero ahora se puede leer sobre el terreno. Un frente frío es el borde delantero de una masa de aire frío que avanza desde el norte. Cuando ese frente se mueve sobre el golfo de México e interactúa con un canal de baja presión sobre el sureste, se establece un flujo persistente de aire cálido y muy húmedo desde el golfo hacia tierra. Ese aire no avanza libre: se encuentra con las sierras del norte de Chiapas y es obligado a subir. Al subir se enfría, el vapor de agua se condensa y la lluvia se intensifica sobre las laderas y los valles."
+      },
+      {
+        "type": "text",
+        "html": "Por eso los acumulados no se reparten de manera uniforme. Se concentran donde el viento encuentra la montaña, y el agua que cae en esas laderas baja por arroyos y ríos que responden rápido, como el Pichucalco, hacia las planicies. Es la combinación — humedad del golfo, empuje del frente y relieve — la que convierte una jornada de lluvia fuerte en inundaciones, deslaves y cortes de carretera en municipios concretos, mientras otras zonas cercanas reciben mucho menos."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/c2b5c9f93c4cab153047.jpg",
+        "caption": "Esquema propio que ilustra el mecanismo: el aire cálido y húmedo es obligado a ascender por la sierra, se enfría y condensa, y la lluvia se concentra sobre las laderas del norte de Chiapas. Crédito: Fenómenos Media.",
+        "captionHtml": "Esquema propio que ilustra el mecanismo: el aire cálido y húmedo es obligado a ascender por la sierra, se enfría y condensa, y la lluvia se concentra sobre las laderas del norte de Chiapas. Crédito: Fenómenos Media."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que todavía falta por llover",
+        "size": "md",
+        "html": "Lo que todavía falta por llover"
+      },
+      {
+        "type": "text",
+        "html": "El episodio no terminó con los impactos del mediodía. El Servicio Meteorológico Nacional (SMN) mantiene para hoy lluvias de 50 a 75 milímetros en el sur de Veracruz, el noreste de Oaxaca, el noroeste de Chiapas y el oeste y sur de Tabasco. Para el jueves 10 de diciembre, el SMN contempla de 75 a 150 milímetros, sin descartar lluvias torrenciales, en el Norte, la Mezcalapa y De los Bosques, en Chiapas, con el episodio extendiéndose hasta el viernes 11. Dicho en lenguaje claro: sobre suelos ya mojados, ríos ya crecidos y laderas ya inestables, todavía puede caer la lluvia más fuerte del episodio. La vigilancia, por tanto, no baja con la noticia de hoy; sube."
+      },
+      {
+        "type": "heading",
+        "text": "Una discrepancia que esta casa declara",
+        "size": "md",
+        "html": "Una discrepancia que esta casa declara"
+      },
+      {
+        "type": "text",
+        "html": "En Fenómenos Media la firma se cuenta completa. Nuestro gran ensamble — el conjunto combinado de modelos que usa la División — firmó para esta ventana nivel Mínimo por lluvia en el sureste, con valores puntuales bajos para el norte de Chiapas. La División, sin embargo, mantuvo su firma Elevado para el norte chiapaneco, apoyada en el aviso oficial del SMN, y esa firma sigue gobernando este expediente. Los impactos confirmados hoy respaldan esa decisión. También declaramos el límite de nuestro sistema automático: el JSON de riesgo por provincias de nuestro laboratorio sigue sin edición nueva desde el 8 de diciembre a las 08:34 UTC, así que no reflejó esta señal. No unificamos las escalas ni escondemos la diferencia: el lector merece saber qué vio cada herramienta y cuál firma manda, y por qué."
+      },
+      {
+        "type": "heading",
+        "text": "Qué vigilar y cómo cuidarse",
+        "size": "md",
+        "html": "Qué vigilar y cómo cuidarse"
+      },
+      {
+        "type": "text",
+        "html": "Mientras el río Pichucalco siga fuera de su cauce y quede lluvia por caer, la atención debe estar en las zonas bajas cercanas a ríos y arroyos del norte de Chiapas, en los tramos con deslaves y en la carretera Pichucalco–Escopetazo, cerrada en el kilómetro 86+400. Las recomendaciones son las que repiten las autoridades porque son las que salvan vidas: no cruzar corrientes de agua a pie ni en vehículo, porque poca agua en movimiento basta para arrastrar un automóvil; no permanecer en cauces ni en zonas que ya se inundaron, aunque el nivel parezca bajar; atender los avisos de Protección Civil estatal y municipal por encima de cualquier otra fuente; y, si es necesario refugiarse, usar los refugios temporales abiertos en Pichucalco. Quien viva en ladera debe estar atento a ruidos inusuales, grietas nuevas o agua turbia brotando del suelo, señales que pueden anticipar un deslave."
+      },
+      {
+        "type": "text",
+        "html": "Esta noche volveremos a revisar el expediente con la información nueva que llegue. Sigue la cobertura completa de este episodio en fenomenosmedia.org y en la página de Facebook de Fenómenos Media."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "Fuentes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Protección Civil de Chiapas, vía prensa, 9 de diciembre de 2026 (12:30 UTC): 130 viviendas afectadas entre Pichucalco, Ixtacomitán e Ixtapangajoya, desbordamiento del río Pichucalco, deslaves en Zapata–Catarina y Zapotillo–Ixtacomitán, hundimiento y cierre total en el km 86+400 Pichucalco–Escopetazo, una familia a refugio en Ixtapangajoya y dos refugios temporales en Pichucalco.",
+          "Servicio Meteorológico Nacional (SMN): 50 a 75 mm hoy en el sur de Veracruz, noreste de Oaxaca, noroeste de Chiapas y oeste y sur de Tabasco; 75 a 150 mm, sin descartar torrenciales, el 10 de diciembre en Norte, Mezcalapa y De los Bosques (Chiapas), hasta el viernes 11.",
+          "División de Análisis Meteorológico de Fenómenos Media: expediente FM-0003, firma Elevado mantenida para el norte de Chiapas; discrepancia declarada.",
+          "Imágenes: esquemas y diagramas propios de Fenómenos Media; ninguno se presenta como imagen de satélite ni como salida de un modelo."
+        ],
+        "itemsHtml": [
+          "Protección Civil de Chiapas, vía prensa, 9 de diciembre de 2026 (12:30 UTC): 130 viviendas afectadas entre Pichucalco, Ixtacomitán e Ixtapangajoya, desbordamiento del río Pichucalco, deslaves en Zapata–Catarina y Zapotillo–Ixtacomitán, hundimiento y cierre total en el km 86+400 Pichucalco–Escopetazo, una familia a refugio en Ixtapangajoya y dos refugios temporales en Pichucalco.",
+          "Servicio Meteorológico Nacional (SMN): 50 a 75 mm hoy en el sur de Veracruz, noreste de Oaxaca, noroeste de Chiapas y oeste y sur de Tabasco; 75 a 150 mm, sin descartar torrenciales, el 10 de diciembre en Norte, Mezcalapa y De los Bosques (Chiapas), hasta el viernes 11.",
+          "División de Análisis Meteorológico de Fenómenos Media: expediente FM-0003, firma Elevado mantenida para el norte de Chiapas; discrepancia declarada.",
+          "Imágenes: esquemas y diagramas propios de Fenómenos Media; ninguno se presenta como imagen de satélite ni como salida de un modelo."
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-09T20:09:25.088Z",
+    "publishedAt": "2026-12-09T20:09:25.088Z",
+    "updatedAt": "2026-12-09T20:09:25.088Z",
+    "id": "j5hggk6wZb9Ydzv4K8VX",
+    "slug": "el-frente-frio-11-ya-dejo-danos-en-el-norte-de-chiapas-130-viviendas-afectadas-y-el-rio-pichucalco-desbordado"
+  },
+  {
+    "title": "Frente frío: por qué la misma temperatura hace más daño donde la casa no tiene calefacción",
+    "titleHtml": "Frente frío: por qué la misma temperatura hace más daño donde la casa no tiene calefacción",
+    "tags": [],
+    "categories": [
+      "Educación y prevención"
+    ],
+    "tag": "",
+    "excerpt": "El SMN prevé −10 a −5 °C en sierras del norte de México. Qué es un frente frío y por qué el frío golpea más donde casi nadie tiene calefacción.",
+    "excerptHtml": "El SMN prevé −10 a −5 °C en sierras del norte de México. Qué es un frente frío y por qué el frío golpea más donde casi nadie tiene calefacción.",
+    "cover": "/img/articulos/dab7ee220f9ea632830a.jpg",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Barrido regional de Fenómenos Media, mañana del 9 de diciembre de 2026 (División de Análisis Meteorológico): el SMN mantiene como referencia −10 a −5 °C serranos en Sonora, Chihuahua y Durango; la señal automática de frío de Chihuahua (riesgo 3) y Sonora (2) correspondía a la ventana del 8–9 de diciembre y no se renovó para el 9–10; la escala de riesgo de frío de la casa sigue en borrador, sin aprobar — por eso no se firma nivel nuevo en este artículo.",
+      "Servicio Meteorológico Nacional (SMN, México): frente frío 11 estacionario sobre el sureste y valores mínimos serranos citados, como referencia secundaria en el barrido del 9 de diciembre de 2026.",
+      "INEGI, Encuesta Nacional sobre Consumo de Energéticos en Viviendas Particulares (ENCEVI 2018): a nivel nacional, solo el 6,3 % de las viviendas usa equipo de calefacción.",
+      "Sección de prevención: conocimiento general de seguridad ante frío del National Weather Service (NWS/NOAA) y de las guías públicas de protección civil de la región, presentado como contexto general, no como aviso vigente para una localidad específica.",
+      "Imágenes: tres gráficos propios de Fenómenos Media (esquema del frente, corte vertical y gráfico ENCEVI). Ninguno es salida de un modelo."
+    ],
+    "createdAt": "2026-12-09T15:45:02.550Z",
+    "footerHtml": "Pie de portada: Esquema propio de Fenómenos Media (no es salida de un modelo). El rango de −10 a −5 °C corresponde a los valores serranos que el Servicio Meteorológico Nacional (SMN) mantiene como referencia para Sonora, Chihuahua y Durango en estos días. Crédito: Fenómenos Media / SMN.",
+    "footer": "Pie de portada: Esquema propio de Fenómenos Media (no es salida de un modelo). El rango de −10 a −5 °C corresponde a los valores serranos que el Servicio Meteorológico Nacional (SMN) mantiene como referencia para Sonora, Chihuahua y Durango en estos días. Crédito: Fenómenos Media / SMN.",
+    "publishedAt": "2026-12-09T15:49:39.630Z",
+    "sections": [
+      {
+        "type": "heading",
+        "text": "El contexto de esta semana",
+        "size": "md",
+        "html": "<b>El contexto de esta semana</b>"
+      },
+      {
+        "type": "text",
+        "html": "El invierno ya se asomó al norte de México. En su barrido de esta mañana, nuestra División de Análisis Meteorológico registró que el Servicio Meteorológico Nacional (SMN) mantiene como referencia temperaturas de −10 a −5 °C en las zonas serranas de Sonora, Chihuahua y Durango, mientras el frente frío 11 sigue estacionario sobre el sureste del país, alimentando las lluvias de las que ya hemos informado en esta web. Son dos caras del mismo sistema invernal: lluvia persistente en el sur y sureste, y aire polar asentándose sobre el norte.<br><br>Hay, eso sí, una precisión que hacemos como casa: la señal automática de frío que nuestro laboratorio había marcado para Chihuahua y Sonora correspondía a la ventana del 8 al 9 de diciembre, que cierra hoy, y no se renovó para la ventana del 9 al 10. Y la escala de riesgo de frío propia de Fenómenos Media sigue en borrador, sin aprobar: por eso este artículo no firma ningún nivel de riesgo nuevo. Lo que sí podemos hacer — y es el trabajo de un día tranquilo — es explicar bien el fenómeno y la prevención, porque el frío del norte no necesita un nivel firmado para hacer daño en una casa mal preparada."
+      },
+      {
+        "type": "heading",
+        "text": "Qué es un frente frío, explicado sin rodeos",
+        "size": "md",
+        "html": "<b>Qué es un frente frío, explicado sin rodeos</b>"
+      },
+      {
+        "type": "text",
+        "html": "Un frente frío es el borde delantero de una masa de aire frío que avanza. El aire frío es más denso — más pesado — que el aire cálido que encuentra en su camino, así que no lo atraviesa: se mete por debajo, como una cuña, y obliga al aire cálido a subir. Ese ascenso forzado es el que fabrica la banda de nubes y lluvia que suele acompañar al paso del frente. Detrás del borde, el paisaje cambia en horas: el viento gira al norte — de ahí los «nortes» del Golfo de México, que llegan hasta el Caribe occidental —, la presión sube y la temperatura cae, a veces de forma brusca.<br><br>Cuando la masa fría ya se instaló, llega la segunda fase, la silenciosa: las heladas. Con cielo despejado y viento en calma, el suelo pierde calor hacia el espacio durante la noche y el aire junto al suelo se enfría más que el de unos metros arriba. Por eso las mínimas más crudas no se dan en las ciudades de la planicie, sino en valles y sierras — como las de Sonora, Chihuahua y Durango que el SMN marca esta semana —, y por eso la hora crítica es la madrugada, justo antes del amanecer."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/c9791a86da46fe1bc237.jpg",
+        "caption": "Esquema explicativo de Fenómenos Media del mecanismo de un frente frío. Crédito: Fenómenos Media.",
+        "captionHtml": "<b>Esquema explicativo de Fenómenos Media del mecanismo de un frente frío. Crédito: Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "La mitad del problema no es el termómetro: es la vivienda",
+        "size": "md",
+        "html": "<b>La mitad del problema no es el termómetro: es la vivienda</b>"
+      },
+      {
+        "type": "text",
+        "html": "Aquí está el punto que casi nunca se explica. El daño del frío no depende solo de cuántos grados marque el termómetro, sino de cuánto está preparada la vivienda — y el cuerpo — para ese frío. Y en México, la preparación es bajísima: según la Encuesta Nacional sobre Consumo de Energéticos en Viviendas Particulares (ENCEVI 2018) del INEGI, solo el 6,3 % de las viviendas del país usa equipo de calefacción. Dicho al revés: en más de nueve de cada diez casas, cuando entra el aire polar, la temperatura interior cae casi a la par de la exterior, contenida solo por muros y techos que en buena parte del país fueron construidos para lo contrario — para sacar el calor.<br><br>Ese dato explica una paradoja que se repite cada invierno: temperaturas que en un país frío parecerían menores — 5 °C, 0 °C — producen en el norte y el centro de México, y en las tierras altas de Centroamérica y el Caribe, jornadas de enfermedad respiratoria, tuberías reventadas, pérdidas en cultivos y ganado, y muertes evitables por hipotermia o por intoxicación con monóxido de carbono. No es que el frío sea «más frío»: es que llega a casas, escuelas y cuerpos que no viven con él todo el año. Por la misma lógica, el principio con el que trabaja nuestra casa para sus escalas de temperatura es que el riesgo se mide por el daño que la temperatura puede causar en cada zona, no por una cifra única para todo el mapa — y que la disponibilidad de calefacción (y, en verano, de aire acondicionado) es parte de esa medición."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/6c2bd4f054d739e3c23f.jpg",
+        "caption": "Gráfico propio de Fenómenos Media con el dato nacional de la ENCEVI 2018 (INEGI): 6,3 % de las viviendas usa equipo de calefacción. Crédito: Fenómenos Media / INEGI.",
+        "captionHtml": "<b>Gráfico propio de Fenómenos Media con el dato nacional de la ENCEVI 2018 (INEGI): 6,3 % de las viviendas usa equipo de calefacción. Crédito: Fenómenos Media / INEGI.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Prevención: lo que sí está en tus manos",
+        "size": "md",
+        "html": "<b>Prevención: lo que sí está en tus manos</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Contexto general de prevención, válido para cualquier episodio de frío en la región:</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Abrigo por capas y madrugada protegida. La hora de más riesgo es antes del amanecer. Niños y adultos mayores pierden calor corporal más rápido: su abrigo no es opcional aunque «solo vayan aquí cerca».",
+          "Cuidado con los braseros y anafres. Calentar la casa con carbón o leña en un cuarto cerrado es una de las causas clásicas de muerte invernal en la región: el monóxido de carbono no huele y no se ve. Si se usa un calentador de combustión, debe haber ventilación y jamás debe dejarse encendido mientras se duerme.",
+          "Agua y tuberías. En zonas serranas con mínimas bajo cero, deja un hilo de agua en la llave más expuesta y cubre las tuberías exteriores: una tubería reventada cuesta más que la noche de goteo.",
+          "Plantas, animales y cultivos. Cubre las plantas sensibles antes del anochecer, asegura agua no congelada para el ganado y los animales de patio, y no los dejes a la intemperie en la madrugada de helada.",
+          "En la carretera. Los puentes y pasos elevados se hielan antes que el resto del camino. Con aviso de helada, reduce la velocidad al amanecer aunque el resto de la vía se vea seca."
+        ],
+        "itemsHtml": [
+          "Abrigo por capas y madrugada protegida. La hora de más riesgo es antes del amanecer. Niños y adultos mayores pierden calor corporal más rápido: su abrigo no es opcional aunque «solo vayan aquí cerca».",
+          "Cuidado con los braseros y anafres. Calentar la casa con carbón o leña en un cuarto cerrado es una de las causas clásicas de muerte invernal en la región: el monóxido de carbono no huele y no se ve. Si se usa un calentador de combustión, debe haber ventilación y jamás debe dejarse encendido mientras se duerme.",
+          "Agua y tuberías. En zonas serranas con mínimas bajo cero, deja un hilo de agua en la llave más expuesta y cubre las tuberías exteriores: una tubería reventada cuesta más que la noche de goteo.",
+          "Plantas, animales y cultivos. Cubre las plantas sensibles antes del anochecer, asegura agua no congelada para el ganado y los animales de patio, y no los dejes a la intemperie en la madrugada de helada.",
+          "En la carretera. Los puentes y pasos elevados se hielan antes que el resto del camino. Con aviso de helada, reduce la velocidad al amanecer aunque el resto de la vía se vea seca."
+        ]
+      },
+      {
+        "type": "text",
+        "html": "El frente frío 11 seguirá dando que hablar en el sureste por la lluvia, y el aire frío del norte se vigila barrido a barrido en nuestro laboratorio. Cuando haya un nivel de riesgo firmado para el frío — con la escala de la casa aprobada — lo publicaremos como noticia, con su cifra y su zona. Mientras tanto, la prevención no espera firma: si esta noche la sierra marca −10 °C, la casa sin calefacción es el frente de verdad.<br><br>Sigue la cobertura del tiempo significativo de México, Centroamérica y el Caribe en fenomenosmedia.org y en la página de Facebook de Fenómenos Media."
+      }
+    ],
+    "status": "published",
+    "updatedAt": "2026-12-09T15:51:34.007Z",
+    "id": "AIAJg40OH4zHRi5QNd63",
+    "slug": "frente-frio-por-que-la-misma-temperatura-hace-mas-dano-donde-la-casa-no-tiene-calefaccion"
+  },
+  {
+    "title": "Bertrand, el ciclón que casi no debía existir: categoría mayor a pocos grados del ecuador",
+    "titleHtml": "Bertrand, el ciclón que casi no debía existir: categoría mayor a pocos grados del ecuador",
+    "tags": [],
+    "tag": "",
+    "excerpt": "Bertrand alcanzó 241 km/h y 930 hPa a 7,4°S en el Índico sur. Su récord no es de cercanía al ecuador: es de intensidad a tan baja latitud.",
+    "excerptHtml": "Bertrand alcanzó 241 km/h y 930 hPa a 7,4°S en el Índico sur. Su récord no es de cercanía al ecuador: es de intensidad a tan baja latitud.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Barrido regional de Fenómenos Media, mañana del 9 de diciembre de 2026 (División de Análisis Meteorológico, expediente FM-0009): a las 06:00 UTC, Bertrand con 241 km/h (130 kt), 930 hPa, en 7,4°S y 79,8°E, al suroeste a 7 km/h, en mar abierto y sin avisos; fuente del dato: rastreador RainViewer con datos del JTWC (el boletín directo del JTWC no se abrió en esta ronda — limitación declarada).",
+      "Corrección de récord verificada por Fenómenos Media el 9 de diciembre de 2026: el récord de Bertrand es de intensidad a baja latitud en el hemisferio sur (categoría mayor a ~5–6°S), no de proximidad al ecuador; formación a ~634 km (5,7°S). Comparación: Vamei (2001), formación a 1,4–1,5°N (~150–167 km); Agni (2004), formación a ~2,7°N y centro hasta 0,7°N (78 km); Pali (2016), depresión a 3,3°N (~367 km).",
+      "Li y Toumi, «Can tropical cyclones exist near the Equator?», Quarterly Journal of the Royal Meteorological Society (QJRMS) — referencia científica de la comparación de ciclones ecuatoriales.",
+      "GDACS, escaneo global del 9 de diciembre de 2026: sin alertas rojas o naranjas nuevas asociadas a Bertrand; el sistema permanece sobre mar abierto.",
+      "Imágenes: tres gráficos propios de Fenómenos Media (esquema de posición, comparación de récords y diagrama de Coriolis). Ninguno es imagen de satélite ni salida de un modelo."
+    ],
+    "createdAt": "2026-12-09T15:35:51.163Z",
+    "footerHtml": "Pie de portada: Esquema propio de posición elaborado por Fenómenos Media con los datos de seguimiento de las 06:00 UTC del 9 de diciembre de 2026. No es una imagen de satélite. Crédito: Fenómenos Media / datos JTWC vía rastreador RainViewer.",
+    "cover": "/img/articulos/69976a5a9cc4e0f9424e.jpg",
+    "footer": "Pie de portada: Esquema propio de posición elaborado por Fenómenos Media con los datos de seguimiento de las 06:00 UTC del 9 de diciembre de 2026. No es una imagen de satélite. Crédito: Fenómenos Media / datos JTWC vía rastreador RainViewer.",
+    "publishedAt": "2026-12-09T15:42:04.685Z",
+    "categories": [
+      "Ciclones tropicales"
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Un ciclón mayor donde el planeta casi no gira",
+        "size": "md",
+        "html": "Un ciclón mayor donde el planeta casi no gira"
+      },
+      {
+        "type": "text",
+        "html": "El ciclón tropical Bertrand sigue intensificándose sobre el Índico sur. A las 06:00 UTC de este miércoles 9 de diciembre, el seguimiento lo situaba con vientos máximos sostenidos de 241 km/h (130 kt) y una presión central de 930 hPa, en la posición 7,4°S y 79,8°E, desplazándose hacia el suroeste a unos 7 km/h sobre mar abierto, sin avisos para tierra y sin amenaza para población alguna. Dicho con la escala que usa nuestra audiencia: es un huracán de categoría mayor en pleno funcionamiento… a menos de ocho grados de latitud del ecuador.<br><br>Eso, en meteorología tropical, es una rareza de primer orden. Y es también una noticia que hay que contar con precisión, porque alrededor de Bertrand ha circulado una afirmación incorrecta: que sería el ciclón «más cercano al ecuador» de la historia. No lo es. Su récord es otro, y es igual de extraordinario: el de intensidad a baja latitud en el hemisferio sur — haber alcanzado categoría mayor a unos 5–6°S, una franja donde la física del planeta apenas permite que un ciclón se organice, y mucho menos que se haga tan fuerte."
+      },
+      {
+        "type": "heading",
+        "text": "Primero, la corrección: quiénes sí se acercaron más",
+        "size": "md",
+        "html": "<b>Primero, la corrección: quiénes sí se acercaron más</b>"
+      },
+      {
+        "type": "text",
+        "html": "La comparación verificada es esta. Vamei (2001) se formó a 1,4–1,5°N, a unos 150–167 km del ecuador: es el récord de formación más cercana al ecuador. Agni (2004) se formó a unos 2,7°N, pero su centro llegó hasta 0,7°N — apenas 78 km del ecuador —, el acercamiento más extremo registrado por un centro ciclónico. Y Pali (2016) ya era depresión tropical a 3,3°N, unos 367 km. Bertrand, en cambio, se formó a unos 634 km del ecuador (5,7°S): cerca, sí, pero no el más cercano. Lo que ningún ciclón del Índico sur había hecho es lo que hizo Bertrand: llegar a categoría mayor tan pegado al ecuador. La distinción no es un detalle técnico: es la diferencia entre un récord de posición y un récord de potencia, y en esta casa los récords se cuentan como son."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/7135c6f297b5f8ea5921.jpg",
+        "caption": "Comparación elaborada por Fenómenos Media según la corrección de récord verificada el 9 de diciembre de 2026, con base en el estudio de Li y Toumi, «Can tropical cyclones exist near the Equator?», publicado en el Quarterly Journal of the Royal Meteorological Society (QJRMS). Crédito: Fenómenos Media.",
+        "captionHtml": "Comparación elaborada por Fenómenos Media según la corrección de récord verificada el 9 de diciembre de 2026, con base en el estudio de Li y Toumi, «Can tropical cyclones exist near the Equator?», publicado en el Quarterly Journal of the Royal Meteorological Society (QJRMS). Crédito: Fenómenos Media."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué el ecuador es casi una zona prohibida",
+        "size": "md",
+        "html": "<b>Por qué el ecuador es casi una zona prohibida</b>"
+      },
+      {
+        "type": "text",
+        "html": "La explicación está en el giro del planeta. Un ciclón tropical es, en esencia, una máquina de girar: el aire converge hacia el centro de baja presión y, para que esa convergencia se convierta en rotación organizada, necesita el empujón de la fuerza de Coriolis, el efecto aparente que produce la rotación terrestre sobre el aire en movimiento. Ese empujón tiene una propiedad decisiva: vale cero exactamente en el ecuador y crece con la latitud. Sin Coriolis, el aire simplemente llena el centro de la baja en línea recta, como el agua que se va por un desagüe sin remolino: no hay giro que sostener, no hay ojo que formar, no hay ciclón.<br><br>Por eso la regla práctica de los manuales dice que los ciclones tropicales se forman, casi siempre, a más de 5 grados del ecuador: es la distancia mínima a la que la Coriolis ya alcanza para torcer el flujo y encender la rotación. Bertrand se formó justo en ese borde — a 5,7°S — y luego hizo lo que la teoría considera todavía más difícil: no solo sobrevivir en la franja débil, sino intensificarse hasta categoría mayor alimentándose del océano cálido mientras su giro, débil al principio, se organizaba. En el hemisferio sur, además, la rotación es en sentido horario, al contrario que en nuestros huracanes del Atlántico."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/53fd6dfd23581a7ae70c.jpg",
+        "caption": "Esquema explicativo de Fenómenos Media. La fuerza de Coriolis — el «empujón» de la rotación terrestre que hace girar a los ciclones — se anula en el ecuador y aumenta con la latitud; por eso la formación ciclónica es excepcional por debajo de los 5°. Crédito: Fenómenos Media.",
+        "captionHtml": "Esquema explicativo de Fenómenos Media. La fuerza de Coriolis — el «empujón» de la rotación terrestre que hace girar a los ciclones — se anula en el ecuador y aumenta con la latitud; por eso la formación ciclónica es excepcional por debajo de los 5°. Crédito: Fenómenos Media."
+      },
+      {
+        "type": "heading",
+        "text": "Qué vigilar, y qué no temer",
+        "size": "md",
+        "html": "<b>Qué vigilar, y qué no temer</b>"
+      },
+      {
+        "type": "text",
+        "html": "Para nuestra región — el Caribe, Centroamérica y México — Bertrand no es una alerta: está en el otro lado del planeta, sobre el Índico sur, moviéndose por mar abierto sin tierra en su camino inmediato. Su valor es otro: es una lección viva de física atmosférica y un dato para la ciencia. Casos como este son los que usan estudios como el de Li y Toumi para responder, con observaciones, una pregunta que suena imposible: ¿puede existir un ciclón tropical junto al ecuador? La respuesta que está escribiendo Bertrand es: casi junto, no; a unos pocos grados, sí — y puede ser un monstruo.<br><br>Dos precisiones de honestidad que dejamos por escrito. La primera: la intensidad de esta ronda (130 kt, 930 hPa) proviene del rastreador de RainViewer, que reproduce los datos del Centro Conjunto de Avisos de Tifones (JTWC); en el barrido de esta mañana no se abrió directamente el boletín del JTWC, y así lo declaramos. La segunda: cifras extremas que han circulado en imágenes de redes — del orden de 150 kt y 907 hPa — corresponden al miembro extremo de un conjunto de pronóstico, no a la intensidad actual del ciclón. La intensidad verificada es la de este artículo.<br><br>La División de Análisis Meteorológico mantiene el expediente FM-0009 en seguimiento. Si Bertrand vuelve a cambiar de categoría o de latitud de forma significativa, lo actualizaremos aquí mismo. Mientras tanto, queda la imagen que resume el fenómeno: un huracán mayor girando, disciplinado, a menos de ocho grados de la línea donde el planeta deja de empujar.<br><br>Sigue la cobertura de los fenómenos significativos del mundo — y, sobre todo, los de nuestra región — en fenomenosmedia.org y en la página de Facebook de Fenómenos Media."
+      }
+    ],
+    "status": "published",
+    "updatedAt": "2026-12-09T15:42:04.685Z",
+    "id": "BT3Uo00bnivyd5CFx8D2",
+    "slug": "bertrand-el-ciclon-que-casi-no-debia-existir-categoria-mayor-a-pocos-grados-del-ecuador"
+  },
+  {
     "title": "Ecuador, la cara grave del El Niño récord: 47 fallecidos y más de 180.000 personas impactadas",
     "titleHtml": "Ecuador, la cara grave del El Niño récord: 47 fallecidos y más de 180.000 personas impactadas",
     "tags": [],
