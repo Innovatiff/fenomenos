@@ -29,10 +29,10 @@
   // on a CSS cycle): gusts only blow while it can be seen.
   const sys = document.querySelector('.fc-sys');
   const eye = document.querySelector('.fc-eye');
-  const cloud = document.querySelector('.fc-cloud');
   const visible = () => {
     const o = (el) => (el ? parseFloat(getComputedStyle(el).opacity) || 0 : 0);
-    return o(sys) * Math.min(1, Math.max(o(eye), o(cloud) / .62));
+    // Fully formed = the eye is showing; clouds alone (forming) do not count.
+    return o(sys) * Math.min(1, o(eye) / .95);
   };
   let width = field.clientWidth, height = field.clientHeight;
   const resize = new ResizeObserver(() => {
@@ -63,7 +63,7 @@
     speedTime -= dt;
     if (speedTime <= 0) {
       // Equal-duration slots keep fast-spin selection near 10% of elapsed time.
-      fastSpin = visible() > .6 && Math.random() < .1;
+      fastSpin = visible() > .85 && Math.random() < .1;
       targetSpeed = fastSpin ? random(240, 360) : random(24, 65);
       speedTime = 10;
     }
@@ -71,7 +71,7 @@
     angle = (angle - speed * dt) % 360;
     spin.style.transform = `rotate(${angle}deg)`;
     const vis = visible();
-    const target = vis > .5 ? Math.max(0, Math.min(1, (speed - 60) / 220)) * vis : 0;
+    const target = vis > .85 ? Math.max(0, Math.min(1, (speed - 60) / 220)) * vis : 0;
     // Rises quickly with the gust, settles slowly and smoothly afterwards.
     gust += (target - gust) * (1 - Math.exp(-dt / (target > gust ? .45 : .9)));
     if (gust > .005) {

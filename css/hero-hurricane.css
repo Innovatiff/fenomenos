@@ -58,15 +58,10 @@
 .fc-drift--random .fc-traveler { animation: none; left: 0; top: 0; will-change: transform; }
 .fc-drift--random .fc-spin { animation: none; will-change: transform; }
 
-/* El huracán, visible a propósito: encima del velo de los bordes, más
-   opaco y con un brillo suave; se mueve por los lados, no detrás del título. */
-.fc-drift { z-index: 5; opacity: .62; }
-.fc-sys { filter: drop-shadow(0 0 1.8rem rgba(120, 165, 255, .35)); }
-@media (max-width: 47.99em) {
-  .fc-drift { opacity: .72; }
-  .fc-sys { font-size: 130px; }
-}
-@media (prefers-reduced-motion: reduce) { .fc-drift { opacity: .45; } }
+/* El huracán, visible a propósito: encima del velo de los bordes; se mueve
+   por los lados, no detrás del título. */
+.fc-drift { z-index: 5; }
+@media (max-width: 47.99em) { .fc-sys { font-size: 130px; } }
 
 /* Title lines in solid near-white (the old clipped gradient was almost white
    and Safari misdraws clipped text while it moves with the gusts). */
@@ -77,15 +72,9 @@
   -webkit-text-fill-color: #fbfcfe;
 }
 
-/* A soft dark disc behind the system hides the grid lines under it, so the
-   hurricane reads as sitting above the mesh, not behind it. */
-.fc-sys::before {
-  content: "";
-  position: absolute;
-  inset: -14%;
-  border-radius: 50%;
-  background: radial-gradient(closest-side, #070b19 0%, #070b19 58%, rgba(7, 11, 25, 0) 100%);
-}
-.fc-spin { z-index: 1; }
-.fc-drift { opacity: .78; }
-@media (max-width: 47.99em) { .fc-drift { opacity: .82; } }
+/* The system is drawn fully opaque (dimmed a little instead of made
+   transparent), so the grid does not show through it, and with no glow or disc
+   around it. */
+.fc-drift, .fc-drift--random { opacity: 1; }
+.fc-sys { filter: brightness(.78) saturate(.9); }
+@media (max-width: 47.99em) { .fc-sys { filter: brightness(.85) saturate(.9); } }
