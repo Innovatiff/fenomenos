@@ -76,3 +76,16 @@
   color: #fbfcfe;
   -webkit-text-fill-color: #fbfcfe;
 }
+
+/* A soft dark disc behind the system hides the grid lines under it, so the
+   hurricane reads as sitting above the mesh, not behind it. */
+.fc-sys::before {
+  content: "";
+  position: absolute;
+  inset: -14%;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, #070b19 0%, #070b19 58%, rgba(7, 11, 25, 0) 100%);
+}
+.fc-spin { z-index: 1; }
+.fc-drift { opacity: .78; }
+@media (max-width: 47.99em) { .fc-drift { opacity: .82; } }
