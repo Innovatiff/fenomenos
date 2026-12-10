@@ -230,7 +230,7 @@ async function mapaFicha(s, d, raiz) {
     mapaF = L.map(caja, { zoomSnap: 0.5, minZoom: 4, maxZoom: 11, scrollWheelZoom: false });
     mapaF.createPane("base").style.zIndex = 300;
     mapaF.attributionControl.addAttribution("Mapa base: Natural Earth · ¿Lo sentiste? y ShakeMap: USGS");
-    fetch("/data/mapa-base-caribe.json").then((r) => r.json()).then((g) => L.geoJSON(g, { pane: "base", interactive: false, style: { color: "#56628a", weight: 0.8, fillColor: "#1a2444", fillOpacity: 1 } }).addTo(mapaF)).catch(() => {});
+    fetch("/data/mapa-base-caribe.json").then((r) => r.json()).then((g) => L.geoJSON(g, { pane: "base", interactive: false, style: { color: "#123a5c", weight: 0.6, fillColor: "#c9c2b4", fillOpacity: 1 } }).addTo(mapaF)).catch(() => {});
     mapaF.on("focus", () => mapaF.scrollWheelZoom.enable());
     mapaF.on("blur", () => mapaF.scrollWheelZoom.disable());
   }
