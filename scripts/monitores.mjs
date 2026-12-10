@@ -6,7 +6,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { renderSismos, renderResumenSismos, renderAnalisisSismos, cargarSismos } from "../js/monitores/sismos.js";
-import { renderCiclones, renderResumenCiclones, extraerCDATA } from "../js/monitores/ciclones.js";
+import { renderCiclones, renderResumenCiclones, renderTemporada, extraerCDATA } from "../js/monitores/ciclones.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -25,6 +25,7 @@ async function inyectar(archivo, clave, html) {
 }
 
 const tareas = [
+  ["temporada", async () => inyectar("laboratorio-huracanes.html", "temporada", renderTemporada(JSON.parse(await readFile(path.join(ROOT, "data/temporada-2026-atlantico.json"), "utf8"))))],
   ["sismos", async () => {
     const g = await cargarSismos(Date.now(), { signal: AbortSignal.timeout(25000), headers: { "User-Agent": "FenomenosMedia-build (fenomenosmedia.org)" } });
     if (!g) throw new Error("USGS y EMSC sin respuesta");

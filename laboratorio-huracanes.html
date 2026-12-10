@@ -43,7 +43,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
 <link rel="canonical" href="https://fenomenosmedia.org/laboratorio-huracanes" />
 <link rel="stylesheet" href="/css/monitor.css" />
-<script type="module" src="/js/monitor-page.js?v=5"></script>
+<script type="module" src="/js/monitor-page.js?v=6"></script>
 <link rel="stylesheet" href="/css/brand.css" />
 </head>
 
@@ -269,6 +269,16 @@
           <p class="post__excerpt">Ciclones tropicales en el Caribe y el Atlántico. La temporada va del 1 de junio al 30 de noviembre, con el pico entre agosto y octubre.</p>
         </header>
 
+        <section class="monitor mapa" id="mapa-ciclones" aria-labelledby="mapa-ciclones-title" data-mapa-ciclones>
+          <h2 class="monitor__title" id="mapa-ciclones-title">Mapa de ciclones en vivo</h2>
+          <p class="monitor__intro" data-mapa-estado>Ciclones activos, conos, avisos y zonas de formación del NHC. Toca una trayectoria para ver su ficha.</p>
+          <div class="mapa__controles" role="group" aria-label="Opciones del mapa">
+            <div class="mapa__grupo"><span>Zona</span><button type="button" data-mapa="vista:atlantico" aria-pressed="true">Atlántico</button><button type="button" data-mapa="vista:caribe" aria-pressed="false">Caribe</button></div>
+            <div class="mapa__grupo"><span>Capas</span><button type="button" data-mapa="temporada" aria-pressed="true">Temporada 2026</button></div>
+          </div>
+          <div class="mapa__lienzo" role="region" aria-label="Mapa interactivo de ciclones"><noscript><p>El mapa necesita JavaScript.</p></noscript></div>
+          <div class="mapa__pie"><span>Color según la fuerza en cada punto</span><span class="mapa__leyenda" data-mapa-leyenda></span></div>
+        </section>
         <section class="monitor" id="monitor-ciclones" aria-labelledby="monitor-ciclones-title">
           <h2 class="monitor__title" id="monitor-ciclones-title">¿Hay huracanes activos? Ciclones en el Atlántico y el Caribe</h2>
           <p class="monitor__intro">Los ciclones tropicales activos en el Atlántico, el mar Caribe y el golfo, y la perspectiva oficial de formación para los próximos 7 días del Centro Nacional de Huracanes (NHC). Se actualiza solo.</p>
@@ -277,9 +287,20 @@
 <p class="monitor__answer"><strong>No.</strong> Ahora mismo no hay ciclones tropicales activos en el Atlántico, el mar Caribe ni el golfo. La temporada de huracanes 2027 empieza el 1 de junio: faltan <strong>173</strong> días.</p>
 <h3 class="monitor__h3">Perspectiva tropical del NHC (próximos 7 días)</h3><p class="monitor__note">Emitida: 700 PM EST lunes 30 de noviembre de 2026 (hora de Miami).</p><div class="monitor__quote"><p>Para el Atlántico Norte...Mar Caribe y el Golfo de América</p><p>No se espera la formación de ciclones tropicales durante los próximos 7 días.</p><p>Esta es la última Perspectiva de Tiempo Tropical regularmente programada de la Temporada de Huracanes del Atlántico 2026. La emisión de rutina de la Perspectiva de Tiempo Tropical se reanudará el 15 de mayo de 2027. Durante la baja temporada, se emitirán Perspectivas de Tiempo Tropical cuando las condiciones lo justifiquen.</p></div>
 <p class="monitor__note">Texto oficial del Centro Nacional de Huracanes en español, traducido automáticamente por el propio NHC; ante cualquier duda manda la versión en inglés.</p>
-<p class="monitor__updated" data-monitor-updated>Datos del NHC consultados el jue 10 dic, 10:44 a. m. (hora de RD y PR).</p>
+<p class="monitor__updated" data-monitor-updated>Datos del NHC consultados el jue 10 dic, 10:53 a. m. (hora de RD y PR).</p>
 <!-- /monitor:ciclones --></div>
           <p class="monitor__disclaimer">La temporada de huracanes del Atlántico va del 1 de junio al 30 de noviembre, aunque puede haber ciclones fuera de ella. Para avisos, vigilancias y evacuaciones manda el servicio meteorológico y la protección civil de tu país. Más abajo, la guía explica el cono, las categorías y la diferencia entre vigilancia y aviso.</p>
+        </section>
+        <section class="monitor analisis" id="temporada-ciclones" aria-labelledby="temporada-ciclones-title">
+          <h2 class="monitor__title" id="temporada-ciclones-title">Balance de la temporada 2026</h2>
+          <div class="monitor__body"><!-- monitor:temporada -->
+<ul class="monitor__counts monitor__counts--fila"><li><strong>10</strong> tormentas con nombre</li><li><strong>1</strong> huracán</li><li><strong>1</strong> huracán mayor</li></ul>
+<p class="monitor__answer">La temporada 2026 del Atlántico fue más tranquila que el promedio (14 tormentas, 7 huracanes y 3 mayores en 1991-2020). El ciclón más fuerte fue <strong>Isaías</strong>, con vientos de 195 km/h (huracán categoría 3).</p>
+<div class="monitor__table-wrap"><table class="monitor__table"><thead><tr><th scope="col">Nombre</th><th scope="col">Fechas</th><th scope="col">Máximo</th><th scope="col">Viento</th><th scope="col">Presión mín.</th></tr></thead><tbody>
+<tr><th scope="row"><span class="ciclon__punto" style="--c:#3fd0a0"></span>Arthur</th><td>15 jun – 18 jun</td><td>Tormenta tropical</td><td>75 km/h</td><td>999 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#3fd0a0"></span>Bertha</th><td>17 jul – 24 jul</td><td>Tormenta tropical</td><td>95 km/h</td><td>995 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#3fd0a0"></span>Cristóbal</th><td>10 ago – 13 ago</td><td>Tormenta tropical</td><td>75 km/h</td><td>1008 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#3fd0a0"></span>Dolly</th><td>24 ago – 31 ago</td><td>Tormenta tropical</td><td>65 km/h</td><td>1007 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#3fd0a0"></span>Edouard</th><td>28 ago – 3 sep</td><td>Tormenta tropical</td><td>95 km/h</td><td>998 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#3fd0a0"></span>Fay</th><td>17 sep – 29 sep</td><td>Tormenta tropical</td><td>110 km/h</td><td>995 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#3fd0a0"></span>Gonzalo</th><td>22 sep – 26 sep</td><td>Tormenta tropical</td><td>85 km/h</td><td>1000 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#3fd0a0"></span>Hanna</th><td>26 sep – 30 sep</td><td>Tormenta tropical</td><td>75 km/h</td><td>1002 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#ff7a3c"></span>Isaías</th><td>4 oct – 11 oct</td><td>Huracán categoría 3</td><td>195 km/h</td><td>959 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#3fd0a0"></span>Josephine</th><td>18 oct – 22 oct</td><td>Tormenta tropical</td><td>100 km/h</td><td>988 hPa</td></tr>
+</tbody></table></div>
+<p class="monitor__note">Mejor trayectoria provisional del NHC, publicada en IBTrACS (NOAA). Los datos finales llegan con los informes de cada ciclón.</p>
+<!-- /monitor:temporada --></div>
         </section>
         <!-- Pronósticos finales (imágenes de Muse). Se muestra cuando exista el
              flujo de publicación de imágenes; mientras tanto queda oculto. -->

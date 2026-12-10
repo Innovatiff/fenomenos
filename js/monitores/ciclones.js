@@ -80,3 +80,36 @@ export function renderResumenCiclones({ storms, ahora = Date.now() }) {
     ? `<p class="monitor__answer"><strong>Sí.</strong> Ciclones activos en el Atlántico: ${activos.map((s) => esc(s.name)).join(", ")}.</p>`
     : `<p class="monitor__answer"><strong>No</strong> hay ciclones tropicales activos en el Atlántico ni en el Caribe.${t.enTemporada ? "" : ` La temporada ${t.anio} empieza el 1 de junio (faltan ${t.dias} días).`}</p>`;
 }
+
+// Escala de Saffir-Simpson (y estados por debajo de huracán) a partir del viento en nudos.
+export function nivel(kt, estado = "") {
+  if (/^(EX|LO|WV|DB)$/.test(estado)) return { clave: "post", nombre: "Postropical o remanente", color: "#8b92aa" };
+  const c = categoria(kt);
+  if (c) return { clave: `h${c}`, nombre: `Huracán categoría ${c}`, color: ["", "#ffd166", "#ffb020", "#ff7a3c", "#ff4d6d", "#d94dff"][c] };
+  if (kt >= 34) return { clave: "ts", nombre: "Tormenta tropical", color: "#3fd0a0" };
+  return { clave: "td", nombre: "Depresión tropical", color: "#3fb6ff" };
+}
+export const NIVELES = [["td", "Depresión", "#3fb6ff"], ["ts", "Tormenta", "#3fd0a0"], ["h1", "Cat. 1", "#ffd166"], ["h2", "Cat. 2", "#ffb020"], ["h3", "Cat. 3", "#ff7a3c"], ["h4", "Cat. 4", "#ff4d6d"], ["h5", "Cat. 5", "#d94dff"]];
+
+const fecha = (iso) => { const d = new Date(iso); return `${d.getUTCDate()} ${MESES[d.getUTCMonth()]}`; };
+
+export function resumenTormenta(t) {
+  const vientos = t.puntos.map((p) => p[3] || 0);
+  const max = Math.max(...vientos);
+  const pres = t.puntos.map((p) => p[4]).filter(Boolean);
+  return { nombre: t.nombre, max, kmh: kmh(max), pres: pres.length ? Math.min(...pres) : null, inicio: t.puntos[0][0], fin: t.puntos.at(-1)[0], nivel: nivel(max) };
+}
+
+// Balance de la temporada: tabla por ciclón y conteos.
+export function renderTemporada(datos) {
+  const filas = (datos?.tormentas || []).map(resumenTormenta);
+  if (!filas.length) return "";
+  const hur = filas.filter((f) => f.max >= 64).length, may = filas.filter((f) => f.max >= 96).length;
+  const top = [...filas].sort((a, b) => b.max - a.max)[0];
+  return `<ul class="monitor__counts monitor__counts--fila"><li><strong>${filas.length}</strong> tormentas con nombre</li><li><strong>${hur}</strong> ${hur === 1 ? "huracán" : "huracanes"}</li><li><strong>${may}</strong> ${may === 1 ? "huracán mayor" : "huracanes mayores"}</li></ul>
+<p class="monitor__answer">La temporada ${datos.temporada} del Atlántico fue ${filas.length <= 12 ? "más tranquila que el promedio (14 tormentas, 7 huracanes y 3 mayores en 1991-2020)" : "activa"}. El ciclón más fuerte fue <strong>${esc(top.nombre)}</strong>, con vientos de ${top.kmh} km/h (${esc(top.nivel.nombre.toLowerCase())}).</p>
+<div class="monitor__table-wrap"><table class="monitor__table"><thead><tr><th scope="col">Nombre</th><th scope="col">Fechas</th><th scope="col">Máximo</th><th scope="col">Viento</th><th scope="col">Presión mín.</th></tr></thead><tbody>
+${filas.map((f) => `<tr><th scope="row"><span class="ciclon__punto" style="--c:${f.nivel.color}"></span>${esc(f.nombre)}</th><td>${fecha(f.inicio)} – ${fecha(f.fin)}</td><td>${esc(f.nivel.nombre)}</td><td>${f.kmh} km/h</td><td>${f.pres ? `${f.pres} hPa` : "—"}</td></tr>`).join("")}
+</tbody></table></div>
+<p class="monitor__note">Mejor trayectoria provisional del NHC, publicada en IBTrACS (NOAA). Los datos finales llegan con los informes de cada ciclón.</p>`;
+}
