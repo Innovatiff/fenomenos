@@ -57,3 +57,15 @@
 /* JS overrides only travel and rotation; CSS keeps the formation stages. */
 .fc-drift--random .fc-traveler { animation: none; left: 0; top: 0; will-change: transform; }
 .fc-drift--random .fc-spin { animation: none; will-change: transform; }
+
+/* Celular: sin rayas de luz desenfocadas (los móviles las pintan en bloques),
+   cuadrícula quieta con un brillo suave detrás del título, y el huracán
+   viaja por debajo de la barra de arriba. */
+@media (max-width: 47.99em) {
+  .background-line-1, .background-line-2, .background-line-3,
+  .background-line-4, .background-line-5, .background-line-6 { display: none; }
+  .background { background: radial-gradient(120% 70% at 50% 38%, #1a2448 0%, #0d1430 45%, var(--surface-2) 100%); }
+  .background-grid-box.is-lit { animation: none; background-color: rgba(9, 15, 34, 0.7); }
+  .fc-drift { inset: 11rem 5rem 7rem; overflow: visible; }
+  .fc-sys { font-size: 120px; }
+}
