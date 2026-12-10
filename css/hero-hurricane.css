@@ -57,3 +57,13 @@
 /* JS overrides only travel and rotation; CSS keeps the formation stages. */
 .fc-drift--random .fc-traveler { animation: none; left: 0; top: 0; will-change: transform; }
 .fc-drift--random .fc-spin { animation: none; will-change: transform; }
+
+/* El huracán, visible a propósito: encima del velo de los bordes, más
+   opaco y con un brillo suave; se mueve por los lados, no detrás del título. */
+.fc-drift { z-index: 5; opacity: .62; }
+.fc-sys { filter: drop-shadow(0 0 1.8rem rgba(120, 165, 255, .35)); }
+@media (max-width: 47.99em) {
+  .fc-drift { opacity: .72; }
+  .fc-sys { font-size: 130px; }
+}
+@media (prefers-reduced-motion: reduce) { .fc-drift { opacity: .45; } }
