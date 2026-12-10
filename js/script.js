@@ -61,7 +61,7 @@
 
     heading.style.fontSize = REF + "px";
     const widest = Math.max(
-      ...lines.map((l) => l.getBoundingClientRect().width)
+      ...lines.map((l) => l.offsetWidth)
     );
     if (!widest) return;
 

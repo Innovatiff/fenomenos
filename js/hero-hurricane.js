@@ -21,6 +21,10 @@
   let travelSpeed = .018, targetTravelSpeed = .018, travelTime = 0;
   let speed = 24, targetSpeed = 24, speedTime = 0, fastSpin = false;
   let previous = null, frame = null;
+  // Gusts: when the system spins up, the title lines lean and shiver away from
+  // it, like letters pushed by the wind, and settle when it calms down.
+  const gustLines = [...document.querySelectorAll('.hero__heading--line, .hero__status, .hero__text')];
+  let gust = 0, gusting = false;
   let width = field.clientWidth, height = field.clientHeight;
   const resize = new ResizeObserver(() => {
     width = field.clientWidth;
@@ -57,6 +61,21 @@
     speed += (targetSpeed - speed) * (1 - Math.exp(-dt / (fastSpin ? .8 : 1.4)));
     angle = (angle - speed * dt) % 360;
     spin.style.transform = `rotate(${angle}deg)`;
+    const target = Math.max(0, Math.min(1, (speed - 60) / 220));
+    gust += (target - gust) * (1 - Math.exp(-dt / .5));
+    if (gust > .01) {
+      const away = position.x < .5 ? 1 : -1;
+      gustLines.forEach((el, i) => {
+        const wob = Math.sin(now / 85 + i * 1.9) * .5 + Math.sin(now / 37 + i) * .25;
+        const dx = away * gust * (5 + 4 * wob);
+        const skew = -away * gust * (5 + 3 * wob);
+        el.style.transform = `translateX(${dx.toFixed(2)}px) skewX(${skew.toFixed(2)}deg)`;
+      });
+      gusting = true;
+    } else if (gusting) {
+      gustLines.forEach((el) => el.style.removeProperty('transform'));
+      gusting = false;
+    }
     frame = requestAnimationFrame(tick);
   }
 
