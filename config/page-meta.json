@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "title": "Fenómenos Media: tiempo peligroso en el Caribe, México y EE. UU.",
+    "title": "Fenómenos Media: tiempo peligroso en las Américas",
     "description": "Riesgo de lluvias fuertes, tormentas, calor y frío para las próximas 24 horas y los próximos 3 días en el Caribe, Centroamérica, México y Estados Unidos, con radar y lluvia observada."
   },
   "articulos.html": {
@@ -12,7 +12,7 @@
     "description": "Radar meteorológico en vivo de República Dominicana, Puerto Rico, las Antillas y Belice. Animación de las últimas horas, se actualiza cada 2 minutos, con guía para leerlo."
   },
   "lluvia-observada.html": {
-    "title": "Lluvia acumulada: cuánto llovió en el Caribe, México y EE. UU.",
+    "title": "Lluvia acumulada: cuánto llovió en el Caribe y México",
     "description": "Mapas de lluvia acumulada en las últimas 6 y 12 horas y de 1 a 3 días en el Caribe, México y Estados Unidos, con datos de NOAA y NASA. Se actualiza cada noche."
   },
   "peligros-inminentes.html": {
