@@ -403,13 +403,22 @@ def render_page(template: str, article: dict, slug: str, indexable: bool = True)
     page = re.sub(r'<title>.*?</title>', f'<title>{html.escape(title)} | Fenómenos Media</title>', page, count=1, flags=re.S)
     page = re.sub(r'<meta\s+name="description"[^>]*>', f'<meta name="description" content="{html.escape(excerpt, quote=True)}">', page, count=1, flags=re.I)
     page = re.sub(r'<link rel="canonical"[^>]*>\s*', "", page, flags=re.I)
-    schema = {"@context": "https://schema.org", "@type": "Article", "headline": title, "mainEntityOfPage": canonical}
+    publisher = {"@type": "Organization", "@id": f"{ORIGIN}/#organization", "name": "Fenómenos Media", "url": f"{ORIGIN}/", "logo": {"@type": "ImageObject", "url": f"{ORIGIN}/img/logo.png"}}
+    schema = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": title[:110], "mainEntityOfPage": canonical, "inLanguage": "es", "publisher": publisher}
+    if excerpt:
+        schema["description"] = excerpt
     if date_value(article.get("publishedAt") or article.get("createdAt")):
         schema["datePublished"] = date_value(article.get("publishedAt") or article.get("createdAt")).isoformat().replace("+00:00", "Z")
     if date_value(article.get("updatedAt")):
         schema["dateModified"] = date_value(article["updatedAt"]).isoformat().replace("+00:00", "Z")
-    if author_name(article):
-        schema["author"] = {"@type": "Person", "name": author_name(article)}
+    name = author_name(article)
+    if name and "fenómenos media" not in name.lower():
+        schema["author"] = {"@type": "Person", "name": name}
+    elif name:
+        # La firma es la propia redacción: es una organización, no una persona.
+        schema["author"] = {"@type": "Organization", "name": name, "url": f"{ORIGIN}/p/acerca-de.html"}
+    else:
+        schema["author"] = {"@id": f"{ORIGIN}/#organization"}
     og_image = ""
     if article.get("cover") and not str(article["cover"]).startswith("data:"):
         schema["image"] = absolute_url(article["cover"])

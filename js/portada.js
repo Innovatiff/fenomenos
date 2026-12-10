@@ -47,7 +47,7 @@ async function sismo() {
 
 // Países en riesgo de lluvia fuerte (próximos 3 días): resumen del gran ensamble del Laboratorio, en nuestro servidor.
 const OBS_LOCAL = ['localhost', '127.0.0.1'].includes(location.hostname) && new URLSearchParams(location.search).get('obs_base');
-const RIESGO_URL = (OBS_LOCAL || 'https://150.230.24.24/severe-weather/') + 'datos/v1/riesgo-paises.json';  // ?obs_base= solo en local
+const RIESGO_URL = (OBS_LOCAL || '/datos-lab/') + 'datos/v1/riesgo-paises.json';  // ?obs_base= solo en local
 const SALA = { 'Fenómenos México': 'sala-mexico.html', 'Fenómenos Centroamérica': 'sala-centroamerica.html', 'Fenómenos Caribe': 'sala-caribe.html' };
 const NIVEL_TXT = { muy_probable: 'Muy probable', probable: 'Probable', posible: 'Posible', atencion: 'Atención' };
 const DIAS = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'], MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
@@ -232,9 +232,9 @@ function renderizar(ul, paises, salaDe) {
 
 // Pestañas: Caribe · Centroamérica · México | Estados Unidos. La primera que se abre depende de la zona
 // horaria del visitante (sin pedir permisos) y luego se recuerda su elección.
-const RIESGO_OFICIAL_URL = (OBS_LOCAL || 'https://150.230.24.24/severe-weather/') + 'datos/v1/riesgo-usa-oficial.json';  // niveles SPC/WPC
+const RIESGO_OFICIAL_URL = (OBS_LOCAL || '/datos-lab/') + 'datos/v1/riesgo-usa-oficial.json';  // niveles SPC/WPC
 let oficialActual = null;
-const RIESGO_USA_URL = (OBS_LOCAL || 'https://150.230.24.24/severe-weather/') + 'datos/v1/riesgo-usa.json';
+const RIESGO_USA_URL = (OBS_LOCAL || '/datos-lab/') + 'datos/v1/riesgo-usa.json';
 const TZ_USA = /^(America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Boise|Juneau|Sitka|Nome|Yakutat|Metlakatla|Menominee|Adak|Indiana|Kentucky|North_Dakota)|Pacific\/Honolulu)/;
 let zonaTxt = n => n === 1 ? 'país' : 'países';
 let zonaActual = 'caribe';

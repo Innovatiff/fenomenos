@@ -1,0 +1,74 @@
+{
+  "index.html": {
+    "title": "Fenómenos Media: tiempo peligroso en el Caribe, México y EE. UU.",
+    "description": "Riesgo de lluvias fuertes, tormentas, calor y frío para las próximas 24 horas y los próximos 3 días en el Caribe, Centroamérica, México y Estados Unidos, con radar y lluvia observada."
+  },
+  "articulos.html": {
+    "title": "Noticias y análisis del tiempo | Fenómenos Media",
+    "description": "Análisis y noticias del tiempo para el Caribe, Centroamérica, México y Estados Unidos: huracanes, lluvias e inundaciones, frentes fríos, tormentas severas y sismos."
+  },
+  "radar.html": {
+    "title": "Radar del Caribe en vivo: República Dominicana y Puerto Rico",
+    "description": "Radar meteorológico en vivo de República Dominicana, Puerto Rico, las Antillas y Belice. Animación de las últimas horas, se actualiza cada 2 minutos, con guía para leerlo."
+  },
+  "lluvia-observada.html": {
+    "title": "Lluvia acumulada: cuánto llovió en el Caribe, México y EE. UU.",
+    "description": "Mapas de lluvia acumulada en las últimas 6 y 12 horas y de 1 a 3 días en el Caribe, México y Estados Unidos, con datos de NOAA y NASA. Se actualiza cada noche."
+  },
+  "peligros-inminentes.html": {
+    "title": "Peligros inminentes: próximas 24 horas | Fenómenos Media",
+    "description": "Cómo funciona el aviso de peligros para las próximas 24 horas: lluvia fuerte, viento, calor, frío y nieve, calculados con más de 100 escenarios de NOAA y del Centro Europeo."
+  },
+  "perspectiva-lluvias-significativas.html": {
+    "title": "Perspectiva de lluvias: Caribe, Centroamérica y México",
+    "description": "Mapa diario de dónde es probable que caigan lluvias importantes en las próximas 24 horas en el Caribe, Centroamérica y México, en seis niveles, y cómo se calcula."
+  },
+  "fenomenos-caribe.html": {
+    "title": "Noticias del tiempo en el Caribe | Fenómenos Media",
+    "description": "Noticias y análisis del tiempo en República Dominicana, Cuba, Puerto Rico y las Antillas: lluvias, vaguadas, ondas tropicales, frentes fríos y sus impactos."
+  },
+  "fenomenos-centroamerica.html": {
+    "title": "Noticias del tiempo en Centroamérica | Fenómenos Media",
+    "description": "Noticias y análisis del tiempo en Guatemala, Belice, El Salvador, Honduras, Nicaragua, Costa Rica y Panamá: lluvias, temporales, ciclones y sus impactos."
+  },
+  "fenomenos-mexico.html": {
+    "title": "Noticias del tiempo en México | Fenómenos Media",
+    "description": "Noticias y análisis del tiempo en México: frentes fríos, lluvias intensas, ciclones del Pacífico y del Atlántico, calor y heladas, estado por estado."
+  },
+  "fenomenos-usa.html": {
+    "title": "Tiempo severo en Estados Unidos, en español | Fenómenos Media",
+    "description": "Tormentas severas, tornados, tormentas invernales, inundaciones y calor extremo en Estados Unidos, explicados en español a partir de los avisos del SPC, el WPC y el NWS."
+  },
+  "huracanes-caribe.html": {
+    "title": "Huracanes en el Caribe y el Atlántico | Fenómenos Media",
+    "description": "Noticias y análisis de huracanes, tormentas tropicales y ondas tropicales en el Caribe y el Atlántico: trayectorias, riesgos y lo que significan para cada país."
+  },
+  "terremotos-caribe.html": {
+    "title": "Terremotos en el Caribe: noticias y análisis | Fenómenos Media",
+    "description": "Sismos en el Caribe y la placa del Caribe: noticias, análisis de actividad sísmica en República Dominicana, Puerto Rico, Cuba y Centroamérica, y cómo prepararse."
+  },
+  "sala-caribe.html": {
+    "title": "Pronóstico del tiempo en el Caribe: riesgo por provincia",
+    "description": "Nivel de riesgo por provincia para los próximos 3 días en República Dominicana, Cuba, Puerto Rico y las Antillas: lluvias, calor, frío, viento, tormentas y oleaje."
+  },
+  "sala-centroamerica.html": {
+    "title": "Pronóstico del tiempo en Centroamérica: riesgo por departamento",
+    "description": "Nivel de riesgo por departamento para los próximos 3 días en Guatemala, Belice, El Salvador, Honduras, Nicaragua, Costa Rica y Panamá: lluvias, calor, viento y más."
+  },
+  "sala-mexico.html": {
+    "title": "Pronóstico del tiempo en México: riesgo por estado",
+    "description": "Nivel de riesgo por estado para los próximos 3 días en México: lluvias, calor, frío, viento, tormentas y oleaje, con lluvia observada y los últimos análisis."
+  },
+  "sala-usa.html": {
+    "title": "Sala Estados Unidos: perspectivas de tiempo severo | Fenómenos Media",
+    "description": "Perspectivas oficiales de tiempo severo, lluvia excesiva e invierno en Estados Unidos, explicadas en español."
+  },
+  "sala-huracanes-caribe.html": {
+    "title": "Sala de huracanes: pronósticos vigentes del Atlántico | Fenómenos Media",
+    "description": "Pronósticos vigentes de ciclones tropicales en el Caribe y el Atlántico y lo básico para entender el cono, los avisos y las categorías."
+  },
+  "sala-terremotos-caribe.html": {
+    "title": "Sala de terremotos del Caribe | Fenómenos Media",
+    "description": "Sismos en el Caribe, en el límite de las placas del Caribe y de Norteamérica, y qué hacer antes, durante y después de un terremoto."
+  }
+}
