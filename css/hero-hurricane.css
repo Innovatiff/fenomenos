@@ -67,3 +67,14 @@
   .fc-sys { font-size: 130px; }
 }
 @media (prefers-reduced-motion: reduce) { .fc-drift { opacity: .45; } }
+
+/* Each title line paints its own gradient, so it can move with the gusts
+   (a gradient clipped on the whole h1 stays put when a line is shifted). */
+.hero__heading { background-image: none; }
+.hero__heading--line {
+  background-image: linear-gradient(180deg, #ffffff 65%, #e8edf6 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
