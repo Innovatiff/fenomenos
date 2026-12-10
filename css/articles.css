@@ -1631,3 +1631,23 @@
 .obs-ver { font: inherit; font-size: 1.4rem; font-weight: 700; cursor: pointer; color: #10243a; background: #f4c542; border: 0; border-radius: 99rem; padding: .7rem 1.6rem; }
 .obs-ver[aria-expanded="true"] { background: transparent; color: #f4c542; border: 1px solid #f4c542; }
 .obs-ver:focus-visible { outline: 2px solid #f4c542; outline-offset: 2px; }
+
+/* ── Páginas regionales: dos partes bien separadas (Pronóstico / Noticias) ── */
+.region-indice { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 2rem; }
+.region-indice a { display: inline-flex; align-items: center; gap: .8rem; padding: .8rem 1.6rem .8rem .8rem; border: .1rem solid rgba(255,255,255,.14); border-radius: 99rem; color: inherit; font-size: 1.5rem; font-weight: 600; text-decoration: none; background: rgba(255,255,255,.03); }
+.region-indice a:hover { border-color: #f4c542; }
+.region-indice span { display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: #f4c542; color: #070b19; font-size: 1.3rem; font-weight: 800; }
+.region-parte { margin-top: 4rem; padding: 2.8rem 2.4rem 3.2rem; border: .1rem solid rgba(255,255,255,.08); border-radius: 1.6rem; scroll-margin-top: 9rem; }
+.region-parte--pronostico { background: linear-gradient(180deg, rgba(69,81,118,.22), rgba(69,81,118,.06)); }
+.region-parte--noticias { margin-top: 6rem; background: rgba(255,255,255,.02); }
+.region-parte__cabeza { display: flex; align-items: center; gap: 1.6rem; padding-bottom: 2rem; margin-bottom: 2.4rem; border-bottom: .1rem solid rgba(255,255,255,.1); }
+.region-parte__num { flex: none; display: grid; place-items: center; width: 4.8rem; height: 4.8rem; margin: 0; border-radius: 1.2rem; background: #f4c542; color: #070b19; font: 800 2.4rem/1 inherit; }
+.region-parte__titulo { margin: 0; font-size: clamp(2.4rem, 3vw, 3.2rem); line-height: 1.1; }
+.region-parte__sub { margin: .4rem 0 0; color: rgba(255,255,255,.65); font-size: 1.5rem; }
+.region-parte .region-list { margin-top: 0; }
+.region-parte .region-list__title, .region-parte .riesgo__titulo, .region-parte .sala-guia__titulo { font-size: 2rem; }
+.region-parte .sala-guia { margin-top: 2.8rem; }
+@media (max-width: 47.99em) {
+  .region-parte { padding: 2rem 1.4rem 2.4rem; margin-inline: -.6rem; }
+  .region-parte__num { width: 4rem; height: 4rem; font-size: 2rem; }
+}

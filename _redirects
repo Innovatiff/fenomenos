@@ -24,6 +24,15 @@
 /datos-nhc/xml/TWOSEP.xml https://www.nhc.noaa.gov/xml/TWOSEP.xml 200
 /datos-nhc/atcf/btk/* https://ftp.nhc.noaa.gov/atcf/btk/:splat 200
 
+# Páginas de riesgo regionales unidas a su página Fenómenos (dic 2026)
+/sala-caribe.html /fenomenos-caribe 301
+/sala-caribe /fenomenos-caribe 301
+/sala-centroamerica.html /fenomenos-centroamerica 301
+/sala-centroamerica /fenomenos-centroamerica 301
+/sala-mexico.html /fenomenos-mexico 301
+/sala-mexico /fenomenos-mexico 301
+/sala-usa.html /fenomenos-usa 301
+/sala-usa /fenomenos-usa 301
 # Salas especiales convertidas en laboratorios (dic 2026)
 /sala-terremotos-caribe.html /laboratorio-terremotos.html 301
 /sala-terremotos-caribe /laboratorio-terremotos.html 301

@@ -10,14 +10,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#000b33" />
     <meta name="fdc-category" content="Fenómenos USA" />
-    <meta name="description" content="Tormentas severas, tornados, tormentas invernales, inundaciones y calor extremo en Estados Unidos, explicados en español a partir de los avisos del SPC, el WPC y el NWS." id="meta-description" />
+    <meta name="description" content="Perspectivas oficiales del SPC y el WPC, lluvia observada y las noticias de tormentas severas, tornados, tormentas invernales e inundaciones en Estados Unidos, en español." id="meta-description" />
 
-    <title>Tiempo severo en Estados Unidos, en español | Fenómenos Media</title>
+    <title>Tiempo severo en Estados Unidos, en español | Fenómenos USA</title>
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Fenómenos Media">
     <meta property="og:locale" content="es_419">
-    <meta property="og:title" content="Tiempo severo en Estados Unidos, en español | Fenómenos Media" />
-    <meta property="og:description" content="Tormentas severas, tornados, tormentas invernales, inundaciones y calor extremo en Estados Unidos, explicados en español a partir de los avisos del SPC, el WPC y el NWS." />
+    <meta property="og:title" content="Tiempo severo en Estados Unidos, en español | Fenómenos USA" />
+    <meta property="og:description" content="Perspectivas oficiales del SPC y el WPC, lluvia observada y las noticias de tormentas severas, tornados, tormentas invernales e inundaciones en Estados Unidos, en español." />
     <meta property="og:url" content="https://fenomenosmedia.org/fenomenos-usa">
     <meta property="og:image" content="https://fenomenosmedia.org/img/regions/usa.png">
     <meta property="og:image:width" content="1600">
@@ -31,7 +31,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="css/style.css" />
-    <link rel="stylesheet" href="css/articles.css?v=category-note-1" />
+    <link rel="stylesheet" href="css/articles.css?v=region-2" />
+    <link rel="stylesheet" href="css/sala-perspectivas.css?v=3" />
 
     <script
       type="module"
@@ -261,7 +262,7 @@
 
     <div class="read-progress" id="read-progress" aria-hidden="true"></div>
 
-    <main id="contenido" class="post-page">
+    <main id="contenido" class="post-page sala region">
       <div class="post-shell">
         <a href="articulos.html" class="post__back">
           <ion-icon name="arrow-back-outline"></ion-icon>
@@ -271,19 +272,56 @@
         <header class="post__head" id="category-intro">
           <h1 class="heading__primary post__title">Fenómenos USA</h1>
           <p class="post__excerpt">Información actualizada sobre todos los fenómenos significativos para la región de Estados Unidos, así como sus impactos y riesgos asociados.</p>
-          <aside class="category-note" aria-label="Sobre este listado">
-            <span class="category-note__label">En esta página</span>
-            <p>Todos los artículos de Fenómenos USA, del más reciente al más antiguo. Para la guía de la región y los pronósticos, visita la sala.</p>
-            <nav class="category-note__links" aria-label="Explorar publicaciones">
-              <a href="/sala-usa.html">Pronósticos de la región <span aria-hidden="true">→</span></a>
-              <a href="/articulos/">Todos los artículos <span aria-hidden="true">→</span></a>
-              <a href="/archivo/">Archivo histórico <span aria-hidden="true">→</span></a>
-              <a href="https://www.facebook.com/fenomenosusa" rel="noopener" target="_blank">Facebook <span aria-hidden="true">↗</span></a>
-            </nav>
-          </aside>
+          <nav class="region-indice" aria-label="En esta página">
+            <a href="#pronostico"><span aria-hidden="true">1</span>Pronóstico</a>
+            <a href="#noticias"><span aria-hidden="true">2</span>Noticias y análisis</a>
+          </nav>
         </header>
+
+        <section class="region-parte region-parte--pronostico" id="pronostico" aria-labelledby="parte-pronostico">
+          <header class="region-parte__cabeza">
+            <p class="region-parte__num" aria-hidden="true">1</p>
+            <div>
+              <h2 class="region-parte__titulo" id="parte-pronostico">Pronóstico</h2>
+              <p class="region-parte__sub">Niveles de riesgo para los próximos días en Estados Unidos y la lluvia que ya cayó.</p>
+            </div>
+          </header>
+          <section class="persp" id="perspectivas" data-region="Fenómenos USA" aria-labelledby="persp-titulo" hidden>
+          <h3 class="region-list__title" id="persp-titulo">Perspectivas oficiales</h3>
+          <div class="persp__cuerpo"><p class="persp__vacio" style="padding:2rem">Cargando perspectivas…</p></div>
+          <div class="persp__discusion" hidden></div>
+        </section>
+
+        <section class="sala-obs" data-obs-region="united_states" data-obs-salas="usa,usa-noreste,usa-sureste,usa-medio-oeste,usa-llanuras,usa-suroeste,usa-noroeste" aria-labelledby="sala-obs-title" hidden>
+          <h3 class="region-list__title" id="sala-obs-title">Lluvia observada</h3>
+          <div data-obs-slot></div>
+        </section>
+          <aside class="sala-guia" aria-labelledby="sala-guia-titulo">
+          <h3 class="sala-guia__titulo" id="sala-guia-titulo">Guía rápida de la región</h3>
+          <div class="sala-guia__cols">
+            <div class="sala-guia__col">
+              <h3 class="sala-guia__sub">Qué vigilar en el año</h3>
+              <dl class="sala-guia__temporadas"><div><dt>Primavera</dt><dd>Tormentas severas y tornados</dd></div><div><dt>Jun–nov</dt><dd>Huracanes en el Golfo y el Atlántico</dd></div><div><dt>Dic–mar</dt><dd>Nieve, hielo y frío extremo</dd></div><div><dt>Todo el año</dt><dd>Inundaciones repentinas</dd></div></dl>
+            </div>
+            <div class="sala-guia__col">
+              <h3 class="sala-guia__sub">Fuentes oficiales</h3>
+              <ul class="sala-guia__fuentes"><li><a href="https://www.weather.gov/" rel="noopener" target="_blank">Servicio Nacional de Meteorología (NWS)</a></li><li><a href="https://www.spc.noaa.gov/" rel="noopener" target="_blank">Centro de Predicción de Tormentas (SPC)</a></li><li><a href="https://www.nhc.noaa.gov/?lang=es" rel="noopener" target="_blank">Centro Nacional de Huracanes (NHC)</a></li></ul>
+            </div>
+          </div>
+          <p class="sala-guia__nota">Una <strong>vigilancia</strong> significa que hay que estar preparado; un <strong>aviso</strong>, que hay que actuar ya. Esta guía no sustituye los avisos oficiales de tu país.</p>
+        </aside>
+        </section>
+
+        <section class="region-parte region-parte--noticias" id="noticias" aria-labelledby="parte-noticias">
+          <header class="region-parte__cabeza">
+            <p class="region-parte__num" aria-hidden="true">2</p>
+            <div>
+              <h2 class="region-parte__titulo" id="parte-noticias">Noticias y análisis</h2>
+              <p class="region-parte__sub">Lo que hemos publicado sobre Estados Unidos, del más reciente al más antiguo.</p>
+            </div>
+          </header>
         <section class="region-list" aria-labelledby="region-list-title">
-          <h2 class="region-list__title" id="region-list-title">Artículos de Fenómenos USA</h2>
+          <h3 class="region-list__title" id="region-list-title">Todos los artículos</h3>
           <ul class="grid catalog__grid grid--3" id="region-articles">
 <li class="card card--article"><a class="card__inner" href="/articulos/tormenta-invernal-en-camino-al-pacifico-noroeste-y-montana-el-indice-del-wpc-anticipa-impactos-extremos-entre-el-martes-y-el-miercoles/"><span class="article__media"></span><span class="article__meta">Tormentas invernales · <time datetime="2026-12-07">2026-12-07</time></span><h3 class="card__title">Tormenta invernal en camino al Pacífico Noroeste y Montana: el índice del WPC anticipa impactos Extremos entre el martes y el miércoles</h3><p class="card__text">El WSSI del WPC anticipa impactos Extremos en Washington el martes y en Montana el miércoles por la próxima tormenta invernal. Colorado ya dejó hasta 20 pulgadas.</p><span class="card__link">Leer más →</span></a></li>
 <li class="card card--article"><a class="card__inner" href="/articulos/el-rio-st-johns-sigue-en-inundacion-mayor-este-lunes-en-florida-sanford-y-deland-sobre-sus-records-bajan-a-ritmo-de-centimetros/"><span class="article__media"></span><span class="article__meta">Inundaciones · <time datetime="2026-12-07">2026-12-07</time></span><h3 class="card__title">El río St. Johns sigue en inundación mayor este lunes en Florida: Sanford y DeLand, sobre sus récords, bajan a ritmo de centímetros</h3><p class="card__text">El St. Johns sigue en inundación mayor de Cocoa a Astor este 7 de diciembre: Sanford en 9,04 ft y DeLand en 6,43 ft, sobre sus récords, con descenso muy lento.</p><span class="card__link">Leer más →</span></a></li>
@@ -307,6 +345,7 @@
             >Ver todos los artículos</a
           >
         </div>
+        </section>
       </div>
     </main>
 
@@ -422,5 +461,8 @@
             "<p>Revisa tu conexión y recarga la página.</p>";
       }, 10000);
     </script>
+
+      <script defer src="js/lluvia-observada.js?v=5"></script>
+      <script type="module" src="js/sala-perspectivas.js?v=3"></script>
   </body>
 </html>
