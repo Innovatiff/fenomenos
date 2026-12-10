@@ -1,5 +1,5 @@
 // Actualiza en vivo los monitores que la publicación dejó ya escritos en el HTML.
-import { renderSismos, renderResumenSismos, renderAnalisisSismos, urlUSGS } from "./monitores/sismos.js";
+import { renderSismos, renderResumenSismos, renderAnalisisSismos, cargarSismos } from "./monitores/sismos.js";
 import { renderCiclones, renderResumenCiclones, extraerCDATA } from "./monitores/ciclones.js";
 
 const cajas = (tipo) => [...document.querySelectorAll(`[data-monitor="${tipo}"]`)];
@@ -7,12 +7,11 @@ const RENDER = { sismos: renderSismos, "resumen-sismos": renderResumenSismos, "a
 
 async function sismos() {
   try {
-    const r = await fetch(urlUSGS(), { cache: "no-store" });
-    if (!r.ok) return;
-    const g = await r.json();
+    const g = await cargarSismos();
+    if (!g) return;
     for (const [tipo, fn] of Object.entries(RENDER)) for (const box of cajas(tipo)) box.innerHTML = fn(g);
     const mapa = document.querySelector("[data-mapa-sismos]");
-    if (mapa) (await import("./mapa-sismos.js?v=3")).iniciarMapa(mapa, g).catch(() => {});
+    if (mapa) (await import("./mapa-sismos.js?v=5")).iniciarMapa(mapa, g).catch(() => {});
   } catch (_) { /* se queda la última versión publicada */ }
 }
 

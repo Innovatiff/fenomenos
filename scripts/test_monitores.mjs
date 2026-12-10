@@ -37,3 +37,19 @@ test("ciclones: sin actividad y con huracán", () => {
   assert.equal(categoria(64), 1);
   assert.equal(textoPerspectiva("x<br />700 PM EST lunes 30 de noviembre de 2026<br /><br />Para el Atlántico Norte<br />linea<br /><br />Otra.<br />$$").parrafos.length, 2);
 });
+
+import { combinar, traducirRegion } from "../js/monitores/sismos.js";
+test("combina USGS y EMSC sin duplicar", () => {
+  const t = Date.UTC(2026, 11, 10, 12);
+  const usgs = { features: [{ id: "pr1", properties: { mag: 3.1, time: t, place: "5 km S of Ponce, Puerto Rico", type: "earthquake", net: "pr", url: "u" }, geometry: { coordinates: [-66.6, 17.9, 10] } }] };
+  const emsc = { features: [
+    { properties: { unid: "a", mag: 3.0, time: new Date(t + 20000).toISOString(), lat: 17.95, lon: -66.55, depth: 12, auth: "PR", flynn_region: "PUERTO RICO REGION", evtype: "ke" } },
+    { properties: { unid: "b", mag: 2.8, time: new Date(t - 3600000).toISOString(), lat: 9, lon: -82, depth: 20, auth: "IGC", flynn_region: "PANAMA", evtype: "ke" } },
+  ] };
+  const lista = combinar(usgs, emsc);
+  assert.equal(lista.length, 2);
+  assert.deepEqual(lista[0].fuentes.map((f) => f.catalogo), ["USGS", "EMSC"]);
+  assert.equal(lista[1].fuentes[0].red, "Instituto de Geociencias (Panamá)");
+  assert.equal(lista[1].lugar, "Panamá");
+  assert.equal(traducirRegion("OFFSHORE GUATEMALA").lugar, "frente a la costa de Guatemala");
+});

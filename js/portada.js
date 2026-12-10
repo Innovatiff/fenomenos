@@ -37,7 +37,7 @@ async function sismo() {
   const a = todos.filter(x => [...(x.categories || []), ...(x.tags || [])].some(c => /terremotos caribe|temblores|sismo/i.test(String(c))))
     .sort((x, y) => new Date(y.publishedAt || y.createdAt || 0) - new Date(x.publishedAt || x.createdAt || 0))[0];
   li.classList.remove('ahora__item--cargando');
-  if (!a) { val.textContent = 'Sin reportes recientes'; det.textContent = 'Laboratorio de Terremotos'; li.innerHTML = `<a href="laboratorio-terremotos.html">${li.innerHTML}</a>`; return; }
+  if (!a) { val.textContent = 'Sin reportes recientes'; det.textContent = 'Terremotos Caribe'; li.innerHTML = `<a href="laboratorio-terremotos.html">${li.innerHTML}</a>`; return; }
   const m = /M\s?(\d(?:[.,]\d)?)/.exec(a.title || '');
   val.textContent = m ? `M${m[1].replace(',', '.')}` : fecha(a.publishedAt || a.createdAt);
   det.textContent = a.title;

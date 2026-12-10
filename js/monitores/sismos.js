@@ -1,4 +1,5 @@
-// Monitor de sismos del Caribe y Centroamérica a partir del catálogo del USGS.
+// Monitor de sismos del Caribe y Centroamérica: USGS (EE. UU.) + EMSC (Europa, que
+// reúne a las redes sísmicas locales), sin contar dos veces el mismo sismo.
 import { esc, horaRD, numero } from "./comun.js";
 
 export const AREA = { minlatitude: 7, maxlatitude: 27.5, minlongitude: -92, maxlongitude: -58 };
@@ -66,15 +67,106 @@ export function clase(mag) {
   return "menor";
 }
 
-export function normalizar(geojson) {
-  return (geojson?.features || [])
-    .filter((f) => f?.properties && Number.isFinite(f.properties.mag) && f.properties.type === "earthquake")
-    .map((f) => {
-      const p = f.properties;
-      const { lugar, pais } = traducirLugar(p.place);
-      return { id: f.id, mag: p.mag, tiempo: p.time, lugar, pais, prof: f.geometry?.coordinates?.[2], lon: f.geometry?.coordinates?.[0], lat: f.geometry?.coordinates?.[1], url: p.url, sentido: p.felt || 0 };
-    })
-    .sort((a, b) => b.tiempo - a.tiempo);
+const REDES = {
+  us: "USGS (Estados Unidos)", NEIC: "USGS (Estados Unidos)", pr: "Red Sísmica de Puerto Rico", PR: "Red Sísmica de Puerto Rico",
+  INET: "INETER (Nicaragua)", IGC: "Instituto de Geociencias (Panamá)", UNA: "OVSICORI-UNA (Costa Rica)", UCR: "Red Sismológica Nacional (Costa Rica)",
+  MARN: "MARN (El Salvador)", AYIT: "Ayiti-Séismes (Haití)", INSIV: "INSIVUMEH (Guatemala)", FUNV: "FUNVISIS (Venezuela)", SSN: "SSN (México)", UNM: "SSN (México)",
+  SGC: "Servicio Geológico Colombiano", RSN: "Red Sismológica Nacional", EMSC: "EMSC (Europa)", GFZ: "GFZ (Alemania)", CNS: "Centro Nacional de Sismología (RD)", TRN: "Centro de Investigación Sísmica (Trinidad)", KNMI: "KNMI (Caribe Neerlandés)",
+};
+export const red = (codigo) => REDES[codigo] || codigo;
+
+export function urlEMSC(ahora = Date.now(), dias = 30) {
+  const inicio = new Date(ahora - dias * 86400000).toISOString().slice(0, 10);
+  const q = new URLSearchParams({ format: "json", starttime: inicio, minmagnitude: MAG_MIN, orderby: "time", limit: 2000, ...AREA });
+  return `https://www.seismicportal.eu/fdsnws/event/1/query?${q}`;
+}
+
+const FLYNN_PAIS = Object.fromEntries(Object.entries(PAISES).map(([en, es]) => [en.toUpperCase(), es]));
+Object.assign(FLYNN_PAIS, { "PANAMA": "Panamá", "MEXICO": "México", "HAITI": "Haití", "BELIZE": "Belice", "CENTRAL AMERICA": "Centroamérica", "DOMINICAN REPUBLIC": "República Dominicana", "VIRGIN ISLANDS": "Islas Vírgenes", "CAYMAN ISLANDS": "Islas Caimán", "NORTHERN COLOMBIA": "norte de Colombia", "NEAR NORTH COAST OF COLOMBIA": "costa norte de Colombia", "NEAR COAST OF VENEZUELA": "costa de Venezuela", "ST. MARTIN": "San Martín", "ISLA SAONA": "Isla Saona", "FALCON": "Falcón", "ANTIGUA AND BARBUDA": "Antigua y Barbuda", "SAINT KITTS AND NEVIS": "San Cristóbal y Nieves", "GRENADA": "Granada", "MARTINIQUE": "Martinica", "ANGUILLA": "Anguila" });
+const paisFlynn = (t) => FLYNN_PAIS[t] || t.toLowerCase().replace(/(^|[\s-])\p{L}/gu, (m) => m.toUpperCase());
+
+// Regiones de Flinn-Engdahl (EMSC) al español.
+export function traducirRegion(region) {
+  const t = String(region || "").trim().toUpperCase();
+  const fijas = { "CARIBBEAN SEA": ["mar Caribe", "Mar Caribe"], "LEEWARD ISLANDS": ["Islas de Sotavento", "Antillas Menores"], "WINDWARD ISLANDS": ["Islas de Barlovento", "Antillas Menores"], "MONA PASSAGE, PUERTO RICO": ["Canal de la Mona", "Puerto Rico"], "MONA PASSAGE, DOMINICAN REPUBLIC": ["Canal de la Mona", "República Dominicana"], "OFF COAST OF CENTRAL AMERICA": ["frente a la costa de Centroamérica", "Centroamérica"], "GULF OF HONDURAS": ["golfo de Honduras", "Honduras"], "NORTH OF PANAMA": ["al norte de Panamá", "Panamá"], "SOUTH OF PANAMA": ["al sur de Panamá", "Panamá"] };
+  if (fijas[t]) return { lugar: fijas[t][0], pais: fijas[t][1] };
+  let m;
+  if ((m = t.match(/^(.+?) REGION, (?:LEEWARD|WINDWARD) ISL(?:ANDS|\.)$/))) return traducirRegion(`${m[1]} REGION`);
+  if ((m = t.match(/^(.+?), (?:LEEWARD|WINDWARD) ISL(?:ANDS|\.)$/))) return traducirRegion(m[1]);
+  if ((m = t.match(/^OFFSHORE (.+), (.+)$/))) return { lugar: `frente a la costa de ${paisFlynn(m[1])}, ${paisFlynn(m[2])}`, pais: paisFlynn(m[2]) };
+  if ((m = t.match(/^(.+), (.+)$/))) return { lugar: `${paisFlynn(m[1])}, ${paisFlynn(m[2])}`, pais: paisFlynn(m[2]) };
+  if ((m = t.match(/^(.+?)-(.+?) BORDER REGION$/))) return { lugar: `frontera entre ${paisFlynn(m[1])} y ${paisFlynn(m[2])}`, pais: paisFlynn(m[1]) };
+  if ((m = t.match(/^(?:OFFSHORE|OFF COAST OF|OFF THE COAST OF|NEAR COAST OF) (.+)$/))) return { lugar: `frente a la costa de ${paisFlynn(m[1])}`, pais: paisFlynn(m[1]) };
+  if ((m = t.match(/^(NORTH|SOUTH|EAST|WEST) OF (.+)$/))) return { lugar: `al ${RUMBOS[m[1][0]]} de ${paisFlynn(m[2])}`, pais: paisFlynn(m[2]) };
+  if ((m = t.match(/^(.+) REGION$/))) return { lugar: `región de ${paisFlynn(m[1])}`, pais: paisFlynn(m[1]) };
+  return { lugar: paisFlynn(t), pais: paisFlynn(t) };
+}
+
+function desdeUSGS(f) {
+  const p = f.properties;
+  const { lugar, pais } = traducirLugar(p.place);
+  const [lon, lat, prof] = f.geometry?.coordinates || [];
+  return { id: f.id, mag: p.mag, tiempo: p.time, lugar, pais, prof, lon, lat, url: p.url, sentido: p.felt || 0, escala: p.magType, revision: p.status === "reviewed" ? "revisado" : "automático",
+    fuentes: [{ catalogo: "USGS", red: red(p.net), mag: p.mag, url: p.url }] };
+}
+
+function desdeEMSC(f) {
+  const p = f.properties;
+  const { lugar, pais } = traducirRegion(p.flynn_region);
+  const url = `https://www.seismicportal.eu/eventdetails.html?unid=${encodeURIComponent(p.unid)}`;
+  return { id: `emsc-${p.unid}`, mag: p.mag, tiempo: Date.parse(p.time), lugar, pais, prof: p.depth, lon: p.lon, lat: p.lat, url, sentido: 0, escala: p.magtype, revision: null,
+    fuentes: [{ catalogo: "EMSC", red: red(p.auth), mag: p.mag, url }] };
+}
+
+function km(a, b) {
+  const r = Math.PI / 180, dLat = (b.lat - a.lat) * r, dLon = (b.lon - a.lon) * r;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLon / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h));
+}
+
+// Une los dos catálogos: el mismo sismo (±90 s y < 120 km) queda una sola vez con sus dos fuentes.
+export function combinar(usgs, emsc) {
+  const lista = (usgs?.features || []).filter((f) => f?.properties && Number.isFinite(f.properties.mag) && (f.properties.type || "earthquake") === "earthquake").map(desdeUSGS);
+  for (const f of emsc?.features || []) {
+    if (!f?.properties || !Number.isFinite(f.properties.mag) || (f.properties.evtype && !["ke", "se"].includes(f.properties.evtype))) continue;
+    const e = desdeEMSC(f);
+    const igual = lista.find((u) => u.fuentes[0].catalogo === "USGS" && Math.abs(u.tiempo - e.tiempo) <= 90000 && km(u, e) <= 120);
+    if (igual) {
+      if (!igual.fuentes.some((x) => x.catalogo === "EMSC")) igual.fuentes.push(e.fuentes[0]);
+    } else lista.push(e);
+  }
+  return lista.sort((a, b) => b.tiempo - a.tiempo);
+}
+
+export function normalizar(datos) {
+  if (Array.isArray(datos)) return datos;
+  if (datos?.eventos) return datos.eventos;
+  return combinar(datos, null);
+}
+
+// Descarga los dos catálogos; si uno falla se usa el otro. Devuelve null si fallan ambos.
+export async function cargarSismos(ahora = Date.now(), opciones = {}) {
+  // El EMSC a veces responde 500 de forma pasajera: hasta 3 intentos.
+  const pedir = async (u) => {
+    for (let i = 0; ; i++) {
+      try {
+        const r = await fetch(u, opciones);
+        if (r.ok) return await r.json();
+        if (i >= 2 || r.status < 500) throw new Error(`${u} → ${r.status}`);
+      } catch (e) { if (i >= 2 || e.name === "AbortError" || e.name === "TimeoutError") throw e; }
+      await new Promise((ok) => setTimeout(ok, 1500 * (i + 1)));
+    }
+  };
+  const [u, e] = await Promise.allSettled([pedir(urlUSGS(ahora)), pedir(urlEMSC(ahora))]);
+  if (u.status === "rejected" && e.status === "rejected") return null;
+  return { eventos: combinar(u.value, e.value), catalogos: { USGS: u.status === "fulfilled", EMSC: e.status === "fulfilled" } };
+}
+
+export function fuentesTexto(s) {
+  const redes = [...new Set(s.fuentes.map((f) => f.red))].filter((r) => !(r === red("EMSC") && s.fuentes.length > 1));
+  const catalogos = s.fuentes.map((f) => f.catalogo);
+  const via = redes.length === 1 && ![red("EMSC"), red("us")].includes(redes[0]) ? ` (vía ${catalogos.join(" y ")})` : "";
+  return redes.join(" · ") + via;
 }
 
 function frase(s) {
@@ -96,7 +188,7 @@ export function renderSismos(geojson, ahora = Date.now()) {
   const ultimoHtml = ultimo
     ? `<div class="monitor__card monitor__card--main"><span class="monitor__label">Último sismo registrado</span>
 <p class="monitor__big">M ${numero(ultimo.mag)} <span class="monitor__tag">${clase(ultimo.mag)}</span></p>
-<dl class="monitor__facts"><div><dt>Lugar</dt><dd>${esc(ultimo.lugar)}</dd></div><div><dt>Hora</dt><dd>${esc(horaRD(ultimo.tiempo))} (RD y PR)</dd></div><div><dt>Profundidad</dt><dd>${numero(ultimo.prof)} km</dd></div><div><dt>Fuente</dt><dd><a href="${esc(ultimo.url)}" rel="noopener">USGS</a></dd></div></dl></div>`
+<dl class="monitor__facts"><div><dt>Lugar</dt><dd>${esc(ultimo.lugar)}</dd></div><div><dt>Hora</dt><dd>${esc(horaRD(ultimo.tiempo))} (RD y PR)</dd></div><div><dt>Profundidad</dt><dd>${numero(ultimo.prof)} km</dd></div><div><dt>Fuente</dt><dd><a href="${esc(ultimo.url)}" rel="noopener">${esc(fuentesTexto(ultimo))}</a></dd></div></dl></div>`
     : "";
 
   const cuentas = `<div class="monitor__card"><span class="monitor__label">Sismos de M ${numero(MAG_MIN)} o más</span>
@@ -109,14 +201,14 @@ ${fuerte30 ? `<p class="monitor__note">El más fuerte de los últimos 30 días: 
   const paises = [...porPais.entries()].sort((a, b) => b[1].n - a[1].n).slice(0, 10)
     .map(([pais, v]) => `<tr><th scope="row">${esc(pais)}</th><td>${v.n}</td><td>M ${numero(v.ultimo.mag)} · ${esc(horaRD(v.ultimo.tiempo))}</td></tr>`).join("");
 
-  const filas = d7.slice(0, 25).map((s) => `<tr><td class="monitor__mag monitor__mag--${clase(s.mag).replace(" ", "-")}">${numero(s.mag)}</td><td>${esc(s.lugar)}</td><td>${numero(s.prof, 0)} km</td><td><a href="${esc(s.url)}" rel="noopener">${esc(horaRD(s.tiempo))}</a></td></tr>`).join("");
+  const filas = d7.slice(0, 25).map((s) => `<tr><td class="monitor__mag monitor__mag--${clase(s.mag).replace(" ", "-")}">${numero(s.mag)}</td><td>${esc(s.lugar)}</td><td>${numero(s.prof, 0)} km</td><td><a href="${esc(s.url)}" rel="noopener">${esc(horaRD(s.tiempo))}</a></td><td class="monitor__fuente">${esc(s.fuentes.map((f) => f.catalogo).join(" + "))}</td></tr>`).join("");
 
   return `<div class="monitor__grid">${ultimoHtml}${cuentas}</div>
 ${respuesta}
 ${paises ? `<h3 class="monitor__h3">Último sismo por país o territorio (30 días)</h3><div class="monitor__table-wrap"><table class="monitor__table"><thead><tr><th scope="col">País o territorio</th><th scope="col">Sismos</th><th scope="col">Último</th></tr></thead><tbody>${paises}</tbody></table></div>` : ""}
 <h3 class="monitor__h3">Sismos de los últimos 7 días</h3>
-${filas ? `<div class="monitor__table-wrap"><table class="monitor__table"><thead><tr><th scope="col">Mag.</th><th scope="col">Lugar</th><th scope="col">Prof.</th><th scope="col">Hora (RD y PR)</th></tr></thead><tbody>${filas}</tbody></table></div>` : `<p>No hubo sismos de magnitud ${numero(MAG_MIN)} o más en los últimos 7 días.</p>`}
-<p class="monitor__updated" data-monitor-updated>Datos del USGS consultados el ${esc(horaRD(ahora))} (hora de RD y PR).</p>`;
+${filas ? `<div class="monitor__table-wrap"><table class="monitor__table"><thead><tr><th scope="col">Mag.</th><th scope="col">Lugar</th><th scope="col">Prof.</th><th scope="col">Hora (RD y PR)</th><th scope="col">Fuente</th></tr></thead><tbody>${filas}</tbody></table></div>` : `<p>No hubo sismos de magnitud ${numero(MAG_MIN)} o más en los últimos 7 días.</p>`}
+<p class="monitor__updated" data-monitor-updated>Datos del USGS y del EMSC consultados el ${esc(horaRD(ahora))} (hora de RD y PR).</p>`;
 }
 
 // Resumen corto para la página de artículos: enlaza al laboratorio.
@@ -130,6 +222,16 @@ export function renderResumenSismos(geojson, ahora = Date.now()) {
 
 const PROF = [["superficiales", "menos de 70 km", (p) => p < 70], ["intermedios", "de 70 a 300 km", (p) => p >= 70 && p <= 300], ["profundos", "más de 300 km", (p) => p > 300]];
 const BANDAS = [["2,5–2,9", 2.5, 3], ["3,0–3,9", 3, 4], ["4,0–4,9", 4, 5], ["5,0 o más", 5, 99]];
+
+function redes(todos) {
+  const n = new Map();
+  for (const s of todos) {
+    const local = s.fuentes.find((f) => f.catalogo === "EMSC" && f.red !== red("EMSC")) || s.fuentes[0];
+    n.set(local.red, (n.get(local.red) || 0) + 1);
+  }
+  return [...n.entries()].sort((a, b) => b[1] - a[1]).slice(0, 7)
+    .map(([r, k]) => `<li><span class="analisis__bar" style="--p:${Math.round((k / todos.length) * 100)}%"></span><strong>${k}</strong> ${esc(r)}</li>`).join("");
+}
 
 // Análisis de los 30 días: actividad diaria, profundidad, magnitudes y zonas.
 export function renderAnalisisSismos(geojson, ahora = Date.now()) {
@@ -169,6 +271,7 @@ export function renderAnalisisSismos(geojson, ahora = Date.now()) {
 <svg viewBox="0 0 ${W} ${H}" class="analisis__chart" role="img" aria-label="Sismos por día en los últimos 30 días">${barras}${marcas}</svg>
 <p class="monitor__note">Promedio: ${numero(media)} sismos por día. Los últimos 7 días (${numero(ult7)} por día) van ${tendencia} el promedio del mes.</p></figure>
 <div class="analisis__card"><strong>Profundidad</strong><ul class="analisis__list">${prof}</ul><p class="monitor__note">Los sismos superficiales se sienten más cerca del epicentro. Los intermedios del norte de Venezuela, Centroamérica y el este del Caribe nacen en la placa que se hunde (subducción).</p></div>
+<div class="analisis__card"><strong>Quién los localizó</strong><ul class="analisis__list">${redes(todos)}</ul><p class="monitor__note">Red que calculó la ubicación. Cuando USGS y EMSC publican el mismo sismo, aparece una sola vez.</p></div>
 <div class="analisis__card"><strong>Magnitudes</strong><ul class="analisis__list">${bandas}</ul><p class="monitor__note">Cada punto de magnitud libera unas 32 veces más energía que el anterior: un M 5 equivale a unos mil sismos de M 3.</p></div>
 </div>`;
 }

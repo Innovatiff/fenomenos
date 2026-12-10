@@ -1,9 +1,10 @@
 // Mapa interactivo de sismos (Leaflet + teselas de CARTO/OpenStreetMap).
-import { normalizar, clase } from "./monitores/sismos.js";
+import { normalizar, clase, fuentesTexto } from "./monitores/sismos.js";
 import { esc, horaRD, numero } from "./monitores/comun.js";
 
 const LEAFLET = "https://unpkg.com/leaflet@1.9.4/dist/";
 let mapa, capa, placas, datos = [];
+const VISTAS = { todo: [[7, -92], [27.5, -58]], antillas: [[16.5, -75.5], [21, -63]], menores: [[10, -66], [19, -58]], centro: [[7, -92], [17.5, -77]] };
 const estado = { horas: 24 * 7, mag: 2.5, color: "prof" };
 
 function cargarLeaflet() {
@@ -27,7 +28,11 @@ function dibujar() {
     const horas = (ahora - s.tiempo) / 3600000;
     const color = estado.color === "prof" ? colorProf(s.prof) : colorEdad(horas);
     window.L.circleMarker([s.lat, s.lon], { radius: radio(s.mag), color: "#0b1430", weight: 1, fillColor: color, fillOpacity: 0.85 })
-      .bindPopup(`<strong>M ${numero(s.mag)}</strong> · ${clase(s.mag)}<br>${esc(s.lugar)}<br>${esc(horaRD(s.tiempo))} (RD y PR)<br>Profundidad: ${numero(s.prof)} km${s.sentido ? `<br>Lo sintieron ${s.sentido} personas (reportes al USGS)` : ""}<br><a href="${esc(s.url)}" target="_blank" rel="noopener">Ficha del USGS ↗</a>`)
+      .bindPopup(() => {
+        const otras = s.fuentes.filter((f) => Math.abs(f.mag - s.mag) >= 0.1).map((f) => `${f.catalogo}: M ${numero(f.mag)}`).join(" · ");
+        const enlaces = s.fuentes.map((f) => `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.catalogo)} ↗</a>`).join(" · ");
+        return `<strong>M ${numero(s.mag)}</strong>${s.escala ? ` (${esc(s.escala)})` : ""} · ${clase(s.mag)}<br>${esc(s.lugar)}<br>${esc(horaRD(s.tiempo))} (RD y PR)<br>Profundidad: ${numero(s.prof)} km<br>Localizó: ${esc(fuentesTexto(s))}${s.revision ? ` · ${s.revision}` : ""}${otras ? `<br>Magnitud según cada catálogo: ${esc(otras)}` : ""}${s.sentido ? `<br>${s.sentido === 1 ? "Lo sintió 1 persona" : `Lo sintieron ${s.sentido} personas`} (reportes al USGS)` : ""}<br>${enlaces}`;
+      })
       .addTo(capa);
   }
   const n = document.querySelector("[data-mapa-cuenta]");
@@ -43,7 +48,7 @@ export async function iniciarMapa(caja, geojson) {
   if (!mapa) {
     await cargarLeaflet();
     const L = window.L;
-    mapa = L.map(caja.querySelector(".mapa__lienzo"), { zoomSnap: 0.5, minZoom: 4, maxZoom: 9, maxBounds: [[-5, -115], [38, -38]], scrollWheelZoom: false }).fitBounds([[8, -92], [26, -59]]);
+    mapa = L.map(caja.querySelector(".mapa__lienzo"), { zoomSnap: 0.5, minZoom: 4, maxZoom: 9, maxBounds: [[-5, -115], [38, -38]], scrollWheelZoom: false }).fitBounds(VISTAS.todo);
     mapa.createPane("base").style.zIndex = 300;
     mapa.createPane("placas").style.zIndex = 350;
     mapa.attributionControl.addAttribution("Mapa base: Natural Earth · Sismos: USGS · Placas: PB2002 (Bird, 2003)");
@@ -60,6 +65,7 @@ export async function iniciarMapa(caja, geojson) {
       const b = e.target.closest("[data-mapa]");
       if (!b) return;
       const [k, v] = b.dataset.mapa.split(":");
+      if (k === "vista") { mapa.fitBounds(VISTAS[v]); caja.querySelectorAll('[data-mapa^="vista:"]').forEach((x) => x.setAttribute("aria-pressed", String(x === b))); return; }
       if (k === "placas") { b.setAttribute("aria-pressed", String(!mapa.hasLayer(placas))); mapa.hasLayer(placas) ? mapa.removeLayer(placas) : placas.addTo(mapa); return; }
       estado[k] = k === "color" ? v : Number(v);
       caja.querySelectorAll(`[data-mapa^="${k}:"]`).forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
