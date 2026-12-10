@@ -36,8 +36,8 @@
 .mapa__grupo button { font: inherit; font-size: 1.35rem; color: #ccd2e0; background: #0f1a3a; border: 1px solid #2c3b5d; border-radius: 99px; padding: .5rem 1.2rem; cursor: pointer; }
 .mapa__grupo button[aria-pressed="true"] { background: #ffb020; border-color: #ffb020; color: #0b1631; font-weight: 700; }
 .mapa__grupo button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
-.mapa__lienzo { height: 52rem; max-height: 70vh; border-radius: 1.2rem; overflow: hidden; border: 1px solid #2c3b5d; background: #0a1124; }
-.mapa .leaflet-container { background: #0a1124; }
+.mapa__lienzo { height: 52rem; max-height: 70vh; border-radius: 1.4rem; overflow: hidden; border: 1px solid rgba(255,255,255,.12); background: #123a5c; }
+.mapa .leaflet-container { background: #123a5c; }
 .mapa__pie { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-top: 1rem; font-size: 1.35rem; color: #b9becc; }
 .mapa__leyenda { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; }
 .mapa__leyenda span::before { content: ""; display: inline-block; width: 1rem; height: 1rem; border-radius: 50%; background: var(--c); margin-right: .5rem; vertical-align: -1px; }
@@ -163,12 +163,12 @@
 .sismografo__controles select { font: inherit; font-size: 1.4rem; color: #fff; background: #0f1a3a; border: 1px solid #2c3b5d; border-radius: .8rem; padding: .5rem .8rem; max-width: 100%; }
 @media (max-width: 900px) { .ficha__cols { grid-template-columns: 1fr; } }
 @media (max-width: 640px) { .ficha__datos div { grid-template-columns: 1fr; gap: .1rem; } .ficha__mt { flex-direction: column; } .ficha__mapa { height: 30rem; } .traza__svg { height: 8rem; } [data-sismografo-traza] .traza__svg { height: 14rem; } }
-.ficha__mapa.leaflet-container { background: #0b1430; }
+.ficha__mapa.leaflet-container { background: #123a5c; }
 .heli__fila { display: grid; grid-template-columns: 7.5rem 1fr; align-items: center; gap: .6rem; }
 .heli__hora { font-size: 1.15rem; color: #8b92aa; text-align: right; }
 [data-sismografo-traza] .heli .traza__svg { height: 5.6rem; border-radius: 0; border-width: 0 0 1px; }
 /* Mapa del trópico con el estilo del TWO de Huracanes Caribe */
-[data-mapa-ciclones] .mapa__lienzo.leaflet-container { background: #103955; }
+[data-mapa-ciclones] .mapa__lienzo.leaflet-container { background: #123a5c; }
 .two__pais { background: none; border: 0; }
 .two__pais span { position: absolute; transform: translate(-50%, -50%); color: #19384a; font: 800 1.15rem/1 system-ui, sans-serif; letter-spacing: .04em; white-space: nowrap; text-shadow: 0 0 3px #f4f6f7, 0 0 3px #f4f6f7, 0 0 2px #f4f6f7; }
 .two__pais--2 { display: none; }

@@ -53,7 +53,7 @@ export async function iniciarMapa(caja, geojson) {
     mapa.createPane("placas").style.zIndex = 350;
     mapa.attributionControl.addAttribution("Mapa base: Natural Earth · Sismos: USGS · Placas: PB2002 (Bird, 2003)");
     fetch("/data/mapa-base-caribe.json").then((r) => r.json()).then((g) => {
-      L.geoJSON(g, { pane: "base", interactive: false, style: { color: "#56628a", weight: 0.8, fillColor: "#1a2444", fillOpacity: 1 } }).addTo(mapa);
+      L.geoJSON(g, { pane: "base", interactive: false, style: { color: "#123a5c", weight: 0.6, fillColor: "#c9c2b4", fillOpacity: 1 } }).addTo(mapa);
     }).catch(() => {});
     mapa.on("focus", () => mapa.scrollWheelZoom.enable());
     mapa.on("blur", () => mapa.scrollWheelZoom.disable());

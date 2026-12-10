@@ -12,8 +12,8 @@ async function sismos() {
     for (const [tipo, fn] of Object.entries(RENDER)) for (const box of cajas(tipo)) box.innerHTML = fn(g);
     const mapa = document.querySelector("[data-mapa-sismos]");
     if (mapa) {
-      const lienzo = await (await import("./mapa-sismos.js?v=6")).iniciarMapa(mapa, g);
-      if (document.getElementById("ficha-sismo")) (await import("./sismologia.js?v=4")).iniciarSismologia(g.eventos || [], lienzo).catch(() => {});
+      const lienzo = await (await import("./mapa-sismos.js?v=7")).iniciarMapa(mapa, g);
+      if (document.getElementById("ficha-sismo")) (await import("./sismologia.js?v=5")).iniciarSismologia(g.eventos || [], lienzo).catch(() => {});
     }
   } catch (_) { /* se queda la última versión publicada */ }
 }
@@ -35,4 +35,4 @@ if (Object.keys(RENDER).some((t) => cajas(t).length) || document.querySelector("
 if (cajas("ciclones").length || cajas("resumen-ciclones").length) { ciclones(); setInterval(ciclones, 30 * 60000); }
 
 const mapaCiclones = document.querySelector("[data-mapa-ciclones]");
-if (mapaCiclones) import("./mapa-ciclones.js?v=7").then((m) => m.iniciarMapaCiclones(mapaCiclones)).catch(() => {});
+if (mapaCiclones) import("./mapa-ciclones.js?v=8").then((m) => m.iniciarMapaCiclones(mapaCiclones)).catch(() => {});

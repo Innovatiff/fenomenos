@@ -120,8 +120,11 @@ function actualizarMapa(pie) {
   const e = estado(new Date(ahora));
   if (!e) return;
   capas.eei.clearLayers();
-  L.polyline(trazo(ahora - 45 * MIN, ahora), { color: "#7aa2ff", weight: 2, opacity: 0.5, dashArray: "4 6", interactive: false }).addTo(capas.eei);
-  L.polyline(trazo(ahora, ahora + 95 * MIN), { color: "#ffd166", weight: 2.5, opacity: 0.9, interactive: false }).addTo(capas.eei);
+  const atras = trazo(ahora - 45 * MIN, ahora), adelante = trazo(ahora, ahora + 95 * MIN);
+  L.polyline(atras, { color: "#10243a", weight: 4, opacity: 0.5, interactive: false }).addTo(capas.eei);
+  L.polyline(atras, { color: "#bcd0ff", weight: 2, opacity: 0.9, dashArray: "4 6", interactive: false }).addTo(capas.eei);
+  L.polyline(adelante, { color: "#10243a", weight: 5, opacity: 0.6, interactive: false }).addTo(capas.eei);
+  L.polyline(adelante, { color: "#ffd166", weight: 2.5, opacity: 1, interactive: false }).addTo(capas.eei);
   L.circle([e.lat, e.lon], { radius: radioVista(e.alt), color: "#ffd166", weight: 1, fillOpacity: 0.07, interactive: false }).addTo(capas.eei);
   L.marker([e.lat, e.lon], { icon: L.divIcon({ className: "orb__eei", html: "<span>EEI</span>", iconSize: [44, 22] }) })
     .bindPopup(`<strong>Estación Espacial Internacional</strong><br>Altura: ${num(e.alt)} km<br>Velocidad: ${num(Math.hypot(e.vel.x, e.vel.y, e.vel.z) * 3600)} km/h<br>${num(Math.abs(e.lat), 1)}° ${e.lat >= 0 ? "N" : "S"}, ${num(Math.abs(e.lon), 1)}° ${e.lon >= 0 ? "E" : "O"}`).addTo(capas.eei);
@@ -157,7 +160,7 @@ async function iniciarMapa(caja, c) {
   mapa.createPane("base").style.zIndex = 300;
   mapa.attributionControl.addAttribution("Mapa base: Natural Earth · Órbita: CelesTrak · Bólidos: NASA/JPL CNEOS");
   fetch("/data/mapa-base-atlantico.json").then((r) => r.json()).then((g) => {
-    L.geoJSON(g, { pane: "base", interactive: false, style: { color: "#56628a", weight: 0.8, fillColor: "#1a2444", fillOpacity: 1 } }).addTo(mapa);
+    L.geoJSON(g, { pane: "base", interactive: false, style: { color: "#123a5c", weight: 0.6, fillColor: "#c9c2b4", fillOpacity: 1 } }).addTo(mapa);
   }).catch(() => {});
   mapa.on("focus", () => mapa.scrollWheelZoom.enable());
   mapa.on("blur", () => mapa.scrollWheelZoom.disable());

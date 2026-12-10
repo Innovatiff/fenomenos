@@ -265,10 +265,10 @@ export async function iniciarMapaCiclones(raiz) {
   mapa.attributionControl.addAttribution("Mapa base: Natural Earth · NHC/NOAA · Temporada: IBTrACS");
   mapa.on("focus", () => mapa.scrollWheelZoom.enable());
   mapa.on("blur", () => mapa.scrollWheelZoom.disable());
-  fetch("/data/mapa-base-atlantico.json").then((r) => r.json()).then((g) => L.geoJSON(g, { pane: "base", interactive: false, style: { color: "#7f919e", weight: 0.7, fillColor: "#e5e7e9", fillOpacity: 1 } }).addTo(mapa)).catch(() => {});
+  fetch("/data/mapa-base-atlantico.json").then((r) => r.json()).then((g) => L.geoJSON(g, { pane: "base", interactive: false, style: { color: "#123a5c", weight: 0.6, fillColor: "#c9c2b4", fillOpacity: 1 } }).addTo(mapa)).catch(() => {});
   mapa.createPane("provincias").style.zIndex = 305;
   mapa.getPane("provincias").style.pointerEvents = "none";
-  fetch("/data/mapa-provincias-americas.json").then((r) => r.json()).then((g) => L.geoJSON(g, { pane: "provincias", interactive: false, style: { color: "#9fadb8", weight: 0.6, opacity: 0.9 } }).addTo(mapa)).catch(() => {});
+  fetch("/data/mapa-provincias-americas.json").then((r) => r.json()).then((g) => L.geoJSON(g, { pane: "provincias", interactive: false, style: { color: "#ffffff", weight: 0.6, opacity: 0.75 } }).addTo(mapa)).catch(() => {});
   mapa.createPane("paises").style.zIndex = 390;
   mapa.getPane("paises").style.pointerEvents = "none";
   for (const [n, lat, lon, nivelZoom] of PAISES) L.marker([lat, lon], { pane: "paises", interactive: false, icon: L.divIcon({ className: `two__pais two__pais--${nivelZoom}`, html: `<span>${esc(n)}</span>`, iconSize: [0, 0] }) }).addTo(mapa);
