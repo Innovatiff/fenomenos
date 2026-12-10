@@ -5,8 +5,8 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
-import { renderSismos, urlUSGS } from "../js/monitores/sismos.js";
-import { renderCiclones, extraerCDATA } from "../js/monitores/ciclones.js";
+import { renderSismos, renderResumenSismos, renderAnalisisSismos, urlUSGS } from "../js/monitores/sismos.js";
+import { renderCiclones, renderResumenCiclones, extraerCDATA } from "../js/monitores/ciclones.js";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -25,10 +25,17 @@ async function inyectar(archivo, clave, html) {
 }
 
 const tareas = [
-  ["sismos", async () => inyectar("terremotos-caribe.html", "sismos", renderSismos(await get(urlUSGS())))],
+  ["sismos", async () => {
+    const g = await get(urlUSGS());
+    await inyectar("laboratorio-terremotos.html", "sismos", renderSismos(g));
+    await inyectar("laboratorio-terremotos.html", "analisis-sismos", renderAnalisisSismos(g));
+    await inyectar("terremotos-caribe.html", "resumen-sismos", renderResumenSismos(g));
+  }],
   ["ciclones", async () => {
     const [storms, two] = await Promise.all([get("https://www.nhc.noaa.gov/CurrentStorms.json"), get("https://www.nhc.noaa.gov/xml/TWOSAT.xml", "text")]);
-    await inyectar("huracanes-caribe.html", "ciclones", renderCiclones({ storms, twoEs: extraerCDATA(two) }));
+    const datos = { storms, twoEs: extraerCDATA(two) };
+    await inyectar("laboratorio-huracanes.html", "ciclones", renderCiclones(datos));
+    await inyectar("huracanes-caribe.html", "resumen-ciclones", renderResumenCiclones(datos));
   }],
 ];
 

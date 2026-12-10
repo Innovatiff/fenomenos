@@ -72,3 +72,11 @@ ${respuesta}
 ${perspectiva}
 <p class="monitor__updated" data-monitor-updated>Datos del NHC consultados el ${esc(horaRD(ahora))} (hora de RD y PR).</p>`;
 }
+
+export function renderResumenCiclones({ storms, ahora = Date.now() }) {
+  const activos = (storms?.activeStorms || []).filter((s) => String(s.id || "").startsWith("al"));
+  const t = proximaTemporada(ahora);
+  return activos.length
+    ? `<p class="monitor__answer"><strong>Sí.</strong> Ciclones activos en el Atlántico: ${activos.map((s) => esc(s.name)).join(", ")}.</p>`
+    : `<p class="monitor__answer"><strong>No</strong> hay ciclones tropicales activos en el Atlántico ni en el Caribe.${t.enTemporada ? "" : ` La temporada ${t.anio} empieza el 1 de junio (faltan ${t.dias} días).`}</p>`;
+}

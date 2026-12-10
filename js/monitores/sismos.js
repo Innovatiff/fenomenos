@@ -72,7 +72,7 @@ export function normalizar(geojson) {
     .map((f) => {
       const p = f.properties;
       const { lugar, pais } = traducirLugar(p.place);
-      return { id: f.id, mag: p.mag, tiempo: p.time, lugar, pais, prof: f.geometry?.coordinates?.[2], url: p.url, sentido: p.felt || 0 };
+      return { id: f.id, mag: p.mag, tiempo: p.time, lugar, pais, prof: f.geometry?.coordinates?.[2], lon: f.geometry?.coordinates?.[0], lat: f.geometry?.coordinates?.[1], url: p.url, sentido: p.felt || 0 };
     })
     .sort((a, b) => b.tiempo - a.tiempo);
 }
@@ -84,7 +84,7 @@ function frase(s) {
 export function renderSismos(geojson, ahora = Date.now()) {
   const todos = normalizar(geojson);
   const en = (h) => todos.filter((s) => ahora - s.tiempo <= h * 3600000);
-  const d1 = en(24), d7 = en(24 * 7), d30 = todos;
+  const d1 = en(24), d7 = en(24 * 7), d30 = en(24 * 30);
   const fuerte30 = [...d30].sort((a, b) => b.mag - a.mag)[0];
   const ultimo = todos[0];
   const fuerte24 = [...d1].sort((a, b) => b.mag - a.mag)[0];
@@ -117,4 +117,58 @@ ${paises ? `<h3 class="monitor__h3">Último sismo por país o territorio (30 dí
 <h3 class="monitor__h3">Sismos de los últimos 7 días</h3>
 ${filas ? `<div class="monitor__table-wrap"><table class="monitor__table"><thead><tr><th scope="col">Mag.</th><th scope="col">Lugar</th><th scope="col">Prof.</th><th scope="col">Hora (RD y PR)</th></tr></thead><tbody>${filas}</tbody></table></div>` : `<p>No hubo sismos de magnitud ${numero(MAG_MIN)} o más en los últimos 7 días.</p>`}
 <p class="monitor__updated" data-monitor-updated>Datos del USGS consultados el ${esc(horaRD(ahora))} (hora de RD y PR).</p>`;
+}
+
+// Resumen corto para la página de artículos: enlaza al laboratorio.
+export function renderResumenSismos(geojson, ahora = Date.now()) {
+  const todos = normalizar(geojson);
+  const u = todos[0];
+  const d1 = todos.filter((s) => ahora - s.tiempo <= 86400000).length;
+  const ultimo = u ? `Último sismo: <strong>M ${numero(u.mag)}</strong> ${esc(u.lugar)}, ${esc(horaRD(u.tiempo))} (hora de RD y PR).` : "";
+  return `<p class="monitor__answer">${ultimo} En las últimas 24 horas: <strong>${d1}</strong> ${d1 === 1 ? "sismo" : "sismos"} de magnitud ${numero(MAG_MIN)} o más en el Caribe y Centroamérica.</p>`;
+}
+
+const PROF = [["superficiales", "menos de 70 km", (p) => p < 70], ["intermedios", "de 70 a 300 km", (p) => p >= 70 && p <= 300], ["profundos", "más de 300 km", (p) => p > 300]];
+const BANDAS = [["2,5–2,9", 2.5, 3], ["3,0–3,9", 3, 4], ["4,0–4,9", 4, 5], ["5,0 o más", 5, 99]];
+
+// Análisis de los 30 días: actividad diaria, profundidad, magnitudes y zonas.
+export function renderAnalisisSismos(geojson, ahora = Date.now()) {
+  const todos = normalizar(geojson);
+  if (!todos.length) return `<p>Sin sismos de magnitud ${numero(MAG_MIN)} o más en los últimos 30 días.</p>`;
+  const DIA = 86400000;
+  const hoyRD = Math.floor((ahora - 4 * 3600000) / DIA);
+  const dias = Array.from({ length: 30 }, (_, i) => ({ dia: hoyRD - 29 + i, n: 0, max: 0 }));
+  for (const s of todos) {
+    const k = Math.floor((s.tiempo - 4 * 3600000) / DIA) - (hoyRD - 29);
+    if (k >= 0 && k < 30) { dias[k].n += 1; dias[k].max = Math.max(dias[k].max, s.mag); }
+  }
+  const top = Math.max(...dias.map((d) => d.n), 1);
+  const W = 600, H = 140, bw = W / 30;
+  const barras = dias.map((d, i) => {
+    const h = Math.round((d.n / top) * (H - 24));
+    const f = new Date(d.dia * DIA);
+    const etiqueta = `${f.getUTCDate()}/${f.getUTCMonth() + 1}: ${d.n} ${d.n === 1 ? "sismo" : "sismos"}${d.n ? `, máx. M ${numero(d.max)}` : ""}`;
+    return `<rect x="${(i * bw + 1).toFixed(1)}" y="${H - 16 - h}" width="${(bw - 2).toFixed(1)}" height="${h}" rx="2" class="${d.max >= 4 ? "bar bar--alta" : "bar"}"><title>${etiqueta}</title></rect>`;
+  }).join("");
+  const marcas = [0, 10, 20, 29].map((i) => { const f = new Date(dias[i].dia * DIA); return `<text x="${(i * bw + bw / 2).toFixed(0)}" y="${H - 2}" text-anchor="middle">${f.getUTCDate()}/${f.getUTCMonth() + 1}</text>`; }).join("");
+  const media = dias.reduce((a, d) => a + d.n, 0) / 30;
+  const ult7 = dias.slice(23).reduce((a, d) => a + d.n, 0) / 7;
+  const tendencia = ult7 > media * 1.3 ? "por encima" : ult7 < media * 0.7 ? "por debajo" : "en línea con";
+
+  const prof = PROF.map(([nombre, rango, test]) => {
+    const n = todos.filter((s) => test(s.prof)).length;
+    return `<li><span class="analisis__bar" style="--p:${Math.round((n / todos.length) * 100)}%"></span><strong>${n}</strong> ${nombre} <span>(${rango}, ${Math.round((n / todos.length) * 100)} %)</span></li>`;
+  }).join("");
+  const bandas = BANDAS.map(([r, a, b]) => {
+    const n = todos.filter((s) => s.mag >= a && s.mag < b).length;
+    return `<li><span class="analisis__bar" style="--p:${Math.round((n / todos.length) * 100)}%"></span><strong>${n}</strong> M ${r}</li>`;
+  }).join("");
+
+  return `<div class="analisis__grid">
+<figure class="analisis__card analisis__card--wide"><figcaption><strong>Sismos por día, últimos 30 días</strong> (hora de RD y PR; en ámbar los días con algún sismo de M 4 o más)</figcaption>
+<svg viewBox="0 0 ${W} ${H}" class="analisis__chart" role="img" aria-label="Sismos por día en los últimos 30 días">${barras}${marcas}</svg>
+<p class="monitor__note">Promedio: ${numero(media)} sismos por día. Los últimos 7 días (${numero(ult7)} por día) van ${tendencia} el promedio del mes.</p></figure>
+<div class="analisis__card"><strong>Profundidad</strong><ul class="analisis__list">${prof}</ul><p class="monitor__note">Los sismos superficiales se sienten más cerca del epicentro. Los intermedios del norte de Venezuela, Centroamérica y el este del Caribe nacen en la placa que se hunde (subducción).</p></div>
+<div class="analisis__card"><strong>Magnitudes</strong><ul class="analisis__list">${bandas}</ul><p class="monitor__note">Cada punto de magnitud libera unas 32 veces más energía que el anterior: un M 5 equivale a unos mil sismos de M 3.</p></div>
+</div>`;
 }
