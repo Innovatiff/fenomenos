@@ -151,7 +151,7 @@ async function investsVivo(f) {
       pasado.push([`${c[2].slice(0, 4)}-${c[2].slice(4, 6)}-${c[2].slice(6, 8)}T${c[2].slice(8, 10)}:00Z`, ll(c[6]), ll(c[7]), Number(c[8]), Number(c[9]), c[10]]);
     }
     const u = pasado.at(-1);
-    return u && { id: `${m[2].toUpperCase()}${m[3]}`, cuenca: m[2].toUpperCase(), lat: u[1], lon: u[2], kt: u[3], pres: u[4], hora: u[0], pasado };
+    return u && { id: `${m[2].toUpperCase()}${m[3]}`, cuenca: m[2].toUpperCase(), lat: u[1], lon: u[2], kt: u[3], pres: u[4], hora: u[0], tipo: u[5], pasado, fuente_pasado: "mejor trayectoria ATCF del NHC" };
   })).then((l) => l.filter(Boolean));
 }
 

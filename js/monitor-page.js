@@ -35,4 +35,4 @@ if (Object.keys(RENDER).some((t) => cajas(t).length) || document.querySelector("
 if (cajas("ciclones").length || cajas("resumen-ciclones").length) { ciclones(); setInterval(ciclones, 30 * 60000); }
 
 const mapaCiclones = document.querySelector("[data-mapa-ciclones]");
-if (mapaCiclones) import("./mapa-ciclones.js?v=5").then((m) => m.iniciarMapaCiclones(mapaCiclones)).catch(() => {});
+if (mapaCiclones) import("./mapa-ciclones.js?v=7").then((m) => m.iniciarMapaCiclones(mapaCiclones)).catch(() => {});

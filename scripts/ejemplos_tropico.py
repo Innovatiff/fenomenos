@@ -6,7 +6,9 @@ Uso (solo cuando se quiera rehacer el archivo; no corre en Netlify):
   python3 scripts/ejemplos_tropico.py CARPETA_CON_DESCARGAS
 La carpeta debe tener: gtwo21.zip (202510210600_gtwo.zip), twosat21.txt,
 gtwo.zip (202510280600_gtwo.zip), twosat.txt, m028.zip (al132025_5day_028.zip),
-fcst.zip (al132025_fcst_028.zip) y bt.dat (bal132025.dat), todos del NHC.
+fcst.zip (al132025_fcst_028.zip) y bt.dat (bal132025.dat); para la baja EP96:
+gtwo-ep96.zip (202611090000_gtwo.zip), twosep-ep96.txt (TWOSEP.202611082334.txt) y
+gtwo-ep96-AAAAMMDDHHMM.zip con perspectivas anteriores. Todos del NHC.
 Necesita pyshp.
 """
 import io, json, re, sys, zipfile
@@ -85,6 +87,23 @@ def melissa(carpeta):
             "cono": redondear(cono), "pronostico": pron, "pasado": pasado, "avisos": avisos, "radios": radios}
 
 
+def ep96(carpeta):
+    """Baja EP96 frente a Nicaragua (8 nov 2026). El NHC no archiva el ATCF de los
+    invests: las posiciones anteriores son las de la ✕ en perspectivas previas."""
+    zs = [z for z in zonas(carpeta / "gtwo-ep96.zip") if z["cuenca"] == "Pacific"]
+    pasado = []
+    for f in sorted(carpeta.glob("gtwo-ep96-2*.zip")):
+        t = f.stem.split("-")[-1]
+        ant = [z for z in zonas(f) if z["cuenca"] == "Pacific" and z["x"]]
+        if ant and zs and zs[0]["x"]:
+            x = min(ant, key=lambda z: (z["x"][0] - zs[0]["x"][0]) ** 2 + (z["x"][1] - zs[0]["x"][1]) ** 2)["x"]
+            pasado.append([f"{t[:4]}-{t[4:6]}-{t[6:8]}T{t[8:10]}:00Z", x[0], x[1], None, None, "TWO"])
+    x = zs[0]["x"]
+    pasado.append(["2026-11-09T00:00Z", x[0], x[1], None, None, "TWO"])
+    return zs, [{"id": "EP96", "cuenca": "EP", "lat": x[0], "lon": x[1], "hora": "2026-11-09T00:00:00Z", "tipo": "LO", "kt": None, "pres": None,
+                 "pasado": pasado, "fuente_pasado": "posiciones de la perturbación en las perspectivas anteriores del NHC"}]
+
+
 def main():
     carpeta = Path(sys.argv[1])
     salida = {"fuente": "Archivo público del Centro Nacional de Huracanes (NHC/NOAA)", "ejemplos": [
@@ -95,6 +114,10 @@ def main():
          "nota": "Boletín 28 del NHC: categoría 5, horas antes de tocar tierra en Jamaica.", "zonas": zonas(carpeta / "gtwo.zip"),
          "ciclones": [melissa(carpeta)], "invests": [], "textos": {"AL": texto_two(carpeta / "twosat.txt")}},
     ]}
+    zs, invs = ep96(carpeta)
+    salida["ejemplos"].insert(0, {"clave": "ep96-2026", "titulo": "Baja EP96 frente a Nicaragua", "fecha": "2026-11-08T23:34:00Z",
+        "nota": "Perspectiva del NHC de las 4:00 p. m. PST del 8 de noviembre de 2026: 30 % de formación; trajo lluvias fuertes a Centroamérica.",
+        "zonas": zs, "ciclones": [], "invests": invs, "textos": {"EP": texto_two(carpeta / "twosep-ep96.txt")}})
     (ROOT / "data/tropico-ejemplos.json").write_text(json.dumps(salida, ensure_ascii=False, separators=(",", ":")))
 
 

@@ -183,3 +183,34 @@
 .mapa__leyenda .two__sim { display: inline-flex; align-items: center; gap: .5rem; }
 .traza__caja { position: relative; }
 .traza__marca { position: absolute; top: .2rem; margin-left: .3rem; font-size: 1.15rem; font-weight: 800; line-height: 1; pointer-events: none; text-shadow: 0 0 2px #0b1430; }
+/* Estilo de los mapas de Huracanes Caribe (baja «L», panel, provincias, capitales) */
+.baja__wrap { background: none; border: 0; }
+.baja { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%; background: #0f2a47; border: 3px solid #fff; color: #fff; font: 800 1.9rem/1 system-ui, sans-serif; box-shadow: 0 0 0 2px var(--c, #f6d55c), 0 2px 6px rgba(0,0,0,.5); }
+.baja--mini { display: inline-grid; width: 2rem; height: 2rem; font-size: 1.1rem; border-width: 2px; box-shadow: none; vertical-align: middle; }
+.leaflet-tooltip.baja__id { background: none; border: 0; box-shadow: none; padding: 0; color: #fff; font: 800 1.9rem/1 system-ui, sans-serif; text-shadow: 0 0 3px #071827, 0 0 3px #071827, 0 0 4px #071827; }
+.leaflet-tooltip.baja__id::before { display: none; }
+.leaflet-tooltip.two__zona { background: none; border: 0; box-shadow: none; padding: 0; color: #fff; text-align: center; font: 700 1.25rem/1.15 system-ui, sans-serif; text-shadow: 0 0 3px #071827, 0 0 3px #071827; }
+.leaflet-tooltip.two__zona::before { display: none; }
+.two__cap, .two__mar { background: none; border: 0; }
+.two__cap i { position: absolute; left: -4px; top: -4px; width: 8px; height: 8px; border-radius: 50%; background: #19384a; border: 1.5px solid #f4f6f7; display: none; }
+.two__cap span { position: absolute; left: 8px; top: -18px; white-space: nowrap; color: #19384a; font: 700 1.15rem/1 system-ui, sans-serif; text-shadow: 0 0 3px #f4f6f7, 0 0 3px #f4f6f7; display: none; }
+.mapa--cerca .two__cap i, .mapa--cerca .two__cap span { display: block; }
+.two__mar span { position: absolute; transform: translate(-50%, -50%); white-space: nowrap; color: #79a7cc; font: italic 500 1.3rem/1 system-ui, sans-serif; letter-spacing: .06em; }
+.two__fecha { background: #0f2a47; color: #fff; border: 1.5px solid #9fb6c8; border-radius: .6rem; padding: .5rem .8rem; font: 700 1.25rem/1.25 system-ui, sans-serif; }
+.two__panel { text-align: right; color: #fff; text-shadow: 0 0 4px #071827, 0 0 2px #071827; pointer-events: none; margin: 1rem 1.2rem 0 0; }
+.two__panel p { margin: 0; font: 700 1.5rem/1.35 system-ui, sans-serif; }
+.two__panel .two__panel-t { font-size: 2.2rem; font-weight: 800; text-transform: uppercase; letter-spacing: .02em; }
+.two__panel .two__panel-n { font-size: 4.6rem; font-weight: 900; line-height: 1.05; }
+.two__panel .two__panel-n small { font-size: 1.8rem; }
+.two__leymapa { background: rgba(16,57,85,.85); color: #fff; border-radius: .6rem; padding: .6rem .9rem; font: 700 1.25rem/1.3 system-ui, sans-serif; }
+.two__leymapa ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; }
+.two__leymapa li { display: flex; align-items: center; gap: .6rem; }
+.two__leymapa li svg { flex: none; }
+.ley__zona { display: inline-block; width: 2.4rem; height: 1.3rem; border: 1px solid var(--c); background: color-mix(in srgb, var(--c) 35%, #103955); }
+.ley__tray { display: inline-block; width: 2.4rem; border-top: 2px dashed #fff; }
+.ley__cono { display: inline-block; width: 2.4rem; height: 1.3rem; border: 1px dashed #fff; background: rgba(255,255,255,.12); }
+@media (max-width: 640px) {
+  .two__leymapa { display: none; }
+  .two__panel .two__panel-t { font-size: 1.5rem; } .two__panel .two__panel-n { font-size: 3rem; } .two__panel p { font-size: 1.2rem; }
+  .two__fecha { font-size: 1.1rem; padding: .3rem .6rem; }
+}
