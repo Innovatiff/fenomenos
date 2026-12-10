@@ -59,6 +59,28 @@ class SSRPublication(unittest.TestCase):
             noindex = 'name="robots" content="noindex' in (ROOT / item["path"].lstrip("/")).read_text()
             self.assertEqual(f'<loc>https://fenomenosmedia.org{item["path"]}</loc>' in sitemap, not noindex, item["path"])
 
+    def test_news_sitemap_only_recent_indexable_articles(self):
+        import datetime as dt
+        import publish_firestore_articles as pub
+        now = dt.datetime(2026, 12, 10, 12, tzinfo=dt.timezone.utc)
+        manifest = [
+            {"id": "a", "slug": "nota-reciente", "title": "Nota & datos", "publishedAt": "2026-12-09T20:00:00Z"},
+            {"id": "b", "slug": "nota-vieja", "title": "Vieja", "publishedAt": "2026-12-01T20:00:00Z"},
+            {"id": "c", "slug": "perspectiva-de-lluvias-significativas-caribe-x", "title": "PLS", "publishedAt": "2026-12-10T08:00:00Z"},
+        ]
+        target = ROOT / "news-sitemap.xml"
+        saved = target.read_text() if target.exists() else None
+        try:
+            pub.write_news_sitemap(manifest, {"noindexSlugPrefixes": ["perspectiva-de-lluvias-significativas-"]}, now)
+            text = target.read_text()
+            self.assertIn("/articulos/nota-reciente/", text)
+            self.assertIn("Nota &amp; datos", text)
+            self.assertNotIn("nota-vieja", text)
+            self.assertNotIn("perspectiva-de-lluvias", text)
+        finally:
+            if saved is not None:
+                target.write_text(saved)
+
     def test_six_historical_archive_entries_remain_real_html(self):
         catalog = json.loads((ROOT / "archivo/catalog.json").read_text())
         for item in catalog[:6]:

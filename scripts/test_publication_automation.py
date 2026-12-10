@@ -19,7 +19,7 @@ class PublicationAutomation(unittest.TestCase):
         config = (ROOT / "netlify.toml").read_text()
         function = (ROOT / "netlify/functions/publish-articles.mjs").read_text()
         editor = (ROOT / "js/estudio.js").read_text()
-        self.assertIn('command = "python3 scripts/publish_firestore_articles.py"', config)
+        self.assertIn('command = "python3 scripts/publish_firestore_articles.py && node scripts/monitores.mjs"', config)
         self.assertIn('functions = "netlify/functions"', config)
         self.assertIn("NETLIFY_BUILD_HOOK_URL", function)
         self.assertIn("identitytoolkit.googleapis.com", function)

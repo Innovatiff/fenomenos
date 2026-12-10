@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://fenomenosmedia.org/sitemap.xml
+Sitemap: https://fenomenosmedia.org/news-sitemap.xml

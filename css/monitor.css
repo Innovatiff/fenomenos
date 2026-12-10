@@ -1,0 +1,217 @@
+/* Monitores de sismos y ciclones (páginas de Terremotos Caribe y Huracanes Caribe) */
+.monitor { margin-top: 4rem; padding: 2.4rem; border: 1px solid var(--line-2, #2a3754); border-radius: 1.6rem; background: linear-gradient(160deg, #0b1430, #060b1a); }
+.monitor__title { font-size: 2.4rem; line-height: 1.25; margin: 0 0 1rem; color: #fff; }
+.monitor__intro, .monitor__disclaimer, .monitor__note, .monitor__updated { color: var(--text-3, #b9becc); font-size: 1.45rem; line-height: 1.6; }
+.monitor__disclaimer { margin-top: 2rem; padding-top: 1.6rem; border-top: 1px solid var(--line-2, #2a3754); font-size: 1.35rem; }
+.monitor__disclaimer a, .monitor__note a, .monitor__table a, .monitor__facts a { color: #b8caff; text-decoration: underline; }
+.monitor__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(26rem, 1fr)); gap: 1.4rem; margin: 2rem 0; }
+.monitor__card { padding: 1.8rem; border-radius: 1.2rem; background: #0f1a3a; border: 1px solid #2c3b5d; }
+.monitor__card--main { background: linear-gradient(140deg, #18264d, #0f1a3a); }
+.monitor__label { display: block; font-size: 1.15rem; letter-spacing: .12em; text-transform: uppercase; color: #a7b8e2; font-weight: 700; margin-bottom: .6rem; }
+.monitor__big { font-size: 3.2rem; font-weight: 700; color: #fff; margin: 0 0 1rem; line-height: 1.1; }
+.monitor__tag { font-size: 1.3rem; font-weight: 600; color: #0b1631; background: #ffb020; border-radius: 99px; padding: .2rem 1rem; vertical-align: middle; }
+.monitor__facts { display: grid; gap: .6rem; margin: 0; }
+.monitor__facts div { display: grid; grid-template-columns: 11rem 1fr; gap: 1rem; font-size: 1.45rem; }
+.monitor__facts dt { color: #8b92aa; }
+.monitor__facts dd { margin: 0; color: #e2e8f8; }
+.monitor__counts { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .4rem; font-size: 1.5rem; color: #ccd2e0; }
+.monitor__counts strong { font-size: 2.2rem; color: #fff; margin-right: .6rem; }
+.monitor__answer { font-size: 1.7rem; line-height: 1.6; color: #e9eefb; margin: 1.4rem 0 2rem; }
+.monitor__h3 { font-size: 1.8rem; color: #fff; margin: 2.4rem 0 1rem; }
+.monitor__table-wrap { overflow-x: auto; }
+.monitor__table { width: 100%; border-collapse: collapse; font-size: 1.4rem; color: #ccd2e0; }
+.monitor__table th, .monitor__table td { text-align: left; padding: .8rem 1rem; border-bottom: 1px solid #1f2b48; vertical-align: top; }
+.monitor__table thead th { color: #8b92aa; font-weight: 600; font-size: 1.2rem; text-transform: uppercase; letter-spacing: .06em; }
+.monitor__table tbody th { color: #fff; font-weight: 600; }
+.monitor__mag { font-weight: 700; color: #fff; white-space: nowrap; }
+.monitor__mag--ligero { color: #ffd166; }
+.monitor__mag--moderado, .monitor__mag--fuerte, .monitor__mag--mayor, .monitor__mag--gran-terremoto { color: #ff7a59; }
+.monitor__quote { border-left: 3px solid #ffb020; padding: .4rem 0 .4rem 1.6rem; color: #e2e8f8; font-size: 1.5rem; line-height: 1.6; }
+.monitor__quote p { margin: 0 0 1rem; }
+@media (max-width: 640px) { .monitor { padding: 1.6rem; } .monitor__title { font-size: 2rem; } .monitor__facts div { grid-template-columns: 9rem 1fr; } }
+.monitor--resumen .btn { margin-top: .4rem; }
+.mapa__controles { display: flex; flex-wrap: wrap; gap: 1rem 2rem; margin: 1.6rem 0 1.2rem; }
+.mapa__grupo { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; }
+.mapa__grupo > span { font-size: 1.15rem; letter-spacing: .1em; text-transform: uppercase; color: #8b92aa; font-weight: 700; margin-right: .2rem; }
+.mapa__grupo button { font: inherit; font-size: 1.35rem; color: #ccd2e0; background: #0f1a3a; border: 1px solid #2c3b5d; border-radius: 99px; padding: .5rem 1.2rem; cursor: pointer; }
+.mapa__grupo button[aria-pressed="true"] { background: #ffb020; border-color: #ffb020; color: #0b1631; font-weight: 700; }
+.mapa__grupo button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.mapa__lienzo { height: 52rem; max-height: 70vh; border-radius: 1.2rem; overflow: hidden; border: 1px solid #2c3b5d; background: #0a1124; }
+.mapa .leaflet-container { background: #0a1124; }
+.mapa__pie { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; margin-top: 1rem; font-size: 1.35rem; color: #b9becc; }
+.mapa__leyenda { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; }
+.mapa__leyenda span::before { content: ""; display: inline-block; width: 1rem; height: 1rem; border-radius: 50%; background: var(--c); margin-right: .5rem; vertical-align: -1px; }
+.mapa .leaflet-popup-content { font-size: 1.35rem; line-height: 1.5; }
+.mapa .leaflet-container { font-family: inherit; }
+.analisis__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr)); gap: 1.4rem; }
+.analisis__card { margin: 0; padding: 1.8rem; border-radius: 1.2rem; background: #0f1a3a; border: 1px solid #2c3b5d; color: #e2e8f8; font-size: 1.5rem; }
+.analisis__card--wide { grid-column: 1 / -1; }
+.analisis__card figcaption { color: #ccd2e0; font-size: 1.4rem; margin-bottom: 1rem; }
+.analisis__chart { width: 100%; height: auto; display: block; }
+.analisis__chart .bar { fill: #4f6bb8; }
+.analisis__chart .bar--alta { fill: #ffb020; }
+.analisis__chart text { fill: #8b92aa; font-size: 11px; }
+.analisis__list { list-style: none; padding: 0; margin: 1rem 0; display: grid; gap: .8rem; }
+.analisis__list li { position: relative; padding: .4rem .8rem; border-radius: .6rem; overflow: hidden; z-index: 0; }
+.analisis__list li span { color: #8b92aa; }
+.analisis__list .analisis__bar { position: absolute; inset: 0 auto 0 0; width: var(--p); background: rgba(79, 107, 184, .35); z-index: -1; }
+@media (max-width: 640px) { .mapa__lienzo { height: 42rem; } }
+.monitor__counts--fila { grid-auto-flow: column; justify-content: start; gap: 2.4rem; }
+.ciclon__punto { display: inline-block; width: 1rem; height: 1rem; border-radius: 50%; background: var(--c); margin-right: .7rem; vertical-align: -1px; }
+.ciclon__nombre { color: #e2e8f8; font-size: 1.15rem; font-weight: 700; text-shadow: 0 0 3px #000, 0 0 6px #000; white-space: nowrap; }
+@media (max-width: 640px) { .monitor__counts--fila { grid-auto-flow: row; } }
+@media (max-width: 640px) {
+  .mapa { display: flex; flex-direction: column; padding: 1.4rem; }
+  .mapa .mapa__lienzo { order: 2; height: 62vh; max-height: none; margin: 0 -0.4rem; }
+  .mapa .mapa__pie { order: 3; }
+  .mapa .mapa__controles { order: 4; margin-top: 1.6rem; }
+  .mapa .monitor__intro { margin-bottom: 1rem; }
+}
+/* Laboratorio Huracanes Caribe */
+.mapa__archivo { margin: 0 0 1rem; padding: .6rem 1.2rem; border-radius: .8rem; background: #ffd166; color: #0b1631; font-weight: 700; font-size: 1.3rem; letter-spacing: .04em; text-transform: uppercase; }
+.sim__wrap, .xmark__wrap, .flecha__wrap { background: none; border: 0; }
+.sim { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%; background: var(--c); border: 2px solid #0b1430; box-shadow: 0 0 0 2px rgba(255,255,255,.75), 0 2px 8px rgba(0,0,0,.6); }
+.sim--hur { border-radius: 50% 0 50% 0; transform: rotate(-20deg); }
+.sim b { color: #0b1430; font-size: 1.2rem; font-weight: 800; line-height: 1; }
+.sim--hur b { transform: rotate(20deg); }
+.sim__nombre { background: rgba(11,20,48,.85); color: #fff; border: 1px solid #2c3b5d; font-weight: 700; font-size: 1.25rem; box-shadow: none; }
+.leaflet-tooltip.sim__nombre::before { display: none; }
+.xmark { display: grid; place-items: center; width: 100%; height: 100%; color: var(--c, #b9becc); font-size: 2.6rem; font-weight: 900; line-height: 1; text-shadow: 0 0 3px #000, 0 0 6px #000; }
+.xmark--invest { color: #e2e8f8; font-size: 2rem; }
+.flecha { display: block; width: 0; height: 0; margin: auto; border-left: 9px solid transparent; border-right: 9px solid transparent; border-bottom: 16px solid var(--c); transform-origin: center; }
+.mapa__leyenda .ley__x::before { content: "✕"; background: none; color: var(--c); width: auto; height: auto; font-weight: 900; }
+.mapa__leyenda .ley__l::before { border-radius: 2px; width: 1.6rem; height: .5rem; vertical-align: 2px; }
+.tc__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(28rem, 1fr)); gap: 1.4rem; margin-top: 1.4rem; }
+.tc, .tz { padding: 1.8rem; border-radius: 1.2rem; background: #0f1a3a; border: 1px solid #2c3b5d; border-top: 4px solid var(--c); color: #e2e8f8; }
+.tc__head { display: flex; gap: 1.2rem; align-items: center; margin-bottom: 1.2rem; }
+.tc__icono { flex: none; display: grid; place-items: center; width: 4rem; height: 4rem; }
+.tz__x { flex: none; display: grid; place-items: center; width: 4rem; height: 4rem; }
+.tc__tipo { display: block; font-size: 1.15rem; letter-spacing: .1em; text-transform: uppercase; color: #a7b8e2; font-weight: 700; }
+.tc__nombre { margin: .2rem 0 0; font-size: 2.4rem; color: #fff; line-height: 1.1; }
+.tc__datos { display: grid; gap: .6rem; margin: 0; font-size: 1.45rem; }
+.tc__datos div { display: grid; grid-template-columns: 12rem 1fr; gap: 1rem; }
+.tc__datos dt { color: #8b92aa; }
+.tc__datos dd { margin: 0; }
+.tc__links { display: flex; flex-wrap: wrap; gap: .8rem 1.4rem; align-items: center; margin: 1.4rem 0 0; font-size: 1.4rem; }
+.tc__links a { color: #b8caff; text-decoration: underline; }
+.tc__ver { font: inherit; font-size: 1.35rem; font-weight: 700; color: #0b1631; background: #ffb020; border: 0; border-radius: 99px; padding: .5rem 1.4rem; cursor: pointer; }
+.tz__probs { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .8rem; font-size: 1.4rem; }
+.tz__probs li { display: grid; grid-template-columns: 7rem 1fr 4.6rem; align-items: center; gap: 1rem; }
+.tz__probs strong { text-align: right; color: #fff; }
+.prob { display: block; height: .9rem; border-radius: 99px; background: #1c2a50; overflow: hidden; }
+.prob__fill { display: block; height: 100%; border-radius: 99px; }
+.prob__fill--baja { background: #f6d55c; } .prob__fill--media { background: #ff9845; } .prob__fill--alta { background: #ef4444; }
+.tz__texto { font-size: 1.45rem; line-height: 1.55; margin: 0; }
+.two__texto { margin: 1.2rem 0; border: 1px solid #2c3b5d; border-radius: 1rem; padding: 1rem 1.4rem; background: #0f1a3a; }
+.two__texto summary { cursor: pointer; font-size: 1.5rem; font-weight: 700; color: #fff; }
+.two__texto .monitor__quote { margin-top: 1rem; }
+.pop .tc { padding: 0; border: 0; background: none; color: #1b2440; }
+.pop .tc__nombre, .pop .tc__datos dd { color: #0b1631; }
+.pop .tc__tipo, .pop .tc__datos dt { color: #4b5578; }
+.pop .tc__datos div { grid-template-columns: 9rem 1fr; }
+.pop .tc__icono { width: 2.4rem; height: 2.4rem; }
+.pop .tc__nombre { font-size: 2rem; }
+.pop__tabla { width: 100%; border-collapse: collapse; margin-top: 1rem; font-size: 1.25rem; }
+.pop__tabla th, .pop__tabla td { text-align: left; padding: .3rem .4rem; border-bottom: 1px solid #dde2ee; }
+.leaflet-popup-content .tz { background: none; border: 0; padding: 0; color: #1b2440; }
+.leaflet-popup-content .tz .tc__nombre { color: #0b1631; font-size: 2rem; }
+.leaflet-popup-content .tz .tc__tipo { color: #4b5578; }
+.leaflet-popup-content .tz .tz__probs strong { color: #0b1631; }
+.leaflet-popup-content .tz .prob { background: #dde2ee; }
+.leaflet-popup-content .monitor__note { color: #4b5578; }
+.leer { display: grid; gap: 1.2rem; margin: 0; }
+.leer div { display: grid; grid-template-columns: 18rem 1fr; gap: 1.4rem; font-size: 1.45rem; line-height: 1.55; }
+.leer dt { color: #fff; font-weight: 700; }
+.leer dd { margin: 0; color: #ccd2e0; }
+@media (max-width: 640px) { .leer div, .tc__datos div { grid-template-columns: 1fr; gap: .2rem; } }
+/* Laboratorio Terremotos Caribe: estaciones, ficha y sismogramas */
+.est__wrap, .epi__wrap { background: none; border: 0; }
+.est { display: block; width: 0; height: 0; margin: 1px auto 0; border-left: 7px solid transparent; border-right: 7px solid transparent; border-bottom: 12px solid var(--c); filter: drop-shadow(0 0 1.5px #000) drop-shadow(0 0 1px #000); }
+.est--am { transform: scale(.75); }
+.est--off { opacity: .45; filter: grayscale(1) drop-shadow(0 0 1px #000); }
+.epi { display: grid; place-items: center; width: 100%; height: 100%; color: #ff2d55; font-size: 2.8rem; line-height: 1; text-shadow: 0 0 2px #fff, 0 0 4px #000; }
+.ficha__lista { display: flex; flex-wrap: wrap; gap: .8rem; margin: 0 0 1.6rem; }
+.ficha__lista button { font: inherit; font-size: 1.35rem; text-align: left; color: #e2e8f8; background: #0f1a3a; border: 1px solid #2c3b5d; border-radius: .8rem; padding: .7rem 1.1rem; cursor: pointer; }
+.ficha__lista button[aria-pressed="true"] { border-color: #ffb020; background: #2a2312; color: #fff; }
+.ficha__titulo { font-size: 2.2rem; color: #fff; margin: 0 0 1.2rem; }
+.ficha__h { font-size: 1.6rem; color: #fff; margin: 2rem 0 1rem; }
+.ficha__cols { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 2.4rem; align-items: start; }
+.ficha__cols .ficha__h:first-child { margin-top: 0; }
+.ficha__datos { display: grid; gap: .5rem; margin: 0; font-size: 1.4rem; }
+.ficha__datos div { display: grid; grid-template-columns: 15rem 1fr; gap: 1rem; padding: .35rem 0; border-bottom: 1px solid #1c2a50; }
+.ficha__datos dt { color: #8b92aa; }
+.ficha__datos dd { margin: 0; color: #e2e8f8; }
+.ficha__mt { display: flex; gap: 1.6rem; align-items: flex-start; margin-top: 1.6rem; font-size: 1.4rem; }
+.ficha__mt .ficha__h { margin-top: 0; }
+.pelota { flex: none; }
+.pager { display: inline-block; padding: .1rem .8rem; border-radius: 99px; font-weight: 800; color: #0b1631; background: #8b92aa; }
+.pager--green { background: #3fd0a0; } .pager--yellow { background: #ffd166; } .pager--orange { background: #ff9845; } .pager--red { background: #ff4d6d; }
+.ficha__mapa { height: 38rem; border-radius: 1rem; border: 1px solid #2c3b5d; background: #0b1430; }
+.ficha__capas { margin-top: 1rem; }
+.mapa__leyenda .ley__nota::before { display: none; }
+.ficha__graf { margin: 1.4rem 0 0; }
+.ficha__graf svg { width: 100%; height: auto; background: #0f1a3a; border-radius: 1rem; }
+.ficha__graf figcaption { font-size: 1.3rem; color: #a7b0c8; margin-top: .6rem; }
+.trazas { display: grid; gap: .6rem; }
+.traza { margin: 0; }
+.traza figcaption { font-size: 1.3rem; color: #a7b0c8; margin-bottom: .2rem; }
+.traza figcaption strong { color: #fff; }
+.traza__svg { display: block; width: 100%; height: 9.6rem; background: #0b1430; border: 1px solid #1c2a50; border-radius: .6rem; }
+[data-sismografo-traza] .traza__svg { height: 18rem; }
+.traza__eje { position: relative; height: 2rem; font-size: 1.2rem; color: #8b92aa; }
+.traza__eje span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.sismografo__controles select { font: inherit; font-size: 1.4rem; color: #fff; background: #0f1a3a; border: 1px solid #2c3b5d; border-radius: .8rem; padding: .5rem .8rem; max-width: 100%; }
+@media (max-width: 900px) { .ficha__cols { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .ficha__datos div { grid-template-columns: 1fr; gap: .1rem; } .ficha__mt { flex-direction: column; } .ficha__mapa { height: 30rem; } .traza__svg { height: 8rem; } [data-sismografo-traza] .traza__svg { height: 14rem; } }
+.ficha__mapa.leaflet-container { background: #0b1430; }
+.heli__fila { display: grid; grid-template-columns: 7.5rem 1fr; align-items: center; gap: .6rem; }
+.heli__hora { font-size: 1.15rem; color: #8b92aa; text-align: right; }
+[data-sismografo-traza] .heli .traza__svg { height: 5.6rem; border-radius: 0; border-width: 0 0 1px; }
+/* Mapa del trópico con el estilo del TWO de Huracanes Caribe */
+[data-mapa-ciclones] .mapa__lienzo.leaflet-container { background: #103955; }
+.two__pais { background: none; border: 0; }
+.two__pais span { position: absolute; transform: translate(-50%, -50%); color: #19384a; font: 800 1.15rem/1 system-ui, sans-serif; letter-spacing: .04em; white-space: nowrap; text-shadow: 0 0 3px #f4f6f7, 0 0 3px #f4f6f7, 0 0 2px #f4f6f7; }
+.two__pais--2 { display: none; }
+.mapa--cerca .two__pais--2 { display: block; }
+.leaflet-tooltip.two__etiqueta { background: #082540; color: #fff; border: 0; border-radius: 2px; box-shadow: none; font: 600 1.2rem/1.2 system-ui, sans-serif; padding: .4rem .7rem; white-space: nowrap; }
+.leaflet-tooltip.two__etiqueta::before { display: none; }
+.leaflet-tooltip.sim__nombre { background: none; border: 0; box-shadow: none; color: #fff; font: 800 1.45rem/1 system-ui, sans-serif; text-shadow: 0 0 3px #071827, 0 0 3px #071827, 0 0 2px #071827; padding: 0; }
+.leaflet-tooltip.sim__nombre::before { display: none; }
+.flecha { border-left-width: 8px; border-right-width: 8px; border-bottom-width: 16px; filter: drop-shadow(0 0 1.5px #071827); }
+.mapa__leyenda .two__ley { flex-basis: 100%; font-size: 1.15rem; letter-spacing: .06em; text-transform: uppercase; color: #a7bfd2; }
+.mapa__leyenda .two__ley::before, .mapa__leyenda .two__sim::before { display: none; }
+.mapa__leyenda .two__sim { display: inline-flex; align-items: center; gap: .5rem; }
+.traza__caja { position: relative; }
+.traza__marca { position: absolute; top: .2rem; margin-left: .3rem; font-size: 1.15rem; font-weight: 800; line-height: 1; pointer-events: none; text-shadow: 0 0 2px #0b1430; }
+/* Estilo de los mapas de Huracanes Caribe (baja «L», panel, provincias, capitales) */
+.baja__wrap { background: none; border: 0; }
+.baja { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 50%; background: #0f2a47; border: 3px solid #fff; color: #fff; font: 800 1.9rem/1 system-ui, sans-serif; box-shadow: 0 0 0 2px var(--c, #f6d55c), 0 2px 6px rgba(0,0,0,.5); }
+.baja--mini { display: inline-grid; width: 2rem; height: 2rem; font-size: 1.1rem; border-width: 2px; box-shadow: none; vertical-align: middle; }
+.leaflet-tooltip.baja__id { background: none; border: 0; box-shadow: none; padding: 0; color: #fff; font: 800 1.9rem/1 system-ui, sans-serif; text-shadow: 0 0 3px #071827, 0 0 3px #071827, 0 0 4px #071827; }
+.leaflet-tooltip.baja__id::before { display: none; }
+.leaflet-tooltip.two__zona { background: none; border: 0; box-shadow: none; padding: 0; color: #fff; text-align: center; font: 700 1.25rem/1.15 system-ui, sans-serif; text-shadow: 0 0 3px #071827, 0 0 3px #071827; }
+.leaflet-tooltip.two__zona::before { display: none; }
+.two__cap, .two__mar { background: none; border: 0; }
+.two__cap i { position: absolute; left: -4px; top: -4px; width: 8px; height: 8px; border-radius: 50%; background: #19384a; border: 1.5px solid #f4f6f7; display: none; }
+.two__cap span { position: absolute; left: 8px; top: -18px; white-space: nowrap; color: #19384a; font: 700 1.15rem/1 system-ui, sans-serif; text-shadow: 0 0 3px #f4f6f7, 0 0 3px #f4f6f7; display: none; }
+.mapa--cerca .two__cap i, .mapa--cerca .two__cap span { display: block; }
+.two__mar span { position: absolute; transform: translate(-50%, -50%); white-space: nowrap; color: #79a7cc; font: italic 500 1.3rem/1 system-ui, sans-serif; letter-spacing: .06em; }
+.two__fecha { background: #0f2a47; color: #fff; border: 1.5px solid #9fb6c8; border-radius: .6rem; padding: .5rem .8rem; font: 700 1.25rem/1.25 system-ui, sans-serif; }
+.two__panel { text-align: right; color: #fff; text-shadow: 0 0 4px #071827, 0 0 2px #071827; pointer-events: none; margin: 1rem 1.2rem 0 0; }
+.two__panel p { margin: 0; font: 700 1.5rem/1.35 system-ui, sans-serif; }
+.two__panel .two__panel-t { font-size: 2.2rem; font-weight: 800; text-transform: uppercase; letter-spacing: .02em; }
+.two__panel .two__panel-n { font-size: 4.6rem; font-weight: 900; line-height: 1.05; }
+.two__panel .two__panel-n small { font-size: 1.8rem; }
+.two__leymapa { background: rgba(16,57,85,.85); color: #fff; border-radius: .6rem; padding: .6rem .9rem; font: 700 1.25rem/1.3 system-ui, sans-serif; }
+.two__leymapa ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; }
+.two__leymapa li { display: flex; align-items: center; gap: .6rem; }
+.two__leymapa li svg { flex: none; }
+.ley__zona { display: inline-block; width: 2.4rem; height: 1.3rem; border: 1px solid var(--c); background: color-mix(in srgb, var(--c) 35%, #103955); }
+.ley__tray { display: inline-block; width: 2.4rem; border-top: 2px dashed #fff; }
+.ley__cono { display: inline-block; width: 2.4rem; height: 1.3rem; border: 1px dashed #fff; background: rgba(255,255,255,.12); }
+@media (max-width: 640px) {
+  .two__leymapa { display: none; }
+  .two__panel .two__panel-t { font-size: 1.5rem; } .two__panel .two__panel-n { font-size: 3rem; } .two__panel p { font-size: 1.2rem; }
+  .two__fecha { font-size: 1.1rem; padding: .3rem .6rem; }
+}
+.mapa__controles--arriba { margin: 0 0 .8rem; }

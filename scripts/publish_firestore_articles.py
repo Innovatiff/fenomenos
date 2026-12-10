@@ -326,7 +326,7 @@ def set_indexable(text: str, indexable: bool) -> str:
     """Index and monetize a region page only when it has enough real content."""
     text = re.sub(r'\n?[ \t]*<script async src="https://pagead2\.googlesyndication\.com/pagead/js/adsbygoogle\.js[^"]*"[^>]*></script>', "", text, flags=re.I)
     text = re.sub(r'\n?[ \t]*<meta name="robots"[^>]*>', "", text, flags=re.I)
-    marker = ADS_TAG if indexable else '<meta name="robots" content="noindex, follow" />'
+    marker = ADS_TAG + '\n    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />' if indexable else '<meta name="robots" content="noindex, follow" />'
     return text.replace("<head>", f"<head>\n    {marker}", 1)
 
 
@@ -423,9 +423,13 @@ def render_page(template: str, article: dict, slug: str, indexable: bool = True)
     if article.get("cover") and not str(article["cover"]).startswith("data:"):
         schema["image"] = absolute_url(article["cover"])
         og_image = f'<meta property="og:image" content="{html.escape(schema["image"], quote=True)}"><meta name="twitter:card" content="summary_large_image">'
-    head = f'<link rel="canonical" href="{canonical}"><meta property="og:type" content="article"><meta property="og:title" content="{html.escape(title, quote=True)}"><meta property="og:url" content="{canonical}">{og_image}<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>'
+    crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Inicio", "item": f"{ORIGIN}/"},
+        {"@type": "ListItem", "position": 2, "name": "Artículos", "item": f"{ORIGIN}/articulos"},
+        {"@type": "ListItem", "position": 3, "name": title[:110], "item": canonical}]}
+    head = f'<script type="application/ld+json">{json.dumps(crumbs, ensure_ascii=False)}</script><link rel="canonical" href="{canonical}"><meta property="og:type" content="article"><meta property="og:title" content="{html.escape(title, quote=True)}"><meta property="og:url" content="{canonical}">{og_image}<script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>'
     if indexable:
-        page = page.replace('    <meta name="robots" content="noindex, follow" />\n', '')
+        page = page.replace('    <meta name="robots" content="noindex, follow" />\n', '    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />\n')
     page = page.replace('</head>', head + '</head>', 1)
     page = page.replace('<div id="post-root">', f'<div id="post-root" data-article-id="{html.escape(article["id"], quote=True)}">', 1)
     page = re.sub(r'<div id="post-root"[^>]*>.*?</div>\s*<!-- ═══════════════════ COMENTARIOS', lambda m: m.group(0).split('<!-- ═══════════════════ COMENTARIOS')[0].rsplit('</div>', 1)[0] + static_root(article) + '</div>\n\n            <!-- ═══════════════════ COMENTARIOS', page, count=1, flags=re.S)
@@ -496,6 +500,27 @@ def write_sitemap(manifest, region_indexable, policy):
     ET.ElementTree(root).write(sitemap, encoding="utf-8", xml_declaration=True)
 
 
+def write_news_sitemap(manifest, policy, now=None):
+    """Google News: solo artículos indexables de las últimas 48 horas."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    rows = []
+    for article in manifest:
+        published = date_value(article.get("publishedAt") or article.get("createdAt"))
+        if not published or not article_indexable(article["slug"], policy) or now - published > dt.timedelta(hours=48):
+            continue
+        title = article.get("title") or plain(article.get("titleHtml")) or "Artículo"
+        rows.append(
+            f"<url><loc>{ORIGIN}/articulos/{article['slug']}/</loc><news:news><news:publication>"
+            "<news:name>Fenómenos Media</news:name><news:language>es</news:language></news:publication>"
+            f"<news:publication_date>{published.isoformat().replace('+00:00', 'Z')}</news:publication_date>"
+            f"<news:title>{html.escape(title, quote=False)}</news:title></news:news></url>"
+        )
+    (ROOT / "news-sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">' + "".join(rows) + "</urlset>\n"
+    )
+
+
 def _generate():
     global ORIGIN
     parser = argparse.ArgumentParser()
@@ -555,6 +580,7 @@ def _generate():
     update_indexes(manifest)
     region_indexable = update_regions(manifest)
     write_sitemap(manifest, region_indexable, policy)
+    write_news_sitemap(manifest, policy)
     print(json.dumps({"published": len(manifest), "routes": [x["slug"] for x in manifest], "origin": ORIGIN}, ensure_ascii=False))
 
 
@@ -566,7 +592,7 @@ def main():
             fcntl.flock(lock.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError as exc:
             raise SystemExit("Another Firestore publication is already running") from exc
-        targets = [ROOT / "articulos.html", ROOT / "index.html", ROOT / "sitemap.xml", ROOT / "_redirects", ROOT / "data/published-articles.json", ROOT / "data/article-routes.json", ROOT / "data/article-redirects.json"]
+        targets = [ROOT / "articulos.html", ROOT / "index.html", ROOT / "sitemap.xml", ROOT / "news-sitemap.xml", ROOT / "_redirects", ROOT / "data/published-articles.json", ROOT / "data/article-routes.json", ROOT / "data/article-redirects.json"]
         for region in json.loads(REGIONS.read_text())["regions"]:
             targets += [ROOT / f'{region["page"]}.html', ROOT / f'{region["sala"]}.html']
         with tempfile.TemporaryDirectory(prefix="firestore-publish-backup-") as backup:

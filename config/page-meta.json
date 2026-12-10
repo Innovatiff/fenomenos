@@ -63,12 +63,14 @@
     "title": "Sala Estados Unidos: perspectivas de tiempo severo | Fenómenos Media",
     "description": "Perspectivas oficiales de tiempo severo, lluvia excesiva e invierno en Estados Unidos, explicadas en español."
   },
-  "sala-huracanes-caribe.html": {
-    "title": "Sala de huracanes: pronósticos vigentes del Atlántico | Fenómenos Media",
-    "description": "Pronósticos vigentes de ciclones tropicales en el Caribe y el Atlántico y lo básico para entender el cono, los avisos y las categorías."
+  "laboratorio-terremotos.html": {
+    "title": "Temblor hoy en el Caribe: mapa de sismos en vivo en RD y Puerto Rico",
+    "description": "¿Tembló hoy? Mapa interactivo de sismos en República Dominicana, Puerto Rico, Cuba, Haití y Centroamérica, con último sismo, placas tectónicas y análisis de 30 días. Datos del USGS en vivo.",
+    "social": "Terremotos Caribe: sismos en vivo | Fenómenos Media"
   },
-  "sala-terremotos-caribe.html": {
-    "title": "Sala de terremotos del Caribe | Fenómenos Media",
-    "description": "Sismos en el Caribe, en el límite de las placas del Caribe y de Norteamérica, y qué hacer antes, durante y después de un terremoto."
+  "laboratorio-huracanes.html": {
+    "title": "Huracanes activos hoy en el Atlántico y el Caribe",
+    "description": "¿Hay huracanes activos? Ciclones tropicales en el Atlántico, el Caribe y el golfo, con vientos, posición y movimiento, y la perspectiva de formación del NHC para 7 días.",
+    "social": "Huracanes Caribe: ciclones en vivo | Fenómenos Media"
   }
 }
