@@ -31,6 +31,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/sala-resumen.css?v=5" />
     <link rel="stylesheet" href="css/articles.css?v=region-2" />
     <link rel="stylesheet" href="css/sala-perspectivas.css?v=3" />
 
@@ -286,7 +287,7 @@
               <p class="region-parte__sub">Niveles de riesgo para los próximos días en Estados Unidos y la lluvia que ya cayó.</p>
             </div>
           </header>
-          <section class="persp" id="perspectivas" data-region="Fenómenos USA" aria-labelledby="persp-titulo" hidden>
+          <section class="persp" id="perspectivas" data-region="Fenómenos USA" data-resumen="usa" aria-labelledby="persp-titulo" hidden>
           <h3 class="region-list__title" id="persp-titulo">Perspectivas oficiales</h3>
           <div class="persp__cuerpo"><p class="persp__vacio" style="padding:2rem">Cargando perspectivas…</p></div>
           <div class="persp__discusion" hidden></div>
@@ -464,5 +465,6 @@
 
       <script defer src="js/lluvia-observada.js?v=5"></script>
       <script type="module" src="js/sala-perspectivas.js?v=3"></script>
+      <script type="module" src="js/sala-resumen.js?v=2"></script>
   </body>
 </html>

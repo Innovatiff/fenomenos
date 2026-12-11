@@ -18,6 +18,7 @@
 /datos-lab/calor/* https://150.230.24.24/severe-weather/calor/:splat 200
 /datos-lab/frio/* https://150.230.24.24/severe-weather/frio/:splat 200
 /datos-lab/tormentas/* https://150.230.24.24/severe-weather/tormentas/:splat 200
+/datos-lab/resumen/* https://150.230.24.24/severe-weather/resumen/:splat 200
 /datos-lab/* /404.html 404
 # Datos públicos del NHC desde nuestro dominio (su servidor no permite leerlos desde otra web).
 /datos-nhc/CurrentStorms.json https://www.nhc.noaa.gov/CurrentStorms.json 200
