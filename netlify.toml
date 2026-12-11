@@ -2,6 +2,9 @@
   command = "python3 scripts/publish_firestore_articles.py && node scripts/monitores.mjs"
   publish = "."
   functions = "netlify/functions"
+  # Los commits que solo cambian resumenes/ (los escribe Muse dos veces al día) no construyen ni despliegan:
+  # la página lee esos .md de GitHub por /resumenes/* (ver _redirects). Salida 0 = no construir.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)resumenes'"
 
 [build.environment]
   SITE_ORIGIN = "https://fenomenosmedia.org"

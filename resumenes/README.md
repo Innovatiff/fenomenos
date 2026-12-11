@@ -3,7 +3,12 @@
 Un archivo `.md` por región — `caribe.md`, `centroamerica.md`, `mexico.md`, `usa.md` — que la web enseña en la
 pestaña «Resumen de los próximos días», justo debajo del mapa de riesgo de cada página (`js/sala-resumen.js`).
 Lo escribe el equipo de agentes (Muse) en horario programado, después de cada edición del Laboratorio
-(≈ 07:30 y 19:30 UTC). El historial día a día es el de Git: cada actualización es un commit.
+(≈ 07:30 y 19:30 UTC). El historial día a día es el de Git.
+
+**Un solo commit por ejecución, con las cuatro regiones juntas, y que solo toque `resumenes/`.** Esos commits no
+construyen ni despliegan Netlify (regla `ignore` de `netlify.toml`): la página lee los `.md` directamente de GitHub
+por `/resumenes/*`, así que el resumen nuevo se ve en unos 5 minutos sin gastar crédito de Netlify. Si un commit
+mezcla `resumenes/` con otros archivos, sí despliega.
 
 ## Datos
 
