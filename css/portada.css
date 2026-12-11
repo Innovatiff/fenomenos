@@ -417,3 +417,16 @@ a.nivel:hover,a.nivel:focus-visible{transform:scale(1.12);box-shadow:0 0 0 2px v
 /* Día sin riesgo destacado: cuadro en blanco (sin número ni color), en todas las zonas. */
 .riesgo-cuadro[data-n="0"] .riesgo-cuadro__num{background:rgba(255,255,255,.06);color:transparent;box-shadow:inset 0 0 0 .1rem rgba(255,255,255,.12)}
 .riesgo-cuadro[data-n="0"] .riesgo-cuadro__nivel{color:var(--text-3)}
+/* Peligros inminentes con el nivel real (1–6, colores de las salas). */
+.pais__nivel[data-n="2"]{color:#fcd05a}.pais__nivel[data-n="3"]{color:#f5a046}.pais__nivel[data-n="4"]{color:#ff7a72}.pais__nivel[data-n="5"]{color:#e27fd0}.pais__nivel[data-n="6"]{color:#fff}
+.tarjeta[data-n="3"]{--t-color:rgba(245,160,70,.42);--t-color-2:rgba(245,160,70,.15);--t-borde:rgba(245,160,70,.7);--t-sombra:rgba(245,160,70,.5)}
+.tarjeta[data-n="4"]{--t-color:rgba(224,82,75,.48);--t-color-2:rgba(224,82,75,.17);--t-borde:rgba(224,82,75,.8);--t-sombra:rgba(224,82,75,.55)}
+.tarjeta[data-n="5"]{--t-color:rgba(198,79,174,.5);--t-color-2:rgba(198,79,174,.18);--t-borde:rgba(198,79,174,.85);--t-sombra:rgba(198,79,174,.6)}
+.tarjeta[data-n="6"]{--t-color:rgba(43,43,43,.85);--t-color-2:rgba(43,43,43,.4);--t-borde:#fff;--t-sombra:rgba(255,255,255,.35)}
+.evento[data-n="4"]{border-color:rgba(224,82,75,.6)}.evento[data-n="5"]{border-color:rgba(198,79,174,.6)}.evento[data-n="6"]{border-color:#fff}
+/* Solo riesgos leves: tarjetas más discretas y un aviso compacto encima. */
+.tarjeta[data-n="2"]{--t-color:rgba(252,208,90,.26);--t-color-2:rgba(252,208,90,.08);--t-borde:rgba(252,208,90,.5);--t-sombra:rgba(252,208,90,.3)}
+.ahora__tarjetas--leves .tarjeta{padding:1.1rem 1.3rem;gap:.35rem}
+.ahora__tarjetas--leves .tarjeta__dato{font-size:1.35rem}
+.ahora__anuncio--leve{padding:1rem 1.4rem;margin-bottom:1rem}
+.ahora__anuncio--leve .ahora__anuncio-icono{color:#7cc47f}

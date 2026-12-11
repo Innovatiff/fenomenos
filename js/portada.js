@@ -57,6 +57,12 @@ function renderizar(ul, paises, salaDe) {
   // Titular + 3 tarjetas con lo más importante; «Ver todos» despliega las filas por evento.
   const ORDEN = ['muy_probable', 'probable', 'posible', 'atencion'];
   const RANGO = n => ORDEN.length - ORDEN.indexOf(n);
+  // Nivel de peligro real (escala 1–6 de las salas: Mínimo … Extremo), el que trae el Laboratorio en «riesgo». Un evento
+  // sin nivel real (EE. UU. automático: solo probabilidad de superar un umbral) queda como mucho en Leve: una
+  // probabilidad alta de ráfagas de 40 mph no es un peligro «Muy alto».
+  const NIVEL_DE = e => e.riesgo || (RANGO(e.nivel) >= 2 ? 2 : 1);
+  // Decisión del usuario (11 dic 2026): arriba (titular y tarjetas) solo desde Elevado; los Leve, en «Ver todos».
+  const MIN_LISTA = 2, MIN_DESTACADO = 3;
   const TIPOS = [['tormentas', '⛈️', 'Tormentas'], ['lluvia', '🌧️', 'Lluvia fuerte'], ['nieve', '❄️', 'Nieve'], ['calor', '🌡️', 'Calor'], ['frio', '🥶', 'Frío'], ['viento', '💨', 'Viento / ráfagas']];
   const DIA_LARGO = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
   // Peligros inminentes: solo lo que cae en las próximas 12–24 horas (decisión del 6 dic 2026). Cada evento trae su
@@ -82,13 +88,23 @@ function renderizar(ul, paises, salaDe) {
       let mejor = null;   // un evento por país y tipo: el más grave de la ventana
       for (const [f, e] of Object.entries(porDia)) {
         if (!inminente(e, f)) continue;
-        if (!mejor || RANGO(e.nivel) > RANGO(mejor.nivel) || (e.nivel === mejor.nivel && e.probabilidad > mejor.probabilidad))
-          mejor = { ...e, tipo, icono: /helada/i.test(e.evento) ? '🥶' : ICONO[tipo] || '⚠️', dia: f, p };
+        // Serie de 6 h (la del hora a hora): la lluvia toma también el peor bloque de 6 h; el viento solo cuenta si el
+        // 2.º umbral (65 km/h) tiene probabilidad en algún bloque (si no, es alisio normal).
+        const inm = p.inminente?.[tipo];
+        let n = NIVEL_DE({ ...e, tipo });
+        if (inm && tipo === 'lluvia') n = Math.max(n, inm.n6 || 0);
+        if (inm && tipo === 'viento' && (inm.p2 || 0) < 10) n = 0;
+        if (n < MIN_LISTA) continue;
+        if (!mejor || n > mejor.n || (n === mejor.n && e.probabilidad > mejor.probabilidad))
+          mejor = { ...e, n, inm, tipo, icono: /helada/i.test(e.evento) ? '🥶' : ICONO[tipo] || '⚠️', dia: f, p };
       }
       if (mejor) todos.push(mejor);
     }
   }
-  todos.sort((x, y) => RANGO(y.nivel) - RANGO(x.nivel) || y.probabilidad - x.probabilidad);
+  todos.sort((x, y) => y.n - x.n || y.probabilidad - x.probabilidad);
+  const destacados = todos.filter(e => e.n >= MIN_DESTACADO);
+  // Sin nada desde Elevado, las tarjetas no quedan vacías: van los riesgos leves, más discretas, con un aviso encima.
+  const enCartel = destacados.length ? destacados : todos;
   const enlace = e => salaDe(e.p);
   const nombres = xs => xs.length < 2 ? xs[0] : `${xs.slice(0, -1).join(', ')} y ${xs[xs.length - 1]}`;
 
@@ -96,13 +112,13 @@ function renderizar(ul, paises, salaDe) {
   const hoy = new Date().toISOString().slice(0, 10);
   const cuando = d => d === hoy ? 'hoy' : d === mananaISO ? 'mañana' : `el ${DIA_LARGO[new Date(d + 'T12:00:00Z').getUTCDay()]}`;
   const frases = [];
-  for (const e of todos) {
+  for (const e of destacados) {
     if (frases.length === 2) break;
     if (frases.some(f => f.evento === e.evento)) continue;
-    if (frases.length && RANGO(e.nivel) < RANGO(frases[0].nivel)) break;   // la segunda, solo si es igual de grave
-    const ps = [...new Set(todos.filter(x => x.evento === e.evento && x.nivel === e.nivel && x.dia === e.dia).map(x => x.p.pais_frase || x.p.pais))];
-    frases.push({ evento: e.evento, nivel: e.nivel,
-      texto: `${e.evento.toLowerCase()} ${(NIVEL_TXT[e.nivel] || '').toLowerCase()} en ${nombres(ps.slice(0, 3))}${ps.length > 3 ? ` y ${ps.length - 3} más` : ''} ${cuando(e.dia)}` });
+    if (frases.length && e.n < frases[0].n) break;   // la segunda, solo si es igual de grave
+    const ps = [...new Set(destacados.filter(x => x.evento === e.evento && x.n === e.n && x.dia === e.dia).map(x => x.p.pais_frase || x.p.pais))];
+    frases.push({ evento: e.evento, n: e.n,
+      texto: `riesgo ${RIESGO_TXT[e.n].toLowerCase()} de ${e.evento.toLowerCase()} en ${nombres(ps.slice(0, 3))}${ps.length > 3 ? ` y ${ps.length - 3} más` : ''} ${cuando(e.dia)}` });
   }
   const texto = frases.map(f => f.texto).join('; ') || `sin peligros inminentes en ${zonaActual === 'usa' ? 'EE. UU.' : 'la región'} para las próximas 24 horas`;
   const titular = document.createElement('li');
@@ -123,27 +139,54 @@ function renderizar(ul, paises, salaDe) {
     const base = momento ? `${cuandoDia.charAt(0).toUpperCase() + cuandoDia.slice(1)}, sobre todo ${momento}` : `${cuandoDia.charAt(0).toUpperCase() + cuandoDia.slice(1)}`;
     return momento ? base : ventanaTxt || base;
   };
+  // Textos para todo el público: qué puede pasar, cuándo (momento del día, a partir del peor bloque de 6 h de la serie
+  // del hora a hora) y dónde. Sin porcentajes ni milímetros.
+  const QUE = {
+    lluvia: n => n >= 4 ? 'Aguaceros fuertes que pueden causar inundaciones' : n === 3 ? 'Lluvias fuertes en algunos momentos' : 'Algunos aguaceros fuertes',
+    tormentas: n => n >= 4 ? 'Tormentas fuertes con rayos y ráfagas' : 'Tormentas con rayos',
+    viento: n => n >= 4 ? 'Viento muy fuerte que puede tumbar ramas' : 'Rachas de viento fuerte',
+    calor: n => n >= 4 ? 'Calor peligroso' : 'Mucho calor',
+    frio: n => n >= 4 ? 'Frío intenso' : 'Noches y madrugadas frías',
+  };
+  const queTxt = e => (QUE[e.tipo] || (() => e.evento))(e.n);
+  const momento = e => {
+    const fin = e.inm?.fin && Date.parse(e.inm.fin); if (!fin) return '';
+    const t = new Date(fin - 3 * H), h = t.getHours();
+    const hoy = new Date(); const dd = Math.round((new Date(t.toDateString()) - new Date(hoy.toDateString())) / 864e5);
+    const parte = h < 6 ? 'de madrugada' : h < 12 ? 'por la mañana' : h < 19 ? 'por la tarde' : 'por la noche';
+    if (dd <= 0) return h < 6 ? 'esta madrugada' : h < 12 ? 'esta mañana' : h < 19 ? 'esta tarde' : 'esta noche';
+    if (dd === 1 && h < 6) return 'esta noche y de madrugada';
+    return `${dd === 1 ? 'mañana' : t.toLocaleDateString('es', { weekday: 'long' })} ${parte}`;
+  };
+  const dondeTxt = e => {
+    const lugares = (e.ciudad || '').split(/,\s*| y /).filter(Boolean);
+    if (e.inm?.donde && !lugares.some(l => e.inm.donde.includes(l) || l.includes(e.inm.donde))) lugares.unshift(e.inm.donde.replace(/^Estado de /, ''));
+    const l = lugares.map(x => x.replace(/^Estado de /, '')).slice(0, 3);
+    return l.length > 1 ? `${l.slice(0, -1).join(', ')} y ${l.at(-1)}` : l[0] || '';
+  };
   // 3 tarjetas.
   const tarjetas = document.createElement('li');
-  tarjetas.className = `ahora__tarjetas ahora__tarjetas--${Math.min(todos.length, 3)}`;
-  tarjetas.innerHTML = todos.slice(0, 3).map(e => `<a class="tarjeta" data-nivel="${e.nivel}" href="${enlace(e)}">
+  tarjetas.className = `ahora__tarjetas ahora__tarjetas--${Math.min(enCartel.length, 3)}${destacados.length ? '' : ' ahora__tarjetas--leves'}`;
+  tarjetas.innerHTML = enCartel.slice(0, 3).map(e => `<a class="tarjeta" data-n="${e.n}" href="${enlace(e)}">
       <span class="tarjeta__pais"><span class="tarjeta__bandera" role="img" aria-label="Bandera de ${e.p.pais_frase ? 'EE. UU.' : e.p.pais}">${e.p.bandera}</span>${e.p.pais}</span>
-      <span class="tarjeta__evento">${e.icono} ${e.evento} <em class="pais__nivel" data-nivel="${e.nivel}">${NIVEL_TXT[e.nivel]}</em></span>
-      <span class="tarjeta__dato">${e.riesgo ? (e.tipo === 'lluvia' ? `Nivel ${e.riesgo} de 6 (PLS)${e.probabilidad != null ? ` · ${e.probabilidad} % de ${e.condicion}` : ''}` : `Nivel ${e.riesgo} de 6${e.condicion ? ` · ${e.condicion}` : ''}`) : `${e.calibrada ? '≈ ' : ''}${e.probabilidad} % de ${e.condicion}`}</span>
-      <span class="tarjeta__cuando">🕒 ${horario(e)}</span>
-      <span class="tarjeta__donde">📍 ${e.ciudad}</span></a>`).join('');
+      <span class="tarjeta__evento">${e.icono} ${e.evento} <em class="pais__nivel" data-n="${e.n}">${e.n} · ${RIESGO_TXT[e.n]}</em></span>
+      <span class="tarjeta__dato">${queTxt(e)}</span>
+      <span class="tarjeta__cuando">🕒 ${momento(e) || horario(e)}</span>
+      <span class="tarjeta__donde">📍 ${dondeTxt(e)}</span></a>`).join('');
 
   // Todos los eventos, agrupados por evento y nivel (desplegable).
   const nPaises = new Set(todos.map(e => e.p.pais)).size;
   const resto = document.createElement('li');
   resto.className = 'ahora__todos';
-  if (todos.length > 3) {
-    const filas = TIPOS.filter(([t]) => todos.some(e => e.tipo === t)).map(([tipo, icono, nombre]) => {
+  const enTarjetas = Math.min(enCartel.length, 3);
+  if (todos.length > enTarjetas) {
+    const maxN = t => Math.max(...todos.filter(e => e.tipo === t).map(e => e.n));
+    const filas = TIPOS.filter(([t]) => todos.some(e => e.tipo === t)).sort(([a], [b]) => maxN(b) - maxN(a)).map(([tipo, icono, nombre]) => {
       const xs = todos.filter(e => e.tipo === tipo);
-      const grupos = ORDEN.map(n => [n, xs.filter(e => e.nivel === n)]).filter(([, g]) => g.length);
-      return `<div class="evento" data-nivel="${grupos[0][0]}"><span class="evento__icono" aria-hidden="true">${icono}</span><strong class="evento__nombre">${nombre}</strong>` +
-        grupos.map(([n, g]) => `<span class="evento__grupo"><em class="pais__nivel" data-nivel="${n}">${NIVEL_TXT[n]}</em>` +
-          g.map(e => { const d = `${e.p.pais} · ${e.evento} · ${e.calibrada ? '≈ ' : ''}${e.probabilidad} % de ${e.condicion} · ${dia(e.dia)} · ${e.ciudad}`;
+      const grupos = [6, 5, 4, 3, 2].map(n => [n, xs.filter(e => e.n === n)]).filter(([, g]) => g.length);
+      return `<div class="evento" data-n="${grupos[0][0]}"><span class="evento__icono" aria-hidden="true">${icono}</span><strong class="evento__nombre">${nombre}</strong>` +
+        grupos.map(([n, g]) => `<span class="evento__grupo"><em class="pais__nivel" data-n="${n}">${RIESGO_TXT[n]}</em>` +
+          g.map(e => { const d = `${e.p.pais} · ${e.evento} · nivel ${e.n} (${RIESGO_TXT[e.n]})${e.condicion ? ` · ${e.calibrada ? '≈ ' : ''}${e.probabilidad} % de ${e.condicion}` : ''} · ${dia(e.dia)} · ${e.ciudad}`;
             return e.p.pais_frase  // EE. UU.: todas las banderas serían iguales, se muestra la región
               ? `<a class="evento__region" href="${enlace(e)}" title="${d}" aria-label="${d}">${e.p.pais}</a>`
               : `<a class="evento__bandera" href="${enlace(e)}" title="${d}" aria-label="${d}">${e.p.bandera}</a>`; }).join('') + '</span>').join('') + '</div>';
@@ -215,20 +258,25 @@ function renderizar(ul, paises, salaDe) {
   lista.innerHTML = `<div class="riesgos__cabeza"><p class="ahora__seccion">Riesgo por región</p>${escala}</div>
     <div class="riesgo-dias">${bloques.map(b => `<section class="riesgo-dia" aria-label="${b.titulo}"><h3 class="riesgo-dia__titulo">${b.titulo}</h3><ul class="riesgo-cuadros">${b.items.join('')}</ul></section>`).join('')}</div>
     <p class="riesgos__nota">${nota}</p>`;
-  if (!todos.length) titular.classList.add('ahora__titular--tranquilo');
+  if (!destacados.length) titular.classList.add('ahora__titular--tranquilo');
   // Sin peligros inminentes: un anuncio claro en lugar de las tarjetas.
   const anuncio = document.createElement('li');
-  if (!todos.length) {
+  if (!destacados.length && todos.length) {
+    anuncio.className = 'ahora__anuncio ahora__anuncio--leve';
+    anuncio.setAttribute('role', 'status');
+    anuncio.innerHTML = `<span class="ahora__anuncio-icono" aria-hidden="true">✓</span><span class="ahora__anuncio-texto"><strong>Sin peligros importantes</strong>` +
+      `<span>Nada llega a nivel Elevado en las próximas 24 horas. Estos son los riesgos leves a tener en cuenta:</span></span>`;
+  } else if (!destacados.length) {
     anuncio.className = 'ahora__anuncio';
     anuncio.setAttribute('role', 'status');
     anuncio.innerHTML = `<span class="ahora__anuncio-icono" aria-hidden="true">✓</span><span class="ahora__anuncio-texto"><strong>Sin peligros inminentes</strong>` +
-      `<span>El gran ensamble no ve eventos significativos en ${zonaActual === 'usa' ? 'Estados Unidos' : 'el Caribe, Centroamérica ni México'} en las próximas 24 horas. Abajo, el riesgo de los próximos días.</span></span>`;
+      `<span>Ningún peligro significativo en ${zonaActual === 'usa' ? 'Estados Unidos' : 'el Caribe, Centroamérica ni México'} en las próximas 24 horas. Abajo, el riesgo de los próximos días.</span></span>`;
   }
   // «Busca tu país» va entre los peligros inminentes y el riesgo por región (sin JS queda debajo, tal cual en el HTML).
   const buscar = document.getElementById('buscar-pais');
   let buscarLi = null;
   if (buscar) { buscarLi = buscar.closest('li') || document.createElement('li'); buscarLi.className = 'ahora__buscar-li'; buscarLi.append(buscar); }
-  ul.replaceChildren(...(todos.length ? [tarjetas] : [anuncio]), ...(todos.length > 3 ? [resto] : []), ...(buscarLi ? [buscarLi] : []), lista);  // riesgos al final, separados
+  ul.replaceChildren(...(destacados.length ? [tarjetas] : todos.length ? [anuncio, tarjetas] : [anuncio]), ...(todos.length > enTarjetas ? [resto] : []), ...(buscarLi ? [buscarLi] : []), lista);  // riesgos al final, separados
 }
 
 
