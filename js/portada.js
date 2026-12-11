@@ -70,7 +70,10 @@ function renderizar(ul, paises, salaDe) {
   // al menos 12 de las próximas 24 horas caen dentro de ella.
   const ahora = new Date();
   const hoyISO = ahora.toISOString().slice(0, 10);
-  const mananaISO = new Date(Date.UTC(ahora.getUTCFullYear(), ahora.getUTCMonth(), ahora.getUTCDate() + 1)).toISOString().slice(0, 10);
+  // Día de riesgo = 12Z → 12Z, nombrado por la fecha en que empieza: antes de las 12Z sigue en curso el de ayer.
+  const diaMas = (f, k) => new Date(Date.parse(f + 'T00:00Z') + k * 864e5).toISOString().slice(0, 10);
+  const diaRiesgo = new Date(ahora.getTime() - 12 * 3600e3).toISOString().slice(0, 10);
+  const mananaISO = diaMas(diaRiesgo, 1);
   const H = 3600e3, t0 = ahora.getTime(), t24 = t0 + 24 * H;
   const ventana = (e, f) => {
     const ini = Date.parse(e.inicio || `${f}T00:00Z`), fin = Date.parse(e.fin || '') || ini + 24 * H;
@@ -109,7 +112,7 @@ function renderizar(ul, paises, salaDe) {
   const nombres = xs => xs.length < 2 ? xs[0] : `${xs.slice(0, -1).join(', ')} y ${xs[xs.length - 1]}`;
 
   // Titular: los dos eventos más graves (mismo evento, nivel y día agrupan países; hasta 3 por evento).
-  const hoy = new Date().toISOString().slice(0, 10);
+  const hoy = diaRiesgo;
   const cuando = d => d === hoy ? 'hoy' : d === mananaISO ? 'mañana' : `el ${DIA_LARGO[new Date(d + 'T12:00:00Z').getUTCDay()]}`;
   const frases = [];
   for (const e of destacados) {
@@ -203,7 +206,9 @@ function renderizar(ul, paises, salaDe) {
   const SEVEROS = /extremo|helada|nevada fuerte|huracanado|dañinas/i;
   const auto = (tipo, e) => !e ? 1 : e.riesgo ? e.riesgo : Math.min(6, { atencion: 2, posible: 3, probable: 4, muy_probable: 5 }[e.nivel] +
     ((SEVEROS.test(e.evento) || (tipo === 'lluvia' && e.probabilidad >= 60)) && RANGO(e.nivel) >= 3 ? 1 : 0));
-  const fechas = fechasActual.length ? fechasActual : [...new Set(todos.map(e => e.dia))].sort();
+  // Lluvia, tormentas, viento, calor y frío del Laboratorio van de 12Z a 12Z: «Hoy» es el día de riesgo en curso.
+  const fechas = zonaActual === 'usa' ? (fechasActual.length ? fechasActual : [...new Set(todos.map(e => e.dia))].sort())
+    : [0, 1, 2, 3].map(k => diaMas(diaRiesgo, k));
   const corto = f => f === hoy ? 'hoy' : dia(f).split(' ').slice(0, 2).join(' ');
   // Una tarjeta por región, del color de su nivel más alto (hoy a 3 días): simple y legible en el teléfono.
   const tipos = TIPOS.filter(([t]) => zonaActual === 'usa' || t !== 'nieve');
@@ -211,6 +216,8 @@ function renderizar(ul, paises, salaDe) {
     let r = { n: 0 };  // 0 = sin aviso; en tormentas el nivel 1 (Mínimo) ya es riesgo y cuenta
     for (const p of paises.filter(p => regionDe(p) === id)) {
       const e = (p.diario || {})[tipo]?.[f];
+      // Hoy, el viento sin probabilidad de 65 km/h en la serie de 6 h no cuenta (alisio normal), como en las tarjetas.
+      if (tipo === 'viento' && f === diaRiesgo && p.inminente?.viento && (p.inminente.viento.p2 || 0) < 10) continue;
       const v = auto(tipo, e);
       if (e && v > r.n) r = { n: v, tipo, evento: e.evento, donde: p.pais_frase ? e.ciudad : p.pais, f };
     }
@@ -276,9 +283,30 @@ function renderizar(ul, paises, salaDe) {
   const buscar = document.getElementById('buscar-pais');
   let buscarLi = null;
   if (buscar) { buscarLi = buscar.closest('li') || document.createElement('li'); buscarLi.className = 'ahora__buscar-li'; buscarLi.append(buscar); }
-  ul.replaceChildren(...(destacados.length ? [tarjetas] : todos.length ? [anuncio, tarjetas] : [anuncio]), ...(todos.length > enTarjetas ? [resto] : []), ...(buscarLi ? [buscarLi] : []), lista);  // riesgos al final, separados
+  // Anuncios: entre «Busca tu país» y «Riesgo por región».
+  const anuncios = document.getElementById('anuncios');
+  let anunciosLi = null;
+  if (anuncios) { anunciosLi = anuncios.closest('li') || document.createElement('li'); anunciosLi.className = 'ahora__anuncios-li'; anunciosLi.append(anuncios); rotarAnuncios(anuncios); }
+  ul.replaceChildren(...(destacados.length ? [tarjetas] : todos.length ? [anuncio, tarjetas] : [anuncio]), ...(todos.length > enTarjetas ? [resto] : []), ...(buscarLi ? [buscarLi] : []), ...(anunciosLi ? [anunciosLi] : []), lista);  // riesgos al final, separados
 }
 
+
+// El patrocinio alterna cada 10 s (sin movimiento si la persona lo pidió así en su sistema).
+function rotarAnuncios(caja) {
+  if (caja.dataset.rotando) return;
+  caja.dataset.rotando = '1';
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const grupos = [...caja.querySelectorAll('[data-rota]')].map(g => [...g.querySelectorAll('.patro__item')]).filter(xs => xs.length > 1);
+  let i = 0;
+  setInterval(() => {
+    for (const xs of grupos) {
+      const a = xs[i % xs.length], b = xs[(i + 1) % xs.length];
+      a.classList.remove('es-visible'); a.setAttribute('aria-hidden', 'true'); a.tabIndex = -1;
+      b.classList.add('es-visible'); b.removeAttribute('aria-hidden'); b.removeAttribute('tabindex');
+    }
+    i++;
+  }, 10000);
+}
 
 // Pestañas: Caribe · Centroamérica · México | Estados Unidos. La primera que se abre depende de la zona
 // horaria del visitante (sin pedir permisos) y luego se recuerda su elección.
