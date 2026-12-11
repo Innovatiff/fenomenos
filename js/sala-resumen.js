@@ -1,6 +1,7 @@
 /* Resumen de los mapas de riesgo de la región: pestaña desplegable justo debajo del mapa (antes de la serie cada
-   6 horas). El texto es resumenes/<región>.md en el repo de la web: lo escribe el equipo de agentes (Muse) en horario
-   programado, validado contra los datos del Laboratorio, y el historial día a día es el de Git. Formato:
+   6 horas). El texto es /datos-lab/resumen/<región>.md, en el servidor del Laboratorio: lo envía el equipo de agentes
+   (Muse) en horario programado, el servidor lo valida contra los datos de la región antes de guardarlo y deja una
+   copia por envío en su historial. Nada de esto pasa por Netlify. Formato:
      ---
      region: caribe
      actualizado: 2026-12-11T18:40Z
@@ -9,7 +10,7 @@
    Si falta, no es de esta región o tiene más de MAX_EDAD_H horas, no se enseña nada.
    En local se puede probar con ?resumen_base=<carpeta>/ */
 const LOCAL = ["localhost", "127.0.0.1"].includes(location.hostname) && new URLSearchParams(location.search).get("resumen_base");
-const BASE = LOCAL || "/resumenes/";
+const BASE = LOCAL || "/datos-lab/resumen/";
 const MAX_EDAD_H = 36;
 
 export function leerMd(md) {
