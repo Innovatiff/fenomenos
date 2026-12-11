@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000b33" />
+    <meta name="description" content="Mapa diario de dónde es probable un calor peligroso en el Caribe, Centroamérica y México, en seis niveles y con umbrales por zona, y cómo se calcula." id="meta-description" />
+
+    <title>Perspectiva de calor significativo: cómo funciona | Fenómenos Media</title>
+    <link rel="canonical" href="https://fenomenosmedia.org/perspectiva-calor-significativo">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Fenómenos Media">
+    <meta property="og:locale" content="es_419">
+    <meta property="og:title" content="Perspectiva de calor significativo: cómo funciona | Fenómenos Media" />
+    <meta property="og:description" content="Mapa diario de dónde es probable un calor peligroso en el Caribe, Centroamérica y México, en seis niveles y con umbrales por zona, y cómo se calcula." />
+    <meta property="og:url" content="https://fenomenosmedia.org/perspectiva-calor-significativo">
+    <meta property="og:image" content="https://fenomenosmedia.org/img/logo.png">
+    <meta property="og:image:width" content="826">
+    <meta property="og:image:height" content="826">
+    <meta property="og:image:alt" content="Logo de Fenómenos Media">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" href="img/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="img/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/articles.css?v=guia-2" />
+    <link rel="stylesheet" href="css/pls.css?v=3" />
+
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.4.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.4.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script defer src="js/script.js"></script>
+    <script src="js/analytics.js" defer></script>
+
+<link rel="stylesheet" href="/css/brand.css" />
+</head>
+
+  <body>
+    <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;pointer-events:none">
+      <defs>
+        <filter id="wordmark-white" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+          <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  -0.2126 -0.7152 -0.0722 0 1" />
+          <feComponentTransfer><feFuncA type="linear" slope="1.2" /></feComponentTransfer>
+          <feComposite in2="SourceAlpha" operator="in" />
+        </filter>
+      </defs>
+    </svg>
+    <a href="#contenido" class="skip-link">Ir al contenido</a>
+
+    <!-- ══════════════════════════════ HEADER ══════════════════════════════ -->
+    <header class="header">
+      <div class="header__container">
+        <a href="index.html" class="header__left">
+          <img
+            src="img/logo-192.png"
+            alt=""
+            class="header__logo"
+            width="44"
+            height="44"
+          />
+          <span class="header__wordmark"><span class="header__wordmark-name" aria-label="Fenómenos"><span aria-hidden="true">Fen</span><img class="header__wordmark-spiral" src="/img/regions/huracanes.png" alt="" width="32" height="32" /><span aria-hidden="true">menos</span></span><span class="header__wordmark-media">Media</span></span>
+        </a>
+
+        <div class="header__right">
+          <nav class="header__nav" aria-label="Navegación principal">
+            <a href="articulos.html" class="header__nav--links">Artículos</a>
+
+            <!-- «Datos y mapas» oculto hasta que sus páginas estén listas; quita `hidden` para reactivarlo -->
+            <div class="header__nav--box" hidden>
+              <button
+                class="header__nav--links header__nav--products"
+                aria-expanded="false"
+                aria-controls="dropdown-datos"
+              >
+                Datos y mapas
+                <ion-icon
+                  class="header__nav--icon"
+                  name="chevron-down-outline"
+                ></ion-icon>
+              </button>
+
+              <div class="products__dropdown hidden" id="dropdown-datos">
+                <div class="products__dropdown--container">
+                  <span class="products__dropdown--heading">Herramientas</span>
+                  <div class="products__dropdown--links">
+                    <a href="proximamente.html" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="map-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Mapas de análisis</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >Capas sinópticas y de riesgo, actualizadas.</span
+                        >
+                      </span>
+                    </a>
+
+                    <a href="/radar/full/" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="radio-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Radares del Caribe</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >Lluvia y tormentas en tiempo real.</span
+                        >
+                      </span>
+                    </a>
+
+                    <a href="proximamente.html" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="earth-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Pronóstico regional</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >El panorama del Caribe y las Américas.</span
+                        >
+                      </span>
+                    </a>
+
+                    <a href="proximamente.html" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="locate-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Pronósticos locales</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >El tiempo en tu país y tu zona.</span
+                        >
+                      </span>
+                    </a>
+
+                    <a href="proximamente.html" class="products__dropdown--link">
+                      <ion-icon
+                        class="products__dropdown--link-icon"
+                        name="layers-outline"
+                      ></ion-icon>
+                      <span class="products__dropdown--link-right">
+                        <span class="products__dropdown--link-right-heading"
+                          >Modelo europeo interactivo</span
+                        >
+                        <span class="products__dropdown--link-right-desc"
+                          >Explora el ECMWF capa por capa.</span
+                        >
+                      </span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <a href="index.html#cobertura" class="header__nav--links">Cobertura</a>
+            <a href="index.html#comunidad" class="header__nav--links">Comunidad</a>
+          </nav>
+
+          <div class="header__right--right">
+            <div class="header__right--sep" aria-hidden="true"></div>
+            <div class="header__right--start-back">
+              <a href="app.html" class="header__right--start"
+                >Lanzar app</a
+              >
+            </div>
+          </div>
+
+          <button
+            class="header__burger"
+            id="burger"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Abrir menú"
+          >
+            <span class="header__burger--bar"></span>
+            <span class="header__burger--bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ═══════════════════════════ PHONE NAV ═══════════════════════════ -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="mobile-nav__backdrop" data-close></div>
+
+      <div class="mobile-nav__panel">
+        <div class="mobile-nav__inner">
+          <nav aria-label="Navegación móvil">
+            <a href="articulos.html" class="mobile-nav__link">Artículos</a>
+
+            <!-- «Datos y mapas» oculto hasta que sus páginas estén listas; quita `hidden` para reactivarlo -->
+            <div class="mobile-nav__group" hidden>
+              <button
+                class="mobile-nav__link mobile-nav__toggle"
+                aria-expanded="false"
+              >
+                Datos y mapas
+                <ion-icon name="chevron-down-outline"></ion-icon>
+              </button>
+              <div class="mobile-nav__sub">
+                <div>
+                  <a href="proximamente.html" class="mobile-nav__sub--link"
+                    ><ion-icon name="map-outline"></ion-icon>Mapas de análisis</a
+                  >
+                  <a href="/radar/full/" class="mobile-nav__sub--link"
+                    ><ion-icon name="radio-outline"></ion-icon>Radares del
+                    Caribe</a
+                  >
+                  <a href="proximamente.html" class="mobile-nav__sub--link"
+                    ><ion-icon name="earth-outline"></ion-icon>Pronóstico
+                    regional</a
+                  >
+                  <a href="proximamente.html" class="mobile-nav__sub--link"
+                    ><ion-icon name="locate-outline"></ion-icon>Pronósticos
+                    locales</a
+                  >
+                  <a href="proximamente.html" class="mobile-nav__sub--link"
+                    ><ion-icon name="layers-outline"></ion-icon>Modelo europeo
+                    interactivo</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <a href="index.html#cobertura" class="mobile-nav__link">Cobertura</a>
+            <a href="index.html#comunidad" class="mobile-nav__link">Comunidad</a>
+          </nav>
+
+          <div class="mobile-nav__cta">
+            <div class="btn__back">
+              <a href="app.html" class="btn btn--primary"
+                >Lanzar app</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="read-progress" id="read-progress" aria-hidden="true"></div>
+
+    <main id="contenido" class="post-page sala pls-page">
+      <div class="post-shell">
+        <header class="post__head">
+          <p class="sala__eyebrow">Método · experimental</p>
+          <h1 class="heading__primary post__title">Perspectiva de Calor Significativo</h1>
+          <p class="post__excerpt">Dónde es probable un calor peligroso en los próximos días y lo intenso que podría ser, en seis niveles. Los umbrales cambian según la zona: no es lo mismo 35 °C en la costa que en la montaña. Cubre el Caribe, Centroamérica y México.</p>
+        </header>
+        <figure class="pls-ejemplo">
+          <img src="img/perspectivas/calor-ejemplo.webp" alt="Ejemplo de mapa de calor para Centroamérica: nivel Mínimo cerca del golfo de Fonseca" width="1800" height="1388" loading="eager" />
+          <figcaption>Ejemplo real: Centroamérica, Día 5 (15–16 de diciembre de 2026). En diciembre el calor apenas da señal: solo un Mínimo cerca del golfo de Fonseca. En la temporada seca y en verano los mapas se llenan.</figcaption>
+        </figure>
+        <nav class="pls-indice" aria-label="En esta página">
+          <a href="#zonas">Las tres zonas</a><a href="#escala">La escala</a><a href="#calculo">Cómo se calcula</a><a href="#tabla">La tabla</a><a href="#horarios">Dónde verla</a><a href="#limites">Qué no es</a>
+        </nav>
+
+        <section class="pls-bloque" id="que-es">
+          <h2 class="pls-h2">Qué mide</h2>
+          <p>Mide la <strong>temperatura máxima del día</strong> a 2 metros del suelo y la compara con tres umbrales de calor (intenso, muy intenso y extremo) que dependen de la zona.</p><p>Cada día va de <strong>8:00 a. m. a 8:00 a. m.</strong> del día siguiente en República Dominicana y Puerto Rico (12Z a 12Z, 7:00 a. m. en Colombia, Ecuador, Perú y el centro de México). Las páginas de cada región enseñan el <strong>Día 1</strong>, el <strong>Día 2</strong> y el <strong>Día 3</strong>; el Laboratorio calcula hasta el Día 5.</p>
+        </section>
+
+        <section class="pls-bloque" id="zonas">
+          <h2 class="pls-h2">Las tres zonas</h2>
+          <p>El mismo calor no pesa igual en todas partes: depende de cómo se vive (casas abiertas o no, calefacción) y de lo habitual en cada sitio. Por eso cada punto usa los umbrales de una de tres <strong>zonas de adaptación</strong>:</p><ul class="pls-lista"><li><strong>Tropical baja:</strong> el Caribe, las costas y llanuras, Yucatán, las tierras bajas de Centroamérica, Baja California Sur y las costas de Sinaloa y Tamaulipas. Casas abiertas, sin calefacción.</li><li><strong>Tierras altas tropicales:</strong> a 1.000 metros o más, fuera del norte de México (por ejemplo, el centro de México, el altiplano de Guatemala o la cordillera Central de RD).</li><li><strong>Norte de México:</strong> Baja California, Sonora, Chihuahua, Coahuila, Nuevo León y Durango, con calefacción parcial.</li></ul><p>Cerca del borde entre dos zonas, las tablas se mezclan poco a poco, para que el mapa no dibuje un salto en la frontera.</p>
+        </section>
+
+        <section class="pls-bloque" id="escala">
+          <h2 class="pls-h2">La escala</h2>
+          <ul class="pls-escala"><li class="pls-escala__nivel" style="--c:#7cc47f;--t:#10243a"><span class="pls-escala__chip">1 · Mínimo</span><span class="pls-escala__txt">Señal débil: algún escenario llega al umbral, pero es poco probable o poco intenso.</span></li><li class="pls-escala__nivel" style="--c:#fcd05a;--t:#10243a"><span class="pls-escala__chip">2 · Leve</span><span class="pls-escala__txt">Posible en puntos concretos.</span></li><li class="pls-escala__nivel" style="--c:#f5a046;--t:#10243a"><span class="pls-escala__chip">3 · Elevado</span><span class="pls-escala__txt">Probable en varias zonas, o intenso en algunas.</span></li><li class="pls-escala__nivel" style="--c:#e0524b;--t:#fff"><span class="pls-escala__chip">4 · Alto</span><span class="pls-escala__txt">Probable y extendido, con impactos posibles.</span></li><li class="pls-escala__nivel" style="--c:#c64fae;--t:#fff"><span class="pls-escala__chip">5 · Muy alto</span><span class="pls-escala__txt">Muy intenso y con alta probabilidad.</span></li><li class="pls-escala__nivel" style="--c:#2b2b2b;--t:#fff"><span class="pls-escala__chip">6 · Extremo</span><span class="pls-escala__txt">Excepcional y muy probable.</span></li></ul>
+        </section>
+
+        <section class="pls-bloque" id="calculo">
+          <h2 class="pls-h2">Cómo se calcula</h2>
+          <ol class="pls-pasos"><li><strong>Escenarios.</strong> Se usa el <strong>gran ensamble</strong> del Laboratorio: GEFS (NOAA), IFS-ENS y AIFS-ENS (Centro Europeo, ECMWF) y AIGEFS (NOAA, inteligencia artificial), cada uno con su peso. Son más de cien escenarios posibles («miembros») del mismo pronóstico, en una malla de unos 28 km (0,25°). De cada escenario se toma la temperatura máxima del día.</li><li><strong>Probabilidad por umbral.</strong> En cada punto se cuenta qué parte de los escenarios pasa de cada umbral de su zona.</li><li><strong>Nivel.</strong> Cada umbral se coloca en su fila de probabilidad y la tabla da un nivel; el punto se queda con el más alto.</li><li><strong>Limpieza.</strong> Se quitan las manchas sueltas, que suelen ser ruido de uno o dos escenarios: en Mínimo y Leve una zona necesita unos 12.000 km² (16 puntos de la malla); de Elevado hacia arriba bastan 6 puntos, para no esconder un riesgo alto aunque sea local. Una zona que cae casi toda en el mar y solo roza la costa baja un nivel.</li><li><strong>Por división.</strong> En el mapa de cada región, cada provincia, departamento o estado toma el nivel más alto que cubre más del 10 % de su territorio. En México se baja a municipios: cada uno toma el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km².</li></ol>
+        </section>
+
+        <section class="pls-bloque" id="tabla">
+          <h2 class="pls-h2">La tabla</h2>
+          <div class="pls-tabla-envoltura"><table class="pls-tabla"><caption>Probabilidad (filas) × temperatura máxima del día (columnas, por zona)</caption><thead><tr><th scope="col">Probabilidad</th><th scope="col">Calor intenso<br><small>tropical &gt;35 °C · altas &gt;30 °C · norte &gt;40 °C</small></th><th scope="col">Calor muy intenso<br><small>&gt;38 · &gt;33 · &gt;43 °C</small></th><th scope="col">Calor extremo<br><small>&gt;41 · &gt;36 · &gt;46 °C</small></th></tr></thead><tbody><tr><th scope="row">≥70 %</th><td style="background:#f5a046;color:#10243a">Elevado</td><td style="background:#c64fae;color:#fff">Muy alto</td><td style="background:#2b2b2b;color:#fff">Extremo</td></tr><tr><th scope="row">50–69 %</th><td style="background:#fcd05a;color:#10243a">Leve</td><td style="background:#e0524b;color:#fff">Alto</td><td style="background:#c64fae;color:#fff">Muy alto</td></tr><tr><th scope="row">30–49 %</th><td style="background:#7cc47f;color:#10243a">Mínimo</td><td style="background:#f5a046;color:#10243a">Elevado</td><td style="background:#e0524b;color:#fff">Alto</td></tr><tr><th scope="row">10–29 %</th><td style="background:#7cc47f;color:#10243a">Mínimo</td><td style="background:#fcd05a;color:#10243a">Leve</td><td style="background:#f5a046;color:#10243a">Elevado</td></tr><tr><th scope="row">&lt;10 %</th><td style="background:#f1f3f5;color:#8a97a4">—</td><td style="background:#7cc47f;color:#10243a">Mínimo</td><td style="background:#fcd05a;color:#10243a">Leve</td></tr></tbody></table></div><p class="pls-nota">La tabla es la misma en las tres zonas; cambian los umbrales de cada columna. La fila «&lt;10 %» quiere decir que al menos un escenario pasa el umbral, pero menos del 10 %.</p>
+        </section>
+
+        <section class="pls-bloque" id="horarios">
+          <h2 class="pls-h2">Dónde verla</h2>
+          <ul class="pls-lista"><li><strong>En la página de cada región:</strong> <a href="fenomenos-caribe.html">Caribe</a>, <a href="fenomenos-centroamerica.html">Centroamérica</a> y <a href="fenomenos-mexico.html">México</a>, en el mapa «Riesgo de eventos significativos», con la pestaña «Calor». Al tocar una división se ve la máxima más alta esperada.</li><li><strong>Verificación diaria</strong> con las estaciones meteorológicas (METAR) de cada país.</li></ul>
+        </section>
+
+        <section class="pls-bloque" id="limites">
+          <h2 class="pls-h2">Qué no es</h2>
+          <ul class="pls-lista"><li><strong>No es un aviso oficial.</strong> Para decidir, sigue siempre al servicio meteorológico y a la protección civil de tu país.</li><li><strong>Todavía no cuenta la humedad.</strong> En el trópico, el bochorno hace más peligroso el mismo calor; el índice de calor llegará en una versión próxima.</li><li><strong>Todavía no mira lo raro para la fecha.</strong> Una segunda llave, con la climatología de cada lugar, dirá cuándo un calor es inusual aunque no pase los umbrales.</li><li><strong>Todavía sin calibrar.</strong> Las probabilidades salen tal cual de los modelos. Las comparamos cada día con lo observado (estaciones y satélite) y los umbrales se ajustarán con unas semanas de verificación.</li><li><strong>Resolución de unos 28 km.</strong> Un fenómeno muy local puede no aparecer, y en islas pequeñas y valles estrechos el detalle es limitado.</li></ul>
+        </section>
+
+        <aside class="sala-guia">
+          <p class="sala-guia__nota" style="margin:0 0 .8rem">Otras perspectivas: <a href="perspectiva-lluvias-significativas.html">Lluvias significativas</a> · <a href="perspectiva-tormentas-significativas.html">Tormentas</a> · <a href="perspectiva-vientos-significativos.html">Vientos</a> · <a href="perspectiva-frio-significativo.html">Frío</a> · <a href="perspectiva-nieve.html">Nieve</a> · <a href="perspectiva-lluvia-helada.html">Lluvia helada</a>.</p>
+          <p class="sala-guia__nota" style="margin:0">Calor V0.1 · umbrales por zona del 10 de diciembre de 2026 · Laboratorio meteorológico de Fenómenos Media. Esta página explica un producto experimental y no sustituye los avisos oficiales de tu país.</p>
+        </aside>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container footer__container">
+<nav class="footer__institutional" aria-label="Información del sitio" style="display:flex;flex-wrap:wrap;gap:1rem;margin-block:1.5rem"><a class="footer__link" href="/index.html">Inicio</a><a class="footer__link" href="/articulos.html">Artículos</a><a class="footer__link" href="/radar.html">Radar</a><a class="footer__link" href="/p/acerca-de.html">Acerca de</a><a class="footer__link" href="/p/como-trabajamos.html">Cómo trabajamos</a><a class="footer__link" href="/p/privacy.html">Privacidad</a><a class="footer__link" href="/p/contacto.html">Contacto</a></nav>
+        <div class="footer__bottom" style="margin-top: 0; border-top: 0">
+          <p class="footer__copy">
+            © <span id="year">2026</span> Fenómenos Media. Todos los
+            derechos reservados.
+          </p>
+          <ul class="footer__social">
+            <li>
+              <a
+                href="https://www.facebook.com/HuracanesCaribe"
+                aria-label="Facebook"
+                target="_blank"
+                rel="noopener"
+                ><ion-icon name="logo-facebook"></ion-icon
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

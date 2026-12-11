@@ -33,6 +33,9 @@ const PELIGROS = [
   { id: "costa", nombre: "Oleaje e inundación costera", corto: "Oleaje" },
 ];
 const NOMBRE_PELIGRO = Object.fromEntries(PELIGROS.map(p => [p.id, p.nombre]));
+// Página que explica cada perspectiva (descripción, escala y cómo se calcula).
+const METODO = { lluvia: "perspectiva-lluvias-significativas.html", viento: "perspectiva-vientos-significativos.html",
+  calor: "perspectiva-calor-significativo.html", frio: "perspectiva-frio-significativo.html", tormentas: "perspectiva-tormentas-significativas.html" };
 const QUE = {
   lluvia: [
     "Ningún escenario del superensamble deja 25 mm o más en 24 horas en una parte apreciable del territorio.",
@@ -60,7 +63,8 @@ const PAIS = {
   "United States Virgin Islands": "Islas Vírgenes de EE. UU.", "Antigua and Barbuda": "Antigua y Barbuda",
   "Saint Kitts and Nevis": "San Cristóbal y Nieves", "Saint Lucia": "Santa Lucía", "Saint Vincent and the Grenadines": "San Vicente y las Granadinas",
   "Saint Barthelemy": "San Bartolomé", "Saint Martin": "San Martín", "Sint Maarten": "Sint Maarten", "Caribbean Netherlands": "Caribe Neerlandés",
-  Netherlands: "Países Bajos", France: "Francia", Grenada: "Granada", Anguilla: "Anguila", "Curaçao": "Curazao", "US Naval Base Guantanamo Bay": "Base naval de Guantánamo",
+  Netherlands: "Países Bajos", Venezuela: "Venezuela", Colombia: "Colombia", Ecuador: "Ecuador", Peru: "Perú", Brazil: "Brasil",
+  Bolivia: "Bolivia", Chile: "Chile", Guyana: "Guyana", France: "Francia", Grenada: "Granada", Anguilla: "Anguila", "Curaçao": "Curazao", "US Naval Base Guantanamo Bay": "Base naval de Guantánamo",
   "United States Minor Outlying Islands": "Islas menores de EE. UU.", Belize: "Belice", "Costa Rica": "Costa Rica",
   "El Salvador": "El Salvador", Guatemala: "Guatemala", Honduras: "Honduras", Nicaragua: "Nicaragua", Panama: "Panamá", Mexico: "México",
 };
@@ -77,7 +81,10 @@ const ZOOM_PAIS = new Set(["DOM", "CUB", "HTI", "JAM", "BHS", "GTM", "HND", "NIC
 const CON_SUB = { mexico: () => true, caribe: id => id === "PRI-5260" };
 const TIPO_SUB = { mexico: ["municipio", "Municipios"], caribe: ["zona del NWS", "Zonas del NWS"] };
 const MOVIMIENTO = !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
-const PLURAL = { caribe: ["Provincias", "provincia"], centroamerica: ["Departamentos", "departamento"], mexico: ["Estados", "estado"] };
+// Hora local de la línea «Válida…» (horas respecto a UTC y cómo se nombra); por defecto, la de RD.
+const HUSO = { sudamerica_norte: [-5, "hora de Colombia; en Venezuela, una hora más"], sudamerica_oeste: [-5, "hora de Ecuador y Perú"] };
+const PLURAL = { caribe: ["Provincias", "provincia"], centroamerica: ["Departamentos", "departamento"], mexico: ["Estados", "estado"],
+  sudamerica_norte: ["Estados y departamentos", "estado o departamento"], sudamerica_oeste: ["Provincias y departamentos", "provincia o departamento"] };
 
 /* % del territorio en cada nivel (exacto) y en ese nivel o peor (acumulado). */
 function porNivel(x) {
@@ -123,8 +130,8 @@ function peor(ps) {
 
 const fechaZ = iso => new Date(iso.replace(/Z$/, ":00:00Z").replace(/T(\d\d):00:00Z$/, "T$1:00:00Z"));
 /* Hora de República Dominicana (UTC−4) de un instante «AAAA-MM-DDTHHZ». */
-const horaRD = iso => {
-  const d = new Date(fechaZ(iso).getTime() - 4 * 3600e3), h = d.getUTCHours();
+const horaRD = (iso, huso = -4) => {
+  const d = new Date(fechaZ(iso).getTime() + huso * 3600e3), h = d.getUTCHours();
   return `${SEM[d.getUTCDay()]} ${d.getUTCDate()} ${MES[d.getUTCMonth()]} ${h % 12 || 12} ${h < 12 ? "a. m." : "p. m."}`;
 };
 const dia = iso => { const d = fechaZ(iso); return `${SEM[d.getUTCDay()]} ${d.getUTCDate()} ${MES[d.getUTCMonth()]}`; };
@@ -205,7 +212,7 @@ async function cargar(sala) {
 
 function montar(root, { geo, datos, aviso }) {
   const [plural, singular] = PLURAL[geo.sala] || ["Divisiones", "división"];
-  const art = singular === "provincia" ? "de la provincia" : `del ${singular}`;
+  const art = singular.startsWith("provincia") ? `de la ${singular}` : `del ${singular}`;
   const disponibles = new Set(datos?.peligros || []);
   const tooltip = el("div", "riesgo__tooltip"); tooltip.hidden = true;
   const svg = document.createElementNS(SVG, "svg");
@@ -617,12 +624,17 @@ function montar(root, { geo, datos, aviso }) {
       const d = datos.dias[String(diaSel)];
       const ids = peligroSel === "todos" ? datos.peligros : [peligroSel];
       const lluviaV = ids.includes("lluvia") && datos.ventanas.lluvia?.[diaSel];
-      const otro = ids.find(id => id !== "lluvia" && datos.ventanas[id]?.[diaSel]);
-      const otroV = otro && datos.ventanas[otro][diaSel];
+      const otros = ids.filter(id => id !== "lluvia" && datos.ventanas[id]?.[diaSel]);
+      let otroV = otros.length && datos.ventanas[otros[0]][diaSel];
+      // Todos los peligros comparten la ventana de 12Z a 12Z: si coincide con la de la lluvia, una sola línea.
+      if (lluviaV && otroV && otroV.desde === lluviaV.desde && otroV.hasta === lluviaV.hasta) otroV = null;
+      const [huso, zona] = HUSO[geo.sala] || [-4, "hora de RD"];
+      const nombres = otros.map(id => PELIGROS.find(p => p.id === id).corto.toLowerCase());
+      const lista = nombres.length > 1 ? `${nombres.slice(0, -1).join(", ")} y ${nombres.at(-1)}` : nombres[0] || "";
       const partes = [];
-      if (lluviaV) partes.push(`${otroV ? "Lluvia: " : ""}${horaRD(lluviaV.desde)} → ${horaRD(lluviaV.hasta)}`);
-      if (otroV) partes.push(`${lluviaV ? "Viento, calor y frío: " : ""}${horaRD(otroV.desde)} → ${horaRD(otroV.hasta)}`);
-      meta.textContent = partes.length ? `Válida ${partes.join(" · ")} (hora de RD)` +
+      if (lluviaV) partes.push(`${otroV ? "Lluvia: " : ""}${horaRD(lluviaV.desde, huso)} → ${horaRD(lluviaV.hasta, huso)}`);
+      if (otroV) partes.push(`${lluviaV ? lista.charAt(0).toUpperCase() + lista.slice(1) + ": " : ""}${horaRD(otroV.desde, huso)} → ${horaRD(otroV.hasta, huso)}`);
+      meta.textContent = partes.length ? `Válida ${partes.join(" · ")} (${zona})` +
         (lluviaV && d.sistemas < 4 ? ` · lluvia con cobertura reducida (${d.sistemas} de 4 sistemas)` : "") : "";
     }
     grid.classList.toggle("es-ficha", !!selec);   // con una división elegida, la ficha va debajo del mapa, a todo lo ancho
@@ -1078,10 +1090,14 @@ function montar(root, { geo, datos, aviso }) {
   const izquierda = el("div", "riesgo__izq"); izquierda.append(mapa, leyenda);
   grid.append(izquierda, panel);
   const hoy = PELIGROS.filter(p => disponibles.has(p.id)).map(p => p.nombre.toLowerCase());
+  const prelim = ["viento", "calor", "frio"].filter(id => disponibles.has(id)).map((id, i) => { const c = PELIGROS.find(p => p.id === id).corto; return i ? c.toLowerCase() : c; });
   const pie = el("p", "riesgo__pie", `Experimental · Laboratorio meteorológico de Fenómenos Media, con el superensamble (GEFS, IFS-ENS, AIFS-ENS y AIGEFS). ` +
     `Por ahora incluye ${hoy.length ? hoy.join(", ") : "ningún peligro"}; los demás se irán sumando.` +
-    (datos?.peligros.some(id => OTROS.includes(id)) ? " Viento, calor y frío son una versión preliminar (V0.1, sin calibrar)." : "") + " No es un aviso oficial. ");
-  const que = el("a", null, "Cómo se calcula la lluvia →"); que.href = "perspectiva-lluvias-significativas.html"; pie.append(que);
+    (prelim.length ? ` ${prelim.join(", ").replace(/, ([^,]*)$/, " y $1")} ${prelim.length > 1 ? "son una versión preliminar" : "es una versión preliminar"} (V0.1, sin calibrar).` : "") + " No es un aviso oficial. ");
+  pie.append("Cómo se calcula: ");
+  PELIGROS.filter(p => METODO[p.id] && disponibles.has(p.id)).forEach((p, i, xs) => {
+    const a = el("a", null, p.corto.toLowerCase()); a.href = METODO[p.id]; pie.append(a, i < xs.length - 1 ? " · " : ".");
+  });
   cuerpo.replaceChildren(peligrosBar, dias, meta, grid, serieBox, pie);
   if (!datos) { dias.hidden = true; meta.hidden = true; peligrosBar.hidden = true; }
   const inicial = location.hash.slice(1);
@@ -1090,10 +1106,10 @@ function montar(root, { geo, datos, aviso }) {
   if (datos) cargarFina();
 }
 
-const root = document.querySelector("[data-riesgo]");
-if (root) {
+// Una página puede tener varios mapas (Sudamérica: uno por sala); cada uno se monta por separado.
+document.querySelectorAll("[data-riesgo]").forEach(root => {
   cargar(root.dataset.riesgo).then(d => montar(root, d)).catch(e => {
     console.warn(e);
     root.querySelector(".riesgo__cuerpo").replaceChildren(el("p", "riesgo__vacio", "No se pudo cargar el mapa de riesgo."));
   });
-}
+});

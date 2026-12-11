@@ -20,8 +20,8 @@
     "description": "Cómo funciona el aviso de peligros para las próximas 24 horas: lluvia fuerte, viento, calor, frío y nieve, calculados con más de 100 escenarios de NOAA y del Centro Europeo."
   },
   "perspectiva-lluvias-significativas.html": {
-    "title": "Perspectiva de lluvias: Caribe, Centroamérica y México",
-    "description": "Mapa diario de dónde es probable que caigan lluvias importantes en las próximas 24 horas en el Caribe, Centroamérica y México, en seis niveles, y cómo se calcula."
+    "title": "Perspectiva de lluvias significativas: cómo funciona | Fenómenos Media",
+    "description": "Mapa diario de dónde es probable que caigan lluvias importantes en el Caribe, Centroamérica, México, Venezuela, Colombia, Ecuador y Perú, en seis niveles, y cómo se calcula."
   },
   "fenomenos-caribe.html": {
     "title": "Pronóstico y noticias del tiempo en el Caribe | Fenómenos Caribe",
@@ -61,5 +61,33 @@
     "title": "El cielo esta noche en el Caribe: planetas, Estación Espacial y clima espacial",
     "description": "Qué planetas se ven esta noche desde tu ciudad del Caribe, cuándo pasa la Estación Espacial, el clima espacial de la NOAA en vivo y los próximos eclipses y lluvias de meteoros.",
     "social": "Espacio Caribe: el cielo en vivo | Fenómenos Media"
+  },
+  "perspectiva-tormentas-significativas.html": {
+    "title": "Perspectiva de tormentas significativas: cómo funciona | Fenómenos Media",
+    "description": "Mapa diario de tronadas y tormentas severas en el Caribe, Centroamérica, México y el norte y oeste de Sudamérica, en seis niveles comparables con el SPC, y cómo se calcula."
+  },
+  "perspectiva-vientos-significativos.html": {
+    "title": "Perspectiva de vientos significativos: cómo funciona | Fenómenos Media",
+    "description": "Mapa diario de dónde es probable el viento fuerte en el Caribe, Centroamérica y México, en seis niveles, y cómo se calcula."
+  },
+  "perspectiva-calor-significativo.html": {
+    "title": "Perspectiva de calor significativo: cómo funciona | Fenómenos Media",
+    "description": "Mapa diario de dónde es probable un calor peligroso en el Caribe, Centroamérica y México, en seis niveles y con umbrales por zona, y cómo se calcula."
+  },
+  "perspectiva-frio-significativo.html": {
+    "title": "Perspectiva de frío significativo: cómo funciona | Fenómenos Media",
+    "description": "Mapa diario de dónde es probable un frío peligroso o heladas en el Caribe, Centroamérica y México, en seis niveles y con umbrales por zona, y cómo se calcula."
+  },
+  "perspectiva-nieve.html": {
+    "title": "Perspectiva de nieve: cómo funciona | Fenómenos Media",
+    "description": "Mapa diario de la probabilidad de nevadas en Estados Unidos y México, en seis niveles, calculado solo con modelos, y cómo se calcula."
+  },
+  "perspectiva-lluvia-helada.html": {
+    "title": "Perspectiva de lluvia helada: cómo funciona | Fenómenos Media",
+    "description": "Mapa diario de la probabilidad de lluvia o llovizna helada y del hielo que podría acumular en Estados Unidos, en seis niveles, y cómo se calcula."
+  },
+  "fenomenos-sudamerica.html": {
+    "title": "Pronóstico del tiempo en Venezuela, Colombia, Ecuador y Perú | Fenómenos Sudamérica",
+    "description": "Riesgo por estado, departamento y provincia para los próximos 3 días en Venezuela, Colombia, Ecuador y Perú: lluvias significativas y tronadas del Laboratorio meteorológico de Fenómenos Media."
   }
 }

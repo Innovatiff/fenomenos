@@ -26,3 +26,4 @@
 .pls-tabla td{padding:1.2rem .8rem;text-align:center;font-weight:700;border-radius:.6rem}
 .pls-nota{font-size:1.4rem;color:rgba(255,255,255,.6)}
 @media (max-width:600px){.pls-escala__nivel{grid-template-columns:1fr;gap:.6rem}.pls-bloque{font-size:1.55rem}.pls-h2{font-size:2.1rem}}
+.pls-h3{margin:2rem 0 .8rem;font-size:1.9rem;line-height:1.3;color:#fff}
