@@ -1,5 +1,410 @@
 [
   {
+    "title": "México: el frente frío 11 tumbó un puente en Las Choapas y esta noche entra el frente frío 12",
+    "titleHtml": "México: el frente frío 11 tumbó un puente en Las Choapas y esta noche entra el frente frío 12",
+    "tags": [],
+    "categories": [
+      "Lluvias significativas"
+    ],
+    "tag": "",
+    "excerpt": "En el sur de Veracruz, México, las lluvias de cuatro días socavaron el puente de Las Marías hacia Río Playas, en Las Choapas, y complicaron la comunicación de unas 70 comunidades rurales. Mientras se habilita un paso provisional, el Servicio Meteorológico Nacional anuncia que el frente frío número 12 se aproximará a la frontera norte esta noche de sábado.",
+    "excerptHtml": "En el sur de Veracruz, México, las lluvias de cuatro días socavaron el puente de Las Marías hacia Río Playas, en Las Choapas, y complicaron la comunicación de unas 70 comunidades rurales. Mientras se habilita un paso provisional, el Servicio Meteorológico Nacional anuncia que el frente frío número 12 se aproximará a la frontera norte esta noche de sábado.",
+    "cover": "/img/articulos/7e7a7f7b060f122f8564.jpg",
+    "footer": "Seguiremos actualizando la situación en Las Choapas y el avance del frente frío 12 sobre México. Síguenos en Fenómenos Media en Facebook para recibir los avisos y análisis de cada fenómeno que afecte a la región.",
+    "footerHtml": "Seguiremos actualizando la situación en Las Choapas y el avance del frente frío 12 sobre México. Síguenos en Fenómenos Media en Facebook para recibir los avisos y análisis de cada fenómeno que afecte a la región.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Protección Civil de Las Choapas, Veracruz, México, declaraciones y avisos de diciembre de 2026.",
+      "Ayuntamiento de Las Choapas y reportes locales, diciembre de 2026.",
+      "SMN/Conagua, pronóstico meteorológico general del 12 de diciembre de 2026."
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo que pasó en Las Choapas, Veracruz",
+        "size": "md",
+        "html": "<b>Lo que pasó en Las Choapas, Veracruz</b>"
+      },
+      {
+        "type": "text",
+        "html": "El municipio de Las Choapas, en el extremo sur de Veracruz, México, lleva días bajo la lluvia del frente frío número 11. Protección Civil municipal informó que las precipitaciones se mantuvieron prácticamente ininterrumpidas durante cuatro días y que el escurrimiento constante formó un deslave que dañó el puente sobre el tramo que comunica a Las Marías con Río Playas. La estructura ya traía afectaciones previas de las lluvias recientes."
+      },
+      {
+        "type": "text",
+        "html": "Otros reportes, que citan a pobladores y a autoridades municipales, describen el daño como un colapso: el arroyo que pasa bajo el puente creció, socavó la tierra y la vía quedó cortada en ambos carriles a la altura del ejido Las Marías. No se reportaron víctimas. El alcalde Jesús Uribe Esquivel informó que el Ayuntamiento, con apoyo del Gobierno del Estado y de la Secretaría de Infraestructura y Obras Públicas, trabaja para rehabilitar el paso, con conclusión prevista antes de finalizar el año, y que ya se habilitó un paso provisional para motocicletas y vehículos pequeños."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/f3e579b520d8be39bc55.jpg",
+        "caption": "Mapa del sur de Veracruz, México, con Las Choapas y la zona de Las Marías–Río Playas donde el puente resultó dañado tras las lluvias del frente frío 11, y la lluvia fuerte prevista en Quintana Roo según el SMN. Fuente: Protección Civil de Las Choapas y SMN; límites Natural Earth; mapa Fenómenos Media.",
+        "captionHtml": "Mapa del sur de Veracruz, México, con Las Choapas y la zona de Las Marías–Río Playas donde el puente resultó dañado tras las lluvias del frente frío 11, y la lluvia fuerte prevista en Quintana Roo según el SMN. Fuente: Protección Civil de Las Choapas y SMN; límites Natural Earth; mapa Fenómenos Media."
+      },
+      {
+        "type": "heading",
+        "text": "¿70 comunidades incomunicadas o con rutas alternas?",
+        "size": "md",
+        "html": "<b>¿70 comunidades incomunicadas o con rutas alternas?</b>"
+      },
+      {
+        "type": "text",
+        "html": "Aquí conviene ser precisos, porque las versiones no coinciden del todo. Varios medios reportan que más de 70 comunidades rurales quedaron incomunicadas al cortarse la carretera hacia Río Playas, una de las principales conexiones terrestres de la zona, con afectación especial para productores ganaderos que necesitan trasladar animales y vender su producto, y para familias que acceden a servicios y abastecimiento."
+      },
+      {
+        "type": "text",
+        "html": "Protección Civil municipal, en cambio, aclaró que ningún poblado ha quedado totalmente incomunicado, porque existen rutas alternas: la carretera antigua hacia Río Playa, accesos conectados con la autopista y el acceso del kilómetro 8 en dirección a Cerro de Nanchital. La lectura honesta es intermedia: la vía principal está cortada, la comunicación de unas 70 comunidades quedó precaria y más lenta, y el paso provisional alivia solo a vehículos pequeños. Las autoridades comunitarias pidieron no acercarse ni intentar cruzar el tramo afectado."
+      },
+      {
+        "type": "text",
+        "html": "El río Tonalá, el cauce mayor de la zona, subió 14 centímetros en 24 horas según Protección Civil, pero se mantiene por debajo de los niveles de alerta y no representa un riesgo inmediato. En la cabecera municipal no se reportaron daños de consideración. Aun así, el Ayuntamiento cerró preventivamente otros tramos, como Búfalo Beach hacia Cuichapa y el puente El Control, ante la posibilidad de que las lluvias continúen."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué un frente frío inunda el sur de Veracruz",
+        "size": "md",
+        "html": "<b>Por qué un frente frío inunda el sur de Veracruz</b>"
+      },
+      {
+        "type": "text",
+        "html": "Un frente frío es el borde de una masa de aire frío que avanza sobre aire más cálido y húmedo. En el golfo de México, ese avance suele venir con viento del norte —el famoso «norte»— que empuja humedad del golfo contra la costa y las sierras del sur de Veracruz, Tabasco y el norte de Chiapas. El aire húmedo se ve obligado a subir, se enfría y condensa: llueve, y llueve sobre el mismo territorio durante días si el frente se frena o se vuelve estacionario."
+      },
+      {
+        "type": "text",
+        "html": "Esa persistencia es la que daña puentes. No hace falta un solo aguacero histórico: cuatro días de escurrimiento saturan el suelo, crecen los arroyos, la corriente socava los apoyos y los terraplenes, y una estructura ya resentida termina cediendo. Es el mismo mecanismo de los deslaves en caminos rurales de toda la región: el agua busca salida y se lleva el terreno que sostiene la vía."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/b9c27d6ecad158e81de0.jpg",
+        "caption": "Diagrama de la situación en Las Choapas, Veracruz, México: puente dañado, paso provisional y rutas alternas. Elaborado por Fenómenos Media con información de Protección Civil municipal y reportes locales. Fuente: Protección Civil de Las Choapas.",
+        "captionHtml": "<b>Diagrama de la situación en Las Choapas, Veracruz, México: puente dañado, paso provisional y rutas alternas. Elaborado por Fenómenos Media con información de Protección Civil municipal y reportes locales. Fuente: Protección Civil de Las Choapas.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Esta noche entra el frente frío 12",
+        "size": "md",
+        "html": "<b>Esta noche entra el frente frío 12</b>"
+      },
+      {
+        "type": "text",
+        "html": "El relevo ya viene en camino. El Servicio Meteorológico Nacional (SMN) informó que la masa de aire frío del frente número 11 se moverá hacia el oriente, permitiendo un ascenso gradual de las temperaturas vespertinas en la Mesa del Norte, la Mesa Central y el oriente del país, aunque seguirá el ambiente frío a muy frío con heladas al amanecer en zonas altas del norte, centro y oriente. En las sierras de Chihuahua y Durango se prevén mínimas de −10 a −5 °C con heladas."
+      },
+      {
+        "type": "text",
+        "html": "Pero en la noche de este sábado 12 y las primeras horas del domingo, un nuevo frente frío, el número 12, se aproximará e ingresará a la frontera norte de México. El domingo recorrerá el norte y noreste del país e interactuará con un canal de baja presión en el suroeste del golfo de México, favoreciendo lluvias en varias entidades y un nuevo descenso de temperaturas en el norte."
+      },
+      {
+        "type": "text",
+        "html": "Para este sábado, la lluvia más intensa se concentra lejos de Las Choapas: el SMN prevé lluvias puntuales fuertes de 25 a 50 milímetros en la costa y el sur de Quintana Roo, donde podrían generarse encharcamientos e inundaciones locales, con viento de 40 a 60 km/h y oleaje de 1.5 a 2.5 metros en su costa. Habrá chubascos de 5 a 25 milímetros en Sinaloa, Durango, Nayarit, Chiapas, Campeche y Yucatán, y lluvias aisladas en Jalisco, Colima, Michoacán, Guerrero, Oaxaca, Puebla, Veracruz y Tabasco. El viento soplará con rachas de 60 a 80 km/h en Sonora, Chihuahua, Durango y Zacatecas, y de 50 a 70 km/h en el istmo y golfo de Tehuantepec."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/2a5928eb2e5ce2d5c7d4.jpg",
+        "caption": "Diagrama de las lluvias y el viento previstos en México este fin de semana según el SMN, con la entrada del frente frío 12. Elaborado por Fenómenos Media con datos del SMN. Fuente: SMN/Conagua.",
+        "captionHtml": "<b>Diagrama de las lluvias y el viento previstos en México este fin de semana según el SMN, con la entrada del frente frío 12. Elaborado por Fenómenos Media con datos del SMN. Fuente: SMN/Conagua.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué vigilar el fin de semana en México",
+        "size": "md",
+        "html": "<b>Qué vigilar el fin de semana en México</b>"
+      },
+      {
+        "type": "text",
+        "html": "Tres cosas. Primero, en Las Choapas y el sur de Veracruz: aunque el pronóstico de lluvia para Veracruz es de precipitaciones aisladas, el suelo está saturado y cualquier chubasco adicional escurre casi por completo; los cierres preventivos deben respetarse y nadie debe cruzar tramos dañados o con agua. Segundo, en Quintana Roo: lluvia fuerte con posibles inundaciones locales y oleaje elevado, justo en fin de semana de celebraciones guadalupanas y movimiento en carretera. Tercero, en el norte: heladas fuertes al amanecer y la entrada del frente 12, que el domingo traerá otro descenso térmico y chubascos en Nuevo León, Tamaulipas y Quintana Roo."
+      },
+      {
+        "type": "text",
+        "html": "<b>El SMN advierte que las lluvias fuertes pueden originar aumento de ríos y arroyos, deslaves, inundaciones, encharcamientos y visibilidad reducida. Seguiremos atentos a la rehabilitación del puente de Las Marías y a la evolución del frente frío 12.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-12T20:09:48.245Z",
+    "publishedAt": "2026-12-12T20:09:48.245Z",
+    "updatedAt": "2026-12-12T20:09:48.245Z",
+    "id": "UpdWz084i5P6MpSiPPnB",
+    "slug": "mexico-el-frente-frio-11-tumbo-un-puente-en-las-choapas-y-esta-noche-entra-el-frente-frio-12"
+  },
+  {
+    "title": "Florida, dos días seguidos bajo riesgo de tornados: el domingo llega la primera ronda y el lunes, la segunda",
+    "titleHtml": "Florida, dos días seguidos bajo riesgo de tornados: el domingo llega la primera ronda y el lunes, la segunda",
+    "tags": [
+      "Tiempo severo"
+    ],
+    "categories": [],
+    "tag": "Tiempo severo",
+    "excerpt": "El Centro de Predicción de Tormentas (SPC) confirmó este sábado el riesgo Leve, nivel 2 de 5, de tormentas severas para la península de Florida el domingo 13 de diciembre, con un tornado fuerte posible, y dibujó otro riesgo Leve para el lunes 14. No es un solo frente: son dos rondas seguidas.",
+    "excerptHtml": "El Centro de Predicción de Tormentas (SPC) confirmó este sábado el riesgo Leve, nivel 2 de 5, de tormentas severas para la península de Florida el domingo 13 de diciembre, con un tornado fuerte posible, y dibujó otro riesgo Leve para el lunes 14. No es un solo frente: son dos rondas seguidas.",
+    "cover": "/img/articulos/065550ee5bcc8287a57a.jpg",
+    "footer": "Diagrama de las dos rondas de tormentas severas en Florida el 13 y 14 de diciembre de 2026, elaborado por Fenómenos Media con datos del SPC.",
+    "footerHtml": "Diagrama de las dos rondas de tormentas severas en Florida el 13 y 14 de diciembre de 2026, elaborado por Fenómenos Media con datos del SPC.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Storm Prediction Center (SPC/NWS), perspectiva convectiva del Día 2 emitida el 12 de diciembre de 2026, 12:35 a. m. CST, válida para el domingo 13: riesgo Leve (2 de 5) sobre la península de Florida, vientos dañinos y algunos tornados, un tornado fuerte o dos posibles, chorro de niveles bajos, CAPE de hasta 1.500 J/kg y perfiles de supercélula.",
+      "Storm Prediction Center (SPC/NWS), perspectiva convectiva del Día 3 emitida el 12 de diciembre de 2026, 1:44 a. m. CST, válida para el lunes 14: riesgo Leve (2 de 5) sobre partes de Florida, CAPE de 1.000 a 2.000 J/kg, mezcla de segmentos de línea y supercélulas, peligro hasta la noche del lunes."
+    ],
+    "status": "published",
+    "createdAt": "2026-12-12T15:49:23.161Z",
+    "publishedAt": "2026-12-12T15:49:23.161Z",
+    "sections": [
+      {
+        "type": "heading",
+        "size": "md",
+        "text": "Qué confirmó el SPC este sábado",
+        "html": "Qué confirmó el SPC este sábado"
+      },
+      {
+        "html": "Florida, en Estados Unidos, se prepara para un fin de semana largo de tiempo severo. En su perspectiva del Día 2 emitida la madrugada de este sábado 12 de diciembre, el Storm Prediction Center (SPC) mantuvo el riesgo Leve (Slight Risk), nivel 2 de 5, de tormentas severas sobre la península de Florida para el domingo 13, con peligro de vientos dañinos y algunos tornados. El texto del SPC es explícito: las tormentas severas se esperan sobre la península el domingo, y un tornado fuerte o dos son posibles.<br><br>Y eso es solo la primera mitad. En su perspectiva del Día 3, emitida también este sábado, el SPC dibujó otro riesgo Leve sobre partes de Florida para el lunes 14 de diciembre, igualmente con vientos dañinos y algunos tornados posibles, extendiéndose hasta la noche del lunes. Dos días consecutivos en nivel 2 de 5 no es lo habitual para la península en diciembre, y obliga a pensar el episodio como una secuencia, no como una tarde aislada.<br><br>La diferencia práctica es importante: quien supere el domingo sin daños no habrá superado el episodio. El lunes la atmósfera se recarga y vuelve a intentarlo, esta vez con más energía disponible, según el propio SPC.",
+        "type": "text"
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/2ca228350a0c699c59f4.jpg",
+        "caption": "Riesgo Leve (2 de 5) de tormentas severas en Florida el domingo 13 y el lunes 14 de diciembre de 2026; Tampa y Orlando dentro de la zona, Miami fuera del Leve. Fuente: SPC/NWS; mapa Fenómenos Media.",
+        "captionHtml": "Riesgo Leve (2 de 5) de tormentas severas en Florida el domingo 13 y el lunes 14 de diciembre de 2026; Tampa y Orlando dentro de la zona, Miami fuera del Leve. Fuente: SPC/NWS; mapa Fenómenos Media."
+      },
+      {
+        "captionHtml": "Diagrama de los ingredientes de tormentas severas en Florida el domingo 13 de diciembre de 2026, elaborado por Fenómenos Media con datos del SPC. Fuente: SPC/NWS.",
+        "src": "/img/articulos/367cb6778f4096ce0bb9.jpg",
+        "type": "image",
+        "caption": "Diagrama de los ingredientes de tormentas severas en Florida el domingo 13 de diciembre de 2026, elaborado por Fenómenos Media con datos del SPC. Fuente: SPC/NWS."
+      },
+      {
+        "size": "md",
+        "type": "heading",
+        "text": "Domingo: humedad del Golfo y viento que gira",
+        "html": "Domingo: humedad del Golfo y viento que gira"
+      },
+      {
+        "type": "text",
+        "html": "La receta del domingo combina humedad profunda con un perfil de viento muy favorable a la rotación. Según el SPC, un chorro de niveles bajos del sur se fortalecerá notablemente sobre Florida durante la tarde y la noche, mientras la humedad rica del golfo de México avanza hacia el norte por la península. Los puntos de rocío llegarán a la franja alta de los 60 y baja de los 70 grados Fahrenheit, unos 19 a 22 grados Celsius: aire tropical, en pleno diciembre.<br><br>La convección organizada que ya estará en curso sobre el norte y el este del Golfo se moverá hacia la península y encontrará ese aire cada vez más húmedo y una cizalladura vertical en fortalecimiento. El SPC describe dos modos posibles de tormenta: un sistema lineal en arco sobre el este del Golfo que puede producir vientos dañinos y tornados al entrar a la península, y supercélulas discretas, tormentas individuales con rotación, favorecidas por la convergencia creciente cerca de la superficie.<br><br>El detalle que más importa es el perfil de viento en los niveles bajos. Los sondeos de pronóstico muestran perfiles de supercélula con hodógrafas amplias y curvadas al caer la tarde y durante la noche. Traducido: el viento cerca del suelo gira con la altura de una forma que facilita que una tormenta empiece a rotar. La energía, en cambio, será modesta, con CAPE de hasta 1.500 julios por kilogramo, limitado por tasas de descenso pobres y temperaturas algo cálidas en niveles medios. En Florida, en esta época, esa combinación —poca energía, mucha cizalladura baja— es la clásica de los tornados que se forman rápido y con poco aviso visual, a menudo envueltos en lluvia y ya de noche."
+      },
+      {
+        "type": "heading",
+        "size": "md",
+        "text": "Lunes: más energía, segunda oportunidad para las tormentas",
+        "html": "Lunes: más energía, segunda oportunidad para las tormentas"
+      },
+      {
+        "html": "El lunes el patrón cambia de escala. Una vaguada fuerte en altura se desplazará del centro del país hacia el valle del Misisipi, y un flujo intenso del suroeste en niveles profundos cubrirá gran parte del este de Estados Unidos. Sobre la península de Florida, el SPC espera CAPE de 1.000 a 2.000 julios por kilogramo, más que el domingo, con perfiles de supercélula sostenidos por el flujo fuerte de niveles medios y altos.<br><br>El modo de tormenta previsto es mixto: segmentos de línea y supercélulas, delante del frente frío o sobre los remanentes de la convección del día anterior. El peligro vuelve a ser el mismo —vientos dañinos y algunos tornados— y se extiende hasta la noche del lunes. Hacia el noreste, en el sureste de Georgia y la costa de Carolina del Sur, el potencial severo disminuye porque la lluvia limitará la desestabilización, aunque algún viento dañino seguirá siendo posible.<br><br>Hay una incertidumbre que el SPC reconoce implícitamente al hablar de remanentes: cuánto se recupere la atmósfera el lunes dependerá de cuánta nubosidad y lluvia deje el domingo. Si el domingo deja el cielo cubierto, la segunda ronda puede salir más débil; si el sol rompe entre rondas, el lunes puede ser el día más activo de los dos. Esa es la pregunta que responderán las perspectivas del domingo.",
+        "type": "text"
+      },
+      {
+        "type": "image",
+        "caption": "Diagrama de la segunda ronda de tormentas severas en Florida el lunes 14 de diciembre de 2026, elaborado por Fenómenos Media con datos del SPC. Fuente: SPC/NWS.",
+        "src": "/img/articulos/a585a42b363ed32235e7.jpg",
+        "captionHtml": "Diagrama de la segunda ronda de tormentas severas en Florida el lunes 14 de diciembre de 2026, elaborado por Fenómenos Media con datos del SPC. Fuente: SPC/NWS."
+      },
+      {
+        "html": "Por qué diciembre puede producir esto en Florida",
+        "text": "Por qué diciembre puede producir esto en Florida",
+        "size": "md",
+        "type": "heading"
+      },
+      {
+        "html": "Florida es, de todos los estados, uno de los que más tornados registra en invierno, y la razón es geográfica. La península se interna entre el golfo de México y el Atlántico, dos fuentes de humedad cálida que nunca se enfrían del todo, mientras los frentes fríos del continente llegan desde el norte con su cizalladura. Cuando un frente activo encuentra aire tropical ya instalado sobre la península, el choque produce exactamente este escenario.<br><br>A eso se suma el contexto de la temporada: un episodio fuerte de El Niño tiende a reforzar la corriente en chorro subtropical sobre el sur de Estados Unidos, lo que aumenta la frecuencia de sistemas como este sobre Florida y la costa del Golfo. No cada frente produce tornados, pero el patrón de fondo este diciembre es favorable a que los frentes lleguen con más viento en altura del habitual.",
+        "type": "text"
+      },
+      {
+        "type": "heading",
+        "size": "md",
+        "text": "Cómo prepararse para dos noches seguidas",
+        "html": "Cómo prepararse para dos noches seguidas"
+      },
+      {
+        "html": "La recomendación central es no bajar la guardia tras la primera ronda. Activa las alertas de emergencia en el teléfono y ten una forma de recibir avisos del NWS durante la noche del domingo y también la del lunes: ambos episodios se extienden después del anochecer, cuando un tornado envuelto en lluvia es prácticamente invisible.<br><br>Ten identificado desde hoy el cuarto más seguro de tu vivienda: interior, planta baja, lejos de ventanas. Si vives en casa móvil, decide de antemano a qué edificio sólido irás si se emite una vigilancia de tornado, porque esperar al aviso puede no dar tiempo. Y recuerda la diferencia: el riesgo Leve del SPC es una perspectiva de días; la vigilancia (watch) anuncia que las condiciones son favorables en las próximas horas, y el aviso (warning) significa que un tornado fue detectado o indicado por radar y hay que refugiarse de inmediato.<br><br>Seguiremos actualizando la evolución de las dos rondas de tormentas en Florida durante el domingo y el lunes. Síguenos en Fenómenos Media en Facebook para recibir los avisos y análisis de cada fenómeno que afecte a la región.",
+        "type": "text"
+      }
+    ],
+    "updatedAt": "2026-12-12T16:56:14.125Z",
+    "id": "kGO0dBzufCuUXRrdMrqf",
+    "slug": "florida-dos-dias-seguidos-bajo-riesgo-de-tornados-el-domingo-llega-la-primera-ronda-y-el-lunes-la-segunda"
+  },
+  {
+    "title": "Luisiana esta noche: riesgo de inundación repentina en Nueva Orleans y Houma con hasta 127 mm de lluvia",
+    "titleHtml": "Luisiana esta noche: riesgo de inundación repentina en Nueva Orleans y Houma con hasta 127 mm de lluvia",
+    "tags": [
+      "Inundaciones"
+    ],
+    "categories": [],
+    "tag": "Inundaciones",
+    "excerpt": "El Centro de Predicción del Tiempo (WPC) mantiene un riesgo Leve, nivel 2 de 4, de lluvia excesiva sobre el sureste de Luisiana, en Estados Unidos. Lo más fuerte se espera entre la tarde y la noche de este sábado y la madrugada del domingo, con tasas de hasta 51 milímetros por hora.",
+    "excerptHtml": "El Centro de Predicción del Tiempo (WPC) mantiene un riesgo Leve, nivel 2 de 4, de lluvia excesiva sobre el sureste de Luisiana, en Estados Unidos. Lo más fuerte se espera entre la tarde y la noche de este sábado y la madrugada del domingo, con tasas de hasta 51 milímetros por hora.",
+    "cover": "/img/articulos/70d10b25c5136fc2dce7.jpg",
+    "footer": "Diagrama del riesgo de inundación repentina en el sureste de Luisiana, elaborado por Fenómenos Media con datos del WPC, 12 de diciembre de 2026.",
+    "footerHtml": "Diagrama del riesgo de inundación repentina en el sureste de Luisiana, elaborado por Fenómenos Media con datos del WPC, 12 de diciembre de 2026.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Weather Prediction Center (WPC/NWS), discusión de lluvia excesiva emitida el 12 de diciembre de 2026, 3:26 a. m. EST: riesgo Leve (2 de 4) sobre el sureste de Luisiana, cobertura creciente de tormentas en la tarde y la noche, preocupación principal por inundación urbana y de mal drenaje.",
+      "Weather Prediction Center (WPC/NWS), discusión de lluvia excesiva emitida el 11 de diciembre de 2026, 7:16 p. m. EST: tasas de hasta 2 pulgadas por hora, totales locales de 3 a 5 pulgadas cerca de Nueva Orleans y Houma y probabilidades de superar la guía de inundación repentina.",
+      "Contexto general de seguridad ante inundación repentina del NWS, marcado como contexto general."
+    ],
+    "status": "published",
+    "createdAt": "2026-12-12T15:44:01.542Z",
+    "publishedAt": "2026-12-12T15:44:01.542Z",
+    "sections": [
+      {
+        "size": "md",
+        "html": "Qué está pasando este sábado en Luisiana",
+        "text": "Qué está pasando este sábado en Luisiana",
+        "type": "heading"
+      },
+      {
+        "html": "El sureste de Luisiana, en la costa del golfo de México de Estados Unidos, entra este sábado 12 de diciembre en su ventana más peligrosa del fin de semana. El Weather Prediction Center (WPC) del Servicio Nacional de Meteorología mantiene un riesgo Leve (Slight Risk), nivel 2 de 4, de lluvia excesiva sobre esa zona, válido hasta la mañana del domingo 13.<br><br>En su discusión emitida la madrugada de este sábado, el WPC explicó que una vaguada en altura sobre el centro de Norteamérica y una perturbación que avanza por el norte del Golfo aumentarán la cobertura de aguaceros y tormentas capaces de producir lluvia intensa desde más tarde hoy hasta la noche y la madrugada del domingo. La mayor cobertura se espera a lo largo de la costa de Luisiana durante la tarde y la noche, con la lluvia extendiéndose hacia el este, hasta el Panhandle de Florida, ya entrada la noche.<br><br>Las cifras son las que convierten este episodio en un problema de inundación y no solo en un sábado pasado por agua. La discusión anterior del WPC, emitida el viernes en la noche, ya advertía tasas de hasta 2 pulgadas por hora (unos 51 milímetros por hora), sobre todo donde las celdas se repitan sobre el mismo lugar, con totales locales de 3 a 5 pulgadas (76 a 127 milímetros) y cantidades aisladas mayores. Las zonas nombradas expresamente son Nueva Orleans y Houma.",
+        "type": "text"
+      },
+      {
+        "captionHtml": "Riesgo Leve (2 de 4) de lluvia excesiva sobre el sureste de Luisiana la noche del sábado 12 de diciembre de 2026, con Nueva Orleans y Houma dentro de la zona. Fuente: WPC/NWS; mapa Fenómenos Media.",
+        "src": "/img/articulos/11d7e8ad21964718741b.jpg",
+        "caption": "Riesgo Leve (2 de 4) de lluvia excesiva sobre el sureste de Luisiana la noche del sábado 12 de diciembre de 2026, con Nueva Orleans y Houma dentro de la zona. Fuente: WPC/NWS; mapa Fenómenos Media.",
+        "type": "image"
+      },
+      {
+        "caption": "Diagrama de los factores de inundación repentina en el sureste de Luisiana la noche del sábado 12 de diciembre de 2026, elaborado por Fenómenos Media con datos del WPC. Fuente: WPC/NWS.",
+        "src": "/img/articulos/369f08c2dec5f33de3b6.jpg",
+        "captionHtml": "Diagrama de los factores de inundación repentina en el sureste de Luisiana la noche del sábado 12 de diciembre de 2026, elaborado por Fenómenos Media con datos del WPC. Fuente: WPC/NWS.",
+        "type": "image"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué inunda tan rápido: tormentas que se repiten",
+        "html": "Por qué inunda tan rápido: tormentas que se repiten",
+        "size": "md"
+      },
+      {
+        "type": "text",
+        "html": "La inundación repentina no depende solo de cuánta lluvia cae en total, sino de la velocidad a la que cae y de si el agua tiene a dónde ir. En este caso se combinan tres factores que el propio WPC señala.<br><br>El primero es la repetición. Cuando las tormentas se forman una detrás de otra y pasan sobre el mismo barrio —lo que los meteorólogos llaman entrenamiento de celdas—, el suelo y el drenaje no alcanzan a recuperarse entre un aguacero y el siguiente. El WPC advirtió que las tasas más altas son más probables donde las celdas se repitan o donde un vórtice de mesoescala enfoque la convección.<br><br>El segundo es el terreno. La discusión de este sábado lo dice sin rodeos: la principal preocupación es la inundación urbana y en zonas de mal drenaje, aunque también son posibles episodios de inundación de ríos. Nueva Orleans y Houma son ciudades bajas, planas y rodeadas de agua; con tasas de 51 milímetros por hora, el drenaje urbano se ve superado en minutos y las calles se convierten en canales.<br><br>El tercero es la hora. El pico más probable es el sábado en la noche y la madrugada del domingo. De noche, una calle inundada se ve igual que una calle mojada: no se distingue la profundidad, ni los bordes, ni si el agua está moviéndose. Por eso la inundación repentina nocturna es desproporcionadamente mortal en Estados Unidos."
+      },
+      {
+        "html": "La meteorología detrás: humedad del Golfo sin freno",
+        "size": "md",
+        "text": "La meteorología detrás: humedad del Golfo sin freno",
+        "type": "heading"
+      },
+      {
+        "type": "text",
+        "html": "Detrás del episodio hay un patrón clásico de la costa del Golfo en diciembre. Una vaguada que se amplifica sobre el centro del continente empuja el flujo en altura, mientras en superficie una frontera costera concentra la humedad profunda que entra desde el golfo de México. El WPC notó que el flujo de humedad e inestabilidad hacia la costa se mantiene, con muy poca inhibición convectiva: en lenguaje sencillo, casi nada frena a las tormentas para formarse una y otra vez sobre la misma franja costera.<br><br>Los modelos de alta resolución citados por el centro muestran probabilidades altas de superar la guía de inundación repentina en seis horas cerca de Houma y alrededor del 50 por ciento cerca de Nueva Orleans. Esa guía es, en esencia, la cantidad de lluvia que el terreno de cada lugar puede absorber antes de que el agua empiece a correr en superficie. Superarla no garantiza una inundación en cada calle, pero marca dónde el sistema está al límite.<br><br>Conviene distinguir los niveles: el riesgo Leve (2 de 4) del WPC no es un aviso de inundación en curso, sino una perspectiva que señala dónde la inundación repentina es más probable en las próximas horas. Los avisos, si se emiten, los emite la oficina local del NWS de Nueva Orleans/Baton Rouge, con la que el WPC coordinó esta área de riesgo."
+      },
+      {
+        "caption": "Diagrama de seguridad ante agua en las calles durante una inundación repentina, elaborado por Fenómenos Media con contexto general de seguridad del NWS. Fuente: contexto general del NWS.",
+        "src": "/img/articulos/74f325e09ae1608a11ed.jpg",
+        "captionHtml": "Diagrama de seguridad ante agua en las calles durante una inundación repentina, elaborado por Fenómenos Media con contexto general de seguridad del NWS. Fuente: contexto general del NWS.",
+        "type": "image"
+      },
+      {
+        "type": "heading",
+        "html": "Qué hacer esta noche en el sureste de Luisiana",
+        "size": "md",
+        "text": "Qué hacer esta noche en el sureste de Luisiana"
+      },
+      {
+        "html": "Las reglas de seguridad del NWS ante inundación repentina son pocas y no admiten excepciones. No cruces en auto una calle inundada: bastan pocos centímetros de agua en movimiento para desestabilizar un vehículo, y bajo la superficie puede no haber pavimento. De noche, la regla es aún más estricta, porque la profundidad no se puede juzgar a simple vista.<br><br>Si el agua sube cerca de tu vivienda, muévete a un piso alto o a terreno elevado y sigue los avisos de la oficina local del NWS. Un aviso de inundación repentina (flash flood warning) significa que la inundación está ocurriendo o es inminente: es el momento de actuar, no de esperar a ver.<br><br>Este episodio es, además, solo la primera pieza del fin de semana en la costa del Golfo. El mismo sistema que hoy empapa Luisiana se desplazará hacia el este: el domingo el riesgo de lluvia excesiva se traslada al norte de Florida, y la península de Florida entrará en riesgo Leve de tormentas severas con tornados posibles. La historia del fin de semana se mueve de oeste a este, y esta noche le toca a Luisiana.<br><br>Seguiremos actualizando la evolución de las lluvias en Luisiana y el avance del sistema hacia Florida durante el fin de semana. Síguenos en Fenómenos Media en Facebook para recibir los avisos y análisis de cada fenómeno que afecte a la región.",
+        "type": "text"
+      }
+    ],
+    "updatedAt": "2026-12-12T16:58:11.294Z",
+    "id": "JwPsMFdMV8FaJfnk0uZi",
+    "slug": "luisiana-esta-noche-riesgo-de-inundacion-repentina-en-nueva-orleans-y-houma-con-hasta-127-mm-de-lluvia"
+  },
+  {
+    "title": "Perú en alerta roja: tres días de lluvias extremas en Tumbes y Piura y 189 distritos en riesgo de huaicos",
+    "titleHtml": "Perú en alerta roja: tres días de lluvias extremas en Tumbes y Piura y 189 distritos en riesgo de huaicos",
+    "tags": [],
+    "categories": [
+      "Lluvias significativas"
+    ],
+    "tag": "",
+    "excerpt": "El Senamhi mantiene el aviso meteorológico N.° 510, de nivel rojo, desde este sábado 12 hasta el lunes 14 de diciembre. En la costa norte se esperan de 10 a 90 milímetros de lluvia por día, y el INDECI advierte que 189 distritos podrían sufrir deslizamientos y huaicos.",
+    "excerptHtml": "El Senamhi mantiene el aviso meteorológico N.° 510, de nivel rojo, desde este sábado 12 hasta el lunes 14 de diciembre. En la costa norte se esperan de 10 a 90 milímetros de lluvia por día, y el INDECI advierte que 189 distritos podrían sufrir deslizamientos y huaicos.",
+    "cover": "/img/articulos/ce96c2150a9c89a42344.jpg",
+    "footer": "Diagrama de la alerta roja por lluvias en el norte de Perú, elaborado por Fenómenos Media con datos del Senamhi y el INDECI, diciembre de 2026.",
+    "footerHtml": "Diagrama de la alerta roja por lluvias en el norte de Perú, elaborado por Fenómenos Media con datos del Senamhi y el INDECI, diciembre de 2026.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Senamhi (Perú), aviso meteorológico N.° 510, nivel rojo: precipitaciones de moderada a extrema intensidad del sábado 12 al lunes 14 de diciembre de 2026 en la costa norte y la sierra norte y centro; acumulados previstos por zona y por día, descargas eléctricas, ráfagas de 45 km/h, granizo y nevadas en altura.",
+      "INDECI (Perú), comunicados de diciembre de 2026: 189 distritos en riesgo de deslizamientos y huaicos según escenario del CENEPRED (123 en riesgo muy alto y 66 en riesgo alto) y recomendaciones de preparación y evacuación.",
+      "Secretaría Nacional de Gestión de Riesgos (Ecuador), balance de la temporada de lluvias asociada a El Niño, citado como contexto regional."
+    ],
+    "status": "published",
+    "createdAt": "2026-12-12T15:38:33.857Z",
+    "publishedAt": "2026-12-12T15:38:33.857Z",
+    "sections": [
+      {
+        "type": "heading",
+        "html": "Qué está pasando este fin de semana en el norte de Perú",
+        "size": "md",
+        "text": "Qué está pasando este fin de semana en el norte de Perú"
+      },
+      {
+        "type": "text",
+        "html": "Perú enfrenta desde este sábado 12 de diciembre un episodio de precipitaciones de moderada a extrema intensidad en su costa norte y en la sierra norte y centro. El Servicio Nacional de Meteorología e Hidrología (Senamhi) lo anunció en su aviso meteorológico N.° 510, clasificado en nivel rojo, el más alto de su escala de avisos, con vigencia del sábado 12 al lunes 14 de diciembre.<br><br>El aviso abarca zonas de diez departamentos: Áncash, Cajamarca, Huánuco, Junín, La Libertad, Lambayeque, Lima, Pasco, Piura y Tumbes. Pero el propio Senamhi precisa dónde se concentra el peligro mayor: en la costa norte, las lluvias más intensas se presentarán principalmente en Tumbes y en sectores de la costa interior de Piura.<br><br>Las cifras previstas explican el nivel rojo. En la costa norte se esperan acumulados de entre 10 y 90 milímetros por día. En la sierra norte, de 5 a 50 milímetros diarios, y en la sierra centro, de 5 a 30. No es una lluvia de un solo día: son tres jornadas seguidas sobre el mismo territorio, y esa repetición es la que convierte un aguacero fuerte en una emergencia."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/a7f31ab62e4f006f23e5.jpg",
+        "caption": "Mapa de Tumbes y Piura, departamentos en alerta roja por lluvias según el aviso N.° 510 del Senamhi, del 12 al 14 de diciembre de 2026. Fuente: Senamhi e INDECI; mapa Fenómenos Media.",
+        "captionHtml": "Mapa de Tumbes y Piura, departamentos en alerta roja por lluvias según el aviso N.° 510 del Senamhi, del 12 al 14 de diciembre de 2026. Fuente: Senamhi e INDECI; mapa Fenómenos Media."
+      },
+      {
+        "captionHtml": "Diagrama de la lluvia prevista por día en la costa norte de Perú entre el 12 y el 14 de diciembre de 2026, elaborado por Fenómenos Media con datos del aviso N.° 510 del Senamhi. Fuente: Senamhi.",
+        "type": "image",
+        "caption": "Diagrama de la lluvia prevista por día en la costa norte de Perú entre el 12 y el 14 de diciembre de 2026, elaborado por Fenómenos Media con datos del aviso N.° 510 del Senamhi. Fuente: Senamhi.",
+        "src": "/img/articulos/43253bb8ab353e6e0469.jpg"
+      },
+      {
+        "type": "heading",
+        "size": "md",
+        "html": "Día por día: el sábado carga lo más fuerte",
+        "text": "Día por día: el sábado carga lo más fuerte"
+      },
+      {
+        "html": "El desglose diario del Senamhi muestra que el sábado 12 es la jornada más cargada: de 20 a 90 milímetros en la costa norte y de 10 a 50 en la sierra norte. El domingo 13 los acumulados bajan algo, a 12 a 80 milímetros en la costa y 5 a 30 en la sierra norte. El lunes 14 todavía se prevén de 10 a 70 milímetros en la costa norte.<br><br>Que el lunes llueva menos que el sábado no significa que el peligro baje en la misma proporción. Después de dos días de lluvia, el suelo está saturado, las quebradas llevan más caudal y cualquier aguacero adicional escurre casi por completo en superficie. En episodios de varios días, los deslizamientos suelen ocurrir hacia el final, no al principio.<br><br>Las precipitaciones vendrán acompañadas de descargas eléctricas y ráfagas de viento cercanas a los 45 kilómetros por hora. En la sierra se suma otro peligro: granizo en zonas por encima de los 2.800 metros sobre el nivel del mar y nevadas sobre los 3.800 metros en la sierra centro. El Senamhi tampoco descarta lloviznas en distritos cercanos al litoral de la costa centro y sur.",
+        "type": "text"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué la costa norte de Perú es tan vulnerable",
+        "html": "Por qué la costa norte de Perú es tan vulnerable",
+        "size": "md"
+      },
+      {
+        "html": "La costa norte peruana es, en condiciones normales, una de las franjas más secas del continente: desierto costero con ciudades, agricultura de riego y quebradas que pasan la mayor parte del año secas o con muy poco caudal. Esa aridez habitual es precisamente lo que la hace vulnerable cuando llega un episodio como este.<br><br>Primero, la infraestructura está pensada para poca lluvia: calles sin drenaje pluvial suficiente, techos planos y cauces ocupados o estrechados por la actividad humana. Segundo, el suelo desnudo y las laderas sin vegetación densa no absorben el agua: la escorrentía baja rápido y arrastra sedimento, piedras y escombros. Eso es un huaico: una masa de lodo y rocas que desciende por una quebrada a gran velocidad, capaz de arrasar viviendas y cortar carreteras en minutos.<br><br>Este episodio llega, además, en una temporada marcada por El Niño, que ya golpea a la vecina Ecuador, donde las lluvias asociadas al fenómeno dejan decenas de fallecidos y más de doscientas mil personas impactadas desde finales de agosto, según la Secretaría Nacional de Gestión de Riesgos de ese país. En el norte de Perú y el sur de Ecuador, El Niño calienta el mar frente a la costa y favorece justamente este patrón: aire cálido y húmedo que alimenta lluvias intensas sobre territorios acostumbrados a la sequía.",
+        "type": "text"
+      },
+      {
+        "type": "heading",
+        "text": "189 distritos en riesgo de deslizamientos y huaicos",
+        "size": "md",
+        "html": "189 distritos en riesgo de deslizamientos y huaicos"
+      },
+      {
+        "html": "El Instituto Nacional de Defensa Civil (INDECI) informó que 189 distritos de la costa norte y la sierra norte y centro se encuentran en riesgo de verse afectados por deslizamientos, huaicos u otros movimientos en masa, según el escenario de riesgo elaborado por el Centro Nacional de Estimación, Prevención y Reducción del Riesgo de Desastres (CENEPRED) ante el aviso N.° 510 del Senamhi.<br><br>De esos 189 distritos, 123 están en riesgo muy alto y otros 66 en riesgo alto. Es decir, no se trata de un puñado de puntos aislados: es una franja amplia del norte y centro del país donde la combinación de lluvia prevista, pendiente del terreno y población expuesta puede producir emergencias.<br><br>El INDECI exhortó a las autoridades regionales y locales a verificar que las rutas de evacuación estén despejadas y debidamente señalizadas, para facilitar el traslado de la población hacia zonas seguras y alejadas de los cauces de ríos y quebradas. También pidió revisar la disponibilidad de centros de salud, compañías de bomberos y comisarías en cada jurisdicción.",
+        "type": "text"
+      },
+      {
+        "captionHtml": "Diagrama de recomendaciones ante huaicos y deslizamientos en el norte de Perú, elaborado por Fenómenos Media con recomendaciones del INDECI y el Senamhi. Fuente: INDECI y Senamhi.",
+        "caption": "Diagrama de recomendaciones ante huaicos y deslizamientos en el norte de Perú, elaborado por Fenómenos Media con recomendaciones del INDECI y el Senamhi. Fuente: INDECI y Senamhi.",
+        "type": "image",
+        "src": "/img/articulos/1e9d1f0e04b24627a3f0.jpg"
+      },
+      {
+        "size": "md",
+        "html": "Qué debe hacer la población, según INDECI y Senamhi",
+        "text": "Qué debe hacer la población, según INDECI y Senamhi",
+        "type": "heading"
+      },
+      {
+        "html": "Las recomendaciones oficiales son concretas. El INDECI pide a la población proteger y reforzar el techo de sus viviendas y establecer un sistema de alerta temprana usando silbatos, campanas, alarmas, sirenas o altoparlantes, en coordinación con las autoridades locales. La idea es sencilla: en una quebrada, los minutos de aviso son la diferencia entre evacuar y quedar atrapado.<br><br>El Senamhi, por su parte, exhortó a preparar una mochila de emergencia, organizarse con los vecinos y reconocer las rutas de evacuación. A eso se suma la regla básica de estos episodios: no cruzar ríos ni quebradas crecidas, no permanecer en cauces secos que pueden activarse de golpe y alejarse de laderas con grietas, ruidos de piedras o agua turbia bajando de forma repentina, señales clásicas de que un deslizamiento se está preparando.<br><br>El INDECI, a través del Centro de Operaciones de Emergencia Nacional (COEN), monitorea los departamentos comprendidos en el aviso y coordina con las autoridades regionales y locales la respuesta ante cualquier emergencia. La clave de los próximos tres días será seguir los avisos del Senamhi y del INDECI, sobre todo en Tumbes, Piura y los distritos señalados en riesgo muy alto.",
+        "type": "text"
+      },
+      {
+        "type": "text",
+        "html": "Seguiremos actualizando la evolución de las lluvias en el norte de Perú y de cualquier emergencia que se reporte en los distritos en riesgo. Síguenos en Fenómenos Media en Facebook para recibir los avisos y análisis de cada fenómeno que afecte a la región."
+      }
+    ],
+    "updatedAt": "2026-12-12T16:57:27.811Z",
+    "id": "8pEKJ2mU9trjxvlccP3e",
+    "slug": "peru-en-alerta-roja-tres-dias-de-lluvias-extremas-en-tumbes-y-piura-y-189-distritos-en-riesgo-de-huaicos"
+  },
+  {
     "title": "Tornados de noche y entre la lluvia: la guía para protegerte cuando no puedes verlos venir",
     "titleHtml": "Tornados de noche y entre la lluvia: la guía para protegerte cuando no puedes verlos venir",
     "tags": [],
