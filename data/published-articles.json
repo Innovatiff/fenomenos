@@ -1,5 +1,589 @@
 [
   {
+    "title": "Tornados de noche y entre la lluvia: la guía para protegerte cuando no puedes verlos venir",
+    "titleHtml": "Tornados de noche y entre la lluvia: la guía para protegerte cuando no puedes verlos venir",
+    "tags": [],
+    "categories": [
+      "Prevención"
+    ],
+    "tag": "",
+    "excerpt": "El riesgo Leve del domingo en Florida recuerda una lección que vale para todo Estados Unidos: de noche, tu seguridad no depende de mirar el cielo, sino de recibir la alerta a tiempo y saber exactamente a dónde ir.",
+    "excerptHtml": "El riesgo Leve del domingo en Florida recuerda una lección que vale para todo Estados Unidos: de noche, tu seguridad no depende de mirar el cielo, sino de recibir la alerta a tiempo y saber exactamente a dónde ir.",
+    "cover": "/img/articulos/43337ebebdd467ad3f2a.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Servicio Meteorológico Nacional (NWS): recomendaciones generales de seguridad ante tornados — vigilancia frente a aviso, refugio en interiores, casas móviles, vehículos y conducta posterior al tornado (contexto general de seguridad).",
+      "Centro de Predicción de Tormentas (SPC): riesgo Leve para parte de Florida el domingo 13 de diciembre de 2026, con viento dañino y algunos tornados posibles en la tarde y la noche; Tampa, Orlando y Fort Myers dentro del área y Miami en riesgo Marginal (contexto del día, desarrollado en la nota de pronóstico publicada hoy)."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "El domingo 13 de diciembre, el Centro de Predicción de Tormentas (SPC) mantiene un riesgo Leve para parte de Florida, con viento dañino y algunos tornados posibles hacia la tarde y la noche; Tampa, Orlando y Fort Myers están dentro del área y Miami queda fuera, en riesgo Marginal. Ese pronóstico ya lo contamos en otra nota. Esta es la guía práctica para el escenario que más preocupa: el tornado que llega de noche o envuelto en lluvia, cuando verlo es casi imposible."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué los tornados nocturnos son más peligrosos",
+        "size": "md",
+        "html": "<b>Por qué los tornados nocturnos son más peligrosos</b>"
+      },
+      {
+        "type": "text",
+        "html": "De día, mucha gente reconoce las señales: el cielo que se oscurece, el embudo, el rugido que se acerca. De noche esas señales desaparecen. Un tornado nocturno puede estar oculto por la oscuridad, la lluvia que lo envuelve o los árboles y edificios, y a veces solo se distingue cuando un relámpago lo ilumina por un instante. A eso se suma que gran parte de la población está dormida, con el teléfono en silencio o en otra habitación, y tarda más en reaccionar. El Servicio Meteorológico Nacional (NWS) lo subraya como contexto general de seguridad: de noche, esperar a «ver algo» es perder el tiempo que salva vidas. La decisión se toma con la alerta, no con los ojos.<br><br>Las casas móviles merecen una mención aparte. Son estructuras ligeras, a menudo sin anclaje suficiente frente a vientos extremos, y el NWS recomienda no refugiarse en ellas durante un aviso de tornado, ni siquiera en las reforzadas. Si vives en una, tu plan tiene que estar decidido antes de que empiece la tormenta, no durante."
+      },
+      {
+        "type": "heading",
+        "text": "Vigilancia y aviso no son lo mismo",
+        "size": "md",
+        "html": "<b>Vigilancia y aviso no son lo mismo</b>"
+      },
+      {
+        "type": "text",
+        "html": "Entender dos palabras puede cambiar el resultado de una noche de tormentas. Una vigilancia de tornado significa que las condiciones son favorables para que se formen tornados en las próximas horas: es el momento de revisar el plan, cargar el teléfono, tener a mano linterna y zapatos, y decidir dónde se refugiará cada quien. Un aviso de tornado significa que un tornado fue detectado por radar o confirmado en tierra y que el peligro es inminente o ya está ocurriendo: es el momento de refugiarse de inmediato, sin salir a mirar y sin esperar confirmación visual."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/2d779ffdef7cef7ae13f.jpg",
+        "caption": "Vigilancia frente a aviso de tornado: prepararse frente a refugiarse ya. Diagrama de Fenómenos Media a partir de definiciones generales del NWS.",
+        "captionHtml": "<b>Vigilancia frente a aviso de tornado: prepararse frente a refugiarse ya. Diagrama de Fenómenos Media a partir de definiciones generales del NWS.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Que la alerta te despierte",
+        "size": "md",
+        "html": "<b>Que la alerta te despierte</b>"
+      },
+      {
+        "type": "text",
+        "html": "La primera línea de defensa es un sistema que te avise aunque estés dormido. Activa las alertas de emergencia inalámbricas en tu teléfono y no lo pongas en modo «no molestar» durante una vigilancia; si lo usas, permite que las alertas lo interrumpan. Una radio meteorológica NOAA con alarma y batería de respaldo es el complemento clásico recomendado por el NWS: suena aunque falle la electricidad o la red móvil, y puede programarse para tu condado. Las aplicaciones y las emisoras locales añaden capas, pero no sustituyen a las dos anteriores. Y si la alerta llega en inglés y en casa se habla español, acuerden antes qué significa cada aviso para no perder minutos traduciendo bajo presión."
+      },
+      {
+        "type": "heading",
+        "text": "El refugio dentro de casa",
+        "size": "md",
+        "html": "<b>El refugio dentro de casa</b>"
+      },
+      {
+        "type": "text",
+        "html": "Si estás en una casa o edificio sólido, el lugar más seguro es la planta baja, en un cuarto interior sin ventanas: un baño, un clóset o un pasillo central. Aléjate de ventanas, puertas de vidrio y paredes exteriores: el viento y los escombros voladores son el mayor peligro. Si hay sótano o cuarto seguro para tormentas, ese es el sitio. Allí, agáchate, cúbrete cabeza y cuello con los brazos y, si puedes, ponte un casco, un colchón o mantas gruesas encima. Lleva teléfono, linterna y calzado cerrado, por si luego hay que caminar entre vidrios. No abras ventanas «para igualar la presión»: es un mito que el NWS descarta; solo pierdes tiempo y dejas entrar escombros."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/fc187e31397da2b226c8.jpg",
+        "caption": "Dónde refugiarse en casa durante un aviso de tornado: cuarto interior en planta baja, lejos de ventanas. Diagrama de Fenómenos Media a partir de recomendaciones generales del NWS.",
+        "captionHtml": "<b>Dónde refugiarse en casa durante un aviso de tornado: cuarto interior en planta baja, lejos de ventanas. Diagrama de Fenómenos Media a partir de recomendaciones generales del NWS.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Casa móvil, auto y aire libre",
+        "size": "md",
+        "html": "<b>Casa móvil, auto y aire libre</b>"
+      },
+      {
+        "type": "text",
+        "html": "Si vives en una casa móvil, sal hacia un edificio sólido cercano en cuanto se emita la vigilancia, o como máximo al primer aviso, según la distancia: el refugio comunitario del parque, la casa de un vecino en estructura firme o un edificio público designado. Nunca esperes a escuchar el viento. En auto, la regla es parecida: un vehículo no protege de un tornado. Si puedes llegar a un edificio sólido, hazlo; si el tornado está encima y no hay refugio, el NWS indica como último recurso salir del auto, acostarse en una zanja o depresión baja lejos de árboles y cubrirse la cabeza, aunque la opción preferida siempre es el edificio. Lo que nunca debes hacer es refugiarte bajo un puente o paso elevado: el viento se acelera en esos espacios y los escombros se concentran allí. Si estás al aire libre, busca el edificio más cercano; si no hay ninguno, aléjate de árboles, postes y letreros, y protege tu cabeza en el punto más bajo del terreno."
+      },
+      {
+        "type": "heading",
+        "text": "Después del tornado",
+        "size": "md",
+        "html": "<b>Después del tornado</b>"
+      },
+      {
+        "type": "text",
+        "html": "Cuando pase el peligro, sal con cuidado: puede haber cables caídos, olor a gas, vidrios entre los escombros y estructuras inestables. No toques cables ni charcos cercanos, no enciendas llamas si huele a gas y abandona el lugar si sospechas una fuga, avisando a emergencias desde un sitio seguro. Revisa si tú y los tuyos están heridos antes de moverte, y mantente atento a nuevos avisos: una misma tormenta puede producir más de un tornado."
+      },
+      {
+        "type": "heading",
+        "text": "Un plan familiar que se practica",
+        "size": "md",
+        "html": "<b>Un plan familiar que se practica</b>"
+      },
+      {
+        "type": "text",
+        "html": "Todo lo anterior funciona mejor si se conversa en calma. Acuerden cuál es el cuarto de refugio, quién despierta a quién, dónde están linterna, baterías, agua, medicamentos y documentos, y qué hacer si alguien está fuera cuando llega el aviso. Deja un kit sencillo junto al refugio: agua, linterna, radio con baterías, cargador, botiquín y calzado cerrado. Practicar el recorrido una vez, incluso de noche y con los niños, convierte el pánico en rutina.<br><br>La noche del domingo en Florida puede pasar sin tornados, y ojalá así sea. Pero la preparación no depende del pronóstico de un día: depende de tener alertas que despierten, un refugio decidido y un plan conversado. Cuando el cielo no se puede ver, eso es lo que protege.<br><br>Sigue a Fenómenos Media en Facebook para recibir los avisos importantes, las guías de prevención y el seguimiento de los fenómenos que pueden afectar a tu comunidad. Comparte esta guía con tu familia: una alerta a tiempo y un plan claro pueden marcar la diferencia."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-11T20:19:52.860Z",
+    "publishedAt": "2026-12-11T20:19:52.860Z",
+    "updatedAt": "2026-12-11T20:19:52.860Z",
+    "id": "MoRBSDVUkV3G5M8Y04Ke",
+    "slug": "tornados-de-noche-y-entre-la-lluvia-la-guia-para-protegerte-cuando-no-puedes-verlos-venir"
+  },
+  {
+    "title": "Costa Rica bajo el empuje frío #6: lluvias en el Caribe y ráfagas de hasta 90 km/h en Guanacaste",
+    "titleHtml": "Costa Rica bajo el empuje frío #6: lluvias en el Caribe y ráfagas de hasta 90 km/h en Guanacaste",
+    "tags": [],
+    "categories": [
+      "Lluvias significativas"
+    ],
+    "tag": "",
+    "excerpt": "La línea de cortante del sistema ingresó al mar Caribe y aceleró los vientos alisios. El IMN prevé lluvias de 20 a 50 mm en seis horas en la vertiente caribeña y la Zona Norte, mientras la CNE mantiene alerta verde en cuatro regiones del país.",
+    "excerptHtml": "La línea de cortante del sistema ingresó al mar Caribe y aceleró los vientos alisios. El IMN prevé lluvias de 20 a 50 mm en seis horas en la vertiente caribeña y la Zona Norte, mientras la CNE mantiene alerta verde en cuatro regiones del país.",
+    "cover": "/img/articulos/b46c5ab527d1cc5fd0ba.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Instituto Meteorológico Nacional (IMN), aviso del 11 de diciembre de 2026, 4:00 a. m.: ingreso de la línea de cortante del empuje frío #6 al mar Caribe, registros de lluvia, pronóstico de acumulados y de viento, y recomendaciones de precaución.",
+      "Comisión Nacional de Emergencias (CNE), declaratoria de alerta verde del jueves 10 de diciembre de 2026 para el Pacífico Norte, la Zona Norte, el Valle Central y la vertiente del Caribe."
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Qué está pasando este viernes en Costa Rica",
+        "size": "md",
+        "html": "<b>Qué está pasando este viernes en Costa Rica</b>"
+      },
+      {
+        "type": "text",
+        "html": "Costa Rica amaneció este viernes 11 de diciembre bajo los efectos del empuje frío número 6 de la temporada. Según el aviso emitido por el Instituto Meteorológico Nacional (IMN) a las 4:00 a. m., la línea de cortante asociada a este sistema ya ingresó al mar Caribe, y con ella se aceleraron los vientos alisios que soplan sobre el país. El resultado inmediato es un patrón bien definido: lluvias en la vertiente del Caribe y en la Zona Norte, y viento fuerte en el Valle Central y en las llanuras del Pacífico Norte.<br><br>Los registros de las últimas seis horas confirman que la lluvia ya se hizo presente. En Canta Gallo se acumularon 50,4 mm, mientras que en Montaña Sagrada, en La Palmera, se reportaron 22,6 mm. Concentradas en pocas horas, esas cifras bastan para saturar suelos, quebradas y alcantarillado.<br><br>Para la mañana de este viernes, el IMN pronostica precipitaciones de variable intensidad en la costa del Caribe Norte, el Caribe Sur y la Zona Norte, con acumulados estimados de 20 a 50 mm en periodos de seis horas. En el resto del país se espera cielo nublado a parcialmente nublado, con acumulados de hasta 20 mm en seis horas: la vertiente caribeña concentra la lluvia y el Pacífico y el centro sentirán sobre todo el viento."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/d2496335ec219f18e53c.jpg",
+        "caption": "Diagrama de las zonas de lluvia y de viento fuerte en Costa Rica durante el empuje frío #6, elaborado por Fenómenos Media con datos del IMN del 11 de diciembre de 2026. Fuente: IMN.",
+        "captionHtml": "<b>Diagrama de las zonas de lluvia y de viento fuerte en Costa Rica durante el empuje frío #6, elaborado por Fenómenos Media con datos del IMN del 11 de diciembre de 2026. Fuente: IMN.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué es un empuje frío y qué es la línea de cortante",
+        "size": "md",
+        "html": "<b>Qué es un empuje frío y qué es la línea de cortante</b>"
+      },
+      {
+        "type": "text",
+        "html": "Un empuje frío es una masa de aire más frío y denso que desciende desde latitudes medias hacia el trópico, empujada por un sistema de alta presión. A fin de año estos sistemas llegan con frecuencia a Centroamérica y al Caribe. En Costa Rica no siempre bajan mucho la temperatura; su efecto más notable suele ser reforzar los vientos alisios, los predominantes del este y noreste en el trópico.<br><br>La línea de cortante es el borde delantero de ese empuje: una franja donde el viento cambia de dirección y velocidad en distancias cortas. Al ingresar al mar Caribe, como ocurrió en la madrugada de este viernes, el contraste con el aire cálido y húmedo sobre el mar favorece nubosidad y aguaceros. Es la señal de que el sistema ya actúa sobre la región y de que los alisios se aceleraron."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/ac967f9a4bf437b5d7b4.jpg",
+        "caption": "Esquema explicativo de un empuje frío y su línea de cortante sobre el mar Caribe, elaborado por Fenómenos Media. Fuente: explicación general con base en los avisos del IMN.",
+        "captionHtml": "<b>Esquema explicativo de un empuje frío y su línea de cortante sobre el mar Caribe, elaborado por Fenómenos Media. Fuente: explicación general con base en los avisos del IMN.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué llueve en el Caribe y sopla en Guanacaste",
+        "size": "md",
+        "html": "<b>Por qué llueve en el Caribe y sopla en Guanacaste</b>"
+      },
+      {
+        "type": "text",
+        "html": "La geografía explica por qué un mismo sistema produce lluvia en una vertiente y viento seco en la otra. Los alisios acelerados llegan cargados de humedad desde el mar Caribe. Al chocar contra la cordillera, ese aire se ve obligado a ascender; al subir se enfría, el vapor se condensa y las nubes descargan sobre el Caribe y la Zona Norte. Es la lluvia orográfica: la montaña actúa como una rampa que exprime la humedad del viento.<br><br>Del otro lado ocurre lo contrario: el aire que cruza hacia el Pacífico desciende más seco y se acelera al bajar por las laderas, sobre todo donde el relieve lo canaliza por pasos de montaña. Ese efecto de embudo produce las ráfagas más fuertes. Por eso el IMN espera viento de 30 a 60 km/h en el Valle Central y las llanuras del Pacífico Norte, con ráfagas de hasta 90 km/h en el norte de Guanacaste y de 80 km/h en sectores montañosos.<br><br>En resumen: el Caribe recibe el agua porque está de frente al viento húmedo; Guanacaste y el Valle Central, el viento, porque están donde el aire desciende y se acelera."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa la alerta verde de la CNE",
+        "size": "md",
+        "html": "<b>Qué significa la alerta verde de la CNE</b>"
+      },
+      {
+        "type": "text",
+        "html": "La Comisión Nacional de Emergencias (CNE) declaró el jueves 10 de diciembre alerta verde para el Pacífico Norte, la Zona Norte, el Valle Central y la vertiente del Caribe. Es el primer nivel del sistema de alertas: no significa una emergencia en curso, sino que las condiciones ameritan vigilancia y preparación, y que conviene seguir la información oficial.<br><br>Los efectos se intensifican durante la madrugada del viernes y continúan el fin de semana: no es un aguacero pasajero, sino un patrón de varios días, con lluvia en la vertiente caribeña y viento persistente en el Pacífico Norte y el Valle Central. La duración importa: acumulados moderados repetidos saturan el terreno y elevan el riesgo en quebradas y zonas propensas a inundación."
+      },
+      {
+        "type": "heading",
+        "text": "Precauciones recomendadas por el IMN",
+        "size": "md",
+        "html": "<b>Precauciones recomendadas por el IMN</b>"
+      },
+      {
+        "type": "text",
+        "html": "El IMN pide precaución en el Pacífico Norte y el Valle Central por las ráfagas de viento, y vigilancia en la Zona Norte y el Caribe por las lluvias. Entre sus recomendaciones están extremar la precaución en sectores propensos a inundación por la saturación de quebradas y del alcantarillado, buscar refugio ante tormenta eléctrica y ante ráfagas capaces de tumbar ramas y tendido eléctrico, y tener precaución en la navegación aérea por turbulencia y en la marítima por mar picado en el Pacífico Norte, el golfo de Nicoya y el norte del Pacífico Central, según indicó el propio instituto.<br><br>La clave será seguir los avisos del IMN y de la CNE, sobre todo cerca de quebradas, en zonas que se inundan con frecuencia o en sectores expuestos a las ráfagas de Guanacaste y las montañas. Es un fenómeno propio de la temporada, pero la combinación de lluvia persistente y viento fuerte exige atención todo el fin de semana.<br><br>Seguiremos actualizando la evolución del empuje frío #6 y de las lluvias en Costa Rica durante el fin de semana. Síguenos en Fenómenos Media en Facebook para recibir los avisos y análisis de cada fenómeno que afecte a la región."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-11T20:13:51.513Z",
+    "publishedAt": "2026-12-11T20:13:51.513Z",
+    "updatedAt": "2026-12-11T20:13:51.513Z",
+    "id": "djazSzbQ8TZWVsKM77sv",
+    "slug": "costa-rica-bajo-el-empuje-frio-6-lluvias-en-el-caribe-y-rafagas-de-hasta-90-km-h-en-guanacaste"
+  },
+  {
+    "title": "Texas y Luisiana, sábado: riesgo Marginal de tormentas severas, con la costa en la mira durante la noche",
+    "titleHtml": "Texas y Luisiana, sábado: riesgo Marginal de tormentas severas, con la costa en la mira durante la noche",
+    "tags": [
+      "Tiempo severo"
+    ],
+    "categories": [
+      "Clima y temporadas"
+    ],
+    "tag": "Tiempo severo",
+    "excerpt": "El Centro de Predicción de Tormentas (SPC) de Estados Unidos puso en riesgo Marginal (1 de 5) una franja que va del sureste de Texas al suroeste y el extremo sur de Luisiana para este sábado 12 de diciembre. Houston, Lake Charles y Lafayette quedan dentro del área. Se esperan tormentas severas aisladas durante la tarde y la noche, con granizo marginal posible temprano y, ya de noche sobre la costa, ráfagas dañinas locales o incluso un tornado.",
+    "excerptHtml": "El Centro de Predicción de Tormentas (SPC) de Estados Unidos puso en riesgo Marginal (1 de 5) una franja que va del sureste de Texas al suroeste y el extremo sur de Luisiana para este sábado 12 de diciembre. Houston, Lake Charles y Lafayette quedan dentro del área. Se esperan tormentas severas aisladas durante la tarde y la noche, con granizo marginal posible temprano y, ya de noche sobre la costa, ráfagas dañinas locales o incluso un tornado.",
+    "cover": "/img/articulos/d38ab8a1ab759aaca79d.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Centro de Predicción de Tormentas (SPC), perspectiva convectiva Día 2, emitida el 11 de diciembre de 2026 a las 17:30 UTC (válida 12 dic 12:00 UTC – 13 dic 12:00 UTC): riesgo Marginal del sureste de Texas al suroeste y extremo sur de Luisiana; tormentas severas aisladas el sábado en la tarde y la noche.",
+      "Centro de Predicción de Tormentas (SPC), edición anterior del Día 2, emitida el 11 de diciembre de 2026 a las 06:25 UTC: probabilidades de tornado 2 %, viento 5 % y granizo 5 %.",
+      "Centro de Predicción del Tiempo (WPC): riesgo Marginal de lluvia excesiva el sábado en la costa central del Golfo, del Texas oriental a Alabama."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "El sábado no será un día de brote severo en la costa alta del golfo de México, pero tampoco un día para bajar la guardia del todo. En su perspectiva convectiva del Día 2 emitida este viernes 11 de diciembre a las 17:30 UTC (11:17 a. m. CST), válida desde el sábado a las 12:00 UTC hasta el domingo a las 12:00 UTC, el SPC trazó un área de riesgo Marginal que cubre el sureste de Texas y se extiende hacia el suroeste y el extremo sur de Luisiana. Dentro de esa franja quedan ciudades como Houston, en Texas, y Lake Charles y Lafayette, en Luisiana.<br><br>La edición anterior de esa misma perspectiva, emitida a las 06:25 UTC, ya anticipaba el escenario con probabilidades bajas: 2 % para tornado, 5 % para viento dañino y 5 % para granizo en cualquier punto dado del área. Son cifras pequeñas —por eso el nivel es el más bajo—, pero una probabilidad baja no es nula, y los ingredientes, aunque limitados, estarán presentes."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/f200d80e6fcba16e7793.jpg",
+        "caption": "Las amenazas del sábado en Texas y Luisiana: granizo marginal posible temprano y, hacia la noche en la costa, ráfagas dañinas locales o un tornado. Elaboración de Fenómenos Media con datos del SPC, 11 de diciembre de 2026.",
+        "captionHtml": "<b>Las amenazas del sábado en Texas y Luisiana: granizo marginal posible temprano y, hacia la noche en la costa, ráfagas dañinas locales o un tornado. Elaboración de Fenómenos Media con datos del SPC, 11 de diciembre de 2026.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa Marginal, el nivel 1 de 5",
+        "size": "md",
+        "html": "<b>Qué significa Marginal, el nivel 1 de 5</b>"
+      },
+      {
+        "type": "text",
+        "html": "La escala de riesgo severo del SPC tiene cinco niveles: Marginal (1), Leve (2), Elevado (3), Moderado (4) y Alto (5). Marginal es el primer escalón: indica que puede haber tormentas severas aisladas, de cobertura limitada y, por lo general, de intensidad también limitada. En la práctica, significa que la mayoría de los lugares dentro del área no verá nada severo, pero que alguna tormenta, en algún punto, podría producir granizo, una ráfaga capaz de dañar o, en este caso, incluso un tornado breve.<br><br>El Marginal no promete daño en Houston ni en Lafayette, ni tampoco tranquilidad absoluta: el ambiente permite que alguna tormenta se vuelva severa, pero le falta fuerza para que eso ocurra de forma extendida. El mensaje correcto no es alarma, sino atención."
+      },
+      {
+        "type": "heading",
+        "text": "Los ingredientes: humedad que llega, energía justa y viento que gira",
+        "size": "md",
+        "html": "<b>Los ingredientes: humedad que llega, energía justa y viento que gira</b>"
+      },
+      {
+        "type": "text",
+        "html": "En altura, una vaguada amplia —una ondulación del flujo que favorece el ascenso del aire— se desarrollará hacia el sureste sobre el centro de Estados Unidos. Ese patrón apoya el crecimiento de las tormentas, sin la intensidad de los grandes sistemas de primavera.<br><br>En superficie, el frente frío principal quedará lejos durante la tarde, extendiéndose de Misuri al norte de Texas. Es decir, la costa no recibirá el golpe directo del frente el sábado; lo que recibirá es lo que ocurre delante de él. Con el frente todavía al norte, el flujo de niveles bajos empujará aire cálido y húmedo hacia la costa, un proceso que los meteorólogos llaman advección cálida. Esa humedad baja irá entrando durante el día, con puntos de rocío en los mediados de los 60 °F en la costa media-alta de Texas y en la costa inmediata de Luisiana. Para diciembre, es aire suficientemente húmedo para alimentar tormentas.<br><br>La energía disponible para que ese aire suba, medida como MUCAPE, rondará unos 1.000 julios por kilogramo. Es una cantidad modesta: alcanza para tormentas fuertes si algo las dispara, pero limita cuánto pueden crecer y cuánto pueden durar. Ahí está la razón principal de que el nivel se quede en Marginal y no suba más. A esa energía justa se suma un viento que cambia con la altura de forma alargada —los hodógrafos alargados que cita el SPC—, una señal de que el ambiente puede favorecer tormentas organizadas y, en el caso más extremo, cierta rotación."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/34a50e1d753f7aa27a8c.jpg",
+        "caption": "Los ingredientes del sábado: vaguada en altura, humedad baja que entra durante el día, energía limitada de unos 1.000 J/kg y viento que gira con la altura. Elaboración de Fenómenos Media con datos del SPC, 11 de diciembre de 2026.",
+        "captionHtml": "<b>Los ingredientes del sábado: vaguada en altura, humedad baja que entra durante el día, energía limitada de unos 1.000 J/kg y viento que gira con la altura. Elaboración de Fenómenos Media con datos del SPC, 11 de diciembre de 2026.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Dos ventanas: granizo temprano y la costa de noche",
+        "size": "md",
+        "html": "<b>Dos ventanas: granizo temprano y la costa de noche</b>"
+      },
+      {
+        "type": "text",
+        "html": "El SPC describe el sábado en dos tiempos. Primero, temprano, podrían formarse tormentas dispersas con granizo marginal posible. Serían tormentas aisladas, alimentadas por la humedad que va llegando y por el empuje del aire cálido en niveles bajos, capaces de producir granizo de tamaño cercano al criterio severo, sin que se espere una granizada extendida.<br><br>La segunda ventana es la que más atención merece. Hacia la noche, las tormentas más sólidas se desarrollarían sobre el noroeste del golfo de México y podrían amenazar los condados costeros altos de Texas y Luisiana con ráfagas dañinas locales o un tornado. La costa, de noche, concentra el riesgo: el aire húmedo del golfo sigue alimentando las tormentas y la oscuridad impide ver lo que se acerca. Un tornado nocturno, aunque sea breve, exige el mayor respeto, porque llega cuando mucha gente duerme."
+      },
+      {
+        "type": "heading",
+        "text": "La lluvia también cuenta",
+        "size": "md",
+        "html": "<b>La lluvia también cuenta</b>"
+      },
+      {
+        "type": "text",
+        "html": "Al riesgo severo se suma el agua. El Centro de Predicción del Tiempo (WPC) mantiene un riesgo Marginal de lluvia excesiva para el sábado en la costa central del Golfo, desde el Texas oriental hasta Alabama. Marginal, en la escala de lluvia, también es el nivel inicial: aguaceros capaces de dejar acumulados localmente problemáticos, sobre todo si una tormenta repite lluvia sobre la misma zona o avanza despacio. No se espera una inundación generalizada, pero calles y zonas bajas pueden anegarse en poco tiempo donde coincidan los aguaceros más persistentes."
+      },
+      {
+        "type": "heading",
+        "text": "Vigilancia y aviso no son lo mismo",
+        "size": "md",
+        "html": "<b>Vigilancia y aviso no son lo mismo</b>"
+      },
+      {
+        "type": "text",
+        "html": "Una vigilancia significa que las condiciones son favorables en las próximas horas: es el momento de prepararse. Un aviso significa que el fenómeno ya ocurre o es inminente: es el momento de refugiarse. El Marginal es una perspectiva, un paso anterior a ambos.<br><br>Como contexto general de seguridad del Servicio Nacional de Meteorología (NWS): tenga una forma de recibir avisos que lo despierte durante la noche del sábado, identifique desde ahora una habitación interior sin ventanas en el piso más bajo de su vivienda y no intente cruzar calles inundadas en vehículo. El SPC actualizará esta perspectiva en los próximos ciclos y el área puede desplazarse, reducirse o cambiar de nivel según evolucione la humedad y la energía."
+      },
+      {
+        "type": "text",
+        "html": "Síguenos en Fenómenos Media en Facebook para seguir las actualizaciones de este episodio en español, con los avisos que se emitan y la explicación completa de lo que ocurra en Texas y Luisiana."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-11T20:08:19.129Z",
+    "publishedAt": "2026-12-11T20:08:19.129Z",
+    "updatedAt": "2026-12-11T20:08:19.129Z",
+    "id": "ArkvQRSes6kEQSmKaVNH",
+    "slug": "texas-y-luisiana-sabado-riesgo-marginal-de-tormentas-severas-con-la-costa-en-la-mira-durante-la-noche"
+  },
+  {
+    "title": "Frente frío 11 en México: la lluvia baja un escalón este viernes, pero el Norte golpea Tehuantepec con rachas de 110 km/h",
+    "titleHtml": "Frente frío 11 en México: la lluvia baja un escalón este viernes, pero el Norte golpea Tehuantepec con rachas de 110 km/h",
+    "tags": [],
+    "categories": [
+      "Lluvias significativas"
+    ],
+    "tag": "",
+    "excerpt": "El Servicio Meteorológico Nacional (SMN) prevé para este viernes 11 de diciembre lluvias puntuales intensas en Veracruz, Oaxaca y Tabasco, y muy fuertes en Chiapas, un escalón por debajo de las torrenciales de días anteriores. El frente se retira hacia el Caribe al final del día, pero deja un evento de Norte intenso en el istmo de Tehuantepec y un saldo acumulado de cientos de viviendas afectadas en Chiapas y Tabasco.",
+    "excerptHtml": "El Servicio Meteorológico Nacional (SMN) prevé para este viernes 11 de diciembre lluvias puntuales intensas en Veracruz, Oaxaca y Tabasco, y muy fuertes en Chiapas, un escalón por debajo de las torrenciales de días anteriores. El frente se retira hacia el Caribe al final del día, pero deja un evento de Norte intenso en el istmo de Tehuantepec y un saldo acumulado de cientos de viviendas afectadas en Chiapas y Tabasco.",
+    "cover": "/img/articulos/c09435245bb5557aaeda.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Fenómenos Media",
+    "sources": [
+      "SMN aviso 689, 11 dic 2026 06:00 h",
+      "seguimiento regional de Fenómenos Media, 11 dic 2026 (impactos en Chiapas y Teapa)"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "México cierra la semana todavía bajo los efectos del frente frío número 11, el sistema que desde el lunes ha dejado lluvias torrenciales, ríos desbordados y comunidades inundadas en el sureste del país. Este viernes el frente se extiende sobre el oriente de la península de Yucatán e interactúa con un canal de baja presión en el sureste mexicano, según el aviso 689 del SMN, emitido a las 06:00 horas. Al final del día, el frente se desplazará sobre el mar Caribe y su masa de aire frío modificará sus características térmicas: ambos sistemas dejarán de afectar al país.<br><br>Que el frente se retire no significa que el viernes sea un día tranquilo. La lluvia baja un escalón respecto a los picos del episodio, pero sigue en rangos capaces de inundar, sobre todo en suelos que llevan días recibiendo agua."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/8ef2f60e763f43845cbf.jpg",
+        "caption": "Lluvias previstas por el SMN para este viernes: 75 a 150 mm en Oaxaca, Veracruz y Tabasco; 50 a 75 mm en Chiapas. Elaboración de Fenómenos Media con datos del SMN, 11 de diciembre de 2026.",
+        "captionHtml": "Lluvias previstas por el SMN para este viernes: 75 a 150 mm en Oaxaca, Veracruz y Tabasco; 50 a 75 mm en Chiapas. Elaboración de Fenómenos Media con datos del SMN, 11 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "Dónde lloverá más este viernes",
+        "size": "md",
+        "html": "Dónde lloverá más este viernes"
+      },
+      {
+        "type": "text",
+        "html": "El SMN pronostica lluvias muy fuertes con puntuales intensas, de 75 a 150 milímetros, en el noreste de Oaxaca, el sur de Veracruz y el oeste de Tabasco. En Chiapas —norte, centro y este— se esperan lluvias fuertes con puntuales muy fuertes, de 50 a 75 milímetros. Más al este, chubascos con lluvias puntuales fuertes de 25 a 50 milímetros caerán en el suroeste de Campeche y el sur de Quintana Roo, con intervalos de chubascos en Yucatán.<br><br>Para dimensionar: 100 milímetros de lluvia en un día equivalen a 100 litros de agua por cada metro cuadrado. Sobre terreno saturado, arroyos crecidos y laderas ya empapadas, esa cantidad no necesita ser récord para producir encharcamientos, crecidas repentinas y deslaves. El propio SMN advierte que las lluvias fuertes a intensas podrían incrementar los niveles de ríos y arroyos, generar deslaves e inundaciones, encharcamientos y visibilidad reducida."
+      },
+      {
+        "type": "heading",
+        "text": "El Norte de Tehuantepec, el otro golpe del día",
+        "size": "md",
+        "html": "El Norte de Tehuantepec, el otro golpe del día"
+      },
+      {
+        "type": "text",
+        "html": "La masa de aire frío asociada al frente mantiene un evento de Norte de fuerte a intenso. En el istmo y golfo de Tehuantepec —Oaxaca y Chiapas— el viento sostenido será de 60 a 70 km/h con rachas de 90 a 110 km/h, y el oleaje alcanzará de 4,0 a 5,0 metros. En el litoral de Veracruz y Tabasco las rachas matutinas serán de 50 a 70 km/h, y en Campeche, Yucatán y el norte de Quintana Roo, de 40 a 60 km/h, con oleaje de 2,0 a 3,0 metros en esas costas.<br><br>¿Por qué Tehuantepec concentra siempre el viento más fuerte de estos episodios? Porque el istmo es el paso más bajo y estrecho entre el golfo de México y el Pacífico: el aire frío que baja desde el norte se canaliza por ese corredor entre las sierras y se acelera, como el agua que sale por la parte estrecha de una manguera. Es el mismo mecanismo que convierte cada frente frío importante en un evento de Norte con nombre propio en el golfo de Tehuantepec, peligroso para la navegación menor y para el transporte terrestre que cruza el istmo."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/08e48b64d71276ebe7b1.jpg",
+        "caption": "El Norte en Tehuantepec y los impactos acumulados verificados del episodio en Teapa y el norte de Chiapas. Elaboración de Fenómenos Media con datos del SMN y del seguimiento regional, 11 de diciembre de 2026.",
+        "captionHtml": "El Norte en Tehuantepec y los impactos acumulados verificados del episodio en Teapa y el norte de Chiapas. Elaboración de Fenómenos Media con datos del SMN y del seguimiento regional, 11 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "El saldo acumulado: Chiapas y Tabasco",
+        "size": "md",
+        "html": "El saldo acumulado: Chiapas y Tabasco"
+      },
+      {
+        "type": "text",
+        "html": "El episodio ya dejó impactos verificados en dos estados. En el norte de Chiapas, más de 130 viviendas resultaron afectadas entre Pichucalco, Ixtacomitán e Ixtapangajoya, con el río Pichucalco desbordado. En Teapa, Tabasco, se cuentan 194 viviendas afectadas en 13 comunidades y 20 personas evacuadas, con refugio habilitado en el Palacio de los Deportes y aplicación del Plan DN-III-E de auxilio a la población.<br><br>Esas cifras explican por qué un escalón menos de lluvia no equivale a riesgo terminado: las comunidades afectadas reciben la lluvia de hoy sobre ríos crecidos, caminos dañados y viviendas ya golpeadas. La recuperación empieza cuando el frente se va, pero el agua tarda más en irse que el frente."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/68b0b6da08bd62ca9dfb.jpg",
+        "caption": "Zona afectada del norte de Chiapas durante el episodio del frente frío 11. Mapa de Fenómenos Media, 9 de diciembre de 2026.",
+        "captionHtml": "Zona afectada del norte de Chiapas durante el episodio del frente frío 11. Mapa de Fenómenos Media, 9 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "Frío y heladas en el norte y el centro",
+        "size": "md",
+        "html": "Frío y heladas en el norte y el centro"
+      },
+      {
+        "type": "text",
+        "html": "Mientras el sureste recibe agua y viento, el norte y el centro del país reciben frío. La masa de aire polar mantiene ambiente de muy frío a frío con heladas al amanecer en la Mesa del Norte, la Mesa Central y el oriente. El SMN prevé mínimas de −10 a −5 °C con heladas en zonas serranas de Sonora, Chihuahua y Durango, y de 0 a 5 °C en zonas serranas de varios estados del centro y el oriente, incluida la Ciudad de México. En comunidades serranas donde muchas viviendas no tienen calefacción, esas temperaturas no son una cifra menor: son la diferencia entre una noche fría y una noche peligrosa, sobre todo para niños y adultos mayores.<br><br>Al final del viernes, el frente frío 11 saldrá hacia el Caribe y México empezará a recuperar temperaturas. Quedará el balance de un episodio que combinó, en un solo sistema, lluvia torrencial en el sureste, viento de huracán menor en Tehuantepec y heladas severas en la sierra del norte. Fenómenos Media seguirá el cierre del episodio y el estado de las comunidades afectadas. Síguenos en Facebook para las actualizaciones en español."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-11T15:49:23.726Z",
+    "publishedAt": "2026-12-11T15:49:23.726Z",
+    "updatedAt": "2026-12-11T15:49:23.726Z",
+    "id": "eh6PBeBiuuYMx0A2uJtt",
+    "slug": "frente-frio-11-en-mexico-la-lluvia-baja-un-escalon-este-viernes-pero-el-norte-golpea-tehuantepec-con-rachas-de-110-km-h"
+  },
+  {
+    "title": "Kaani cruzó Maldivas junto al ecuador mientras Bertrand vuelve a fortalecerse: los gemelos que la NASA fotografió girando en sentido opuesto",
+    "titleHtml": "Kaani cruzó Maldivas junto al ecuador mientras Bertrand vuelve a fortalecerse: los gemelos que la NASA fotografió girando en sentido opuesto",
+    "tags": [],
+    "categories": [
+      "Ciclones tropicales"
+    ],
+    "tag": "",
+    "excerpt": "La tormenta ciclónica severa Kaani cruzó este viernes 11 de diciembre el sur de Maldivas, entre los atolones de Thaa y Laamu, y se debilitó a 35 nudos. Al otro lado del ecuador, Bertrand se reintensificó hasta 115 nudos y el JTWC lo lleva de nuevo a 135. La NASA publicó hoy la imagen satelital de ambos: dos ciclones espejo, uno girando en cada sentido.",
+    "excerptHtml": "La tormenta ciclónica severa Kaani cruzó este viernes 11 de diciembre el sur de Maldivas, entre los atolones de Thaa y Laamu, y se debilitó a 35 nudos. Al otro lado del ecuador, Bertrand se reintensificó hasta 115 nudos y el JTWC lo lleva de nuevo a 135. La NASA publicó hoy la imagen satelital de ambos: dos ciclones espejo, uno girando en cada sentido.",
+    "cover": "/img/articulos/5b6fed8dfdbb59f68d75.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Fenómenos Media",
+    "sources": [
+      "JTWC avisos 12 (Kaani) y 21 (Bertrand), 11 dic 2026",
+      "NASA Earth Observatory, 11 dic 2026 (VIIRS/NOAA-20, 10 dic)",
+      "AP, 11 dic 2026",
+      "análisis de Fenómenos Media sobre IBTrACS"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Lo que el jueves era un pronóstico y una declaración de desastre nacional, este viernes ya es historia. Kaani tocó tierra en los atolones del sur de Maldivas en la madrugada del viernes, hora local, cruzó entre Thaa y Laamu —la franja que el Servicio Meteorológico de Maldivas tenía en alerta roja— y salió debilitándose hacia el oeste. El aviso 12 del Centro Conjunto de Avisos de Ciclones (JTWC) lo sitúa ya en 35 nudos (unos 65 km/h) y 1 000 hPa, a 2,1°N y 72,8°E: apenas dos grados al norte del ecuador.<br><br>Durante el cruce, los reportes hablan de ráfagas de hasta 130 km/h e inundaciones en atolones centrales. Miles de personas habían sido evacuadas a terreno seguro antes de la llegada, y hasta el momento de los primeros balances no se reportaban víctimas ni daños significativos, según la agencia AP. Son cifras todavía parciales: el balance oficial completo de un archipiélago de atolones dispersos tarda en cerrarse, y esta casa lo actualizará cuando exista."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/786821351a2ebd735fe9.jpg",
+        "caption": "Los gemelos hoy: Kaani debilitado a 35 kt tras cruzar Maldivas y Bertrand reintensificado a 115 kt con pronóstico de 135 kt. Elaboración de Fenómenos Media con datos del JTWC, 11 de diciembre de 2026.",
+        "captionHtml": "Los gemelos hoy: Kaani debilitado a 35 kt tras cruzar Maldivas y Bertrand reintensificado a 115 kt con pronóstico de 135 kt. Elaboración de Fenómenos Media con datos del JTWC, 11 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "La foto de la NASA: dos espejos sobre el Índico",
+        "size": "md",
+        "html": "La foto de la NASA: dos espejos sobre el Índico"
+      },
+      {
+        "type": "text",
+        "html": "La imagen del día de la NASA, publicada este viernes, muestra a los dos ciclones separados por el ecuador como imágenes casi especulares. Fue captada el 10 de diciembre por el instrumento VIIRS del satélite NOAA-20. Kaani, al norte, giraba en sentido contrario a las agujas del reloj; Bertrand, al sur, en el sentido de las agujas. En el momento de la foto sus centros distaban unos 1 200 kilómetros.<br><br>Ese giro opuesto no es un capricho: es la firma de la rotación de la Tierra. La fuerza de Coriolis desvía el aire hacia la derecha en el hemisferio norte y hacia la izquierda en el sur, y por eso los ciclones de cada hemisferio rotan en sentidos contrarios. Junto al ecuador esa fuerza se debilita hasta casi desaparecer, y por eso la franja ecuatorial es, en la práctica, una zona casi libre de ciclones. Que dos sistemas intensos existan a la vez a pocos grados de esa línea, uno a cada lado, es lo que convierte a esta pareja en un caso de estudio."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/0b830e4b5faa4cba5067.jpg",
+        "caption": "Por qué los ciclones casi no existen junto al ecuador: la fuerza de Coriolis se debilita al acercarse a la latitud cero. Diagrama elaborado por Fenómenos Media, 9 de diciembre de 2026.",
+        "captionHtml": "Por qué los ciclones casi no existen junto al ecuador: la fuerza de Coriolis se debilita al acercarse a la latitud cero. Diagrama elaborado por Fenómenos Media, 9 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "Bertrand no había terminado",
+        "size": "md",
+        "html": "Bertrand no había terminado"
+      },
+      {
+        "type": "text",
+        "html": "Bertrand parecía apagarse a mitad de semana: la propia NASA recuerda que en la imagen del jueves sus vientos eran de unos 150 km/h, equivalente a categoría 1, tras haber sido un sistema de categoría 4 el miércoles 9. Pero el Índico sur tenía otros planes. El aviso 21 del JTWC, de este viernes, lo analiza de nuevo en 115 nudos (unos 213 km/h) y 946 hPa, a 9,0°S y 76,7°E, con pronóstico de volver a 135 nudos hacia el sábado. Es decir: el gemelo del sur está en camino de recuperar la categoría mayor por segunda vez, sobre mar abierto y sin amenaza para tierra firme."
+      },
+      {
+        "type": "heading",
+        "text": "El dato que pone a Bertrand en los libros",
+        "size": "md",
+        "html": "El dato que pone a Bertrand en los libros"
+      },
+      {
+        "type": "text",
+        "html": "Esta semana, Fenómenos Media analizó el archivo histórico IBTrACS —el registro internacional de ciclones tropicales— para medir qué tan raro es lo de Bertrand. De 3 871 tormentas tropicales registradas en todo el mundo desde 1980, ninguna había alcanzado categoría mayor con su intensidad máxima tan cerca del ecuador como Bertrand, cuyo pico se dio a unos 5,3°S. La anterior más cercana en su pico fue Bopha, en 2012, a 6,1°. El resultado coloca a Bertrand por encima del percentil 99,97 de las tormentas de la era satelital, y se mantiene igual con las dos convenciones de viento usadas en el archivo, la de la OMM y la del JTWC.<br><br>Conviene precisar qué récord es y cuál no. Bertrand no es el ciclón que más cerca del ecuador se ha formado: ese honor sigue siendo de Vamei (2001), que se formó a 1,4–1,5°N, y el acercamiento más extremo de un centro a la línea lo logró Agni (2004), con 0,7°N. Lo de Bertrand es intensidad: nadie había sido tan fuerte tan cerca del ecuador. Y lo de Kaani es otra rareza complementaria: cruzar un país entero a unos 2° de latitud, donde en teoría un ciclón apenas puede organizarse."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/64086877ec82c77a1440.jpg",
+        "caption": "Comparación del récord de Bertrand: intensidad a baja latitud frente a los casos históricos de proximidad al ecuador. Elaboración de Fenómenos Media, 9 de diciembre de 2026.",
+        "captionHtml": "Comparación del récord de Bertrand: intensidad a baja latitud frente a los casos históricos de proximidad al ecuador. Elaboración de Fenómenos Media, 9 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué aparecieron juntos",
+        "size": "md",
+        "html": "Por qué aparecieron juntos"
+      },
+      {
+        "type": "text",
+        "html": "Las parejas de ciclones a ambos lados del ecuador se asocian a las ondas de Rossby ecuatoriales: patrones de viento a gran escala que crean, simétricamente, zonas favorables para que el aire gire a cada lado de la línea. No es la primera pareja —hubo casos como Fani y Lorna en 2019, o Asani y Karim en 2022—, pero esta destaca por la fuerza de ambos sistemas y por su cercanía al ecuador. Cuando los dos vórtices se forman a la vez, sus circulaciones pueden reforzarse mutuamente, como señaló el exdirector del Departamento Meteorológico de la India K. J. Ramesh al describir este episodio.<br><br>Kaani se apaga ahora sobre el Índico norte. Bertrand seguirá su camino sobre el Índico sur, lejos de tierra. Lo que queda es el registro: un país insular cruzado por un ciclón junto al ecuador, un récord de intensidad a baja latitud y una fotografía de la NASA que lo resume todo. Síguenos en Facebook para el balance final de Maldivas y la explicación completa de estos gemelos."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-11T15:44:50.097Z",
+    "publishedAt": "2026-12-11T15:44:50.097Z",
+    "updatedAt": "2026-12-11T15:44:50.097Z",
+    "id": "cFN2VV4sgaeQQ6LQsFNZ",
+    "slug": "kaani-cruzo-maldivas-junto-al-ecuador-mientras-bertrand-vuelve-a-fortalecerse-los-gemelos-que-la-nasa-fotografio-girando-en-sentido-opuesto"
+  },
+  {
+    "title": "Florida, domingo: riesgo Leve de tormentas severas con viento dañino y algunos tornados posibles",
+    "titleHtml": "Florida, domingo: riesgo Leve de tormentas severas con viento dañino y algunos tornados posibles",
+    "excerpt": "El Centro de Predicción de Tormentas (SPC) de Estados Unidos puso a la península de Florida en riesgo Leve (2 de 5) para el domingo 13 de diciembre. Una línea organizada de tormentas llegará desde el golfo de México, con el viento dañino como amenaza principal y algunos tornados posibles, sobre todo en la tarde y la noche. Tampa, Orlando y Fort Myers están dentro del área; Miami queda fuera del Leve, en riesgo Marginal.",
+    "excerptHtml": "El Centro de Predicción de Tormentas (SPC) de Estados Unidos puso a la península de Florida en riesgo Leve (2 de 5) para el domingo 13 de diciembre. Una línea organizada de tormentas llegará desde el golfo de México, con el viento dañino como amenaza principal y algunos tornados posibles, sobre todo en la tarde y la noche. Tampa, Orlando y Fort Myers están dentro del área; Miami queda fuera del Leve, en riesgo Marginal.",
+    "cover": "/img/articulos/331bf6962e20ea980d10.jpg",
+    "sources": [
+      "SPC, perspectiva Día 3 AC 110752, 11 dic 2026",
+      "WPC, riesgo de lluvia excesiva domingo–martes",
+      "seguimiento de Fenómenos Media, 11 dic 2026"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Florida tendrá este domingo su día de tormentas severas más serio en lo que va de diciembre. En su perspectiva del Día 3 emitida la madrugada de este viernes 11 (aviso AC 110752, válido desde el domingo a las 12:00 UTC hasta el lunes a las 12:00 UTC), el SPC resumió el escenario sin rodeos: se esperan tormentas severas en la península de Florida el domingo, con riesgo de vientos dañinos y algunos tornados.<br><br>No se trata de un brote clásico de primavera en las Llanuras. Es un episodio de diciembre, impulsado por un frente que cruza el golfo de México y encuentra sobre Florida aire cálido y húmedo, propio de la península incluso en esta época. Esa combinación —frente en camino, humedad disponible y viento que cambia con la altura— es la que convierte una línea de aguaceros en una línea capaz de producir daño."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/0b18229be3d835b4e33d.jpg",
+        "caption": "Área de riesgo Leve (amarillo, 2 de 5) del SPC para el domingo 13 de diciembre sobre la península de Florida, con el Marginal en verde. Gráfico de Fenómenos Media a partir del polígono oficial del SPC, ciclo del 11 de diciembre de 2026.",
+        "captionHtml": "Área de riesgo Leve (amarillo, 2 de 5) del SPC para el domingo 13 de diciembre sobre la península de Florida, con el Marginal en verde. Gráfico de Fenómenos Media a partir del polígono oficial del SPC, ciclo del 11 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "Qué espera el SPC, hora a hora",
+        "size": "md",
+        "html": "Qué espera el SPC, hora a hora"
+      },
+      {
+        "type": "text",
+        "html": "El SPC prevé que el domingo en la mañana ya exista un sistema convectivo de mesoescala —una línea organizada de tormentas— sobre el golfo central y oriental, frente a las costas de Misisipi, Alabama y el Panhandle occidental de Florida. Ese sistema avanzará hacia el este, cruzará el sureste de Georgia y la península durante el día.<br><br>El momento de mayor riesgo, según el SPC, será la tarde y la noche del domingo. Y hay un detalle importante: antes de que llegue la línea principal podrían formarse supercélulas, tormentas individuales con rotación persistente, alimentadas por el aire húmedo que entra desde el sureste. Esas tormentas previas, junto con la propia línea, son las que concentran el riesgo de tornados. En episodios como este, los tornados suelen ser breves y a veces quedan envueltos en lluvia, lo que los hace difíciles de ver, sobre todo de noche."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/95e62e3c7e9eea905ad7.jpg",
+        "caption": "Las amenazas del domingo en Florida: viento dañino como peligro principal, algunos tornados posibles, supercélulas delante de la línea y lluvia excesiva en el norte. Elaboración de Fenómenos Media con datos del SPC y el WPC, 11 de diciembre de 2026.",
+        "captionHtml": "Las amenazas del domingo en Florida: viento dañino como peligro principal, algunos tornados posibles, supercélulas delante de la línea y lluvia excesiva en el norte. Elaboración de Fenómenos Media con datos del SPC y el WPC, 11 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "Los ingredientes: humedad, energía y viento que gira",
+        "size": "md",
+        "html": "Los ingredientes: humedad, energía y viento que gira"
+      },
+      {
+        "type": "text",
+        "html": "La discusión técnica del SPC enumera tres ingredientes. Primero, humedad: el flujo del sureste en niveles bajos mantendrá puntos de rocío de entre unos 18 y 21 °C (de mediados de los 60 a cerca de 70 °F) sobre la península, valores altos para diciembre y suficientes para alimentar tormentas fuertes.<br><br>Segundo, energía para que el aire suba: aunque la nubosidad y la lluvia limitarán la inestabilidad en parte del sureste de Estados Unidos, sobre Florida el aire más cálido y húmedo permitirá una energía convectiva (MUCAPE) de hasta unos 1 500 julios por kilogramo. No es una cifra extrema, pero combinada con el tercer ingrediente basta.<br><br>Tercero, cizalladura: el viento cambiará de dirección y aumentará con la altura, con hodógrafas bajas amplias y curvas —la firma clásica de un ambiente donde las tormentas pueden rotar— y cizalladura efectiva de más de 40 nudos sobre la península. Cuando una tormenta crece en un ambiente así, su corriente ascendente puede empezar a girar. De ahí salen las supercélulas y, en los casos más intensos, los tornados."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/504eae1187fef20dd22e.jpg",
+        "caption": "Humedad, energía y cizalladura: los tres ingredientes que el SPC cita para el riesgo severo del domingo en Florida. Elaboración de Fenómenos Media con datos del SPC, 11 de diciembre de 2026.",
+        "captionHtml": "Humedad, energía y cizalladura: los tres ingredientes que el SPC cita para el riesgo severo del domingo en Florida. Elaboración de Fenómenos Media con datos del SPC, 11 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "La lluvia también cuenta",
+        "size": "md",
+        "html": "La lluvia también cuenta"
+      },
+      {
+        "type": "text",
+        "html": "Al riesgo severo se suma el agua. El Centro de Predicción del Tiempo (WPC) mantiene un riesgo Leve (2 de 4) de lluvia excesiva para el norte de Florida el domingo. Una línea de tormentas que avanza despacio o que repite aguaceros sobre la misma zona puede inundar calles y zonas bajas en poco tiempo, especialmente donde el suelo ya está saturado. El viento tumba árboles y tendidos; la lluvia repentina atrapa conductores. Son dos peligros distintos del mismo sistema y conviene prepararse para ambos."
+      },
+      {
+        "type": "heading",
+        "text": "Un frente, varios días: lo que viene después",
+        "size": "md",
+        "html": "Un frente, varios días: lo que viene después"
+      },
+      {
+        "type": "text",
+        "html": "El domingo no será el final de este episodio. El mismo frente dejará una segunda ronda el lunes 14 sobre Florida, con ráfagas dañinas y tornados posibles según la perspectiva de días 4 a 8 del SPC, y riesgo Leve de lluvia excesiva en el centro y norte de la península. Para el martes 15, el riesgo de lluvia excesiva se desplaza al sur de Florida y los Cayos, incluida el área de Miami, ya con tormentas severas improbables. Antes, el sábado 12, el episodio empezará en la costa alta de Texas y Luisiana, con riesgo Marginal. Es un solo sistema contando su historia estado por estado, y lo seguiremos día a día."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer (contexto general de seguridad)",
+        "size": "md",
+        "html": "Qué hacer (contexto general de seguridad)"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general de seguridad del Servicio Nacional de Meteorología (NWS): si el domingo se emite un aviso de tornado para su zona, refúgiese en una habitación interior sin ventanas, en el piso más bajo de un edificio sólido, lejos de puertas y cristales. Tenga a mano una forma de recibir avisos que lo despierte de noche, porque parte del riesgo será nocturno. Y ante calles inundadas, no intente cruzarlas en vehículo: la mayoría de las muertes por inundación repentina ocurren dentro de automóviles.<br><br>El SPC actualizará esta perspectiva en los próximos ciclos y el riesgo puede subir o bajar de nivel y desplazarse. Fenómenos Media seguirá cada actualización y publicará los avisos que se emitan el domingo. Síguenos en Facebook para las alertas en español y la explicación completa de este episodio."
+      }
+    ],
+    "createdAt": "2026-12-11T15:38:59.231Z",
+    "footerHtml": "<br>",
+    "footer": "",
+    "publishedAt": "2026-12-11T15:39:50.923Z",
+    "author": "Fenómenos Media",
+    "status": "published",
+    "tag": "Tiempo severo",
+    "tags": [
+      "Tiempo severo"
+    ],
+    "categories": [
+      "Clima y temporadas"
+    ],
+    "updatedAt": "2026-12-11T15:51:26.899Z",
+    "id": "G0akhoRbCKNPjMGtdMfS",
+    "slug": "florida-domingo-riesgo-leve-de-tormentas-severas-con-viento-danino-y-algunos-tornados-posibles"
+  },
+  {
     "title": "Maldivas declara desastre nacional por Kaani: el ciclón cruzará el archipiélago este viernes a unos 2° del ecuador",
     "titleHtml": "Maldivas declara desastre nacional por Kaani: el ciclón cruzará el archipiélago este viernes a unos 2° del ecuador",
     "tags": [],
