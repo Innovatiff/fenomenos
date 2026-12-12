@@ -256,6 +256,10 @@
 .riesgo__svg.es-detalle .riesgo__fina, .riesgo__svg.es-detalle .riesgo__fina-bordes { display: none; }
 .riesgo__divisiones path.tiene-fina { fill-opacity: 0; stroke-opacity: 0; }
 .riesgo__svg.es-cerca .riesgo__divisiones path.tiene-fina { fill-opacity: 1; stroke-opacity: 1; }
+/* Debajo de las zonas de Puerto Rico la isla va neutra: su color asomaba por la costa como una sombra (12 dic 2026). */
+.riesgo__svg.es-cerca .riesgo__divisiones path.tiene-fina[data-id="PRI-5260"] { fill: #f5f0e6 !important; }
+.riesgo__subdiv path[data-zona] { cursor: pointer; }
+.riesgo__subdiv path[data-zona].es-seleccionada { stroke: #10243a; stroke-width: 2.4; }
 .riesgo__fina-lineas { stroke: rgba(16, 36, 58, .28); stroke-width: .35; }
 /* Zoom a un estado de México: los vecinos se siguen viendo por municipios. */
 .riesgo__svg.es-detalle.vecinos-finos .riesgo__fina, .riesgo__svg.es-detalle.vecinos-finos .riesgo__fina-bordes { display: inline; }
