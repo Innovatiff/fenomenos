@@ -8,11 +8,15 @@ const DATA = {
     ['Panorámica: México, Centroamérica, Caribe y Atlántico', 'tropical'],
     ['México', 'mexico'], ['Caribe', 'caribe'],
     ['Atlántico tropical y Caribe oriental', 'atlantico-tropical']
-  ].map(([name, key]) => [name, [0,24,48,72].map(hour => ({
-    label: hour ? `${hour} horas` : 'Análisis actual',
-    surfaceKey: `${key}-${String(hour).padStart(3,'0')}`,
-    source: 'Fenómenos Media · Datos NOAA/NWS'
-  }))])),
+  ].map(([name, key]) => [name, [0,24,48,72].map(hour => hour ? ({
+    label: `${hour} horas · oficial NHC/TAFB`,
+    url: `https://www.nhc.noaa.gov/tafb_latest/atlsfc${hour}_latestBW.gif`,
+    extraUrl: ['mexico','tropical'].includes(key) ? `https://www.nhc.noaa.gov/tafb_latest/pacsfc${hour}_latestBW.gif` : null,
+    official: true, source: 'Pronóstico oficial · NOAA/NWS · NHC/TAFB',
+    description: 'Gráfico oficial del NHC/TAFB para el Caribe, golfo de México y Atlántico tropical occidental. Se muestra completo, con su encuadre original y sus fechas impresas. No usa GFS ni añade observaciones futuras. '+
+      (['mexico','tropical'].includes(key) ? 'Debajo se incluye el Pacífico oriental y la costa occidental de México. ' : '')+
+      'Se consulta automáticamente la última imagen disponible; comprueba siempre su hora de validez.'
+  }) : ({label: 'Análisis actual · diseño propio',surfaceKey: `${key}-000`,source: 'Fenómenos Media · Datos NOAA/NWS'}))])),
   "Análisis de superficie": {
     "Atlántico Norte": [
       {
@@ -187,6 +191,8 @@ async function showMap(){
   description.textContent = product.description || '';
   description.hidden = !product.description;
   const open = document.getElementById('analysis-open');
+  const secondary = document.getElementById('analysis-secondary');
+  secondary.replaceChildren();secondary.hidden=true;
   open.hidden=true; open.removeAttribute('href');
   canvas.querySelector('img')?.remove();
   status.hidden=false; status.textContent='Cargando mapa…'; canvas.setAttribute('aria-busy','true');
@@ -205,10 +211,9 @@ async function showMap(){
       description.textContent=(stale?'⚠ Último mapa disponible, desactualizado. ':'')+
         `Válido: ${date(item.valid_utc)} · Ciclo: ${date(item.cycle_utc)}. `+
         'Isobaras y sistemas según cobertura oficial. Las ondas tropicales se muestran cuando NOAA las identifica en este producto. '+
-        (item.forecast_hour?'Presión, viento a 10 m y temperatura a 2 m: modelo oficial NOAA/NCEP GFS. Puntos de rejilla pronosticados, no estaciones. Frentes: NOAA OPC.':
-          item.observations_status==='available'?'Observaciones recientes: consulta su hora en la imagen.':'Sin observaciones recientes disponibles.')+
+        (item.observations_status==='available'?'Observaciones recientes: consulta su hora en la imagen.':'Sin observaciones recientes disponibles.')+
         ' Actualización automática; comprobación del servicio cada 30 minutos.';
-      document.getElementById('analysis-source').textContent=item.forecast_hour?'Fenómenos Media · NOAA/NCEP GFS + NOAA/NWS OPC':'Fenómenos Media · NOAA/NWS OPC, NHC y WPC · AWC/NDBC';
+      document.getElementById('analysis-source').textContent='Fenómenos Media · NOAA/NWS OPC, NHC y WPC · AWC/NDBC';
       description.hidden=false;
       product={...product,url:base+item.image};
     } catch(error) {
@@ -220,6 +225,19 @@ async function showMap(){
   }
   if(token!==request)return;
   open.href=product.url;open.hidden=false;
+  const refreshUrl=url=>url+(url.includes('?')?'&':'?')+'t='+Math.floor(Date.now()/300000);
+  if(product.extraUrl){
+    secondary.hidden=false;
+    const heading=document.createElement('p');heading.className='analysis-caption';
+    const link=document.createElement('a');link.href=product.extraUrl;link.target='_blank';link.rel='noopener noreferrer';
+    link.textContent='Pacífico oriental y México occidental · abrir gráfico oficial ↗';heading.append(link);
+    const extra=new Image();extra.alt='Pronóstico oficial NHC/TAFB · Pacífico oriental y México occidental · '+product.label;
+    extra.style.width='100%';extra.style.height='auto';extra.style.display='block';
+    const error=document.createElement('p');error.className='analysis-caption';error.hidden=true;
+    error.textContent='El gráfico del Pacífico no está disponible. Usa el enlace a la fuente para comprobarlo.';
+    extra.onerror=()=>{extra.hidden=true;extra.style.display='none';error.hidden=false;};
+    secondary.append(heading,extra,error);extra.src=refreshUrl(product.extraUrl);
+  }
   const img = new Image(); img.alt=label; img.hidden=true;
   const timer=setTimeout(()=>finish(false),20000);
   let finished=false;
@@ -230,7 +248,7 @@ async function showMap(){
     else {img.remove();status.textContent='No se pudo cargar este mapa. Puedes abrirlo directamente en la fuente o seleccionar otro producto.';}
   }
   img.onload=()=>finish(true);img.onerror=()=>finish(false);
-  canvas.append(img);img.src=product.url;
+  canvas.append(img);img.src=product.official?refreshUrl(product.url):product.url;
 }
 function renderProducts(){
   fillSelect(products,DATA[category][region].map(p=>p.label),selected);showMap();
@@ -249,6 +267,6 @@ categories.addEventListener('change',()=>{
 regions.addEventListener('change',()=>{region=Object.keys(DATA[category])[Number(regions.value)];selected=0;renderProducts();});
 products.addEventListener('change',()=>{selected=Number(products.value);showMap();});
 renderRegions();
-setInterval(()=>{if(!document.hidden && DATA[category][region][selected].surfaceKey)showMap();},300000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden && DATA[category][region][selected].surfaceKey)showMap();});
+setInterval(()=>{if(!document.hidden && (DATA[category][region][selected].surfaceKey || DATA[category][region][selected].official))showMap();},300000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden && (DATA[category][region][selected].surfaceKey || DATA[category][region][selected].official))showMap();});
 })();

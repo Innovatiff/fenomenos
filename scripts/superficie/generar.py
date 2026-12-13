@@ -228,6 +228,9 @@ def basemap(ax):
     cartopy.config['data_dir'] = str(ROOT / '.cache' / 'cartopy')
     ax.add_feature(cf.BORDERS.with_scale('50m'), edgecolor='#6d8594', linewidth=.65,
                    linestyle='-', zorder=2)
+    cartopy.config['data_dir'] = str(ROOT / '.cache' / 'cartopy')
+    ax.add_feature(cf.BORDERS.with_scale('50m'), edgecolor='#6d8594', linewidth=.65,
+                   linestyle='-', zorder=2)
     ax.set_facecolor(SEA)
     grid = ax.gridlines(draw_labels=True, xlocs=np.arange(-180, 181, 10),
                        ylocs=np.arange(0, 91, 10), color="#a1b3be", alpha=.5, linewidth=.45,
@@ -237,7 +240,7 @@ def basemap(ax):
     ax.spines["geo"].set_edgecolor("#b7c7cf")
 
 
-def render(layers, valid, output: Path, region: str, historical=False, observations=None, forecast_hour=0, cycle=None, model=None):
+def render(layers, valid, output: Path, region: str, historical=False, observations=None, forecast_hour=0, cycle=None):
     if forecast_hour and observations:
         raise ValueError('No se mezclan observaciones actuales con un pronóstico futuro')
     plt.rcParams.update({"font.family": "DejaVu Sans", "savefig.facecolor": "white"})
@@ -248,21 +251,15 @@ def render(layers, valid, output: Path, region: str, historical=False, observati
     ax.set_extent(extent, crs=GEO)
     basemap(ax)
     fig.canvas.draw()  # Freeze map dimensions before placing screen-sized front symbols.
-    isobars = ET.Element('Layer') if model is not None else layers['Isobars']
-    if model is not None:
-        contours = ax.contour(model['lon'], model['lat'], model['pressure'],
-                              levels=np.arange(880,1102,2), transform=GEO,
-                              colors=ISO, linewidths=.7, zorder=3)
-        ax.clabel(contours, inline=True, fontsize=7.6, fmt='%d')
-    for line in isobars.iter("Line"):
+    for line in layers["Isobars"].iter("Line"):
         xy = projected(ax, line)
         if len(xy):
             ax.plot(*xy.T, color=ISO, lw=.7, alpha=.85, zorder=3)
-    center_labels = {id(t) for c in isobars.iter('DECollection')
+    center_labels = {id(t) for c in layers['Isobars'].iter('DECollection')
                      if c.get('collectionName') == 'ContourMinmax' for t in c.iter('Text')}
     # Regional crops need a label even when NOAA placed its label outside the crop.
     # Values remain attached to their exact official contour, never interpolated.
-    for contour in isobars.iter('DECollection'):
+    for contour in layers['Isobars'].iter('DECollection'):
         if contour.get('collectionName') != 'ContourLine':
             continue
         texts = list(contour.iter('Text'))
@@ -281,7 +278,7 @@ def render(layers, valid, output: Path, region: str, historical=False, observati
             ax.text(*points[len(points)//2], label, color='#87652d', fontsize=7.6,
                     ha='center', va='center', zorder=4, clip_on=True,
                     path_effects=[pe.withStroke(linewidth=3, foreground=SEA)])
-    for text in isobars.iter("Text"):
+    for text in layers["Isobars"].iter("Text"):
         if id(text) in center_labels:
             continue
         points = coordinates(text)
@@ -306,14 +303,14 @@ def render(layers, valid, output: Path, region: str, historical=False, observati
                             clip_on=True, path_effects=[pe.withStroke(linewidth=3, foreground=SEA)])
     # Pressure texts belong to explicit labeled-symbol collections, not to nearby guesses.
     consumed = set()
-    for collection in ([] if model is not None else itertools.chain(features.iter('DECollection'), isobars.iter('DECollection'))):
+    for collection in itertools.chain(features.iter('DECollection'), layers['Isobars'].iter('DECollection')):
         symbol = collection.find(".//Symbol")
         if symbol is None:
             continue
         pressure = collection.findtext(".//textLine", "")
         draw_center(ax, symbol, pressure)
         consumed.add(id(symbol))
-    for symbol in ([] if model is not None else itertools.chain(features.iter('Symbol'), isobars.iter('Symbol'))):
+    for symbol in itertools.chain(features.iter('Symbol'), layers['Isobars'].iter('Symbol')):
         if id(symbol) not in consumed:
             draw_center(ax, symbol, "")
     # Standalone pressure labels retain NOAA coordinates; no inferred association.
@@ -329,15 +326,11 @@ def render(layers, valid, output: Path, region: str, historical=False, observati
             ax.text(*points[0], translated, transform=GEO, fontsize=8, weight='bold',
                     color='#a34c30', ha='center', zorder=9, clip_on=True,
                     path_effects=[pe.withStroke(linewidth=3, foreground=SEA)])
-        if model is None and label.isdigit() and len(points) == 1 and in_view(points[0], extent, 1):
+        if label.isdigit() and len(points) == 1 and in_view(points[0], extent, 1):
             ax.text(*points[0], label, transform=GEO, fontsize=9, color=INK, ha="center",
                     zorder=9, clip_on=True, path_effects=[pe.withStroke(linewidth=3, foreground=SEA)])
     plotted = draw_observations(ax, observations or [])
-    if model is not None:
-        from modelo import samples
-        draw_observations(ax, samples(model, extent))
-        obs_label = f"GFS 0.25° · Ciclo: {cycle:%d/%m/%Y %H:%M} UTC · Puntos de rejilla pronosticados, no estaciones"
-    elif plotted:
+    if plotted:
         times = [datetime.fromisoformat(row['time']) for row in plotted]
         obs_label = f"Observaciones AWC/NDBC: {min(times):%d/%m %H:%M}–{max(times):%d/%m %H:%M} UTC · {len(plotted)} estaciones/boyas"
     elif forecast_hour:
@@ -345,7 +338,7 @@ def render(layers, valid, output: Path, region: str, historical=False, observati
     else:
         obs_label = 'Sin observaciones recientes disponibles en este encuadre'
     fig.text(.035, .878, obs_label, fontsize=8, color=INK)
-    fig.text(.965, .878, 'T a 2 m (°C) · presión nivel del mar (hPa) · viento a 10 m (kt)' if model is not None else ('Elementos disponibles en el pronóstico oficial NOAA · OPC' if forecast_hour else '°C arriba izq. · hPa completos arriba der. · barbas en kt · ID debajo'), fontsize=8, color=INK, ha='right')
+    fig.text(.965, .878, 'Elementos disponibles en el pronóstico oficial NOAA · OPC' if forecast_hour else '°C arriba izq. · hPa completos arriba der. · barbas en kt · ID debajo', fontsize=8, color=INK, ha='right')
     title = REGION_NAMES[region]
     fig.patches.append(plt.Rectangle((0, .9), 1, .1, transform=fig.transFigure, color=NAVY, zorder=20))
     fig.text(.035, .966, "FENÓMENOS MEDIA", color=GOLD, fontsize=15, weight="bold", zorder=21)
@@ -358,10 +351,10 @@ def render(layers, valid, output: Path, region: str, historical=False, observati
     for x, label, kind in [(0, "Frío", "COLD_FRONT"), (.10, "Cálido", "WARM_FRONT"), (.22, "Ocluido", "OCCLUDED_FRONT"), (.35, "Estacionario", "STATIONARY_FRONT"), (.52, "Vaguada", "TROF"), (.65, 'ZCIT', 'ZZZ_LINE'), (.75, 'Monzónica', 'DOUBLE_LINE'), (.89, 'Onda', 'TROPICAL_TROF')]:
         draw_front(legend, np.array([[x, .5], [x+.04, .5]]), kind, scale=.7)
         legend.text(x+.05, .5, label, fontsize=10, color=INK, va="center")
-    fig.text(.035, .045, "Isobaras GFS cada 2 hPa · Frentes y ejes tropicales: OPC" if model is not None else "Isobaras en hPa  ·  A: alta presión  ·  B: baja presión", color=INK, fontsize=10)
+    fig.text(.035, .045, "Isobaras en hPa  ·  A: alta presión  ·  B: baja presión", color=INK, fontsize=10)
     fig.text(.965, .045, "CARTOGRAFÍA Y DISEÑO · FENÓMENOS MEDIA", color=INK, fontsize=9, ha="right", weight="bold")
-    fig.text(.035, .022, ("Fuentes: NOAA/NCEP · GFS (NOMADS) + NOAA/NWS · OPC" if model is not None else "Fuente: NOAA/NWS · OPC" + ("" if forecast_hour else ", WPC y NHC")) + "  |  Cartografía: Natural Earth", color="#657e90", fontsize=8)
-    fig.text(.965, .022, "ARCHIVO HISTÓRICO" if historical else ("Visualización automatizada · campos del modelo y frentes oficiales" if model is not None else "Representación automatizada del producto oficial"), color="#657e90", fontsize=8, ha="right")
+    fig.text(.035, .022, "Fuente: NOAA/NWS · OPC" + ("" if forecast_hour else ", WPC y NHC") + "  |  Base geográfica: Natural Earth", color="#657e90", fontsize=8)
+    fig.text(.965, .022, "ARCHIVO HISTÓRICO" if historical else "Representación automatizada del producto oficial", color="#657e90", fontsize=8, ha="right")
     temp = output.with_suffix(".tmp.png")
     fig.savefig(temp, dpi=150)
     plt.close(fig)

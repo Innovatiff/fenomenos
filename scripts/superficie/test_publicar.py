@@ -18,9 +18,8 @@ class PublicationTests(unittest.TestCase):
                          'Atlantic_HS_Surface.20261214.0000.F048.xml',
                          'Atlantic_HS_Surface.20261212.1200.F072.xml'])
         found = catalog(html, now)
-        self.assertEqual(set(found), {0,72})
+        self.assertEqual(set(found), {0})
         self.assertEqual(found[0][0].hour, 6)
-        self.assertEqual(found[72][0].day, 12)
 
     def test_forecast_requires_dated_cycle_not_legacy_template_date(self):
         raw = fixture(time='2011-01-01T00:00:00Z', hour='f024').replace(b'(F000)', b'(F024)')

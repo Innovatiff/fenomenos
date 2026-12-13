@@ -1,4 +1,4 @@
-"""Build an atomic manifest of four regions x four official surface products."""
+"""Build the four current analyses; forecasts use original official NHC charts."""
 import argparse
 from datetime import datetime, timedelta, timezone
 import hashlib
@@ -9,10 +9,9 @@ import shutil
 import tempfile
 from generar import parse, check_age, render, EXTENTS, TROPICAL_TYPES, FRONT_TYPES
 from observaciones import download, fetch
-from modelo import fetch as fetch_model
 
 BASE = 'https://ftp.opc.ncep.noaa.gov/pgen/'
-HOURS = (0, 24, 48, 72)
+HOURS = (0,)
 VERSION = 'surface-v3'
 
 
@@ -48,7 +47,7 @@ def build(output):
     path = output/'index.json'
     previous = json.loads(path.read_text()) if path.exists() else {}
     previous_products = previous.get('products', {})
-    products = dict(previous_products)
+    products = {k: v for k, v in previous_products.items() if v.get('forecast_hour') in HOURS}
     errors = []
     observations = None
     if 0 in sources:
@@ -69,10 +68,8 @@ def build(output):
                 if hour == 0:
                     check_age(valid, now)
                 rows = (observations or []) if hour == 0 else []
-                model = fetch_model(cycle, valid, hour) if hour else None
                 renderer = Path(__file__).with_name('generar.py').read_bytes()
-                renderer += Path(__file__).with_name('modelo.py').read_bytes()
-                input_hash = hashlib.sha256(raw+json.dumps(rows, sort_keys=True).encode()+VERSION.encode()+renderer+(model['sha256'].encode() if model else b'')).hexdigest()
+                input_hash = hashlib.sha256(raw+json.dumps(rows, sort_keys=True).encode()+VERSION.encode()+renderer).hexdigest()
                 for region in EXTENTS:
                     key = f'{region}-{hour:03d}'
                     old = previous_products.get(key, {})
@@ -82,15 +79,12 @@ def build(output):
                         continue
                     image = f'{key}-{input_hash[:16]}.png'
                     plotted = render(layers, valid, staging/image, region,
-                                     observations=rows, forecast_hour=hour, cycle=cycle, model=model)
+                                     observations=rows, forecast_hour=hour, cycle=cycle)
                     shutil.copyfile(staging/image, output/image)
                     products[key] = {
                         'region': region, 'forecast_hour': hour, 'image': image,
                         'cycle_utc': cycle.isoformat(), 'valid_utc': valid.isoformat(),
                         'generated_utc': now.isoformat(), 'source_url': BASE+filename,
-                        'model_source_url': model['source_url'] if model else None,
-                        'model': 'NOAA/NCEP GFS 0.25°' if model else None,
-                        'model_grid_points': int(model['pressure'].size) if model else 0,
                         'expires_utc': min(cycle+timedelta(hours=36), valid).isoformat() if hour else (valid+timedelta(hours=12)).isoformat(),
                         'input_sha256': input_hash, 'observation_count': len(plotted),
                         'observations_status': 'not_applicable' if hour else ('available' if plotted else 'unavailable'),
