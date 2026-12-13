@@ -11,10 +11,19 @@ entre plazos; la página y las imágenes indican ciclo y validez. Los pronóstic
 fechan a partir del nombre del archivo oficial fechado, porque ciertos archivos
 PGEN conservan fechas internas de plantillas antiguas.
 
-Se conserva la geometría oficial: isobaras, frentes, vaguadas, ZCIT y vaguada
+En el análisis se conserva la geometría oficial: isobaras, frentes, vaguadas, ZCIT y vaguada
 monzónica donde la fuente los incluya. TROPICAL_TROF identifica una onda tropical;
 no se convierten vaguadas ordinarias en ondas ni se extrapolan sistemas ausentes.
 Los pronósticos OPC pueden tener menos elementos tropicales que el análisis.
+Por eso, las isobaras pronosticadas se calculan del campo de presión al nivel del
+mar del GFS oficial de NOAA/NCEP a 0.25°, para TODA la región (intervalo 2 hPa).
+Se descargan también temperatura a 2 m y componentes del viento a 10 m desde
+NOMADS. Se verifican en el GRIB las fechas de ciclo y validez, unidades, niveles,
+coincidencia de rejillas, integridad y cobertura hasta el ecuador. Los valores
+puntuales del pronóstico son muestras de la rejilla, no estaciones futuras.
+Los frentes y ejes tropicales siguen siendo los de OPC para la misma hora; no
+se superponen sus isobaras ni sus centros de presión al campo distinto de GFS.
+Si GFS falta o no supera la validación no se publica un nuevo mapa incompleto.
 Las etiquetas regionales de presión proceden de su propia curva oficial.
 
 El análisis incorpora observaciones AWC/NDBC de hasta dos horas de antigüedad,
@@ -28,4 +37,6 @@ su ciclo. Errores y tipos de líneas omitidos quedan registrados en index.json.
 Ejecutar: `pip install -r scripts/superficie/requirements.txt`, después
 `python scripts/superficie/publicar.py --output /ruta/de/datos`.
 Pruebas: `python -m unittest discover -s scripts/superficie -v`.
-Fuentes: https://ftp.opc.ncep.noaa.gov/pgen/ y APIs públicas AWC y NDBC.
+Fuentes: https://ftp.opc.ncep.noaa.gov/pgen/,
+https://nomads.ncep.noaa.gov/, https://aviationweather.gov/data/api/
+y https://www.ndbc.noaa.gov/data/latest_obs/latest_obs.txt.

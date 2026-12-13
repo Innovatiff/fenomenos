@@ -205,9 +205,10 @@ async function showMap(){
       description.textContent=(stale?'⚠ Último mapa disponible, desactualizado. ':'')+
         `Válido: ${date(item.valid_utc)} · Ciclo: ${date(item.cycle_utc)}. `+
         'Isobaras y sistemas según cobertura oficial. Las ondas tropicales se muestran cuando NOAA las identifica en este producto. '+
-        (item.forecast_hour?'Pronóstico: no incluye observaciones actuales.':
+        (item.forecast_hour?'Presión, viento a 10 m y temperatura a 2 m: modelo oficial NOAA/NCEP GFS. Puntos de rejilla pronosticados, no estaciones. Frentes: NOAA OPC.':
           item.observations_status==='available'?'Observaciones recientes: consulta su hora en la imagen.':'Sin observaciones recientes disponibles.')+
         ' Actualización automática; comprobación del servicio cada 30 minutos.';
+      document.getElementById('analysis-source').textContent=item.forecast_hour?'Fenómenos Media · NOAA/NCEP GFS + NOAA/NWS OPC':'Fenómenos Media · NOAA/NWS OPC, NHC y WPC · AWC/NDBC';
       description.hidden=false;
       product={...product,url:base+item.image};
     } catch(error) {
