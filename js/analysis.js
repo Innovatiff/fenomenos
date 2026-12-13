@@ -4,6 +4,15 @@
  */
 (()=>{
 const DATA = {
+  "Superficie · Fenómenos Media": Object.fromEntries([
+    ['Panorámica: México, Centroamérica, Caribe y Atlántico', 'tropical'],
+    ['México', 'mexico'], ['Caribe', 'caribe'],
+    ['Atlántico tropical y Caribe oriental', 'atlantico-tropical']
+  ].map(([name, key]) => [name, [0,24,48,72].map(hour => ({
+    label: hour ? `${hour} horas` : 'Análisis actual',
+    surfaceKey: `${key}-${String(hour).padStart(3,'0')}`,
+    source: 'Fenómenos Media · Datos NOAA/NWS'
+  }))])),
   "Análisis de superficie": {
     "Atlántico Norte": [
       {
@@ -168,17 +177,48 @@ function fillSelect(container, labels, active) {
     return option;
   }));
 }
-function showMap(){
-  const product = DATA[category][region][selected], token = ++request;
+async function showMap(){
+  let product = DATA[category][region][selected];
+  const token = ++request;
   const label = `${category} · ${region} · ${product.label}`;
   document.getElementById('analysis-label').textContent=label;
   document.getElementById('analysis-source').textContent=product.source;
   const description = document.getElementById('analysis-description');
   description.textContent = product.description || '';
   description.hidden = !product.description;
-  document.getElementById('analysis-open').href=product.url;
+  const open = document.getElementById('analysis-open');
+  open.hidden=true; open.removeAttribute('href');
   canvas.querySelector('img')?.remove();
   status.hidden=false; status.textContent='Cargando mapa…'; canvas.setAttribute('aria-busy','true');
+  if(product.surfaceKey){
+    try {
+      const base='https://raw.githubusercontent.com/Innovatiff/fenomenos/superficie-datos/';
+      const response=await fetch(base+'index.json?t='+Math.floor(Date.now()/60000), {cache:'no-store', signal:AbortSignal.timeout(15000)});
+      if(!response.ok)throw new Error('Datos no disponibles');
+      const manifest=await response.json();
+      if(token!==request)return;
+      const item=manifest.products?.[product.surfaceKey];
+      if(manifest.schema_version!==1 || !item || !/^(tropical|mexico|caribe|atlantico-tropical)-(000|024|048|072)-[a-f0-9]{16}\.png$/.test(item.image)
+          || ![item.valid_utc,item.cycle_utc,item.expires_utc].every(d=>Number.isFinite(Date.parse(d))))throw new Error('Mapa no disponible');
+      const date=d=>new Intl.DateTimeFormat('es', {dateStyle:'medium',timeStyle:'short',timeZone:'UTC'}).format(new Date(d))+' UTC';
+      const stale=Date.parse(item.expires_utc)<=Date.now();
+      description.textContent=(stale?'⚠ Último mapa disponible, desactualizado. ':'')+
+        `Válido: ${date(item.valid_utc)} · Ciclo: ${date(item.cycle_utc)}. `+
+        'Isobaras y sistemas según cobertura oficial. Las ondas tropicales se muestran cuando NOAA las identifica en este producto. '+
+        (item.forecast_hour?'Pronóstico: no incluye observaciones actuales.':
+          item.observations_status==='available'?'Observaciones recientes: consulta su hora en la imagen.':'Sin observaciones recientes disponibles.')+
+        ' Actualización automática; comprobación del servicio cada 30 minutos.';
+      description.hidden=false;
+      product={...product,url:base+item.image};
+    } catch(error) {
+      if(token!==request)return;
+      canvas.setAttribute('aria-busy','false');
+      status.textContent='No se pudo consultar el mapa actualizado. Intenta nuevamente o selecciona otro producto.';
+      return;
+    }
+  }
+  if(token!==request)return;
+  open.href=product.url;open.hidden=false;
   const img = new Image(); img.alt=label; img.hidden=true;
   const timer=setTimeout(()=>finish(false),20000);
   let finished=false;
@@ -208,4 +248,6 @@ categories.addEventListener('change',()=>{
 regions.addEventListener('change',()=>{region=Object.keys(DATA[category])[Number(regions.value)];selected=0;renderProducts();});
 products.addEventListener('change',()=>{selected=Number(products.value);showMap();});
 renderRegions();
+setInterval(()=>{if(!document.hidden && DATA[category][region][selected].surfaceKey)showMap();},300000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden && DATA[category][region][selected].surfaceKey)showMap();});
 })();
