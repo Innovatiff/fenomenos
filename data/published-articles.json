@@ -1,5 +1,656 @@
 [
   {
+    "title": "Florida esta tarde: vigilancia de tornado hasta las 7 y el riesgo de inundación se expandió",
+    "titleHtml": "Florida esta tarde: vigilancia de tornado hasta las 7 y el riesgo de inundación se expandió",
+    "tags": [],
+    "categories": [
+      "Tormentas severas"
+    ],
+    "tag": "",
+    "excerpt": "Florida, EE. UU.: Vigilancia de Tornado 727 hasta las 7 p. m. EST y Moderado expandido por inundación, con 8 a 10+ pulgadas locales.",
+    "excerptHtml": "Florida, EE. UU.: Vigilancia de Tornado 727 hasta las 7 p. m. EST y Moderado expandido por inundación, con 8 a 10+ pulgadas locales.",
+    "cover": "/img/articulos/b364fd59861b48be4373.jpg",
+    "footer": "Tornados e inundación esta tarde en Florida, Estados Unidos. Fuente: SPC y WPC, 14 de diciembre de 2026; gráfico Fenómenos Media.",
+    "footerHtml": "Tornados e inundación esta tarde en Florida, Estados Unidos. Fuente: SPC y WPC, 14 de diciembre de 2026; gráfico Fenómenos Media.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "SPC: Vigilancia de Tornado 727, 14 de diciembre de 2026, 12:25 p. m. a 7:00 p. m. EST; discusión mesoescalar 2543, 1:40 p. m. EST.",
+      "WPC: discusión de lluvia excesiva Día 1, actualización del 14 de diciembre de 2026, 11:03 a. m. EST.",
+      "Contexto general de seguridad: recomendaciones estándar del NWS ante tornados e inundación repentina."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Actualización del lunes en la tarde: el día de doble amenaza en Florida, Estados Unidos, se intensificó. Hay una nueva Vigilancia de Tornado para el centro de la península hasta las 7:00 de la noche, y el riesgo Moderado de inundación por lluvia excesiva se expandió a toda la península, con totales locales de 8 a más de 10 pulgadas."
+      },
+      {
+        "type": "heading",
+        "text": "La nueva vigilancia: Tornado 727 hasta las 7:00 p. m.",
+        "size": "md",
+        "html": "<b>La nueva vigilancia: Tornado 727 hasta las 7:00 p. m.</b>"
+      },
+      {
+        "type": "text",
+        "html": "El Centro de Predicción de Tormentas (SPC) emitió la Vigilancia de Tornado número 727 para el centro de Florida, vigente este lunes desde las 12:25 del mediodía hasta las 7:00 de la noche, hora del este (EST). Cubre, entre otros, los condados de Hillsborough, Pinellas, Pasco, Hernando, Citrus, Polk, Orange, Osceola, Seminole, Lake, Sumter, Manatee, Hardee, Brevard y Volusia: en lenguaje claro, Tampa Bay, Orlando, Lakeland y la Costa Espacial.<br><br>Las amenazas principales, según el SPC, son un par de tornados posibles y ráfagas de viento dañinas dispersas de hasta 70 mph. Las tormentas se moverán gradualmente hacia el sur y el sureste de la península durante la tarde y la noche, apoyadas por una cizalladura vertical fuerte, el cambio del viento con la altura que ayuda a que las tormentas se organicen y roten.<br><br>Una vigilancia no es un aviso: significa que las condiciones son favorables y que hay que estar listo. Si se emite un aviso de tornado para tu zona, la acción es inmediata: cuarto interior, sin ventanas, en el nivel más bajo posible."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/791663ca495d7d973af4.jpg",
+        "caption": "Vigilancia de Tornado 727 en el centro de Florida hasta las 7:00 p. m. EST, con un par de tornados posibles y ráfagas de hasta 70 mph. Fuente: SPC, 14 de diciembre de 2026; diagrama Fenómenos Media.",
+        "captionHtml": "<b>Vigilancia de Tornado 727 en el centro de Florida hasta las 7:00 p. m. EST, con un par de tornados posibles y ráfagas de hasta 70 mph. Fuente: SPC, 14 de diciembre de 2026; diagrama Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Lo que el SPC ve en el radar: supercélulas hacia el sur",
+        "size": "md",
+        "html": "<b>Lo que el SPC ve en el radar: supercélulas hacia el sur</b>"
+      },
+      {
+        "type": "text",
+        "html": "En su discusión mesoescalar 2543, emitida a la 1:40 de la tarde EST y válida hasta las 3:45 de la tarde, el SPC confirmó que la amenaza severa de la Vigilancia 727 continúa. Hubo un reporte de nube embudo al norte de Tampa Bay, y el ambiente hacia el sur se mantiene favorable para supercélulas, las tormentas rotantes capaces de producir los tornados más robustos.<br><br>El SPC estima el tornado máximo probable entre 100 y 125 mph y la ráfaga máxima probable entre 55 y 70 mph. Esos números no son una promesa de que ocurrirá un tornado así, sino el techo razonable del ambiente: si una supercélula se organiza en el lugar equivocado, puede producir un tornado fuerte.<br><br>Al norte de un límite de salida de aire frío dejado por las tormentas previas, las temperaturas más frescas limitan la energía cerca de la superficie y hacen más incierta la duración de la amenaza. Hacia el sur, en cambio, el aire cálido y húmedo sigue alimentando tormentas con capacidad de rotar."
+      },
+      {
+        "type": "heading",
+        "text": "La subida que importa: Moderado expandido a toda la península",
+        "size": "md",
+        "html": "<b>La subida que importa: Moderado expandido a toda la península</b>"
+      },
+      {
+        "type": "text",
+        "html": "Mientras el SPC vigila el viento, el Centro de Predicción del Tiempo (WPC) subió y expandió el riesgo de agua. En su actualización de las 11:03 de la mañana EST, el WPC extendió el riesgo Moderado, nivel 3 de 4, de lluvia excesiva a toda la península de Florida, incluyendo Cabo Cañaveral y parte de la Costa Espacial, que antes quedaban fuera.<br><br>Además, añadió una zona de mayor riesgo dentro del Moderado: 55 % de probabilidad de superar la guía de inundación repentina en la Nature Coast y justo al norte del área metropolitana de Tampa Bay. Cuando el WPC dibuja una zona así, está señalando dónde la inundación repentina deja de ser posible para volverse probable.<br><br>Los totales también subieron respecto a la mañana: ahora se esperan 8 pulgadas o más en puntos del área, con máximos locales por encima de 10 pulgadas al norte de Tampa Bay, y tasas de lluvia de 1 a 2 pulgadas por hora hasta cerca de las 7:00 de la noche. Hacia Orlando y la Costa Espacial, unas 5 pulgadas son posibles. Para dimensionarlo, 10 pulgadas son unos 254 milímetros de agua en un día sobre suelos y drenajes que ya vienen cargados."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/2d713c0a4c9ad91bdcf7.jpg",
+        "caption": "El WPC expandió el riesgo Moderado (3 de 4) de lluvia excesiva a toda la península de Florida, con 8 a 10+ pulgadas locales. Fuente: WPC, 14 de diciembre de 2026; diagrama Fenómenos Media.",
+        "captionHtml": "<b>El WPC expandió el riesgo Moderado (3 de 4) de lluvia excesiva a toda la península de Florida, con 8 a 10+ pulgadas locales. Fuente: WPC, 14 de diciembre de 2026; diagrama Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué llueve tanto: tormentas que pasan una tras otra",
+        "size": "md",
+        "html": "<b>Por qué llueve tanto: tormentas que pasan una tras otra</b>"
+      },
+      {
+        "type": "text",
+        "html": "El mecanismo tiene nombre: entrenamiento. Las tormentas se forman y se desplazan siguiendo casi la misma ruta, una detrás de otra, como vagones sobre la misma vía. Cada tormenta por sí sola deja una pulgada o dos; el problema es la repetición sobre el mismo barrio, la misma carretera y la misma cuenca durante horas.<br><br>A eso se suma una atmósfera cargada de humedad desde el golfo de México y un frente que avanza despacio. Con tasas de 1 a 2 pulgadas por hora, el agua llega más rápido de lo que los drenajes urbanos pueden evacuarla, y las calles bajas y pasos subterráneos se inundan primero."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer esta tarde y noche",
+        "size": "md",
+        "html": "<b>Qué hacer esta tarde y noche</b>"
+      },
+      {
+        "type": "text",
+        "html": "Con vigilancia de tornado e inundación al mismo tiempo, las dos reglas conviven: si hay aviso de tornado, busca refugio interior lejos de ventanas; y nunca cruces en auto una calle inundada, porque el agua puede ser más profunda y rápida de lo que parece y la mayoría de las muertes por inundación ocurren en vehículos.<br><br>Mantén el teléfono cargado y con las alertas activadas, porque los avisos de tornado e inundación repentina se emiten por zonas pequeñas y con poco tiempo de anticipación. Si vives en una zona que se inunda con facilidad, ten listo moverte a un lugar más alto sin esperar a que el agua llegue a la puerta."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que sigue el martes",
+        "size": "md",
+        "html": "<b>Lo que sigue el martes</b>"
+      },
+      {
+        "type": "text",
+        "html": "El frente seguirá avanzando hacia el sur. Para el martes, el WPC mantiene un riesgo Leve, nivel 2 de 4, de lluvia excesiva en el centro y el sur de Florida, y el SPC dibuja un riesgo Marginal, nivel 1 de 5, de tormentas severas en el sur de la península, incluyendo Miami, West Palm Beach, Fort Myers y Naples. Es decir, el lunes es el día fuerte, pero el martes no será un día limpio.<br><br>Fenómenos Media seguirá actualizando esta cobertura. Sigue la página de Facebook de Fenómenos Media para los avisos y actualizaciones en tiempo real."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "SPC: Vigilancia de Tornado 727, 14 de diciembre de 2026, 12:25 p. m. a 7:00 p. m. EST; discusión mesoescalar 2543, 1:40 p. m. EST.",
+          "WPC: discusión de lluvia excesiva Día 1, actualización del 14 de diciembre de 2026, 11:03 a. m. EST.",
+          "Contexto general de seguridad: recomendaciones estándar del NWS ante tornados e inundación repentina."
+        ],
+        "itemsHtml": [
+          "SPC: Vigilancia de Tornado 727, 14 de diciembre de 2026, 12:25 p. m. a 7:00 p. m. EST; discusión mesoescalar 2543, 1:40 p. m. EST.",
+          "WPC: discusión de lluvia excesiva Día 1, actualización del 14 de diciembre de 2026, 11:03 a. m. EST.",
+          "Contexto general de seguridad: recomendaciones estándar del NWS ante tornados e inundación repentina."
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-14T20:27:49.571Z",
+    "publishedAt": "2026-12-14T20:27:49.571Z",
+    "updatedAt": "2026-12-14T20:27:49.571Z",
+    "id": "VaZgIop1L0JOAM2vPW9Q",
+    "slug": "florida-esta-tarde-vigilancia-de-tornado-hasta-las-7-y-el-riesgo-de-inundacion-se-expandio"
+  },
+  {
+    "title": "Bertrand se acerca a Rodrigues: aviso de ciclón clase I y ráfagas de 100 km/h el martes",
+    "titleHtml": "Bertrand se acerca a Rodrigues: aviso de ciclón clase I y ráfagas de 100 km/h el martes",
+    "tags": [],
+    "categories": [
+      "Huracanes"
+    ],
+    "tag": "",
+    "excerpt": "Bertrand, a 475 km de Rodrigues con aviso clase I: ráfagas de 100 km/h el martes y oleaje de 4 a 5 metros, según Mauricio y La Reunión.",
+    "excerptHtml": "Bertrand, a 475 km de Rodrigues con aviso clase I: ráfagas de 100 km/h el martes y oleaje de 4 a 5 metros, según Mauricio y La Reunión.",
+    "cover": "/img/articulos/68892714e56223a1fb41.jpg",
+    "footer": "Bertrand se acerca a Rodrigues, bajo aviso de ciclón clase I. Fuente: Servicios Meteorológicos de Mauricio, 14 de diciembre de 2026; gráfico Fenómenos Media.",
+    "footerHtml": "Bertrand se acerca a Rodrigues, bajo aviso de ciclón clase I. Fuente: Servicios Meteorológicos de Mauricio, 14 de diciembre de 2026; gráfico Fenómenos Media.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Servicios Meteorológicos de Mauricio: boletines de ciclón para Rodrigues del 14 de diciembre de 2026 (4:30 a. m., 4:00 p. m. y 10:00 p. m. hora local).",
+      "RSMC La Reunión (Météo-France): boletín de pronóstico WTIO30 FMEE del 14 de diciembre de 2026, 12:00 UTC.",
+      "Contexto del récord de Bertrand: cobertura previa de Fenómenos Media, diciembre de 2026."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "El ciclón tropical intenso Bertrand ya no es solo una curiosidad del Índico sur: es una amenaza cercana para una isla habitada. Este lunes, Rodrigues, en Mauricio, amaneció bajo aviso de ciclón clase I, y en la noche el centro del sistema quedó a 475 kilómetros al este-noreste de la isla."
+      },
+      {
+        "type": "heading",
+        "text": "Dónde está Bertrand esta noche",
+        "size": "md",
+        "html": "<b>Dónde está Bertrand esta noche</b>"
+      },
+      {
+        "type": "text",
+        "html": "Según los Servicios Meteorológicos de Mauricio, a las 10:00 de la noche de este lunes 14 de diciembre, hora local, Bertrand estaba centrado en 18,1 grados sur y 67,5 grados este, a 475 kilómetros al este-noreste de Rodrigues y a 1.060 kilómetros al este de la isla principal de Mauricio. Su presión central estimada era de 963 hectopascales y se movía en general hacia el sur a 15 kilómetros por hora.<br><br>El dato que más importa no es la distancia, sino la advertencia que la acompaña: Mauricio mantiene el aviso de ciclón clase I en Rodrigues y advierte que una ligera inflexión de la trayectoria hacia el oeste podría acercar el centro a la isla y producir condiciones ciclónicas durante el día del martes. En otras palabras, el pronóstico central pasa al este, pero el margen de error apunta hacia Rodrigues.<br><br>Horas antes, a las 4:00 de la tarde, el centro estaba a 515 kilómetros al noreste de la isla. En seis horas, Bertrand recortó unos 40 kilómetros de distancia. No es una aproximación directa, pero sí una tendencia que obliga a tomar el martes en serio."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/06d7eb555870ab9ae8b4.jpg",
+        "caption": "Bertrand a 475 km al este-noreste de Rodrigues este lunes en la noche, con aviso de ciclón clase I en vigor. Fuente: Servicios Meteorológicos de Mauricio, 14 de diciembre de 2026; diagrama Fenómenos Media.",
+        "captionHtml": "<b>Bertrand a 475 km al este-noreste de Rodrigues este lunes en la noche, con aviso de ciclón clase I en vigor. Fuente: Servicios Meteorológicos de Mauricio, 14 de diciembre de 2026; diagrama Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa un aviso clase I",
+        "size": "md",
+        "html": "<b>Qué significa un aviso clase I</b>"
+      },
+      {
+        "type": "text",
+        "html": "Mauricio usa una escala de avisos de ciclón de cuatro clases. La clase I es el primer nivel: indica que hay un ciclón en la vecindad de la isla y que la población debe tomar las precauciones preliminares. No significa que el impacto sea seguro, sino que el tiempo de prepararse es ahora, antes de que las condiciones empeoren y las opciones se reduzcan.<br><br>El primer boletín para Rodrigues se emitió a las 4:30 de la mañana de este lunes, cuando Bertrand estaba a unos 675 kilómetros al noreste. Desde entonces, cada boletín ha mantenido la clase I mientras la distancia se acorta. La isla principal de Mauricio, en cambio, no está bajo aviso de ciclón."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que se espera el martes: viento y mar",
+        "size": "md",
+        "html": "<b>Lo que se espera el martes: viento y mar</b>"
+      },
+      {
+        "type": "text",
+        "html": "El viento en Rodrigues, del este-sureste, ya soplaba a 35 kilómetros por hora en la tarde del lunes y se espera que se fortalezca gradualmente, con ráfagas de hasta 100 kilómetros por hora el martes en la mañana. Si el centro se inclina al oeste, las condiciones ciclónicas podrían llegar durante el día del martes.<br><br>El mar llegará antes que el viento más fuerte. El Centro Regional de Ciclones de La Reunión (RSMC), la autoridad de pronóstico para el suroeste del Índico, prevé oleaje de 4 a 5 metros en Rodrigues entre el lunes y el martes al mediodía UTC. Mauricio, por su parte, habla de mar muy agitado con oleaje del este de unos 4 metros, y recomienda no salir al mar ni acercarse a las playas.<br><br>Ese oleaje es, muchas veces, el primer daño de un ciclón que pasa cerca: erosión costera, inundación de zonas bajas junto al mar y peligro para embarcaciones, incluso si el centro nunca toca tierra."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/244163acd4b6a248cd9c.jpg",
+        "caption": "Lo que espera Rodrigues el martes: ráfagas de 100 km/h y oleaje de 4 a 5 metros por Bertrand. Fuente: Servicios Meteorológicos de Mauricio y RSMC La Reunión; diagrama Fenómenos Media.",
+        "captionHtml": "<b>Lo que espera Rodrigues el martes: ráfagas de 100 km/h y oleaje de 4 a 5 metros por Bertrand. Fuente: Servicios Meteorológicos de Mauricio y RSMC La Reunión; diagrama Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Un ciclón intenso que se debilita, pero despacio",
+        "size": "md",
+        "html": "<b>Un ciclón intenso que se debilita, pero despacio</b>"
+      },
+      {
+        "type": "text",
+        "html": "En su boletín del mediodía UTC de este lunes, La Reunión clasificaba a Bertrand como ciclón tropical intenso, con vientos medios máximos de 90 nudos en promedio de 10 minutos y presión central de 954 hectopascales. Su pronóstico lo debilita de forma gradual: 85 nudos el martes a las 00 UTC y 60 nudos, ya como tormenta tropical severa, el martes al mediodía UTC.<br><br>La Reunión explica que Bertrand se mueve hacia el sur por el flanco occidental de una dorsal en niveles medios, y que su ojo se ha mantenido durante las últimas horas, con una ligera degradación reciente. Es decir, el sistema pierde fuerza, pero lo hace desde un nivel tan alto que seguirá siendo peligroso para Rodrigues durante el martes, aunque ya no sea el monstruo de su pico."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué Bertrand sigue siendo extraordinario",
+        "size": "md",
+        "html": "<b>Por qué Bertrand sigue siendo extraordinario</b>"
+      },
+      {
+        "type": "text",
+        "html": "Bertrand no es un ciclón cualquiera. Alcanzó categoría mayor a una latitud muy baja en el Índico sur, algo que la física de la atmósfera hace muy difícil: cerca del ecuador, la fuerza de Coriolis, el giro que organiza a los ciclones, es débil. Su récord, como ha corregido esta casa, es de intensidad a baja latitud, no de cercanía al ecuador: otros sistemas se han formado o acercado más al ecuador, pero ninguno en su cuenca había llegado tan fuerte tan cerca de él.<br><br>Esa historia explica por qué medio mundo lo ha seguido. Pero para Rodrigues, la historia que importa hoy es más simple y más urgente: un ciclón intenso, a menos de 500 kilómetros, con el mar ya levantándose y un martes que puede traer ráfagas de 100 kilómetros por hora."
+      },
+      {
+        "type": "heading",
+        "text": "Qué vigilar en las próximas horas",
+        "size": "md",
+        "html": "<b>Qué vigilar en las próximas horas</b>"
+      },
+      {
+        "type": "text",
+        "html": "La clave será cada boletín de Mauricio: si la trayectoria se inclina al oeste, el aviso podría subir de clase y las condiciones ciclónicas llegarían a Rodrigues; si se mantiene al sur y al este, la isla recibirá sobre todo viento fuerte, lluvia por bandas y oleaje peligroso. En ambos casos, el martes es el día de mayor impacto.<br><br>Fenómenos Media seguirá actualizando la posición y los avisos de Bertrand. Sigue la cobertura completa en nuestra página de Facebook."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Servicios Meteorológicos de Mauricio: boletines de ciclón para Rodrigues del 14 de diciembre de 2026 (4:30 a. m., 4:00 p. m. y 10:00 p. m. hora local).",
+          "RSMC La Reunión (Météo-France): boletín de pronóstico WTIO30 FMEE del 14 de diciembre de 2026, 12:00 UTC.",
+          "Contexto del récord de Bertrand: cobertura previa de Fenómenos Media, diciembre de 2026."
+        ],
+        "itemsHtml": [
+          "Servicios Meteorológicos de Mauricio: boletines de ciclón para Rodrigues del 14 de diciembre de 2026 (4:30 a. m., 4:00 p. m. y 10:00 p. m. hora local).",
+          "RSMC La Reunión (Météo-France): boletín de pronóstico WTIO30 FMEE del 14 de diciembre de 2026, 12:00 UTC.",
+          "Contexto del récord de Bertrand: cobertura previa de Fenómenos Media, diciembre de 2026."
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-14T20:20:06.961Z",
+    "publishedAt": "2026-12-14T20:20:06.961Z",
+    "updatedAt": "2026-12-14T20:20:06.961Z",
+    "id": "deT0B7icsyh20arrieUA",
+    "slug": "bertrand-se-acerca-a-rodrigues-aviso-de-ciclon-clase-i-y-rafagas-de-100-km-h-el-martes"
+  },
+  {
+    "title": "Puerto Rico: el viento fuerte no termina hoy, la advertencia sigue hasta el martes",
+    "titleHtml": "Puerto Rico: el viento fuerte no termina hoy, la advertencia sigue hasta el martes",
+    "tags": [],
+    "categories": [
+      "Vientos fuertes"
+    ],
+    "tag": "",
+    "excerpt": "Puerto Rico pasará el resto del lunes y la noche con viento fuerte del este. El Servicio Nacional de Meteorología (NWS) en San Juan extendió la advertencia de vientos hasta el martes a las 8:00 de la mañana, hora de Puerto Rico (AST), con viento sostenido de 20 a 30 mph y ráfagas de hasta 35 mph.",
+    "excerptHtml": "Puerto Rico pasará el resto del lunes y la noche con viento fuerte del este. El Servicio Nacional de Meteorología (NWS) en San Juan extendió la advertencia de vientos hasta el martes a las 8:00 de la mañana, hora de Puerto Rico (AST), con viento sostenido de 20 a 30 mph y ráfagas de hasta 35 mph.",
+    "cover": "/img/articulos/ff8ab86137a4fdcd1509.jpg",
+    "footer": "Viento fuerte en Puerto Rico hasta el martes en la mañana, con ráfagas de 35 mph. Fuente: NWS San Juan, 14 de diciembre de 2026; gráfico Fenómenos Media.",
+    "footerHtml": "Viento fuerte en Puerto Rico hasta el martes en la mañana, con ráfagas de 35 mph. Fuente: NWS San Juan, 14 de diciembre de 2026; gráfico Fenómenos Media.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "NWS San Juan: advertencia de vientos emitida el 14 de diciembre de 2026 a las 10:11 a. m. AST, vigente hasta el 15 de diciembre a las 8:00 a. m. AST; versión inicial del 13 de diciembre, 9:39 p. m. AST.",
+      "NWS San Juan: mensaje de peligros costeros y mensaje marino del 14 de diciembre de 2026 (resaca y embarcaciones pequeñas hasta el miércoles 6:00 a. m. AST).",
+      "Contexto general de seguridad: recomendaciones estándar del NWS ante viento fuerte y corrientes de resaca."
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Lo que cambió durante el día",
+        "size": "md",
+        "html": "<b>Lo que cambió durante el día</b>"
+      },
+      {
+        "type": "text",
+        "html": "La advertencia de vientos entró en vigor este lunes a las 6:00 de la mañana y, en su versión inicial, terminaba a las 6:00 de la tarde. Durante la mañana, el NWS San Juan la actualizó: la nueva versión, emitida a las 10:11 de la mañana AST, la extiende hasta el martes a las 8:00 de la mañana. También ajustó la ráfaga máxima esperada a 35 mph, por debajo de las 50 mph que contemplaba la versión de anoche.<br><br>Ese ajuste importa para leer el día correctamente. No se trata de un evento que se intensifica, sino de un viento persistente que dura más de lo previsto al principio. El sostenido se mantiene entre 20 y 30 mph, un rango que ya se siente con fuerza en la costa, en zonas altas y en lugares expuestos, y las ráfagas llegan en pulsos por encima de ese promedio."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/b436cf646cfda925438c.jpg",
+        "caption": "La advertencia de vientos en Puerto Rico: sostenido de 20 a 30 mph, ráfagas de hasta 35 mph y vigencia hasta el martes a las 8:00 a. m. AST. Fuente: NWS San Juan, 14 de diciembre de 2026; diagrama Fenómenos Media.",
+        "captionHtml": "<b>La advertencia de vientos en Puerto Rico: sostenido de 20 a 30 mph, ráfagas de hasta 35 mph y vigencia hasta el martes a las 8:00 a. m. AST. Fuente: NWS San Juan, 14 de diciembre de 2026; diagrama Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué sopla así: alta presión al norte y alisios acelerados",
+        "size": "md",
+        "html": "<b>Por qué sopla así: alta presión al norte y alisios acelerados</b>"
+      },
+      {
+        "type": "text",
+        "html": "La explicación está en el mapa de presión. Una alta presión que se fortalece al norte de la región aprieta el gradiente de presión sobre Puerto Rico y las Islas Vírgenes, y el aire responde acelerándose del este. Es el mecanismo clásico de los vientos alisios fuertes en el Caribe: cuando el anticiclón del Atlántico se refuerza, el flujo del este se vuelve más rápido y más constante.<br><br>El relieve de la isla añade su parte. El viento que choca con la cordillera central se canaliza por valles y pasos, y en las costas expuestas y las zonas elevadas las ráfagas se sienten más que en lugares protegidos. Por eso dos municipios cercanos pueden contar experiencias distintas del mismo evento: uno con objetos volando en el balcón y otro con apenas una brisa molesta.<br><br>También por eso el viento no depende de que haya lluvia. Este es un evento de presión, no de tormentas: puede soplar fuerte bajo cielo mayormente despejado, y su peligro principal no es el agua, sino lo que el aire mueve."
+      },
+      {
+        "type": "heading",
+        "text": "Qué puede pasar con 35 mph de ráfaga",
+        "size": "md",
+        "html": "<b>Qué puede pasar con 35 mph de ráfaga</b>"
+      },
+      {
+        "type": "text",
+        "html": "El NWS lo resume en impactos concretos: las ráfagas pueden mover objetos no asegurados, tumbar ramas y provocar algunos apagones aislados. Conducir se vuelve más difícil, sobre todo en vehículos de perfil alto, que ofrecen más superficie al viento lateral.<br><br>En lenguaje claro, 35 mph no es viento de huracán ni se le acerca. Pero sí es suficiente para convertir un objeto liviano olvidado en un balcón en un proyectil, para desprender ramas ya debilitadas y para que una ráfaga lateral empuje un vehículo alto al salir de una zona protegida a un tramo expuesto, como un puente o una carretera costera.<br><br>La palabra clave de la casa para este producto es advertencia: en la terminología de Fenómenos Media, un Wind Advisory es una advertencia de vientos. No es una vigilancia ni un aviso de tormenta; es el nivel en el que el viento ya puede causar molestias y daños menores, y en el que conviene actuar antes de que sople, no durante."
+      },
+      {
+        "type": "heading",
+        "text": "El mar: resaca y embarcaciones pequeñas hasta el miércoles",
+        "size": "md",
+        "html": "<b>El mar: resaca y embarcaciones pequeñas hasta el miércoles</b>"
+      },
+      {
+        "type": "text",
+        "html": "El viento también levanta el mar. El NWS San Juan mantiene un riesgo alto de corrientes de resaca para las playas del norte, el oeste y el este de Puerto Rico hasta el miércoles a las 6:00 de la mañana AST. Las corrientes de resaca son flujos estrechos y rápidos que se alejan de la orilla y pueden arrastrar incluso a nadadores con experiencia; con oleaje agitado por el viento, su peligro aumenta.<br><br>Para las aguas costeras del norte rige además una advertencia a embarcaciones pequeñas hasta el miércoles a las 6:00 de la mañana AST. Es decir, el mar seguirá incómodo y potencialmente peligroso un día más que el viento en tierra, porque el oleaje tarda en bajar después de que el flujo empieza a aflojar."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/f1bcb70ad7e82e0e8487.jpg",
+        "caption": "El mar también avisa en Puerto Rico: riesgo alto de corrientes de resaca y advertencia a embarcaciones pequeñas hasta el miércoles 6:00 a. m. AST. Fuente: NWS San Juan; diagrama Fenómenos Media.",
+        "captionHtml": "<b>El mar también avisa en Puerto Rico: riesgo alto de corrientes de resaca y advertencia a embarcaciones pequeñas hasta el miércoles 6:00 a. m. AST. Fuente: NWS San Juan; diagrama Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer hoy y esta noche",
+        "size": "md",
+        "html": "<b>Qué hacer hoy y esta noche</b>"
+      },
+      {
+        "type": "text",
+        "html": "La lista es corta y práctica. Asegura o guarda muebles de balcón y terraza, toldos, sombrillas y cualquier objeto liviano que el viento pueda mover. Si conduces un vehículo alto, reduce la velocidad en tramos expuestos y mantén ambas manos en el volante ante ráfagas laterales. Mantén distancia de árboles con ramas muertas y nunca toques un cable caído: repórtalo a la compañía eléctrica.<br><br>En la playa, la recomendación es no entrar al agua donde el riesgo de resaca es alto, aunque el día se vea soleado. Y si una corriente te atrapa, el consejo general del NWS es no nadar contra ella: flota, pide ayuda y nada en paralelo a la orilla hasta salir del flujo."
+      },
+      {
+        "type": "heading",
+        "text": "Cuándo afloja",
+        "size": "md",
+        "html": "<b>Cuándo afloja</b>"
+      },
+      {
+        "type": "text",
+        "html": "Según la advertencia vigente, el viento fuerte en tierra se mantiene hasta el martes a las 8:00 de la mañana AST. El mar, en cambio, seguirá bajo advertencias hasta el miércoles temprano. Fenómenos Media seguirá pendiente de las actualizaciones del NWS San Juan por si la advertencia se extiende otra vez o se cancela antes.<br><br>Sigue la cobertura completa en la página de Facebook de Fenómenos Media, donde publicamos las actualizaciones de este y otros eventos en tiempo real."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "NWS San Juan: advertencia de vientos emitida el 14 de diciembre de 2026 a las 10:11 a. m. AST, vigente hasta el 15 de diciembre a las 8:00 a. m. AST; versión inicial del 13 de diciembre, 9:39 p. m. AST.",
+          "NWS San Juan: mensaje de peligros costeros y mensaje marino del 14 de diciembre de 2026 (resaca y embarcaciones pequeñas hasta el miércoles 6:00 a. m. AST).",
+          "Contexto general de seguridad: recomendaciones estándar del NWS ante viento fuerte y corrientes de resaca."
+        ],
+        "itemsHtml": [
+          "NWS San Juan: advertencia de vientos emitida el 14 de diciembre de 2026 a las 10:11 a. m. AST, vigente hasta el 15 de diciembre a las 8:00 a. m. AST; versión inicial del 13 de diciembre, 9:39 p. m. AST.",
+          "NWS San Juan: mensaje de peligros costeros y mensaje marino del 14 de diciembre de 2026 (resaca y embarcaciones pequeñas hasta el miércoles 6:00 a. m. AST).",
+          "Contexto general de seguridad: recomendaciones estándar del NWS ante viento fuerte y corrientes de resaca."
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-14T20:11:54.928Z",
+    "publishedAt": "2026-12-14T20:11:54.928Z",
+    "updatedAt": "2026-12-14T20:11:54.928Z",
+    "id": "JQxXLlhd9k7v91BEkhfW",
+    "slug": "puerto-rico-el-viento-fuerte-no-termina-hoy-la-advertencia-sigue-hasta-el-martes"
+  },
+  {
+    "title": "México: el frente frío 12 trae lluvia intensa, evento Norte y heladas",
+    "titleHtml": "México: el frente frío 12 trae lluvia intensa, evento Norte y heladas",
+    "tags": [],
+    "categories": [
+      "Actualidad"
+    ],
+    "tag": "",
+    "excerpt": "México: el frente frío 12 deja lluvia intensa en Veracruz y Tabasco, evento Norte con rachas de 100 km/h y heladas en el norte.",
+    "excerptHtml": "México: el frente frío 12 deja lluvia intensa en Veracruz y Tabasco, evento Norte con rachas de 100 km/h y heladas en el norte.",
+    "cover": "/img/articulos/11ae1c193fe9ee046857.jpg",
+    "footer": "Fuentes: SMN/CNPC, aviso frente frío 12, 14 dic 2026; Protección Civil Veracruz Alerta Gris y Tabasco Alerta Naranja; antecedente frente 11; contexto general de seguridad ante frío intenso.",
+    "footerHtml": "Fuentes: SMN/CNPC, aviso frente frío 12, 14 dic 2026; Protección Civil Veracruz Alerta Gris y Tabasco Alerta Naranja; antecedente frente 11; contexto general de seguridad ante frío intenso.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "SMN y CNPC de México"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "México recibe este lunes 14 de diciembre al frente frío número 12, un sistema que combina casi todos los peligros del invierno mexicano en un solo día: lluvia intensa en Veracruz y Tabasco, un evento Norte con rachas de hasta 100 kilómetros por hora en la costa del Golfo y heladas de hasta -10 °C en la sierra del norte."
+      },
+      {
+        "type": "heading",
+        "text": "El sistema: un frente sobre el golfo de México",
+        "size": "md",
+        "html": "<b>El sistema: un frente sobre el golfo de México</b>"
+      },
+      {
+        "type": "text",
+        "html": "Según el Servicio Meteorológico Nacional (SMN) y la Coordinación Nacional de Protección Civil (CNPC), el frente frío 12 se extiende sobre el golfo de México y se combina con la interacción de los chorros polar y subtropical, las corrientes de viento en altura que guían y refuerzan a estos sistemas. Esa combinación es la que le da al frente su fuerza y su capacidad de producir lluvia abundante en la vertiente del Golfo.<br><br>En México, un frente frío no es solo un descenso de temperatura. Cuando la masa de aire frío baja hacia el sur y se encuentra con el aire cálido y húmedo del Golfo, el contraste produce nubes, lluvia y viento fuerte en la costa. Por eso el mismo sistema puede dejar heladas en Chihuahua y, al mismo tiempo, inundaciones en Tabasco: son dos caras del mismo choque de masas de aire."
+      },
+      {
+        "type": "heading",
+        "text": "La lluvia: intensa en Veracruz y Tabasco",
+        "size": "md",
+        "html": "<b>La lluvia: intensa en Veracruz y Tabasco</b>"
+      },
+      {
+        "type": "text",
+        "html": "El pronóstico de lluvia del SMN para este lunes en México es contundente. Se esperan lluvias intensas, de 75 a 150 milímetros, en el sur de Veracruz y el oeste de Tabasco, el nivel más alto del aviso. Lluvias muy fuertes, de 50 a 75 milímetros, caen sobre el norte, este y sureste de Puebla, el este de Oaxaca, el norte de Chiapas y el este de Yucatán. Y lluvias fuertes, de 25 a 50 milímetros, alcanzan Campeche y Quintana Roo.<br><br>Para dimensionarlo: 150 milímetros en un día equivalen a 150 litros de agua por cada metro cuadrado. Sobre cuencas que ya vienen cargadas, ese volumen escurre rápido hacia ríos, arroyos y zonas bajas. La Coordinación de Protección Civil de Veracruz mantiene Alerta Gris por el sistema, y Tabasco se encuentra en Alerta Naranja, según el barrido de fuentes de esta casa."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/b0704441aec009949f43.jpg",
+        "caption": "La lluvia prevista este lunes en México por el frente frío 12: intensa (75 a 150 mm) en el sur de Veracruz y el oeste de Tabasco. Fuente: SMN/CNPC, 14 de diciembre de 2026; diagrama Fenómenos Media.",
+        "captionHtml": "<b>La lluvia prevista este lunes en México por el frente frío 12: intensa (75 a 150 mm) en el sur de Veracruz y el oeste de Tabasco. Fuente: SMN/CNPC, 14 de diciembre de 2026; diagrama Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "El antecedente que preocupa: el frente 11",
+        "size": "md",
+        "html": "<b>El antecedente que preocupa: el frente 11</b>"
+      },
+      {
+        "type": "text",
+        "html": "Este frente no llega a un territorio descansado. El frente frío 11, su antecesor inmediato, dejó 699 viviendas afectadas en Tabasco y el colapso de un puente en Las Choapas, Veracruz, con más de 70 comunidades incomunicadas. Las cuencas de la región quedaron cargadas de agua, y ese es el punto de partida sobre el que ahora cae la lluvia del frente 12.<br><br>Ese antecedente cambia la lectura del pronóstico. Con ríos altos y suelos saturados, una lluvia intensa no necesita ser récord para causar daño: basta con que el agua nueva no encuentre dónde infiltrarse. Las comunidades que quedaron incomunicadas con el frente anterior son, además, las más vulnerables si los caminos vuelven a cortarse, porque la ayuda tarda más en llegar."
+      },
+      {
+        "type": "heading",
+        "text": "Qué es un evento Norte y por qué sopla tan fuerte",
+        "size": "md",
+        "html": "<b>Qué es un evento Norte y por qué sopla tan fuerte</b>"
+      },
+      {
+        "type": "text",
+        "html": "Detrás del frente viene el fenómeno que los mexicanos de la costa del Golfo conocen bien: el evento Norte. Es el viento fuerte del norte que se establece cuando la masa de aire frío, densa y pesada, se desplaza hacia el sur y se canaliza a lo largo de la costa. El contraste de presión entre el aire frío continental y el aire más cálido sobre el Golfo acelera ese viento, que puede soplar durante horas o días.<br><br>Para este lunes, el SMN pronostica evento Norte de 60 a 70 kilómetros por hora con rachas de 80 a 100 kilómetros por hora en Tamaulipas y Veracruz. En la madrugada del martes, lo más fuerte se traslada al istmo y al golfo de Tehuantepec, entre Oaxaca y Chiapas, donde la geografía estrecha del istmo actúa como un embudo que acelera aún más el viento. Tabasco, Campeche y Yucatán reciben rachas de 60 a 80 kilómetros por hora.<br><br>El mar responde a ese viento: se espera oleaje de 2,5 a 3,5 metros en las costas de Tamaulipas y Veracruz, y también en el golfo de Tehuantepec durante la madrugada del martes. Es un oleaje peligroso para embarcaciones menores y para cualquier actividad en la playa, y forma parte del mismo paquete del Norte."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/c58be8c89061c2d4c7de.jpg",
+        "caption": "El evento Norte en México: rachas de 80 a 100 km/h en Tamaulipas y Veracruz, oleaje de 2,5 a 3,5 metros y heladas de -10 a -5 °C en el norte. Fuente: SMN/CNPC, 14 de diciembre de 2026; diagrama Fenómenos Media.",
+        "captionHtml": "<b>El evento Norte en México: rachas de 80 a 100 km/h en Tamaulipas y Veracruz, oleaje de 2,5 a 3,5 metros y heladas de -10 a -5 °C en el norte. Fuente: SMN/CNPC, 14 de diciembre de 2026; diagrama Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué llueve tanto en la vertiente del Golfo",
+        "size": "md",
+        "html": "<b>Por qué llueve tanto en la vertiente del Golfo</b>"
+      },
+      {
+        "type": "text",
+        "html": "La vertiente del Golfo de México es, en invierno, una trampa de humedad. El aire que viene del Golfo llega cálido y cargado de vapor de agua. Cuando el frente frío lo empuja contra las laderas de la Sierra Madre Oriental y las sierras de Veracruz, Puebla, Oaxaca y Chiapas, ese aire se ve obligado a ascender, se enfría, el vapor se condensa y la lluvia cae con intensidad sobre las mismas zonas una y otra vez.<br><br>A eso se suma la interacción de los chorros polar y subtropical en altura, que aporta el levantamiento adicional para sostener las nubes. El resultado es el patrón que México conoce de memoria: los estados del Golfo reciben la lluvia, la costa recibe el Norte y el interior recibe el frío.<br><br>Ese frío también es parte del aviso. Se espera un descenso de temperatura en el norte, el centro y el oriente de México, con mínimas de -10 a -5 °C y heladas en las zonas serranas de Chihuahua y Durango. Es el otro extremo del mismo sistema: mientras Tabasco se protege del agua, la sierra del norte se protege del hielo."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer ante el frente 12",
+        "size": "md",
+        "html": "<b>Qué hacer ante el frente 12</b>"
+      },
+      {
+        "type": "text",
+        "html": "Las recomendaciones de la CNPC para México son directas: asegura objetos que el viento pueda desprender, como láminas, macetas y anuncios, y no cruces ríos ni calles inundadas, ni a pie ni en vehículo, porque la corriente puede ser más fuerte de lo que parece y el fondo puede estar dañado. En la costa, atiende los avisos sobre el oleaje y evita acercarte al mar durante el evento Norte.<br><br>En las zonas serranas del norte, como contexto general de seguridad ante el frío, abrígate por capas, protege a niños y adultos mayores y ten especial cuidado con la calefacción improvisada en espacios cerrados. Y en todo el país, sigue los avisos del SMN y de tu coordinación estatal de Protección Civil, que actualizan las alertas por municipio.<br><br>Fenómenos Media seguirá el avance del frente frío 12 por México, del Norte en Veracruz al paso por Tehuantepec en la madrugada del martes. Síguenos en Facebook para recibir las actualizaciones en cuanto salgan, y comparte esta nota con quien viva en Veracruz, Tabasco, Tamaulipas o la península de Yucatán: este lunes, el invierno mexicano se presenta completo."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-14T15:47:49.027Z",
+    "publishedAt": "2026-12-14T15:47:49.027Z",
+    "updatedAt": "2026-12-14T15:47:49.027Z",
+    "id": "VBKB8gGFW5sE2y9iYnAU",
+    "slug": "mexico-el-frente-frio-12-trae-lluvia-intensa-evento-norte-y-heladas"
+  },
+  {
+    "title": "Florida, Estados Unidos: tornados e inundación el mismo lunes",
+    "titleHtml": "Florida, Estados Unidos: tornados e inundación el mismo lunes",
+    "tags": [],
+    "categories": [
+      "Actualidad"
+    ],
+    "tag": "",
+    "excerpt": "Florida, EE. UU.: Leve por tornados y Moderado por lluvia excesiva este lunes 14, con 4 a 7+ pulgadas locales, según SPC y WPC.",
+    "excerptHtml": "Florida, EE. UU.: Leve por tornados y Moderado por lluvia excesiva este lunes 14, con 4 a 7+ pulgadas locales, según SPC y WPC.",
+    "cover": "/img/articulos/7366535ee97c2e3a2604.jpg",
+    "footer": "Fuentes: SPC Día 1 14 dic 2026 12:47 UTC; SPC Vigilancia Tornado 726 y MD 2540; WPC lluvia excesiva Moderado 3/4 y MPD 1631; WPC martes Leve 2/4; contexto general seguridad NWS.",
+    "footerHtml": "Fuentes: SPC Día 1 14 dic 2026 12:47 UTC; SPC Vigilancia Tornado 726 y MD 2540; WPC lluvia excesiva Moderado 3/4 y MPD 1631; WPC martes Leve 2/4; contexto general seguridad NWS.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "SPC y WPC/NWS"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Florida enfrenta este lunes 14 de diciembre una doble amenaza poco común para diciembre: tormentas severas con tornados posibles y, al mismo tiempo, un riesgo Moderado de inundación por lluvia excesiva. El norte y el centro de la península, incluidos Tampa Bay y gran parte de Orlando, están en el centro de ambos peligros."
+      },
+      {
+        "type": "heading",
+        "text": "El peligro severo: Leve (2 de 5) y un tornado fuerte posible",
+        "size": "md",
+        "html": "<b>El peligro severo: Leve (2 de 5) y un tornado fuerte posible</b>"
+      },
+      {
+        "type": "text",
+        "html": "El Centro de Predicción de Tormentas (SPC) de Estados Unidos, en su perspectiva del Día 1 emitida a las 12:47 UTC de este lunes, mantiene un riesgo Leve, nivel 2 de 5, de tormentas severas sobre el norte y el centro de la península de Florida, válido hoy hasta la noche. Las amenazas principales son ráfagas de viento dañinas y algunos tornados, y el SPC advierte que un tornado fuerte es posible.<br><br>Las probabilidades lo dicen con números: 15 % de viento dañino y 5 % de tornado en la zona que incluye Orlando, Tampa y Fort Myers. Además, el mapa lleva una zona rayada, el símbolo que el SPC usa para señalar intensidad condicional: si una tormenta logra organizarse dentro de esa área, puede producir fenómenos más intensos de lo que sugiere el porcentaje básico. En lenguaje claro, no todas las tormentas de hoy serán severas, pero las que se formen tienen techo alto.<br><br>La mañana ya empezó bajo vigilancia. La Vigilancia de Tornado número 726 cubre el centro y el norte de Florida hasta las 12:00 del mediodía, hora del este. Y la discusión mesoescalar 2540 del SPC indica que la amenaza continúa durante la mañana, es decir, esto no es un episodio de una sola hora, sino un día completo de ambiente favorable a tormentas peligrosas en Florida."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/4f051c7cf114cb22d4ad.jpg",
+        "caption": "La doble amenaza de este lunes en Florida, Estados Unidos: Leve (2 de 5) del SPC por tornados y viento, y Moderado (3 de 4) del WPC por lluvia excesiva. Fuente: SPC y WPC, 14 de diciembre de 2026; diagrama Fenómenos Media.",
+        "captionHtml": "<b>La doble amenaza de este lunes en Florida, Estados Unidos: Leve (2 de 5) del SPC por tornados y viento, y Moderado (3 de 4) del WPC por lluvia excesiva. Fuente: SPC y WPC, 14 de diciembre de 2026; diagrama Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "El otro peligro: Moderado (3 de 4) por lluvia excesiva",
+        "size": "md",
+        "html": "<b>El otro peligro: Moderado (3 de 4) por lluvia excesiva</b>"
+      },
+      {
+        "type": "text",
+        "html": "Mientras el SPC mira el viento y los tornados, el Centro de Predicción del Tiempo (WPC) mira el agua, y su diagnóstico es igual de serio. El WPC mantiene un riesgo Moderado, nivel 3 de 4, de lluvia excesiva sobre el norte y el centro de Florida, incluyendo Tampa Bay y gran parte del área de Orlando. Los totales locales pueden llegar a 4 a 7 pulgadas o más, equivalentes a 102 a 178 milímetros en un solo día.<br><br>Su discusión de precipitaciones mesoescalar 1631 va más lejos: las inundaciones repentinas son probables en el norte y el centro de Florida hasta las 3:00 de la tarde, hora del este, con impacto significativo posible, en el corredor que va de la interestatal 4 y Tampa hacia Ocala. Cuando el WPC usa la palabra «probables» y añade «impacto significativo», está diciendo que espera inundaciones que afecten calles, comunidades y desplazamientos, no simples charcos.<br><br>Y el agua no termina hoy. Para el martes, el WPC mantiene un riesgo Leve, nivel 2 de 4, de lluvia excesiva sobre el centro y el sur de Florida. La península pasa así de un lunes de doble amenaza a un martes todavía húmedo, con suelos y drenajes ya cargados por lo que caiga hoy."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué Florida puede tener supercélulas en diciembre",
+        "size": "md",
+        "html": "<b>Por qué Florida puede tener supercélulas en diciembre</b>"
+      },
+      {
+        "type": "text",
+        "html": "La receta de un día así en Florida combina tres ingredientes. El primero es la humedad: el aire cálido y cargado de vapor que sube desde el golfo de México alimenta a las tormentas como combustible. El segundo es la cizalladura, el cambio de la velocidad y la dirección del viento con la altura, que en diciembre, con los chorros atmosféricos activos sobre Estados Unidos, suele ser fuerte. El tercero es un mecanismo que obligue al aire a ascender, como el frente que cruza la península.<br><br>Cuando humedad y cizalladura se combinan, las tormentas pueden organizarse como supercélulas: tormentas con una corriente ascendente que rota de forma persistente. Esa rotación es la que puede dar origen a tornados, y es la razón de que el SPC mencione incluso un tornado fuerte posible, algo que en Florida se asocia más con la temporada de huracanes que con mediados de diciembre.<br><br>La zona rayada del mapa resume esa idea: el ambiente no garantiza tornados en todas partes, pero donde una supercélula se establezca, la intensidad puede escalar rápido. Por eso las vigilancias y los avisos de hoy merecen atención inmediata, aunque el cielo se vea tranquilo en un momento dado."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué la lluvia inunda: tormentas que se repiten",
+        "size": "md",
+        "html": "<b>Por qué la lluvia inunda: tormentas que se repiten</b>"
+      },
+      {
+        "type": "text",
+        "html": "El peligro de inundación tiene su propio mecanismo, y se conoce como «training», tormentas que se repiten en fila sobre el mismo lugar, como vagones de un tren que pasan por la misma vía. Cada tormenta deja su lluvia sobre el mismo barrio o la misma carretera, y la siguiente llega antes de que el agua anterior haya drenado. Así se alcanzan totales de 4 a 7 pulgadas o más en puntos concretos, aunque a pocos kilómetros la lluvia sea mucho menor.<br><br>En zonas urbanas como Tampa y Orlando el problema se agrava, porque el asfalto y el concreto no absorben agua: todo escurre hacia calles, pasos bajos y drenajes que tienen un límite. Por eso el WPC concentra su mayor preocupación en el corredor de la I-4 y Tampa hacia Ocala, una franja densamente poblada donde una inundación repentina encuentra enseguida vehículos y viviendas."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/98573ac97af83f360a31.jpg",
+        "caption": "Qué hacer este lunes en Florida, Estados Unidos: la Vigilancia de Tornado 726 rige hasta el mediodía y la inundación repentina es probable hasta las 3 p. m., hora del este. Fuente: SPC y WPC; contexto general de seguridad del NWS; diagrama Fenómenos Media.",
+        "captionHtml": "Qué hacer este lunes en Florida, Estados Unidos: la Vigilancia de Tornado 726 rige hasta el mediodía y la inundación repentina es probable hasta las 3 p. m., hora del este. Fuente: SPC y WPC; contexto general de seguridad del NWS; diagrama Fenómenos Media."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer hoy en Florida",
+        "size": "md",
+        "html": "<b>Qué hacer hoy en Florida</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general de seguridad del Servicio Meteorológico Nacional (NWS) de Estados Unidos: una vigilancia significa que las condiciones son favorables y debes prepararte; un aviso significa que el peligro ya está ocurriendo o es inminente y debes actuar de inmediato. Ante un aviso de tornado, busca un cuarto interior sin ventanas en el nivel más bajo de un edificio sólido, lejos de puertas y vidrios, y protege tu cabeza.<br><br>Ante el agua, la regla es igual de clara: nunca cruces una calle inundada en vehículo ni a pie. Pocos centímetros de agua en movimiento pueden arrastrar un auto, y la calle inundada esconde baches, alcantarillas abiertas y la verdadera profundidad. Si el agua sube cerca de tu vivienda, busca terreno alto y sigue los avisos del NWS y de las autoridades locales de Florida.<br><br>Fenómenos Media seguirá durante el día las emisiones del SPC, del WPC y del NWS para Florida, porque en una jornada de doble amenaza el panorama puede cambiar en una hora. Síguenos en Facebook para recibir las actualizaciones en cuanto salgan, y comparte esta nota con quien viva en Tampa, Orlando, Fort Myers o el corredor de la I-4: hoy en Florida, mirar el cielo y mirar la calle son la misma precaución."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-14T15:42:11.244Z",
+    "publishedAt": "2026-12-14T15:42:11.244Z",
+    "updatedAt": "2026-12-14T15:42:11.244Z",
+    "id": "OwvTtJKAKz2W9j9iss2F",
+    "slug": "florida-estados-unidos-tornados-e-inundacion-el-mismo-lunes"
+  },
+  {
+    "title": "Ecuador declara emergencia nacional por 90 días: El Niño ya deja 63 fallecidos",
+    "titleHtml": "Ecuador declara emergencia nacional por 90 días: El Niño ya deja 63 fallecidos",
+    "tags": [],
+    "categories": [
+      "Lluvias significativas"
+    ],
+    "tag": "",
+    "excerpt": "Ecuador declaró emergencia nacional por 90 días por El Niño: 63 fallecidos, 234.838 impactados y 14 ríos desbordados, según la SNGR.",
+    "excerptHtml": "Ecuador declaró emergencia nacional por 90 días por El Niño: 63 fallecidos, 234.838 impactados y 14 ríos desbordados, según la SNGR.",
+    "cover": "/img/articulos/68a7696820610ae93974.jpg",
+    "footer": "Fuentes: Gobierno de Ecuador, declaratoria de emergencia nacional, 13 dic 2026, resolución SNGR-447-2026; SNGR, corte 13 dic 2026 3:30 p. m.; Inamhi/ERFEN, informe 8 dic 2026; NOAA; Ministerio de Educación de Ecuador; contexto general de seguridad ante inundaciones.",
+    "footerHtml": "Fuentes: Gobierno de Ecuador, declaratoria de emergencia nacional, 13 dic 2026, resolución SNGR-447-2026; SNGR, corte 13 dic 2026 3:30 p. m.; Inamhi/ERFEN, informe 8 dic 2026; NOAA; Ministerio de Educación de Ecuador; contexto general de seguridad ante inundaciones.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "SNGR, Inamhi/ERFEN y Gobierno de Ecuador"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Ecuador dio el paso más serio que un país puede dar ante un desastre climático. El domingo 13 de diciembre, el gobierno declaró la emergencia nacional por 90 días ante las inundaciones asociadas a El Niño. El balance oficial ya suma 63 fallecidos y más de 234.000 personas impactadas, con 14 ríos desbordados."
+      },
+      {
+        "type": "heading",
+        "text": "La declaración: 90 días y las 24 provincias",
+        "size": "md",
+        "html": "<b>La declaración: 90 días y las 24 provincias</b>"
+      },
+      {
+        "type": "text",
+        "html": "El anuncio lo hizo Roberto Luque, ministro de Infraestructura y Transporte y presidente del Comité de Operaciones de Emergencia (COE), en cadena nacional el domingo 13 de diciembre. La declaratoria se formalizó en la resolución SNGR-447-2026 y abarca las 24 provincias de Ecuador, no solo las de la costa, donde el agua ha golpeado con más fuerza.<br><br>¿Qué cambia con una emergencia nacional? En la práctica, facilita movilizar recursos, asistencia y la recuperación de la infraestructura dañada con mayor rapidez, sin los trámites ordinarios que en una crisis cuestan días. La resolución también ordena a los gobiernos provinciales y municipales fortalecer su respuesta, porque son ellos quienes están en el territorio cuando un río se sale o una comunidad queda incomunicada.<br><br>Que la medida dure 90 días dice mucho de lo que el gobierno espera: no un episodio de una semana, sino una temporada larga de agua. Es una señal de que Ecuador se prepara para convivir con este evento durante meses, no para resolverlo en días."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/8677107c2cf5d3d09347.jpg",
+        "caption": "La magnitud del desastre en Ecuador según el corte de la SNGR del 13 de diciembre: 63 fallecidos, 234.838 personas impactadas y 14 ríos desbordados. Fuente: Secretaría Nacional de Gestión de Riesgos (SNGR); diagrama Fenómenos Media.",
+        "captionHtml": "<b>La magnitud del desastre en Ecuador según el corte de la SNGR del 13 de diciembre: 63 fallecidos, 234.838 personas impactadas y 14 ríos desbordados. Fuente: Secretaría Nacional de Gestión de Riesgos (SNGR); diagrama Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "El balance: 63 fallecidos y 234.838 personas impactadas",
+        "size": "md",
+        "html": "<b>El balance: 63 fallecidos y 234.838 personas impactadas</b>"
+      },
+      {
+        "type": "text",
+        "html": "El corte de la Secretaría Nacional de Gestión de Riesgos (SNGR), del domingo 13 de diciembre a las 3:30 de la tarde, dibuja la magnitud completa. En Ecuador se cuentan 63 personas fallecidas y 82 heridas. Las personas impactadas llegan a 234.838, de las cuales 123.434 están damnificadas, es decir, han perdido bienes o condiciones básicas de vida. Las viviendas afectadas son 63.619 y las destruidas, 281.<br><br>El dato que explica cómo se llegó hasta aquí es otro: desde el 29 de agosto, cuando el país entró en alerta roja, se han registrado 3.069 eventos adversos. No fue una sola tormenta, sino una acumulación de episodios durante más de tres meses. Cada evento dejó suelos más saturados, ríos más cargados y comunidades con menos capacidad de absorber el siguiente golpe.<br><br>En el momento del corte había 14 ríos desbordados y 8 ríos más en vigilancia por aumento de caudal. Esa segunda cifra es la que los equipos de emergencia miran con más atención, porque marca dónde puede abrirse el próximo frente del desastre en las horas siguientes."
+      },
+      {
+        "type": "heading",
+        "text": "Dónde golpea más: Guayas, Los Ríos y Esmeraldas",
+        "size": "md",
+        "html": "<b>Dónde golpea más: Guayas, Los Ríos y Esmeraldas</b>"
+      },
+      {
+        "type": "text",
+        "html": "El mapa del impacto en Ecuador está concentrado en la costa. La provincia de Guayas encabeza la lista con 59.712 personas impactadas, seguida de Los Ríos con 56.231 y Esmeraldas con 48.768. Después vienen Manabí, con 27.638, y El Oro, con 18.527. Solo esas cinco provincias suman la gran mayoría de los impactados del país.<br><br>Esa geografía no es casual. La costa ecuatoriana es tierra baja, cruzada por ríos que bajan de la cordillera y por cuencas que drenan hacia el Pacífico. Cuando la lluvia se repite semana tras semana, esos ríos reciben más agua de la que sus cauces pueden conducir, y el agua se reparte sobre las planicies donde vive y siembra la gente.<br><br>La emergencia también movió el calendario escolar: las clases en la costa y en Galápagos terminan el 8 de enero, en un reajuste anunciado por la ministra de Educación, Gilda Alcívar. Es otra medida de cómo el evento ya no es solo meteorológico: está reorganizando la vida diaria del país."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/d3e71f3d9003490f76f8.jpg",
+        "caption": "Las provincias más impactadas de Ecuador (Guayas, Los Ríos y Esmeraldas) y lo que viene: pausa relativa del 14 al 16 de diciembre y repunte desde el 17. Fuente: SNGR e Inamhi/ERFEN; diagrama Fenómenos Media.",
+        "captionHtml": "<b>Las provincias más impactadas de Ecuador (Guayas, Los Ríos y Esmeraldas) y lo que viene: pausa relativa del 14 al 16 de diciembre y repunte desde el 17. Fuente: SNGR e Inamhi/ERFEN; diagrama Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué El Niño trae tanta lluvia a la costa de Ecuador",
+        "size": "md",
+        "html": "<b>Por qué El Niño trae tanta lluvia a la costa de Ecuador</b>"
+      },
+      {
+        "type": "text",
+        "html": "Para entender lo que pasa en Ecuador hay que mirar el océano. El Niño es el calentamiento anómalo de las aguas del Pacífico ecuatorial. Cuando el mar frente a la costa ecuatoriana se calienta más de lo normal, evapora más humedad, el aire húmedo asciende con más facilidad y se forman nubes de lluvia con mucha más frecuencia sobre el litoral. En un año normal, la corriente fría de Humboldt mantiene ese sector relativamente estable; con El Niño, ese freno se debilita.<br><br>Las cifras de este evento son extremas. Según el comité ERFEN, citado por la prensa ecuatoriana, al 2 de diciembre la anomalía de temperatura del mar en la región Niño 1+2, la que está frente a Ecuador y Perú, era de +6,4 °C, mientras que la región Niño 3.4, en el Pacífico central, marcaba +3,5 °C. Son valores de un El Niño muy fuerte, y el informe del Inamhi y el ERFEN del 8 de diciembre lo ubica ya en su fase madura.<br><br>La NOAA, la agencia oceánica y atmosférica de Estados Unidos, estima una probabilidad mayor al 81 % de que El Niño se mantenga fuerte o muy fuerte entre enero y marzo de 2027. Es decir, el motor oceánico de esta emergencia no se apaga pronto, y eso encaja con los 90 días de la declaratoria."
+      },
+      {
+        "type": "heading",
+        "text": "Una pausa no baja los ríos de inmediato",
+        "size": "md",
+        "html": "<b>Una pausa no baja los ríos de inmediato</b>"
+      },
+      {
+        "type": "text",
+        "html": "El pronóstico inmediato trae un respiro parcial. El Inamhi y el ERFEN prevén una disminución relativa de las lluvias en el litoral de Ecuador entre el 14 y el 16 de diciembre, pero advierten un repunte desde el 17, mayor el 19 y el 20 en Esmeraldas, Manabí y el centro-sur del litoral. Diciembre, en conjunto, cerraría con lluvia por encima de lo normal en la costa.<br><br>Conviene entender por qué esa pausa de tres días no equivale a alivio inmediato. Un río desbordado no baja en cuanto deja de llover: sigue recibiendo el agua que escurre desde toda su cuenca, a veces durante días, y con el suelo saturado casi toda la lluvia nueva corre por la superficie en vez de infiltrarse. Por eso los niveles pueden mantenerse altos, o incluso subir, bajo un cielo ya despejado, y por eso el repunte del 17 encuentra un territorio con muy poca capacidad de absorber más agua.<br><br>Como contexto general de seguridad ante inundaciones: nunca cruces un río crecido ni una calle inundada, ni a pie ni en vehículo, y aléjate de cauces y zonas bajas si el agua empieza a subir. Sigue los avisos de la SNGR y de tu gobierno local, que son quienes conocen qué ríos están en vigilancia en tu provincia.<br><br>Ecuador entra ahora en una etapa larga, con la emergencia vigente por 90 días y un océano que sigue empujando lluvia hacia la costa. Fenómenos Media seguirá cada corte de la SNGR y cada informe del Inamhi y el ERFEN. Síguenos en Facebook para recibir las actualizaciones en cuanto salgan, y comparte esta nota con quien viva en Guayas, Los Ríos, Esmeraldas, Manabí o El Oro: en una emergencia de meses, la información a tiempo protege vidas."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-14T15:37:16.799Z",
+    "publishedAt": "2026-12-14T15:37:16.799Z",
+    "updatedAt": "2026-12-14T15:37:16.799Z",
+    "id": "fkrC2u5bT0JLr3CBi9rE",
+    "slug": "ecuador-declara-emergencia-nacional-por-90-dias-el-nino-ya-deja-63-fallecidos"
+  },
+  {
     "title": "Bertrand se debilita al noreste de Rodrigues, pero el oleaje fuerte apenas empieza",
     "titleHtml": "Bertrand se debilita al noreste de Rodrigues, pero el oleaje fuerte apenas empieza",
     "tags": [],
