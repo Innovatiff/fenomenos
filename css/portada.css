@@ -54,11 +54,13 @@
 .maq-pais span{font-size:1.7rem;line-height:1}
 
 /* Dos grupos: páginas regionales y laboratorios, ligeramente separados. */
-.maq-grupos{display:grid;grid-template-columns:4fr 3fr;gap:3.2rem;align-items:start}
+.maq-grupos{display:grid;grid-template-columns:5fr 3fr;gap:3.2rem;align-items:start}
 .maq-grupo__titulo{margin:0 0 1rem;font-size:1.25rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-4)}
 .brands.brands--regions.maq-regiones--4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .brands.brands--regions.maq-regiones--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.brands.brands--regions.maq-regiones--5{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media (max-width:900px){.maq-grupos{grid-template-columns:1fr;gap:2rem}}
+@media (max-width:900px){.brands.brands--regions.maq-regiones--5{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:520px){.brands.brands--regions.maq-regiones--4,.brands.brands--regions.maq-regiones--3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* Logos de región siempre circulares, como en las tarjetas originales. */
 .maq-regiones .brand__logo{width:7.6rem;height:7.6rem;padding:0;border-radius:50%;overflow:hidden}
