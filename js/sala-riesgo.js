@@ -174,7 +174,7 @@ async function edicion(base) {
 }
 
 async function cargar(sala) {
-  const geo = await json(`data/pls-geo-${sala}.json?v=7`);
+  const geo = await json(`data/pls-geo-${sala}.json?v=8`);
   let datos = null, aviso = null;
   const fuentes = [["lluvia", BASE], ...OTROS.map(id => [id, `${RAIZ}${id}/`])];
   const leidas = await Promise.all(fuentes.map(([id, base]) => edicion(base).then(r => ({ id, ...r })).catch(e => {
