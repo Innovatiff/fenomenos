@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "checked_utc": "2026-12-17T19:00:27.980620+00:00",
+  "checked_utc": "2026-12-17T22:49:12.199191+00:00",
   "products": {
     "tropical-000": {
       "region": "tropical",
       "forecast_hour": 0,
-      "image": "tropical-000-ecfbc8b9bf0736d3.png",
-      "cycle_utc": "2026-12-17T06:00:00+00:00",
-      "valid_utc": "2026-12-17T06:00:00+00:00",
-      "generated_utc": "2026-12-17T13:48:22.353040+00:00",
-      "source_url": "https://ftp.opc.ncep.noaa.gov/pgen/Atlantic_HS_Surface.20261217.0600.F000.xml",
-      "expires_utc": "2026-12-17T18:00:00+00:00",
-      "input_sha256": "ecfbc8b9bf0736d3aafb4adaa9d27d484a3e2a082e00ececa367eb092abab667",
-      "observation_count": 59,
+      "image": "tropical-000-8c682cf3b9d11cfb.png",
+      "cycle_utc": "2026-12-17T18:00:00+00:00",
+      "valid_utc": "2026-12-17T18:00:00+00:00",
+      "generated_utc": "2026-12-17T22:49:12.199191+00:00",
+      "source_url": "https://ftp.opc.ncep.noaa.gov/pgen/Atlantic_HS_Surface.20261217.1800.F000.xml",
+      "expires_utc": "2026-12-18T06:00:00+00:00",
+      "input_sha256": "8c682cf3b9d11cfba2ab38907585e4e2cd6785cd5114d2985c280df5471dfe0e",
+      "observation_count": 56,
       "observations_status": "available",
       "waves_in_source": 0,
       "omitted_line_types": []
@@ -20,14 +20,14 @@
     "mexico-000": {
       "region": "mexico",
       "forecast_hour": 0,
-      "image": "mexico-000-ecfbc8b9bf0736d3.png",
-      "cycle_utc": "2026-12-17T06:00:00+00:00",
-      "valid_utc": "2026-12-17T06:00:00+00:00",
-      "generated_utc": "2026-12-17T13:48:22.353040+00:00",
-      "source_url": "https://ftp.opc.ncep.noaa.gov/pgen/Atlantic_HS_Surface.20261217.0600.F000.xml",
-      "expires_utc": "2026-12-17T18:00:00+00:00",
-      "input_sha256": "ecfbc8b9bf0736d3aafb4adaa9d27d484a3e2a082e00ececa367eb092abab667",
-      "observation_count": 47,
+      "image": "mexico-000-8c682cf3b9d11cfb.png",
+      "cycle_utc": "2026-12-17T18:00:00+00:00",
+      "valid_utc": "2026-12-17T18:00:00+00:00",
+      "generated_utc": "2026-12-17T22:49:12.199191+00:00",
+      "source_url": "https://ftp.opc.ncep.noaa.gov/pgen/Atlantic_HS_Surface.20261217.1800.F000.xml",
+      "expires_utc": "2026-12-18T06:00:00+00:00",
+      "input_sha256": "8c682cf3b9d11cfba2ab38907585e4e2cd6785cd5114d2985c280df5471dfe0e",
+      "observation_count": 50,
       "observations_status": "available",
       "waves_in_source": 0,
       "omitted_line_types": []
@@ -35,14 +35,14 @@
     "caribe-000": {
       "region": "caribe",
       "forecast_hour": 0,
-      "image": "caribe-000-ecfbc8b9bf0736d3.png",
-      "cycle_utc": "2026-12-17T06:00:00+00:00",
-      "valid_utc": "2026-12-17T06:00:00+00:00",
-      "generated_utc": "2026-12-17T13:48:22.353040+00:00",
-      "source_url": "https://ftp.opc.ncep.noaa.gov/pgen/Atlantic_HS_Surface.20261217.0600.F000.xml",
-      "expires_utc": "2026-12-17T18:00:00+00:00",
-      "input_sha256": "ecfbc8b9bf0736d3aafb4adaa9d27d484a3e2a082e00ececa367eb092abab667",
-      "observation_count": 40,
+      "image": "caribe-000-8c682cf3b9d11cfb.png",
+      "cycle_utc": "2026-12-17T18:00:00+00:00",
+      "valid_utc": "2026-12-17T18:00:00+00:00",
+      "generated_utc": "2026-12-17T22:49:12.199191+00:00",
+      "source_url": "https://ftp.opc.ncep.noaa.gov/pgen/Atlantic_HS_Surface.20261217.1800.F000.xml",
+      "expires_utc": "2026-12-18T06:00:00+00:00",
+      "input_sha256": "8c682cf3b9d11cfba2ab38907585e4e2cd6785cd5114d2985c280df5471dfe0e",
+      "observation_count": 39,
       "observations_status": "available",
       "waves_in_source": 0,
       "omitted_line_types": []
@@ -50,20 +50,18 @@
     "atlantico-tropical-000": {
       "region": "atlantico-tropical",
       "forecast_hour": 0,
-      "image": "atlantico-tropical-000-ecfbc8b9bf0736d3.png",
-      "cycle_utc": "2026-12-17T06:00:00+00:00",
-      "valid_utc": "2026-12-17T06:00:00+00:00",
-      "generated_utc": "2026-12-17T13:48:22.353040+00:00",
-      "source_url": "https://ftp.opc.ncep.noaa.gov/pgen/Atlantic_HS_Surface.20261217.0600.F000.xml",
-      "expires_utc": "2026-12-17T18:00:00+00:00",
-      "input_sha256": "ecfbc8b9bf0736d3aafb4adaa9d27d484a3e2a082e00ececa367eb092abab667",
-      "observation_count": 46,
+      "image": "atlantico-tropical-000-8c682cf3b9d11cfb.png",
+      "cycle_utc": "2026-12-17T18:00:00+00:00",
+      "valid_utc": "2026-12-17T18:00:00+00:00",
+      "generated_utc": "2026-12-17T22:49:12.199191+00:00",
+      "source_url": "https://ftp.opc.ncep.noaa.gov/pgen/Atlantic_HS_Surface.20261217.1800.F000.xml",
+      "expires_utc": "2026-12-18T06:00:00+00:00",
+      "input_sha256": "8c682cf3b9d11cfba2ab38907585e4e2cd6785cd5114d2985c280df5471dfe0e",
+      "observation_count": 43,
       "observations_status": "available",
       "waves_in_source": 0,
       "omitted_line_types": []
     }
   },
-  "errors": [
-    "+0h: ValueError: Validez incompatible con ciclo/plazo"
-  ]
+  "errors": []
 }
