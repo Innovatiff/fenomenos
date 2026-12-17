@@ -68,15 +68,15 @@
   },
   "perspectiva-vientos-significativos.html": {
     "title": "Perspectiva de vientos significativos: cómo funciona | Fenómenos Media",
-    "description": "Mapa diario de dónde es probable el viento fuerte en el Caribe, Centroamérica y México, en seis niveles, y cómo se calcula."
+    "description": "Mapa diario de dónde es probable el viento fuerte en el Caribe, Centroamérica, México y el norte y oeste de Sudamérica, en seis niveles, y cómo se calcula."
   },
   "perspectiva-calor-significativo.html": {
     "title": "Perspectiva de calor significativo: cómo funciona | Fenómenos Media",
-    "description": "Mapa diario de dónde es probable un calor peligroso en el Caribe, Centroamérica y México, en seis niveles y con umbrales por zona, y cómo se calcula."
+    "description": "Mapa diario de dónde es probable un calor peligroso en el Caribe, Centroamérica, México y el norte y oeste de Sudamérica, en seis niveles y con umbrales por zona, y cómo se calcula."
   },
   "perspectiva-frio-significativo.html": {
     "title": "Perspectiva de frío significativo: cómo funciona | Fenómenos Media",
-    "description": "Mapa diario de dónde es probable un frío peligroso o heladas en el Caribe, Centroamérica y México, en seis niveles y con umbrales por zona, y cómo se calcula."
+    "description": "Mapa diario de dónde es probable un frío peligroso o heladas en el Caribe, Centroamérica, México y el norte y oeste de Sudamérica, en seis niveles y con umbrales por zona, y cómo se calcula."
   },
   "perspectiva-nieve.html": {
     "title": "Perspectiva de nieve: cómo funciona | Fenómenos Media",
@@ -88,6 +88,6 @@
   },
   "fenomenos-sudamerica.html": {
     "title": "Pronóstico del tiempo en Venezuela, Colombia, Ecuador y Perú | Fenómenos Sudamérica",
-    "description": "Riesgo por estado, departamento y provincia para los próximos 3 días en Venezuela, Colombia, Ecuador y Perú: lluvias significativas y tormentas del Laboratorio meteorológico de Fenómenos Media."
+    "description": "Riesgo por estado, departamento y municipio para los próximos días en Venezuela, Colombia, Ecuador y Perú: lluvias, tormentas, viento, calor y frío del Laboratorio meteorológico de Fenómenos Media."
   }
 }

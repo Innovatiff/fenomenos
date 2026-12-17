@@ -78,8 +78,14 @@ const SVG = "http://www.w3.org/2000/svg";
    Las islas pequeñas no tienen zoom. */
 // Bahamas (12 dic 2026): zoom con sus distritos, cada isla con su nivel (antes, una pieza con el peor nivel).
 const ZOOM_PAIS = new Set(["DOM", "CUB", "HTI", "JAM", "BHS", "GTM", "HND", "NIC", "SLV", "PAN", "CRI", "BLZ"]);
-const CON_SUB = { mexico: () => true, caribe: id => id === "PRI-5260" };
+// Sudamérica (17 dic 2026): municipios en Colombia y Venezuela, cantones en Ecuador y provincias en Perú, con el zoom
+// de cada división. Dependencias Federales y Callao no tienen subdivisiones en la fuente.
+const CON_SUB = { mexico: () => true, caribe: id => id === "PRI-5260",
+  sudamerica_norte: id => id !== "VEN-44", sudamerica_oeste: id => id !== "PER-3505" };
 const TIPO_SUB = { mexico: ["municipio", "Municipios"], caribe: ["zona del NWS", "Zonas del NWS"] };
+const TIPO_SUB_PAIS = { COL: ["municipio", "Municipios"], VEN: ["municipio", "Municipios"], ECU: ["cantón", "Cantones"], PER: ["provincia", "Provincias"] };
+// [singular, plural, femenina] del tipo de subdivisión de una división.
+const tipoSub = (sala, id) => { const t = TIPO_SUB_PAIS[id.slice(0, 3)] && sala.startsWith("sudamerica") ? TIPO_SUB_PAIS[id.slice(0, 3)] : TIPO_SUB[sala]; return [...t, /^(zona|provincia)/.test(t[0])]; };
 const MOVIMIENTO = !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
 // Hora local de la línea «Válida…» (horas respecto a UTC y cómo se nombra); por defecto, la de RD.
 const HUSO = { sudamerica_norte: [-5, "hora de Colombia; en Venezuela, una hora más"], sudamerica_oeste: [-5, "hora de Ecuador y Perú"] };
@@ -453,10 +459,11 @@ function montar(root, { geo, datos, aviso }) {
 
   // ── Subdivisiones (municipios / zonas del NWS) ──
   const subGeo = new Map(), subNiv = new Map();
-  const cargarSubGeo = id => (subGeo.has(id) ? subGeo.get(id) : (subGeo.set(id, json(`data/subdiv/${geo.sala}/${id}.json?v=8`).catch(() => null)), subGeo.get(id)));
+  const cargarSubGeo = id => (subGeo.has(id) ? subGeo.get(id) : (subGeo.set(id, json(`data/subdiv/${geo.sala}/${id}.json?v=9`).catch(() => null)), subGeo.get(id)));
   const cargarSubNiv = pid => (subNiv.has(pid) ? subNiv.get(pid) : (subNiv.set(pid, json(datos.bases[pid] + "subdivisiones.json", { cache: "no-cache" })
-    .then(x => { const sa = x.salas?.[geo.sala]; if (sa?.tronadas) tronSub.set(pid, sa.tronadas); return sa?.dias || {}; }).catch(() => null)), subNiv.get(pid)));
+    .then(x => { const sa = x.salas?.[geo.sala]; if (sa?.tronadas) tronSub.set(pid, sa.tronadas); return sa?.dias || null; }).catch(() => null)), subNiv.get(pid)));
   const tronSub = new Map();
+  // Un peligro sin datos por subdivisión en esta sala (null) toma el nivel de la división, como si no hubiera tabla.
   // Tronadas de una subdivisión: de subdivisiones.json si las trae; si no, las de su estado o división.
   // «Todos»: niveles de cada peligro (división o subdivisión) para el globo: un chip «número + peligro» por peligro.
   const nivelesDiv = id => { const ps = peligrosDe(crudo(id));
@@ -563,6 +570,25 @@ function montar(root, { geo, datos, aviso }) {
       p.classList.toggle("es-atenuada", vecino && !zoomFino);
     });
     [...capaFinaBordes.children].forEach(p => p.dataset.e && p.classList.toggle("es-seleccionada", p.dataset.e === selec));
+  }
+  /* Sudamérica: sin mapa completo por subdivisiones, pero cada división toma el nivel de su subdivisión más alta
+     (la misma regla que los estados de México), para que el mapa y el zoom digan lo mismo. La división va en el id:
+     COL-1318-0013 pertenece a COL-1318. */
+  async function maxSubSudamerica() {
+    await Promise.all(datos.peligros.map(pid => cargarSubNiv(pid).then(v => listos.niv.set(pid, v))));
+    for (const pid of datos.peligros) {
+      const tabla = listos.niv.get(pid); if (!tabla) continue;
+      for (const [d, subs] of Object.entries(tabla)) {
+        const dd = datos.dias[d]; if (!dd) continue;
+        const max = {};
+        for (const [sid, v] of Object.entries(subs)) { const e = sid.split("-").slice(0, 2).join("-"), n = Array.isArray(v) ? v[0] : v || 0; if (n > (max[e] || 0)) max[e] = n; }
+        for (const [e, n] of Object.entries(max)) {
+          const reg = (dd.divisiones[e] ||= { peligros: {} });
+          (reg.peligros[pid] ||= { n: 0, celdas: 0, por_nivel: {} }).max_sub = n;
+        }
+      }
+    }
+    pintar();
   }
   async function cargarFina() {
     const g = await json(`data/subdiv/${geo.sala}/_nacional.json?v=1`).catch(() => null);
@@ -831,7 +857,7 @@ function montar(root, { geo, datos, aviso }) {
     const { dv } = formas.get(id);
     const { id: pid, x, v } = registro(id);
     const box = el("div", "riesgo__ficha ficha");
-    const volver = el("button", "riesgo__volver", plural === "Provincias" ? "← Todas las provincias" : `← Todos los ${plural.toLowerCase()}`); volver.type = "button";
+    const volver = el("button", "riesgo__volver", `← ${plural.startsWith("Provincias") ? "Todas las" : "Todos los"} ${plural.toLowerCase()}`); volver.type = "button";
     volver.addEventListener("click", () => seleccionar(null));
     box.append(volver, el("p", "riesgo__ficha-pais", PAIS[dv.pais] || dv.pais), el("h3", "riesgo__ficha-nombre", dv.nombre));
 
@@ -906,7 +932,7 @@ function montar(root, { geo, datos, aviso }) {
     // 6 · Municipios o zonas del NWS con nivel (resolución de unos 25 km).
     const g = listos.geo.get(id);
     if (g && tieneSub(id)) {
-      const [uno, varios] = TIPO_SUB[geo.sala];
+      const [uno, varios, fem] = tipoSub(geo.sala, id), un = fem ? "una" : "un";
       const filas = g.subdivisiones.map(sd => ({ sd, ...nivelSub(sd.id) })).filter(r => r.n > 0).sort((a, b) => b.n - a.n || a.sd.nombre.localeCompare(b.sd.nombre, "es"));
       const lista = el("ul", "ficha__subs");
       filas.slice(0, 40).forEach(r => {
@@ -914,9 +940,9 @@ function montar(root, { geo, datos, aviso }) {
         lista.append(li);
       });
       der.append(el("h4", "riesgo__subtitulo", `${varios} con nivel · ${filas.length} de ${g.subdivisiones.length}`),
-        filas.length ? lista : el("p", "riesgo__ayuda", `Ningún ${uno} con nivel este día.`),
+        filas.length ? lista : el("p", "riesgo__ayuda", `${fem ? "Ninguna" : "Ningún"} ${uno} con nivel este día.`),
         ...(filas.length > 40 ? [el("p", "riesgo__ayuda", `Y ${filas.length - 40} más en el mapa.`)] : []),
-        el("p", "riesgo__ayuda", `Cada ${uno} se pinta con el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km² (los ${plural.toLowerCase()} usan el 10 %: en un ${uno} no basta con rozar el borde de una zona). Cada celda del modelo (unos 25 km) cuenta por la parte exacta de su área que cae dentro. Es orientativo: no es más preciso que el modelo.`));
+        el("p", "riesgo__ayuda", `Cada ${uno} se pinta con el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km² (${plural.startsWith("Provincias") ? "las" : "los"} ${plural.toLowerCase()} usan el 10 %: en ${un} ${uno} no basta con rozar el borde de una zona). Cada celda del modelo (unos 25 km) cuenta por la parte exacta de su área que cae dentro. Es orientativo: no es más preciso que el modelo.`));
     }
     der.append(el("h4", "riesgo__subtitulo", "Los próximos días"), evol,
       el("p", "riesgo__ayuda", `Las cifras son los valores más altos dentro ${art}. Es un cálculo automático: sigue siempre los avisos oficiales de tu país.`));
@@ -933,7 +959,7 @@ function montar(root, { geo, datos, aviso }) {
     const box = el("div", "riesgo__ficha ficha");
     const volver = el("button", "riesgo__volver", `← ${dv.nombre} entero`); volver.type = "button";
     volver.addEventListener("click", () => { subSel = null; pintar(); });
-    box.append(volver, el("p", "riesgo__ficha-pais", `${dv.nombre} · ${TIPO_SUB[geo.sala][0]}`), el("h3", "riesgo__ficha-nombre", sd ? sd.nombre : sid));
+    box.append(volver, el("p", "riesgo__ficha-pais", `${dv.nombre} · ${tipoSub(geo.sala, id)[0]}`), el("h3", "riesgo__ficha-nombre", sd ? sd.nombre : sid));
     const { n, pid, pct } = nivelSub(sid, diaSel, id);
     const textos = QUE[pid] || QUE_GENERAL;
     const banda = el("div", "ficha__banda");
@@ -1103,7 +1129,7 @@ function montar(root, { geo, datos, aviso }) {
   const inicial = location.hash.slice(1);
   if (datos && formas.has(inicial)) selec = inicial;
   pintar();
-  if (datos) cargarFina();
+  if (datos) geo.sala.startsWith("sudamerica") ? maxSubSudamerica() : cargarFina();
 }
 
 // Una página puede tener varios mapas (Sudamérica: uno por sala); cada uno se monta por separado.
