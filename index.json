@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_utc": "2026-12-17T13:48:22.353040+00:00",
+  "checked_utc": "2026-12-17T19:00:27.980620+00:00",
   "products": {
     "tropical-000": {
       "region": "tropical",
@@ -63,5 +63,7 @@
       "omitted_line_types": []
     }
   },
-  "errors": []
+  "errors": [
+    "+0h: ValueError: Validez incompatible con ciclo/plazo"
+  ]
 }
