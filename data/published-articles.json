@@ -1,5 +1,442 @@
 [
   {
+    "title": "Costa Rica: empuje frío #7 deja ráfagas de hasta 95 km/h en zonas montañosas",
+    "titleHtml": "Costa Rica: empuje frío #7 deja ráfagas de hasta 95 km/h en zonas montañosas",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "Empuje frío #7 en Costa Rica: ráfagas de 40-60 km/h en zonas bajas y 70-95 km/h en montaña este viernes 18 de diciembre, según el IMN.",
+    "excerptHtml": "Empuje frío #7 en Costa Rica: ráfagas de 40-60 km/h en zonas bajas y 70-95 km/h en montaña este viernes 18 de diciembre, según el IMN.",
+    "cover": "/img/articulos/f80d031f6c47869a323b.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Instituto Meteorológico Nacional (IMN), Costa Rica: aviso de ráfagas fuertes por empuje frío #7, 16-18 de diciembre de 2026; pronóstico del viernes 18 de diciembre de 2026. Open-Meteo: rejilla de ráfaga máxima del día usada en el mapa de Fenómenos Media."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Costa Rica cierra la semana con viento fuerte. El Instituto Meteorológico Nacional (IMN) mantiene un aviso de ráfagas fuertes por el empuje frío #7, válido del 16 al 18 de diciembre de 2026. Este viernes 18, último día del aviso, el viento sigue siendo el protagonista, con ambiente seco y poca lluvia.<br><br>Según el IMN, las ráfagas de este viernes alcanzan 40 a 60 km/h en las partes bajas del centro y el norte, y 70 a 95 km/h en zonas montañosas. Lo más intenso se espera en el Pacífico norte."
+      },
+      {
+        "type": "heading",
+        "text": "Un viernes ventoso y seco",
+        "size": "md",
+        "html": "<b>Un viernes ventoso y seco</b>"
+      },
+      {
+        "type": "text",
+        "html": "El empuje frío #7 trajo una masa de aire seco sobre Centroamérica. Por eso, pese al viento, la lluvia es muy baja y predominan los cielos despejados a parcialmente nublados: el aire frío y seco que desciende desde el norte desplaza la humedad y deja días luminosos, pero con ráfagas que se sienten en la calle, en los techos y en los árboles.<br><br>El Valle Central también transcurre ventoso, como ocurre cuando el viento del noreste se canaliza entre las cordilleras. El efecto más notorio no es el frío extremo, sino el viento constante, con ráfagas que pueden mover objetos livianos, ramas y rótulos.<br><br>Las temperaturas muestran el contraste entre regiones. El IMN reporta este viernes 14,8 a 23,9 °C en Cartago, 24 a 34,9 °C en Nicoya y 16,5 a 26,4 °C en Ciudad Quesada. El mismo empuje frío se siente fresco y ventoso en las zonas altas, y cálido y ventoso en el Pacífico norte."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/545a4bd34f0726974d18.jpg",
+        "caption": "Mapa de Fenómenos Media. El color representa la ráfaga máxima del día de la rejilla Open-Meteo interpolada, con un máximo de 79,6 km/h. El modelo subestima las cumbres; los rangos oficiales del IMN son los citados en el texto. Fuente: Fenómenos Media / Open-Meteo; rangos oficiales: IMN.",
+        "captionHtml": "Mapa de Fenómenos Media. El color representa la ráfaga máxima del día de la rejilla Open-Meteo interpolada, con un máximo de 79,6 km/h. El modelo subestima las cumbres; los rangos oficiales del IMN son los citados en el texto. Fuente: Fenómenos Media / Open-Meteo; rangos oficiales: IMN."
+      },
+      {
+        "type": "heading",
+        "text": "Qué es un empuje frío",
+        "size": "md",
+        "html": "<b>Qué es un empuje frío</b>"
+      },
+      {
+        "type": "text",
+        "html": "Un empuje frío es el avance de una masa de aire más frío y denso desde latitudes más altas hacia Centroamérica y el Caribe. Al llegar, eleva la presión atmosférica en la región y refuerza el flujo de viento del noreste. El país queda bajo una corriente de aire seco que sopla de forma persistente durante varios días.<br><br>La clave está en la diferencia de presión. Cuando la presión aumenta al norte y se mantiene relativamente más baja hacia el sur, el aire se mueve con más fuerza para equilibrar ese contraste. Ese movimiento es el viento que sentimos: cuanto mayor el contraste, más intenso el flujo y más marcadas las ráfagas."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué se aceleran los alisios y el viento en los pasos de montaña",
+        "size": "md",
+        "html": "<b>Por qué se aceleran los alisios y el viento en los pasos de montaña</b>"
+      },
+      {
+        "type": "text",
+        "html": "Los vientos alisios son los vientos predominantes del noreste en esta parte del planeta. Un empuje frío los acelera porque refuerza el patrón de presión que los impulsa: el aire frío instalado al norte empuja el flujo hacia el suroeste con más energía de lo habitual.<br><br>El relieve de Costa Rica hace el resto. Cuando ese flujo encuentra cordilleras, busca las salidas más fáciles: los pasos entre montañas. Al pasar por un espacio más estrecho, el aire se acelera, como el agua al apretar la salida de una manguera. Por eso las ráfagas más fuertes se registran en zonas montañosas y pasos canalizados, y los valores del IMN para la montaña, 70 a 95 km/h, superan tanto a los de las partes bajas. Una ladera expuesta puede recibir ráfagas constantes mientras un valle protegido apenas nota una brisa: la geografía local manda."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/da5966329d9ae013d247.jpg",
+        "caption": "Rangos de ráfagas previstos por el IMN para este viernes 18 de diciembre: 40-60 km/h en partes bajas del centro y norte, y 70-95 km/h en zonas montañosas. Fuente: Fenómenos Media, con datos del IMN.",
+        "captionHtml": "<b>Rangos de ráfagas previstos por el IMN para este viernes 18 de diciembre: 40-60 km/h en partes bajas del centro y norte, y 70-95 km/h en zonas montañosas. Fuente: Fenómenos Media, con datos del IMN.</b>"
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/d6491fb59fde04cc1acd.jpg",
+        "caption": "Esquema de cómo un empuje frío refuerza los vientos alisios y acelera el flujo al pasar entre cordilleras. Ilustración: Fenómenos Media.",
+        "captionHtml": "<b>Esquema de cómo un empuje frío refuerza los vientos alisios y acelera el flujo al pasar entre cordilleras. Ilustración: Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Precauciones que pide el IMN",
+        "size": "md",
+        "html": "<b>Precauciones que pide el IMN</b>"
+      },
+      {
+        "type": "text",
+        "html": "El IMN pidió precaución por posibles daños en techos, cableado, rótulos y árboles. Con ráfagas de esta magnitud, una lámina mal asegurada, un rótulo deteriorado o una rama débil pueden convertirse en un riesgo. Conviene asegurar objetos sueltos y alejarse de árboles o estructuras inestables.<br><br>También recomendó tomar medidas en las operaciones aéreas y marítimas, donde las ráfagas pueden complicar despegues, aterrizajes y la navegación. Y pidió evitar quemas, porque el viento aviva el fuego: con aire seco y ráfagas fuertes, una quema pequeña puede salirse de control en minutos."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que sigue",
+        "size": "md",
+        "html": "<b>Lo que sigue</b>"
+      },
+      {
+        "type": "text",
+        "html": "El aviso de ráfagas fuertes del empuje frío #7 cubre hasta este viernes 18 de diciembre. Mientras el viento se mantenga, la recomendación es la misma: precaución en la calle, atención a techos, rótulos y árboles, y nada de quemas. Fenómenos Media seguirá vigilando la evolución del tiempo en Costa Rica y en el resto de Centroamérica.<br><br>Si quieres recibir estos avisos y explicaciones en tu teléfono, sigue a Fenómenos en Facebook y activa las notificaciones. Ahí publicamos cada fenómeno importante, con mapas y datos verificados. Seguimos vigilando."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-18T16:04:43.845Z",
+    "publishedAt": "2026-12-18T16:04:43.845Z",
+    "updatedAt": "2026-12-18T16:04:43.845Z",
+    "id": "fxXmJUcMUxTh9BOhffLd",
+    "slug": "costa-rica-empuje-frio-7-deja-rafagas-de-hasta-95-km-h-en-zonas-montanosas"
+  },
+  {
+    "title": "Ecuador: 246.339 personas impactadas por las lluvias de El Niño",
+    "titleHtml": "Ecuador: 246.339 personas impactadas por las lluvias de El Niño",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "Ecuador suma 246.339 personas impactadas por las lluvias de El Niño. Actualización con el corte del 16 de diciembre y los ríos desbordados.",
+    "excerptHtml": "Ecuador suma 246.339 personas impactadas por las lluvias de El Niño. Actualización con el corte del 16 de diciembre y los ríos desbordados.",
+    "cover": "/img/articulos/af4675d59f9094dca794.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Secretaría Nacional de Gestión de Riesgos (SNGR), resolución SNGR-447-2026 y balance con corte al 16 de diciembre de 2026. SNGR, reporte de ríos y esteros desbordados del 17 de diciembre de 2026, 07:00. Instituto Nacional de Meteorología e Hidrología (Inamhi), aviso de lluvias fuertes e intensas hasta el 19 de diciembre de 2026."
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Una emergencia que sigue creciendo",
+        "size": "md",
+        "html": "<b>Una emergencia que sigue creciendo</b>"
+      },
+      {
+        "type": "text",
+        "html": "Ecuador continúa bajo emergencia nacional por las lluvias asociadas a El Niño. La medida, declarada el 13 de diciembre de 2026 mediante la resolución SNGR-447-2026, durará 90 días, hasta el 13 de marzo de 2027. No es un episodio breve: el país afronta una temporada prolongada de lluvias, crecidas y daños acumulados.<br><br>Esta es una actualización de la cobertura publicada los días 14 y 15 de diciembre. Lo nuevo es el balance oficial con corte al 16 de diciembre y el desarrollo del día siguiente, con ríos desbordados y un aviso por lluvias fuertes e intensas.<br><br>Según la SNGR, desde el 29 de agosto se han registrado 3.175 eventos adversos relacionados con esta emergencia. El balance humano es grave: 63 personas fallecidas y 82 heridas. A ello se suman 118.544 personas afectadas y 127.795 damnificadas, para un total de 246.339 personas impactadas en todo el país."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/e886c8872011e0e52af7.jpg",
+        "caption": "Guayas, Los Ríos, Esmeraldas y Manabí concentran las cifras provinciales destacadas en este mapa. Las provincias en tono neutro no significan ausencia de impacto: simplemente no llevan cifra provincial en esta pieza. Mapa: Fenómenos Media, con datos de la SNGR.",
+        "captionHtml": "Guayas, Los Ríos, Esmeraldas y Manabí concentran las cifras provinciales destacadas en este mapa. Las provincias en tono neutro no significan ausencia de impacto: simplemente no llevan cifra provincial en esta pieza. Mapa: Fenómenos Media, con datos de la SNGR."
+      },
+      {
+        "type": "heading",
+        "text": "Dónde se concentra el impacto",
+        "size": "md",
+        "html": "<b>Dónde se concentra el impacto</b>"
+      },
+      {
+        "type": "text",
+        "html": "El golpe no se reparte por igual. Cuatro provincias de la costa aparecen al frente del balance oficial. Guayas encabeza la lista con 64.804 personas impactadas. Le sigue Los Ríos, con 56.426. Esmeraldas registra 48.772 y Manabí, 31.776.<br><br>Estas cuatro provincias explican una parte muy importante del total nacional. Con lluvias persistentes, el problema no es solo el agua de un día: es la acumulación sobre suelos saturados y ríos que reciben aportes durante jornadas seguidas."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/b882c615e908eb7cdae5.jpg",
+        "caption": "Personas impactadas en Guayas, Los Ríos, Esmeraldas y Manabí, según el corte de la SNGR del 16 de diciembre de 2026. Gráfico: Fenómenos Media, con datos de la SNGR.",
+        "captionHtml": "<b>Personas impactadas en Guayas, Los Ríos, Esmeraldas y Manabí, según el corte de la SNGR del 16 de diciembre de 2026. Gráfico: Fenómenos Media, con datos de la SNGR.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Viviendas, vías y puentes afectados",
+        "size": "md",
+        "html": "<b>Viviendas, vías y puentes afectados</b>"
+      },
+      {
+        "type": "text",
+        "html": "El corte del 16 de diciembre reporta 65.912 viviendas afectadas y 294 destruidas. Detrás de cada vivienda hay una familia que debe proteger sus bienes o buscar un lugar seguro, muchas veces mientras la lluvia continúa.<br><br>También se contabilizan 92,21 kilómetros de vías afectados, 79 puentes afectados y 18 destruidos. Cuando una vía o un puente queda comprometido, se complican el traslado de personas y la llegada de ayuda."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/49a8a21f83dc2e89f6e2.jpg",
+        "caption": "Balance nacional con corte al 16 de diciembre de 2026: personas impactadas, viviendas, vías y puentes. Gráfico: Fenómenos Media, con datos de la SNGR.",
+        "captionHtml": "<b>Balance nacional con corte al 16 de diciembre de 2026: personas impactadas, viviendas, vías y puentes. Gráfico: Fenómenos Media, con datos de la SNGR.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Doce ríos y esteros desbordados",
+        "size": "md",
+        "html": "<b>Doce ríos y esteros desbordados</b>"
+      },
+      {
+        "type": "text",
+        "html": "El 17 de diciembre, a las 07:00, había 12 ríos y esteros desbordados: 9 en Guayas y 3 en Los Ríos, las dos provincias con más personas impactadas.<br><br>A esto se suma el aviso del Instituto Nacional de Meteorología e Hidrología (Inamhi) por lluvias fuertes e intensas, con tormentas y posibles crecidas, hasta el 19 de diciembre. Con ríos desbordados y suelos cargados, nuevas lluvias pueden agravar la situación."
+      },
+      {
+        "type": "heading",
+        "text": "Clases no presenciales y calendario adelantado",
+        "size": "md",
+        "html": "<b>Clases no presenciales y calendario adelantado</b>"
+      },
+      {
+        "type": "text",
+        "html": "La emergencia también alteró la vida escolar. El jueves 17 de diciembre las clases fueron no presenciales en 15 provincias bajo alerta roja. Además, el fin del año lectivo para la Costa y Galápagos fue adelantado al 8 de enero de 2027.<br><br>Mantener a los estudiantes en casa reduce desplazamientos entre lluvias, crecidas y vías afectadas. En ese contexto, el presidente Noboa advirtió que lo peor sería en enero y febrero, lo que ayuda a explicar por qué la declaratoria se extiende hasta marzo."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué El Niño trae lluvias a la costa ecuatoriana",
+        "size": "md",
+        "html": "<b>Por qué El Niño trae lluvias a la costa ecuatoriana</b>"
+      },
+      {
+        "type": "text",
+        "html": "El Niño es un fenómeno del Pacífico ecuatorial en el que las aguas superficiales se calientan más de lo habitual. Ese calentamiento altera la circulación atmosférica y favorece que el aire húmedo ascienda y forme nubes de lluvia cerca de la costa ecuatoriana.<br><br>Un océano más cálido aporta más humedad y energía a la atmósfera. Si la circulación empuja esa humedad hacia la costa, las lluvias pueden ser más frecuentes e intensas. Además, la repetición de lluvias llena ríos, esteros y suelos, de modo que cada nuevo episodio encuentra un terreno menos capaz de absorber agua."
+      },
+      {
+        "type": "heading",
+        "text": "Qué vigilar en los próximos días",
+        "size": "md",
+        "html": "<b>Qué vigilar en los próximos días</b>"
+      },
+      {
+        "type": "text",
+        "html": "La atención inmediata está en el aviso del Inamhi hasta el 19 de diciembre, en los ríos desbordados de Guayas y Los Ríos y en los próximos cortes de la SNGR. Si vives en una zona afectada, atiende las indicaciones de las autoridades y evita cruzar ríos crecidos o vías inundadas.<br><br>Te invitamos a seguir a Fenómenos en Facebook para recibir las próximas actualizaciones sobre Ecuador, El Niño y los fenómenos que afectan a nuestra región. Seguimos vigilando."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-18T15:52:20.075Z",
+    "publishedAt": "2026-12-18T15:52:20.075Z",
+    "updatedAt": "2026-12-18T15:52:20.075Z",
+    "id": "qXJBogu2uGRheDdWX4Dw",
+    "slug": "ecuador-246-339-personas-impactadas-por-las-lluvias-de-el-nino"
+  },
+  {
+    "title": "México: frente frío 13 y río atmosférico dejan lluvias fuertes, Norte y heladas",
+    "titleHtml": "México: frente frío 13 y río atmosférico dejan lluvias fuertes, Norte y heladas",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "Frente frío 13 y río atmosférico: lluvias muy fuertes en Veracruz, Norte en Tehuantepec y heladas en el norte de México este 18 de diciembre.",
+    "excerptHtml": "Frente frío 13 y río atmosférico: lluvias muy fuertes en Veracruz, Norte en Tehuantepec y heladas en el norte de México este 18 de diciembre.",
+    "cover": "/img/articulos/d4cce02074ffccdb0151.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Fenómenos Media",
+    "sources": [
+      "SMN-Conagua, pronóstico del 18 de diciembre de 2026. Fenómenos Media: mapa y diagramas elaborados con datos del SMN-Conagua."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "México enfrenta este viernes 18 de diciembre de 2026 una combinación de sistemas: el frente frío número 13, un canal de baja presión, un río atmosférico que cruza el país de occidente a noreste y una circulación ciclónica con vaguada en altura sobre el noroeste. Según el Servicio Meteorológico Nacional (SMN) de la Conagua, el resultado son tres amenazas al mismo tiempo: lluvias fuertes a muy fuertes en amplias zonas, viento Norte intenso en el istmo y golfo de Tehuantepec, y frío severo con heladas en las sierras del norte.<br><br>El frente aporta aire frío y viento, el río atmosférico la humedad, y la vaguada en altura organiza las nubes. Por eso el pronóstico abarca desde el sur de Veracruz hasta el noroeste."
+      },
+      {
+        "type": "heading",
+        "text": "Lluvias: el sur de Veracruz, en el nivel más alto",
+        "size": "md",
+        "html": "<b>Lluvias: el sur de Veracruz, en el nivel más alto</b>"
+      },
+      {
+        "type": "text",
+        "html": "La lluvia más importante de este viernes se espera en el sur de Veracruz, con acumulados muy fuertes de 50 a 75 milímetros. Esa cantidad puede elevar ríos y arroyos, provocar encharcamientos y aumentar el riesgo de deslaves.<br><br>Con lluvias fuertes de 25 a 50 milímetros, el SMN ubica al sur de Sinaloa, Nayarit, norte de Jalisco, Aguascalientes, sur de Durango, centro y sur de Zacatecas, norte y oeste de San Luis Potosí, Nuevo León, Tamaulipas, este de Oaxaca, norte de Chiapas, oeste y sur de Tabasco, y la costa de Quintana Roo.<br><br>Además, se prevén chubascos de 5 a 25 milímetros en Coahuila, Colima, Michoacán, Guerrero, Guanajuato, Querétaro, Hidalgo, Puebla, Campeche y Yucatán. Un chubasco intenso puede reducir la visibilidad y generar encharcamientos repentinos."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/6b0013a5d437fe26bd43.jpg",
+        "caption": "Mapa de Fenómenos Media según el SMN-Conagua, 18 de diciembre de 2026; categoría máxima por estado, no lluvia uniforme. Fuente: Fenómenos Media / SMN-Conagua.",
+        "captionHtml": "<b>Mapa de Fenómenos Media según el SMN-Conagua, 18 de diciembre de 2026; categoría máxima por estado, no lluvia uniforme. Fuente: Fenómenos Media / SMN-Conagua.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "¿Qué es un río atmosférico?",
+        "size": "md",
+        "html": "<b>¿Qué es un río atmosférico?</b>"
+      },
+      {
+        "type": "text",
+        "html": "Un río atmosférico es una banda larga y estrecha de aire muy húmedo que transporta vapor de agua por la atmósfera, como un río invisible en el cielo. Cuando ese flujo de humedad encuentra montañas, un frente frío o una vaguada que obliga al aire a ascender, el vapor se condensa y puede caer como lluvia persistente.<br><br>Aquí se extiende de occidente a noreste, con circulación ciclónica y vaguada en altura sobre el noroeste: la humedad continua se convierte en lluvia en varios estados a la vez."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/e379405a130f9acf6fec.jpg",
+        "caption": "Rangos de lluvia pronosticados por el SMN-Conagua para el 18 de diciembre de 2026. Fuente: Fenómenos Media / SMN-Conagua.",
+        "captionHtml": "<b>Rangos de lluvia pronosticados por el SMN-Conagua para el 18 de diciembre de 2026. Fuente: Fenómenos Media / SMN-Conagua.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Evento Norte en Tehuantepec: rachas de 70 a 90 km/h",
+        "size": "md",
+        "html": "<b>Evento Norte en Tehuantepec: rachas de 70 a 90 km/h</b>"
+      },
+      {
+        "type": "text",
+        "html": "El frente frío 13 también activa un evento Norte en el istmo y golfo de Tehuantepec, con rachas de 70 a 90 kilómetros por hora. Un evento Norte ocurre cuando el aire frío y denso detrás de un frente se canaliza entre las montañas y sale con fuerza hacia el golfo, acelerándose en ese corredor natural. Exige precaución en carretera, sobre todo para vehículos altos, y en actividades marítimas.<br><br>El SMN prevé además oleaje de 3 a 4 metros en el istmo y golfo de Tehuantepec y en la costa occidental de Baja California. Con ese oleaje, acercarse a escolleras, muelles o zonas rocosas es peligroso, y las embarcaciones menores deben atender las indicaciones oficiales."
+      },
+      {
+        "type": "heading",
+        "text": "Heladas severas y posible nieve el sábado",
+        "size": "md",
+        "html": "<b>Heladas severas y posible nieve el sábado</b>"
+      },
+      {
+        "type": "text",
+        "html": "Mientras el sur enfrenta lluvia y viento, el norte enfrenta frío intenso. El SMN pronostica heladas de -10 a -5 grados Celsius en las sierras de Chihuahua y Durango. El riesgo es mayor para personas expuestas, adultos mayores, niñas y niños, tuberías, cultivos y ganado sin resguardo.<br><br>Durante la madrugada del sábado es posible nieve o aguanieve en las sierras de Chihuahua, Durango, Zacatecas, Coahuila, San Luis Potosí y Nuevo León. La nieve en zonas serranas puede volver resbalosos los caminos de montaña y reducir la visibilidad, por lo que esos traslados deben planearse con información actualizada."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/087773eb76312d7c4c8f.jpg",
+        "caption": "Viento Norte, oleaje y heladas pronosticados por el SMN-Conagua. Fuente: Fenómenos Media / SMN-Conagua.",
+        "captionHtml": "<b>Viento Norte, oleaje y heladas pronosticados por el SMN-Conagua. Fuente: Fenómenos Media / SMN-Conagua.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "El sábado: el frente se va, la humedad se queda",
+        "size": "md",
+        "html": "<b>El sábado: el frente se va, la humedad se queda</b>"
+      },
+      {
+        "type": "text",
+        "html": "El SMN indica que el frente frío 13 dejará de afectar al país al final del periodo de pronóstico. Pero eso no significa el fin inmediato de las lluvias: el sábado el río atmosférico seguirá presente, con lluvias fuertes a muy fuertes en el occidente, norte y noreste, e intensas en el noroeste de Jalisco.<br><br>El frente se retira, pero la humedad permanece: las zonas con lluvia acumulada deben seguir atentas a crecidas, deslaves e inundaciones."
+      },
+      {
+        "type": "heading",
+        "text": "Riesgos y precauciones",
+        "size": "md",
+        "html": "<b>Riesgos y precauciones</b>"
+      },
+      {
+        "type": "text",
+        "html": "Los riesgos señalados son crecidas de ríos y arroyos, deslaves, inundaciones, encharcamientos y visibilidad reducida. Ante lluvia fuerte, no cruces corrientes de agua ni a pie ni en vehículo, aléjate de cauces y laderas inestables y reduce la velocidad al conducir. En zonas de helada, abrígate por capas y protege a las personas más vulnerables, animales y plantas sensibles. En la costa con oleaje elevado, mantente lejos del mar y sigue los avisos oficiales.<br><br>En Fenómenos Media seguiremos vigilando el frente frío 13 y el río atmosférico en México. Síguenos en Facebook para las actualizaciones, los mapas y las explicaciones en lenguaje claro, y comparte esta información con quien viva en las zonas afectadas."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-18T15:44:27.262Z",
+    "publishedAt": "2026-12-18T15:44:27.262Z",
+    "updatedAt": "2026-12-18T15:44:27.262Z",
+    "id": "yU5YIaeEMydeUJNhREOv",
+    "slug": "mexico-frente-frio-13-y-rio-atmosferico-dejan-lluvias-fuertes-norte-y-heladas"
+  },
+  {
+    "title": "Oleaje peligroso en Puerto Rico: olas de hasta 15 pies y corrientes mortales este fin de semana",
+    "titleHtml": "Oleaje peligroso en Puerto Rico: olas de hasta 15 pies y corrientes mortales este fin de semana",
+    "tags": [],
+    "categories": [
+      "Alertas"
+    ],
+    "tag": "",
+    "excerpt": "Advertencia de resaca fuerte en Puerto Rico: olas rompientes de 10 a 15 pies en la costa norte, riesgo alto de corrientes marinas e inundación costera menor hasta el sábado.",
+    "excerptHtml": "Advertencia de resaca fuerte en Puerto Rico: olas rompientes de 10 a 15 pies en la costa norte, riesgo alto de corrientes marinas e inundación costera menor hasta el sábado.",
+    "footer": "Mapa elaborado por Fenómenos Media a partir de la advertencia de resaca fuerte del Servicio Nacional de Meteorología en San Juan, emitida el 18 de diciembre de 2026 a las 10:15 a. m. AST.",
+    "footerHtml": "Mapa elaborado por Fenómenos Media a partir de la advertencia de resaca fuerte del Servicio Nacional de Meteorología en San Juan, emitida el 18 de diciembre de 2026 a las 10:15 a. m. AST.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Servicio Nacional de Meteorología en San Juan, advertencia de resaca fuerte, comunicado de corrientes marinas y advertencia de inundaciones costeras emitidos el 18 de diciembre de 2026 (api.weather.gov).",
+      "Declaraciones del meteorólogo David Sánchez, SNM San Juan, recogidas por El Nuevo Día el 18 de diciembre de 2026."
+    ],
+    "sections": [
+      {
+        "type": "heading",
+        "text": "Fuera del agua: el mensaje del Servicio Nacional de Meteorología",
+        "size": "md",
+        "html": "<b>Fuera del agua: el mensaje del Servicio Nacional de Meteorología</b>"
+      },
+      {
+        "type": "text",
+        "html": "«Fuera del agua». Ese fue el llamado directo del Servicio Nacional de Meteorología (SNM) en San Juan para este viernes 18 de diciembre de 2026, ante un episodio de oleaje peligroso que afecta las playas expuestas al océano Atlántico en Puerto Rico. Una marejada grande procedente del noreste está llegando a la costa norte de la isla y las condiciones marítimas se mantendrán peligrosas durante todo el fin de semana."
+      },
+      {
+        "type": "text",
+        "html": "La advertencia de resaca fuerte emitida por el SNM a las 10:15 de la mañana del viernes anuncia olas rompientes grandes, de 10 a 15 pies, en las playas del noroeste al noreste de Puerto Rico. El aviso estará vigente hasta el sábado 19 de diciembre a las 6:00 de la tarde, hora local. En Culebra, las playas del norte y el este enfrentan olas rompientes de 8 a 12 pies bajo la misma advertencia."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/3f2d2cde5a7eae7cf6fe.jpg",
+        "caption": "Mapa elaborado por Fenómenos Media a partir de la advertencia de resaca fuerte del Servicio Nacional de Meteorología en San Juan, emitida el 18 de diciembre de 2026 a las 10:15 a. m. AST.",
+        "captionHtml": "<b>Mapa elaborado por Fenómenos Media a partir de la advertencia de resaca fuerte del Servicio Nacional de Meteorología en San Juan, emitida el 18 de diciembre de 2026 a las 10:15 a. m. AST.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Dónde el mar golpea con más fuerza",
+        "size": "md",
+        "html": "<b>Dónde el mar golpea con más fuerza</b>"
+      },
+      {
+        "type": "text",
+        "html": "El SNM identificó las zonas más vulnerables a la resaca fuerte y a la erosión de playas. En la costa noreste figuran Piñones, a lo largo de la carretera PR-187, y comunidades de Loíza como Parcelas Suárez, Villas del Mar y Villa Cristiana, además de Fortuna, en Luquillo. Hacia el noroeste, los puntos señalados incluyen Pueblo y Tamarindo, en Aguadilla; Barrio Obrero, Pueblo y Jarealito, en Arecibo; Las Boca, en Barceloneta; Machuca, en Manatí; Puerto Nuevo, en Vega Baja; y Ocean Park, en San Juan."
+      },
+      {
+        "type": "text",
+        "html": "No se trata de un oleaje común de invierno. Olas rompientes de 10 a 15 pies equivalen aproximadamente a 3,0–4,6 metros de altura al romper en la orilla. A esa energía, el agua puede alcanzar zonas de la playa que normalmente permanecen secas, arrastrar arena y escombros, y golpear con fuerza a cualquier persona que se acerque a las rocas o a la orilla. El propio SNM advirtió que el oleaje aumentaría durante el día del viernes y que el mar seguiría peligroso el resto del fin de semana."
+      },
+      {
+        "type": "heading",
+        "text": "El peligro que no se ve: las corrientes marinas",
+        "size": "md",
+        "html": "<b>El peligro que no se ve: las corrientes marinas</b>"
+      },
+      {
+        "type": "text",
+        "html": "Junto a la resaca, el SNM mantiene un riesgo alto de corrientes marinas potencialmente mortales. El riesgo cubre la costa norte de Puerto Rico, las playas del norte y el este de Vieques, y las playas de Aguada y Rincón, en el oeste. En algunas playas, el comunicado de corrientes marinas se extiende hasta el domingo 20 de diciembre a las 6:00 de la tarde."
+      },
+      {
+        "type": "text",
+        "html": "Las corrientes marinas son canales estrechos de agua que fluyen desde la orilla hacia mar abierto. No siempre se distinguen a simple vista y pueden arrastrar incluso a nadadores experimentados. La recomendación oficial es no entrar al agua en las playas bajo riesgo alto. Si una corriente atrapa a una persona, los expertos recomiendan no luchar contra ella nadando directamente hacia la orilla, sino nadar en paralelo a la costa hasta salir del canal y luego regresar con las olas. Nunca se debe entrar al agua a rescatar a otra persona sin equipo de flotación: lo correcto es llamar a emergencias y lanzar un objeto que flote."
+      },
+      {
+        "type": "heading",
+        "text": "Inundación costera menor en el norte",
+        "size": "md",
+        "html": "<b>Inundación costera menor en el norte</b>"
+      },
+      {
+        "type": "text",
+        "html": "El tercer aviso vigente es una advertencia de inundaciones costeras menores para San Juan y sus cercanías, el noreste, el norte central y el noroeste de la isla, válida hasta el sábado a las 6:00 de la mañana. Con la marejada del noreste empujando agua hacia la costa, las zonas bajas cercanas a la orilla pueden inundarse de forma menor, especialmente alrededor de la marea alta. Esto puede afectar tramos de carretera costera, estacionamientos y áreas recreativas pegadas al mar."
+      },
+      {
+        "type": "text",
+        "html": "Para los operadores de embarcaciones pequeñas, las condiciones también son adversas: el oleaje mar afuera se ha mantenido entre 7 y 10 pies en la mayoría de las aguas alrededor de Puerto Rico, excepto en el suroeste, protegido por la propia isla. La recomendación es que las embarcaciones pequeñas permanezcan en puerto mientras dure el episodio."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué ocurre: una marejada del noreste",
+        "size": "md",
+        "html": "<b>Por qué ocurre: una marejada del noreste</b>"
+      },
+      {
+        "type": "text",
+        "html": "Este episodio no lo produce un huracán ni una tormenta tropical —la temporada ciclónica del Atlántico concluyó el 30 de noviembre—, sino una marejada generada por vientos fuertes y persistentes sobre el Atlántico norte. Cuando el viento sopla durante días sobre una gran extensión de océano, transfiere su energía al agua y forma olas largas y ordenadas que viajan cientos de kilómetros hasta romper en costas como la de Puerto Rico. Al llegar a aguas poco profundas, esas olas se levantan y rompen con mucha más altura que el oleaje local de un día ventoso."
+      },
+      {
+        "type": "text",
+        "html": "Diciembre es, de hecho, parte de la temporada alta de marejadas del norte en el Caribe. Los frentes fríos que salen de Norteamérica y los sistemas de baja presión del Atlántico occidental generan con frecuencia estos eventos, conocidos localmente por su capacidad de erosionar playas del norte y de cerrar balnearios durante varios días."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer este fin de semana",
+        "size": "md",
+        "html": "<b>Qué hacer este fin de semana</b>"
+      },
+      {
+        "type": "text",
+        "html": "La guía práctica del SNM es sencilla: evitar todas las playas expuestas al Atlántico mientras la advertencia esté vigente. Las playas del sur y el suroeste, protegidas de la marejada por la isla, son las más seguras para quienes quieran acercarse al mar. Tampoco es momento de caminar sobre rocas donde rompen las olas, pescar desde muelles expuestos ni acercarse a la orilla para fotos: las olas grandes llegan en series, y una ola mayor que las anteriores puede alcanzar a quien cree estar en terreno seguro."
+      },
+      {
+        "type": "text",
+        "html": "<b>Fenómenos Media seguirá vigilando la evolución de este episodio y actualizará la información si el SNM extiende o modifica los avisos. Para seguir el seguimiento en vivo y recibir las próximas actualizaciones, síguenos en Facebook.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-18T15:16:10.902Z",
+    "publishedAt": "2026-12-18T15:16:10.902Z",
+    "cover": "/img/articulos/55e05d968eb75ec48f46.jpg",
+    "updatedAt": "2026-12-18T15:58:56.995Z",
+    "id": "fiHBlbEPt4INDJVnQVZ3",
+    "slug": "oleaje-peligroso-en-puerto-rico-olas-de-hasta-15-pies-y-corrientes-mortales-este-fin-de-semana"
+  },
+  {
     "title": "Bertrand se aleja de Rodrigues: levantan el aviso de ciclón, pero el oleaje peligroso continúa",
     "titleHtml": "Bertrand se aleja de Rodrigues: levantan el aviso de ciclón, pero el oleaje peligroso continúa",
     "tags": [],
@@ -15,7 +452,6 @@
       "Joint Typhoon Warning Center, aviso 32 de las 12Z, recopilado en el barrido del día: 65 nudos, 984 hectopascales, debilitamiento y transición subtropical alrededor del 16 de diciembre."
     ],
     "createdAt": "2026-12-15T20:31:08.468Z",
-    "cover": "/img/articulos/b7c7f4fdab8ce0d0dba9.jpg",
     "publishedAt": "2026-12-15T20:40:01.100Z",
     "categories": [
       "Huracanes"
@@ -155,7 +591,8 @@
       }
     ],
     "status": "published",
-    "updatedAt": "2026-12-15T20:40:01.100Z",
+    "cover": "/img/articulos/dfa83192c6402b3b3d95.jpg",
+    "updatedAt": "2026-12-18T15:54:47.352Z",
     "id": "9L6qAVfj3ldi3PKHPKIb",
     "slug": "bertrand-se-aleja-de-rodrigues-levantan-el-aviso-de-ciclon-pero-el-oleaje-peligroso-continua"
   },
@@ -175,7 +612,6 @@
       "Comité ERFEN, declaratoria del fenómeno El Niño, 28 de agosto; alerta roja vigente desde el 29 de agosto."
     ],
     "createdAt": "2026-12-15T20:20:28.082Z",
-    "cover": "/img/articulos/cc1f6b3cc074d87aa8cb.jpg",
     "publishedAt": "2026-12-15T20:28:13.110Z",
     "categories": [
       "Inundaciones"
@@ -295,7 +731,8 @@
       }
     ],
     "status": "published",
-    "updatedAt": "2026-12-15T20:28:13.110Z",
+    "cover": "/img/articulos/f8af582e095c1aa2eb32.jpg",
+    "updatedAt": "2026-12-18T15:55:15.063Z",
     "id": "Ca75OHzzPYCr6BSBn488",
     "slug": "ecuador-llega-a-241-794-impactados-por-las-lluvias-del-nino"
   },
@@ -309,7 +746,6 @@
     "tag": "",
     "excerpt": "Tormentas extremas en el norte de Bahamas: Freeport y Gran Bahama con 86-89% de probabilidad según el laboratorio de Fenómenos Media.",
     "excerptHtml": "Tormentas extremas en el norte de Bahamas: Freeport y Gran Bahama con 86-89% de probabilidad según el laboratorio de Fenómenos Media.",
-    "cover": "/img/articulos/352f1965b5018589a03f.jpg",
     "footer": "",
     "footerHtml": "",
     "author": "Fenómenos Media",
@@ -447,7 +883,8 @@
     "status": "published",
     "createdAt": "2026-12-15T20:18:10.156Z",
     "publishedAt": "2026-12-15T20:18:10.156Z",
-    "updatedAt": "2026-12-15T20:18:10.156Z",
+    "cover": "/img/articulos/1659f52f3795563643ac.jpg",
+    "updatedAt": "2026-12-18T15:55:42.046Z",
     "id": "iAdx5sn1cAlKmvGcV1tp",
     "slug": "bahamas-tormentas-en-nivel-extremo-sobre-freeport-y-gran-bahama"
   },
@@ -467,7 +904,6 @@
     "tag": "Florida",
     "excerpt": "Florida, EE. UU.: riesgo Leve de inundación hoy en el centro y sur, expandido hasta Miami, con 3 a 5+ pulgadas locales, según el WPC y el SPC.",
     "excerptHtml": "Florida, EE. UU.: riesgo Leve de inundación hoy en el centro y sur, expandido hasta Miami, con 3 a 5+ pulgadas locales, según el WPC y el SPC.",
-    "cover": "/img/articulos/48dfccd584f73a5d0ffd.jpg",
     "footer": "Portada: lluvia fuerte e inundación en el sur de Florida este martes, hasta Miami. Fuente: WPC y SPC, 15 de diciembre de 2026; gráfico Fenómenos Media.",
     "footerHtml": "Portada: lluvia fuerte e inundación en el sur de Florida este martes, hasta Miami. Fuente: WPC y SPC, 15 de diciembre de 2026; gráfico Fenómenos Media.",
     "author": "Fenómenos Media",
@@ -579,7 +1015,8 @@
     "status": "published",
     "createdAt": "2026-12-15T16:04:23.815Z",
     "publishedAt": "2026-12-15T16:04:23.815Z",
-    "updatedAt": "2026-12-15T16:04:23.815Z",
+    "cover": "/img/articulos/cda449b5e93bb1acb32f.jpg",
+    "updatedAt": "2026-12-18T15:56:08.954Z",
     "id": "zPMuvMlyN9sa7G9lxwsV",
     "slug": "florida-hoy-martes-la-lluvia-fuerte-baja-al-sur-y-el-riesgo-de-inundacion-llega-hasta-miami"
   },
@@ -599,7 +1036,6 @@
     "tag": "México",
     "excerpt": "México: el frente frío 12 deja hoy lluvias intensas de 75 a 150 mm en cinco estados y un Norte con rachas de hasta 110 km/h, según el SMN.",
     "excerptHtml": "México: el frente frío 12 deja hoy lluvias intensas de 75 a 150 mm en cinco estados y un Norte con rachas de hasta 110 km/h, según el SMN.",
-    "cover": "/img/articulos/ee07db710e0200c7f6d9.jpg",
     "footer": "Portada: frente frío 12 con lluvia intensa y Norte fuerte en México este martes. Fuente: SMN, 15 de diciembre de 2026; gráfico Fenómenos Media.",
     "footerHtml": "Portada: frente frío 12 con lluvia intensa y Norte fuerte en México este martes. Fuente: SMN, 15 de diciembre de 2026; gráfico Fenómenos Media.",
     "author": "Fenómenos Media",
@@ -706,7 +1142,8 @@
     "status": "published",
     "createdAt": "2026-12-15T15:55:05.308Z",
     "publishedAt": "2026-12-15T15:55:05.308Z",
-    "updatedAt": "2026-12-15T15:55:05.308Z",
+    "cover": "/img/articulos/3b4fecc6e965162e6813.jpg",
+    "updatedAt": "2026-12-18T15:56:38.918Z",
     "id": "gaoKi5D8aETHitE8gJ8D",
     "slug": "mexico-hoy-el-frente-frio-12-deja-lluvias-intensas-en-cinco-estados-y-un-norte-de-hasta-110-km-h"
   },
@@ -723,7 +1160,6 @@
       "- Contexto general de seguridad: recomendaciones estándar ante tormentas eléctricas e inundación."
     ],
     "createdAt": "2026-12-15T15:34:46.682Z",
-    "cover": "/img/articulos/b5154e42e18e5eb216aa.jpg",
     "excerptHtml": "Cuba: un frente frío llega hoy al occidente precedido por una vaguada con lluvias fuertes, tormentas y posible tiempo severo, según el INSMET.",
     "publishedAt": "2026-12-15T15:44:39.878Z",
     "author": "Fenómenos Media",
@@ -846,7 +1282,8 @@
       "INSMET"
     ],
     "status": "published",
-    "updatedAt": "2026-12-15T15:44:39.878Z",
+    "cover": "/img/articulos/b7613bc01b26dac63a30.jpg",
+    "updatedAt": "2026-12-18T15:57:07.304Z",
     "id": "t7kuifw7L060Dbt13jxy",
     "slug": "cuba-hoy-frente-frio-y-tormentas-fuertes-en-el-occidente-con-posible-tiempo-severo"
   },
@@ -860,7 +1297,6 @@
     "tag": "",
     "excerpt": "Florida, EE. UU.: Vigilancia de Tornado 727 hasta las 7 p. m. EST y Moderado expandido por inundación, con 8 a 10+ pulgadas locales.",
     "excerptHtml": "Florida, EE. UU.: Vigilancia de Tornado 727 hasta las 7 p. m. EST y Moderado expandido por inundación, con 8 a 10+ pulgadas locales.",
-    "cover": "/img/articulos/b364fd59861b48be4373.jpg",
     "footer": "Tornados e inundación esta tarde en Florida, Estados Unidos. Fuente: SPC y WPC, 14 de diciembre de 2026; gráfico Fenómenos Media.",
     "footerHtml": "Tornados e inundación esta tarde en Florida, Estados Unidos. Fuente: SPC y WPC, 14 de diciembre de 2026; gráfico Fenómenos Media.",
     "author": "Fenómenos Media",
@@ -969,7 +1405,8 @@
     "status": "published",
     "createdAt": "2026-12-14T20:27:49.571Z",
     "publishedAt": "2026-12-14T20:27:49.571Z",
-    "updatedAt": "2026-12-14T20:27:49.571Z",
+    "cover": "/img/articulos/4d202d3e07db5b889975.jpg",
+    "updatedAt": "2026-12-18T15:57:35.063Z",
     "id": "VaZgIop1L0JOAM2vPW9Q",
     "slug": "florida-esta-tarde-vigilancia-de-tornado-hasta-las-7-y-el-riesgo-de-inundacion-se-expandio"
   },
@@ -983,7 +1420,6 @@
     "tag": "",
     "excerpt": "Bertrand, a 475 km de Rodrigues con aviso clase I: ráfagas de 100 km/h el martes y oleaje de 4 a 5 metros, según Mauricio y La Reunión.",
     "excerptHtml": "Bertrand, a 475 km de Rodrigues con aviso clase I: ráfagas de 100 km/h el martes y oleaje de 4 a 5 metros, según Mauricio y La Reunión.",
-    "cover": "/img/articulos/68892714e56223a1fb41.jpg",
     "footer": "Bertrand se acerca a Rodrigues, bajo aviso de ciclón clase I. Fuente: Servicios Meteorológicos de Mauricio, 14 de diciembre de 2026; gráfico Fenómenos Media.",
     "footerHtml": "Bertrand se acerca a Rodrigues, bajo aviso de ciclón clase I. Fuente: Servicios Meteorológicos de Mauricio, 14 de diciembre de 2026; gráfico Fenómenos Media.",
     "author": "Fenómenos Media",
@@ -1092,7 +1528,8 @@
     "status": "published",
     "createdAt": "2026-12-14T20:20:06.961Z",
     "publishedAt": "2026-12-14T20:20:06.961Z",
-    "updatedAt": "2026-12-14T20:20:06.961Z",
+    "cover": "/img/articulos/1c2040c7fda875047f38.jpg",
+    "updatedAt": "2026-12-18T15:58:02.582Z",
     "id": "deT0B7icsyh20arrieUA",
     "slug": "bertrand-se-acerca-a-rodrigues-aviso-de-ciclon-clase-i-y-rafagas-de-100-km-h-el-martes"
   },
@@ -1106,7 +1543,6 @@
     "tag": "",
     "excerpt": "Puerto Rico pasará el resto del lunes y la noche con viento fuerte del este. El Servicio Nacional de Meteorología (NWS) en San Juan extendió la advertencia de vientos hasta el martes a las 8:00 de la mañana, hora de Puerto Rico (AST), con viento sostenido de 20 a 30 mph y ráfagas de hasta 35 mph.",
     "excerptHtml": "Puerto Rico pasará el resto del lunes y la noche con viento fuerte del este. El Servicio Nacional de Meteorología (NWS) en San Juan extendió la advertencia de vientos hasta el martes a las 8:00 de la mañana, hora de Puerto Rico (AST), con viento sostenido de 20 a 30 mph y ráfagas de hasta 35 mph.",
-    "cover": "/img/articulos/ff8ab86137a4fdcd1509.jpg",
     "footer": "Viento fuerte en Puerto Rico hasta el martes en la mañana, con ráfagas de 35 mph. Fuente: NWS San Juan, 14 de diciembre de 2026; gráfico Fenómenos Media.",
     "footerHtml": "Viento fuerte en Puerto Rico hasta el martes en la mañana, con ráfagas de 35 mph. Fuente: NWS San Juan, 14 de diciembre de 2026; gráfico Fenómenos Media.",
     "author": "Fenómenos Media",
@@ -1211,7 +1647,8 @@
     "status": "published",
     "createdAt": "2026-12-14T20:11:54.928Z",
     "publishedAt": "2026-12-14T20:11:54.928Z",
-    "updatedAt": "2026-12-14T20:11:54.928Z",
+    "cover": "/img/articulos/9d5104a519c6fcdececa.jpg",
+    "updatedAt": "2026-12-18T15:58:29.976Z",
     "id": "JQxXLlhd9k7v91BEkhfW",
     "slug": "puerto-rico-el-viento-fuerte-no-termina-hoy-la-advertencia-sigue-hasta-el-martes"
   },
