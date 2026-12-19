@@ -1,5 +1,270 @@
 [
   {
+    "title": "Este lunes llega el día más corto del año: el solsticio de diciembre, explicado",
+    "titleHtml": "Este lunes llega el día más corto del año: el solsticio de diciembre, explicado",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "El lunes 21 de diciembre, a las 20:50 UTC, llega el solsticio: día más corto en el norte y más largo en el sur. Así funciona.",
+    "excerptHtml": "El lunes 21 de diciembre, a las 20:50 UTC, llega el solsticio: día más corto en el norte y más largo en el sur. Así funciona.",
+    "cover": "/img/articulos/6d217d723fc0bfa33a4b.jpg",
+    "footer": "En el solsticio de diciembre, el polo norte apunta lejos del Sol y el sur hacia él. Esquema: Fenómenos Media.",
+    "footerHtml": "En el solsticio de diciembre, el polo norte apunta lejos del Sol y el sur hacia él. Esquema: Fenómenos Media.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Efemérides astronómicas 2026: solsticio de diciembre el 21 de diciembre de 2026 a las 20:50 UTC; perihelio el 3 de enero de 2027; horas de luz por ciudad redondeadas de tablas astronómicas de 2026.",
+      "Contexto general: inclinación del eje terrestre de 23,4°, trópico de Capricornio y desfase estacional, conocimiento astronómico estándar."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Este <b>lunes 21 de diciembre de 2026 </b>ocurre uno de los momentos más precisos del calendario natural: el <b>solsticio de diciembre</b>, a las <b>20:50 UTC</b>. Es un instante único para todo el planeta, aunque cada reloj lo marque a una hora distinta: serán las <b>14:50 en Ciudad de </b>México, las <b>15:50 en Bogotá, Lima, Quito y La </b>Habana, las <b>16:50 en San Juan y Santo </b>Domingo, las <b>15:50 en Toronto y Nueva </b>York y las <b>17:50 en Buenos Aires y Santiago</b>."
+      },
+      {
+        "type": "text",
+        "html": "Para el hemisferio norte es el <b>día más corto del año </b>y el comienzo astronómico del invierno. Para el hemisferio sur es exactamente lo contrario: el <b>día más largo </b>y el comienzo del verano. Y en el Caribe, México y Centroamérica, donde vive buena parte de nuestra audiencia, el efecto se nota menos que en Canadá o Europa, pero se nota: el Sol sale más tarde, se pone más temprano y al mediodía pasa más bajo que en cualquier otro momento del año."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/e00282c95bb055b7c0a3.jpg",
+        "caption": "El eje de la Tierra está inclinado 23,4°. En diciembre, el polo norte apunta lejos del Sol y el sur hacia él. Esquema: Fenómenos Media.",
+        "captionHtml": "<b>El eje de la Tierra está inclinado 23,4°. En diciembre, el polo norte apunta lejos del Sol y el sur hacia él. Esquema: Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "La causa no es la distancia: es la inclinación",
+        "size": "md",
+        "html": "<b>La causa no es la distancia: es la inclinación</b>"
+      },
+      {
+        "type": "text",
+        "html": "La explicación más repetida —que hace frío porque la Tierra está más lejos del Sol— es falsa. El eje de rotación de la Tierra <b>está inclinado 23,4 grados </b>respecto a su órbita, y esa inclinación apunta siempre en la misma dirección mientras el planeta da la vuelta al Sol. En diciembre, el polo norte queda inclinado <b>lejos </b>del Sol: los rayos llegan muy oblicuos al hemisferio norte, reparten su energía sobre una superficie mayor y el Sol recorre un arco bajo y corto en el cielo. Resultado: días cortos y fríos en el norte. Al mismo tiempo, el polo sur apunta <b>hacia </b>el Sol: días largos y verano austral."
+      },
+      {
+        "type": "text",
+        "html": "La prueba de que no es la distancia es contundente: la Tierra pasará por el <b>perihelio</b>, su punto más cercano al Sol, el <b>3 de enero de 2027</b>, apenas dos semanas después del solsticio. Estamos casi lo más cerca del Sol que estaremos en todo el año, y aun así el norte vive su día más corto. Lo que manda es el ángulo, no la distancia."
+      },
+      {
+        "type": "text",
+        "html": "En el instante del solsticio, el Sol del mediodía está en el cenit sobre el trópico de Capricornio, a unos 23,4 grados al sur del ecuador, cruzando países como Brasil, Paraguay, el norte de Argentina y Australia. Es su posición más austral del año: a partir del lunes, muy despacio, el punto donde el Sol pasa al mediodía empezará a moverse de vuelta hacia el norte, y los días del hemisferio norte empezarán a alargarse."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/c0cde224eb0d9432ffbc.jpg",
+        "caption": "Cuanto más al norte, más corto el día; al sur del ecuador, el más largo del año. Fuente: Fenómenos Media, con efemérides astronómicas de 2026.",
+        "captionHtml": "<b>Cuanto más al norte, más corto el día; al sur del ecuador, el más largo del año. Fuente: Fenómenos Media, con efemérides astronómicas de 2026.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Cuánto dura el día según dónde vivas",
+        "size": "md",
+        "html": "<b>Cuánto dura el día según dónde vivas</b>"
+      },
+      {
+        "type": "text",
+        "html": "La diferencia entre latitudes es enorme. En <b>Nueva York</b>, el lunes tendrá unas <b>9 horas y 15 minutos </b>de luz. En <b>Ciudad de </b>México, unas <b>10 horas y 58 </b>minutos. En <b>Bogotá</b>, cerca del ecuador, <b>11 horas y 51 </b>minutos: allí el día casi no cambia a lo largo del año. En Quito serán unas <b>12 horas y 8 </b>minutos. Y en <b>Buenos Aires</b>, en pleno verano austral, el día durará unas <b>14 horas y 29 minutos</b>, con el Sol saliendo a las 5:37 de la mañana."
+      },
+      {
+        "type": "text",
+        "html": "En el Caribe la variación anual es pequeña, de poco más de una hora entre junio y diciembre, pero el solsticio se percibe en los horarios: es la época de los amaneceres más tardíos y de las tardes que se acortan, algo que notan especialmente quienes trabajan o entrenan temprano. Al norte del círculo polar ártico, en lugares como Tromsø, en Noruega, el Sol directamente <b>no sale este </b>lunes: es la noche polar."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/b9dd66148f92e8f68110.jpg",
+        "caption": "El mismo instante, 20:50 UTC del lunes 21 de diciembre, en los relojes de la región. Diagrama: Fenómenos Media.",
+        "captionHtml": "<b>El mismo instante, 20:50 UTC del lunes 21 de diciembre, en los relojes de la región. Diagrama: Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Tres curiosidades que engañan al reloj",
+        "size": "md",
+        "html": "<b>Tres curiosidades que engañan al reloj</b>"
+      },
+      {
+        "type": "text",
+        "html": "La primera: el día <b>más corto no es el de la puesta de sol más temprana. En latitudes medias del norte, el atardecer más temprano llega a principios de diciembre, unas dos semanas antes del solsticio, y el amanecer más tardío a principios de enero. El solsticio es el mínimo de luz total, pero los extremos de cada extremo del día caen en fechas distintas por la forma elíptica de la órbita terrestre.</b>"
+      },
+      {
+        "type": "text",
+        "html": "La segunda: después del lunes los días se alargan, pero el frío no afloja de inmediato. La tierra y sobre todo los océanos tardan semanas en perder el calor acumulado, así que el periodo más frío del invierno suele llegar en enero, cuando ya hay más luz. Es el desfase estacional: el termómetro va detrás del calendario astronómico."
+      },
+      {
+        "type": "text",
+        "html": "La tercera: el invierno astronómico que empieza este lunes es la <b>estación más corta del año </b>en el hemisferio norte, unos 88 días y 23 horas, porque la Tierra se mueve más rápido en su órbita cuando está cerca del perihelio. Terminará con el equinoccio del 20 de marzo de 2027."
+      },
+      {
+        "type": "heading",
+        "text": "Cómo observarlo",
+        "size": "md",
+        "html": "<b>Cómo observarlo</b>"
+      },
+      {
+        "type": "text",
+        "html": "No hace falta ningún instrumento. El lunes, fíjate en la hora en que oscurece y en lo bajo que pasa el Sol al mediodía: tu sombra al mediodía será la más larga del año. Si marcas dónde se pone el Sol en el horizonte —desde una ventana o una esquina conocida—, verás el punto más al sur de todo el año; a partir de ahí, cada tarde se pondrá un poco más al norte. Es el mismo reloj de piedra que usaban las culturas antiguas para medir el año, y sigue funcionando igual."
+      },
+      {
+        "type": "text",
+        "html": "Fenómenos Media seguirá contando estos fenómenos del cielo y de la Tierra con datos verificados, igual que seguimos cada huracán, cada frente frío y cada sismo importante de la región."
+      },
+      {
+        "type": "text",
+        "html": "Si quieres recibir estas explicaciones en tu teléfono, sigue a Fenómenos en Facebook y activa las notificaciones. Ahí publicamos cada fenómeno importante, con mapas y datos verificados. Seguimos vigilando."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Efemérides astronómicas 2026: solsticio de diciembre el 21 de diciembre de 2026 a las 20:50 UTC; perihelio el 3 de enero de 2027; horas de luz por ciudad redondeadas de tablas astronómicas de 2026.",
+          "Contexto general: inclinación del eje terrestre de 23,4°, trópico de Capricornio y desfase estacional, conocimiento astronómico estándar."
+        ],
+        "itemsHtml": [
+          "Efemérides astronómicas 2026: solsticio de diciembre el 21 de diciembre de 2026 a las 20:50 UTC; perihelio el 3 de enero de 2027; horas de luz por ciudad redondeadas de tablas astronómicas de 2026.",
+          "Contexto general: inclinación del eje terrestre de 23,4°, trópico de Capricornio y desfase estacional, conocimiento astronómico estándar."
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-19T21:28:09.651Z",
+    "publishedAt": "2026-12-19T21:28:09.651Z",
+    "updatedAt": "2026-12-19T21:28:09.651Z",
+    "id": "l5TVhs3BBTyGCLs4LnPP",
+    "slug": "este-lunes-llega-el-dia-mas-corto-del-ano-el-solsticio-de-diciembre-explicado"
+  },
+  {
+    "title": "Japón avisa de un posible megaterremoto: 182 municipios en preparación durante una semana",
+    "titleHtml": "Japón avisa de un posible megaterremoto: 182 municipios en preparación durante una semana",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "Tras el sismo M7,4 de Hokkaido, Japón activó su aviso de posible megaterremoto para 182 municipios. No es una predicción: esto significa.",
+    "excerptHtml": "Tras el sismo M7,4 de Hokkaido, Japón activó su aviso de posible megaterremoto para 182 municipios. No es una predicción: esto significa.",
+    "cover": "/img/articulos/a4db198904b3ed1c4019.jpg",
+    "footer": "El epicentro del sismo del viernes, al este de Hokkaido, y la costa japonesa bajo el aviso. Fuente: Fenómenos Media, con límites de Natural Earth y datos de la JMA y el USGS.",
+    "footerHtml": "El epicentro del sismo del viernes, al este de Hokkaido, y la costa japonesa bajo el aviso. Fuente: Fenómenos Media, con límites de Natural Earth y datos de la JMA y el USGS.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Agencia Meteorológica de Japón (JMA) y Agencia de Prevención de Desastres: aviso de posible sismo posterior de Hokkaido y Sanriku, emitido el 19 de diciembre de 2026 a las 00:15, hora de Japón; 182 municipios, siete prefecturas, probabilidad de M8+ de ~0,1 % a ~1 % en una semana, vigencia hasta el 25 de diciembre.",
+      "JMA: sismo del 18 de diciembre de 2026, 21:54, hora de Japón, al este de Hokkaido; magnitud preliminar 7,2, revisada a 7,4, profundidad ~52 km, intensidad 5 fuerte en Betsukai, sin peligro de tsunami.",
+      "Servicio Geológico de Estados Unidos (USGS): magnitud de momento 7,1, profundidad cercana a 80 km."
+    ],
+    "createdAt": "2026-12-19T20:37:19.271Z",
+    "publishedAt": "2026-12-19T20:57:47.141Z",
+    "sections": [
+      {
+        "type": "text",
+        "html": "Japón amaneció este sábado 19 de diciembre de 2026 con un aviso que casi nunca se emite. La Agencia Meteorológica de Japón (JMA) activó el <b>aviso de posible sismo posterior de Hokkaido y Sanriku</b>, el mecanismo con el que el país advierte que, durante aproximadamente una semana, la probabilidad de un terremoto de <b>magnitud 8 o mayor </b>frente a su costa nororiental del Pacífico es más alta de lo normal. El aviso cubre <b>182 municipios de siete prefecturas</b>: Hokkaido, Aomori, Iwate, Miyagi, Fukushima, Ibaraki y Chiba, esta última junto a Tokio."
+      },
+      {
+        "type": "text",
+        "html": "El detonante fue el terremoto de la noche del viernes. El sismo ocurrió el <b>viernes 18 de diciembre a las 21:54, hora de Japón </b>—<b>12:54 UTC y 07:54 de la mañana en Toronto </b>y Nueva York—, en el mar, al este de Hokkaido, cerca del extremo norte de la fosa de las Kuriles. La JMA lo calculó primero en magnitud 7,2 y luego lo <b>revisó a 7,4</b>, con una profundidad de unos <b>52 </b>kilómetros. En magnitud de momento (Mw), la medida que compara el tamaño real de la ruptura entre países, tanto la JMA como el Servicio Geológico de Estados Unidos (USGS) lo <b>estimaron en 7,1</b>; el USGS situó la profundidad cerca de 80 kilómetros, una diferencia habitual entre redes en las primeras horas."
+      },
+      {
+        "type": "text",
+        "html": "La sacudida más fuerte en tierra alcanzó el nivel <b>5 fuerte </b>de la escala sísmica japonesa en Betsukai, en el este de Hokkaido, y 5 débil en Nemuro. No se reportaron víctimas ni daños graves —solo daños limitados, como paneles de techo caídos y muros colapsados en la zona de Nemuro— y la JMA confirmó que <b>no había peligro de tsunami</b>, aunque eran posibles pequeños cambios del nivel del mar en la costa pacífica de Hokkaido."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/3009d512bdecc5b87edc.jpg",
+        "caption": "El punto rojo marca el epicentro, al este de Hokkaido. La línea punteada esquematiza las fosas de las Kuriles y de Japón, frente a las 182 municipalidades bajo el aviso. Fuente: Fenómenos Media, con límites de Natural Earth y datos de la JMA y el USGS.",
+        "captionHtml": "El punto rojo marca el epicentro, al este de Hokkaido. La línea punteada esquematiza las fosas de las Kuriles y de Japón, frente a las 182 municipalidades bajo el aviso. Fuente: Fenómenos Media, con límites de Natural Earth y datos de la JMA y el USGS."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa el aviso, y qué no significa",
+        "size": "md",
+        "html": "<b>Qué significa el aviso, y qué no significa</b>"
+      },
+      {
+        "type": "text",
+        "html": "Las autoridades japonesas fueron explícitas en la conferencia de las <b>00:15 del sábado, hora de Japón</b>: el aviso <b>no es una </b>predicción de que ocurrirá un megaterremoto y <b>no es una orden de evacuar</b>. Es un cambio en las probabilidades. En una semana normal, la probabilidad de un sismo de magnitud 8 o mayor en las fosas de Japón o de las Kuriles <b>ronda el 0,1 </b>%. Tras un sismo como el del viernes, esa probabilidad sube a alrededor del <b>1 </b>% durante la semana siguiente: sigue siendo baja —lo más probable es que no ocurra nada mayor—, pero es unas diez veces la habitual, y en una costa donde un megaterremoto puede traer sacudidas extremas y un tsunami grande, Japón decidió que ese cambio merece preparación pública."
+      },
+      {
+        "type": "text",
+        "html": "El aviso rige hasta el <b>25 de diciembre a las 22:00, hora de Japón</b>, si no ocurre un sismo mayor antes. Es apenas la <b>tercera vez </b>que se emite desde que el sistema entró en vigor en 2022. La JMA también advirtió que las réplicas fuertes son más probables en los primeros dos o tres días tras el sismo principal."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/ee00fa522de1bcfea14c.jpg",
+        "caption": "La probabilidad semanal de un sismo M8+ en la zona pasó de ~0,1 % a ~1 %. Fuente: Fenómenos Media, con datos de la JMA y la Agencia de Prevención de Desastres de Japón.",
+        "captionHtml": "<b>La probabilidad semanal de un sismo M8+ en la zona pasó de ~0,1 % a ~1 %. Fuente: Fenómenos Media, con datos de la JMA y la Agencia de Prevención de Desastres de Japón.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué Japón creó este aviso",
+        "size": "md",
+        "html": "<b>Por qué Japón creó este aviso</b>"
+      },
+      {
+        "type": "text",
+        "html": "El sistema nació de dos antecedentes que la propia JMA cita en el <b>aviso. En 1963, un sismo de magnitud 7,0 frente a la isla de Iturup fue seguido, 18 horas después, por uno de 8,5. Y el 9 de marzo de 2011, un sismo de 7,3 frente a Sanriku precedió por dos días al terremoto de magnitud 9,0 del 11 de marzo, cuyo tsunami arrasó el noreste de Japón y desencadenó el desastre de Fukushima. La estadística global respalda la cautela: aproximadamente uno de cada cien sismos de magnitud 7 o mayor en el mundo es seguido, en la semana siguiente y en la misma zona, por otro mucho mayor.</b>"
+      },
+      {
+        "type": "text",
+        "html": "La geología explica el escenario. Frente a Hokkaido y Sanriku, la placa del Pacífico se hunde bajo el norte de Japón en dos grandes fosas submarinas: la de las Kuriles y la de Japón. Ese contacto entre placas acumula tensión durante décadas o siglos y, cuando se rompe de golpe en un tramo enorme, produce los megaterremotos de magnitud 8 y 9, capaces de desplazar el fondo marino y generar tsunamis que golpean cientos de kilómetros de costa. El sismo del viernes, a decenas de kilómetros de profundidad, no desplazó el fondo de esa manera —por eso no hubo tsunami—, pero ocurrió en la misma región donde ese contacto sigue cargado."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/9e43e80ba58d8ed894da.jpg",
+        "caption": "7,2 fue el cálculo preliminar de la JMA, 7,4 su magnitud revisada y 7,1 la magnitud de momento. Un solo sismo, tres medidas. Fuente: Fenómenos Media, con datos de la JMA y el USGS.",
+        "captionHtml": "<b>7,2 fue el cálculo preliminar de la JMA, 7,4 su magnitud revisada y 7,1 la magnitud de momento. Un solo sismo, tres medidas. Fuente: Fenómenos Media, con datos de la JMA y el USGS.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué se le pide a la población",
+        "size": "md",
+        "html": "<b>Qué se le pide a la población</b>"
+      },
+      {
+        "type": "text",
+        "html": "La recomendación oficial es deliberadamente tranquila: seguir con la vida diaria, pero <b>listos para evacuar de inmediato </b>si llega la señal. Revisar agua embotellada y alimentos de emergencia, asegurar muebles que puedan caer, repasar la ruta de evacuación a terreno alto y mantener el teléfono cargado y con las alertas activadas. Si se siente una sacudida fuerte o suena una alerta de tsunami, la instrucción es no esperar confirmación: evacuar a terreno alto de inmediato."
+      },
+      {
+        "type": "text",
+        "html": "Esa lógica vale también fuera de Japón, y es contexto general de seguridad: en cualquier costa sísmica del Caribe o del Pacífico americano, un terremoto fuerte que impida mantenerse en pie o que dure más de un minuto es la señal natural de un posible tsunami. La preparación —saber a dónde ir antes de que tiemble— es lo que convierte un aviso de probabilidad en vidas protegidas."
+      },
+      {
+        "type": "text",
+        "html": "Fenómenos Media mantendrá este aviso en seguimiento hasta el 25 de diciembre y actualizará solo si ocurre un sismo mayor, una réplica importante o un cambio oficial de la JMA."
+      },
+      {
+        "type": "text",
+        "html": "Si quieres recibir estos avisos y explicaciones en tu teléfono, sigue a Fenómenos en Facebook y activa las notificaciones. Ahí publicamos cada fenómeno importante, con mapas y datos verificados. Seguimos vigilando."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Agencia Meteorológica de Japón (JMA) y Agencia de Prevención de Desastres: aviso de posible sismo posterior de Hokkaido y Sanriku, emitido el 19 de diciembre de 2026 a las 00:15, hora de Japón; 182 municipios, siete prefecturas, probabilidad de M8+ de ~0,1 % a ~1 % en una semana, vigencia hasta el 25 de diciembre.",
+          "JMA: sismo del 18 de diciembre de 2026, 21:54, hora de Japón, al este de Hokkaido; magnitud preliminar 7,2, revisada a 7,4, profundidad ~52 km, intensidad 5 fuerte en Betsukai, sin peligro de tsunami.",
+          "Servicio Geológico de Estados Unidos (USGS): magnitud de momento 7,1, profundidad cercana a 80 km."
+        ],
+        "itemsHtml": [
+          "Agencia Meteorológica de Japón (JMA) y Agencia de Prevención de Desastres: aviso de posible sismo posterior de Hokkaido y Sanriku, emitido el 19 de diciembre de 2026 a las 00:15, hora de Japón; 182 municipios, siete prefecturas, probabilidad de M8+ de ~0,1 % a ~1 % en una semana, vigencia hasta el 25 de diciembre.",
+          "JMA: sismo del 18 de diciembre de 2026, 21:54, hora de Japón, al este de Hokkaido; magnitud preliminar 7,2, revisada a 7,4, profundidad ~52 km, intensidad 5 fuerte en Betsukai, sin peligro de tsunami.",
+          "Servicio Geológico de Estados Unidos (USGS): magnitud de momento 7,1, profundidad cercana a 80 km."
+        ]
+      }
+    ],
+    "status": "published",
+    "updatedAt": "2026-12-19T20:57:47.141Z",
+    "id": "2gV69P21q1rIqApPL6Eu",
+    "slug": "japon-avisa-de-un-posible-megaterremoto-182-municipios-en-preparacion-durante-una-semana"
+  },
+  {
     "title": "Guatemala: sismo de magnitud 5,5 frente a Champerico, sin daños ni tsunami",
     "titleHtml": "Guatemala: sismo de magnitud 5,5 frente a Champerico, sin daños ni tsunami",
     "tags": [],
