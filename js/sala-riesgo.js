@@ -30,6 +30,9 @@ const PELIGROS = [
   { id: "frio", nombre: "Frío", corto: "Frío" },
   { id: "viento", nombre: "Vientos y ráfagas", corto: "Viento" },
   { id: "tormentas", nombre: "Tormentas y tiempo severo", corto: "Tormentas" },
+  // Nieve y lluvia helada (20 dic 2026): solo donde el Laboratorio las calcula (norte de México; tabla en cm y mm).
+  { id: "nieve", nombre: "Nieve", corto: "Nieve", salas: ["mexico"] },
+  { id: "hielo", nombre: "Lluvia helada", corto: "Hielo", salas: ["mexico"] },
   { id: "costa", nombre: "Oleaje e inundación costera", corto: "Oleaje" },
 ];
 const NOMBRE_PELIGRO = Object.fromEntries(PELIGROS.map(p => [p.id, p.nombre]));
@@ -200,7 +203,8 @@ async function edicion(base) {
 async function cargar(sala) {
   const geo = await json(`data/pls-geo-${sala}.json?v=8`);
   let datos = null, aviso = null;
-  const fuentes = [["lluvia", BASE], ...OTROS.map(id => [id, `${RAIZ}${id}/`])];
+  const otros = [...OTROS, ...PELIGROS.filter(p => p.salas?.includes(sala)).map(p => p.id)];
+  const fuentes = [["lluvia", BASE], ...otros.map(id => [id, `${RAIZ}${id}/`])];
   const leidas = await Promise.all(fuentes.map(([id, base]) => edicion(base).then(r => ({ id, ...r })).catch(e => {
     console.warn("Riesgo no disponible", id, e); return { id, aviso: "No se pudo leer el Laboratorio ahora mismo." };
   })));
@@ -238,6 +242,7 @@ function montar(root, { geo, datos, aviso }) {
   const [plural, singular] = PLURAL[geo.sala] || ["Divisiones", "división"];
   const art = singular.startsWith("provincia") ? `de la ${singular}` : `del ${singular}`;
   const disponibles = new Set(datos?.peligros || []);
+  const PEL = PELIGROS.filter(p => !p.salas || p.salas.includes(geo.sala));   // pestañas de esta sala
   const tooltip = el("div", "riesgo__tooltip"); tooltip.hidden = true;
   const svg = document.createElementNS(SVG, "svg");
   svg.setAttribute("viewBox", `0 0 ${geo.ancho} ${geo.alto}`);
@@ -814,7 +819,7 @@ function montar(root, { geo, datos, aviso }) {
   }
 
   /* ── Ficha de una división: nivel en grande, cuánto territorio, peligros, cifras y los 3 días (rediseño 6 dic 2026). ── */
-  const ICONO = { lluvia: "🌧️", calor: "🌡️", frio: "🥶", viento: "💨", tormentas: "⛈️", costa: "🌊" };
+  const ICONO = { lluvia: "🌧️", calor: "🌡️", frio: "🥶", viento: "💨", tormentas: "⛈️", nieve: "❄️", hielo: "🧊", costa: "🌊" };
 
   /* Barra de probabilidad: etiqueta, barra proporcional y el %. */
   function barra(lista, etiqueta, valor, umbral = true) {
@@ -884,6 +889,11 @@ function montar(root, { geo, datos, aviso }) {
   }
   function cifrasOtro(box, pid, x) {
     if (pid === "tormentas" && x) return cifrasTormentas(box, x);
+    if ((pid === "nieve" || pid === "hielo") && x?.prob) {   // probabilidad de cada umbral (lo más alto del estado)
+      const sec = el("section", "ficha__cifras");
+      sec.append(el("h4", "ficha__cifras-titulo", `${ICONO[pid]} ${NOMBRE_PELIGRO[pid]}: probabilidad`));
+      barras(sec, Object.entries(x.prob).map(([k, v]) => [k.replace(/^≥\s*/, ""), v])); box.append(sec); return;
+    }
     const t = CIFRAS[pid]; if (!t || !x) return;
     const sec = el("section", "ficha__cifras");
     sec.append(el("h4", "ficha__cifras-titulo", `${ICONO[pid]} ${t.nombre}`));
@@ -937,7 +947,7 @@ function montar(root, { geo, datos, aviso }) {
     const ps = peligrosDe(crudo(id));
     const mosaico = el("ul", "ficha__peligros");
     const pronto = [];
-    PELIGROS.forEach(pl => {
+    PEL.forEach(pl => {
       if (!disponibles.has(pl.id)) { pronto.push(pl.nombre.toLowerCase()); return; }
       const y = ps[pl.id]; const w = visible(y);
       const tron = pl.id === "tormentas" && !w.n && !!y?.tronadas;   // sin nivel, pero con tronadas (≥ 10 % de rayos)
@@ -1015,7 +1025,7 @@ function montar(root, { geo, datos, aviso }) {
     if (n && pct != null) box.append(el("p", "ficha__reparto-txt", `Nivel ${NIVELES[n]} en ${porc(pct)} de la zona.`));
     const { lista, tron } = nivelesSub(sid, id);
     const mosaico = el("ul", "ficha__peligros");
-    PELIGROS.forEach(pl => {
+    PEL.forEach(pl => {
       if (!disponibles.has(pl.id)) return;
       const w = lista.find(x => x.pid === pl.id)?.n || 0;
       const t = pl.id === "tormentas" && !w && tron;
@@ -1051,7 +1061,7 @@ function montar(root, { geo, datos, aviso }) {
   }
   window.addEventListener("popstate", () => { const h = location.hash.slice(1); selec = formas.has(h) ? h : null; pintar(); });
 
-  [{ id: "todos", corto: "Todos", nombre: "Nivel más alto entre todos los peligros" }, ...PELIGROS].forEach(pl => {
+  [{ id: "todos", corto: "Todos", nombre: "Nivel más alto entre todos los peligros" }, ...PEL].forEach(pl => {
     const b = el("button", "riesgo__peligro"); b.type = "button"; b.dataset.peligro = pl.id; b.title = pl.nombre;
     b.append(el("span", null, pl.corto));
     if (pl.id !== "todos" && !disponibles.has(pl.id)) { b.classList.add("es-pronto"); b.append(el("small", null, "pronto")); }
@@ -1157,13 +1167,13 @@ function montar(root, { geo, datos, aviso }) {
   const grid = el("div", "riesgo__grid");
   const izquierda = el("div", "riesgo__izq"); izquierda.append(mapa, leyenda);
   grid.append(izquierda, panel);
-  const hoy = PELIGROS.filter(p => disponibles.has(p.id)).map(p => p.nombre.toLowerCase());
+  const hoy = PEL.filter(p => disponibles.has(p.id)).map(p => p.nombre.toLowerCase());
   const prelim = ["viento", "calor", "frio"].filter(id => disponibles.has(id)).map((id, i) => { const c = PELIGROS.find(p => p.id === id).corto; return i ? c.toLowerCase() : c; });
   const pie = el("p", "riesgo__pie", `Experimental · Laboratorio meteorológico de Fenómenos Media, con el superensamble (GEFS, IFS-ENS, AIFS-ENS y AIGEFS). ` +
     `Por ahora incluye ${hoy.length ? hoy.join(", ") : "ningún peligro"}; los demás se irán sumando.` +
     (prelim.length ? ` ${prelim.join(", ").replace(/, ([^,]*)$/, " y $1")} ${prelim.length > 1 ? "son una versión preliminar" : "es una versión preliminar"} (V0.1, sin calibrar).` : "") + " No es un aviso oficial. ");
   pie.append("Cómo se calcula: ");
-  PELIGROS.filter(p => METODO[p.id] && disponibles.has(p.id)).forEach((p, i, xs) => {
+  PEL.filter(p => METODO[p.id] && disponibles.has(p.id)).forEach((p, i, xs) => {
     const a = el("a", null, p.corto.toLowerCase()); a.href = METODO[p.id]; pie.append(a, i < xs.length - 1 ? " · " : ".");
   });
   cuerpo.replaceChildren(peligrosBar, dias, meta, grid, serieBox, pie);
