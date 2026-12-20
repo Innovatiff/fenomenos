@@ -80,16 +80,18 @@ const SVG = "http://www.w3.org/2000/svg";
 const ZOOM_PAIS = new Set(["DOM", "CUB", "HTI", "JAM", "BHS", "GTM", "HND", "NIC", "SLV", "PAN", "CRI", "BLZ"]);
 // Sudamérica (17 dic 2026): municipios en Colombia y Venezuela, cantones en Ecuador y provincias en Perú, con el zoom
 // de cada división. Dependencias Federales y Callao no tienen subdivisiones en la fuente.
-const CON_SUB = { mexico: () => true, caribe: id => id === "PRI-5260",
+// Caribe (20 dic 2026): RD, Cuba y Haití por municipios/comunas; Puerto Rico por zonas del NWS.
+const CON_SUB = { mexico: () => true, caribe: id => id === "PRI-5260" || /^(DOM|CUB|HTI)-/.test(id),
   sudamerica_norte: id => id !== "VEN-44", sudamerica_oeste: id => id !== "PER-3505",
   // Centroamérica por municipios (20 dic 2026); Belice sigue por sus 6 distritos.
   centroamerica: id => !id.startsWith("BLZ") };
 const TIPO_SUB = { mexico: ["municipio", "Municipios"], caribe: ["zona del NWS", "Zonas del NWS"] };
 const TIPO_SUB_PAIS = { COL: ["municipio", "Municipios"], VEN: ["municipio", "Municipios"], ECU: ["cantón", "Cantones"], PER: ["provincia", "Provincias"],
   GTM: ["municipio", "Municipios"], HND: ["municipio", "Municipios"], SLV: ["municipio", "Municipios"], NIC: ["municipio", "Municipios"],
-  CRI: ["cantón", "Cantones"], PAN: ["distrito", "Distritos"] };
+  CRI: ["cantón", "Cantones"], PAN: ["distrito", "Distritos"],
+  DOM: ["municipio", "Municipios"], CUB: ["municipio", "Municipios"], HTI: ["comuna", "Comunas"] };
 // [singular, plural, femenina] del tipo de subdivisión de una división.
-const tipoSub = (sala, id) => { const t = TIPO_SUB_PAIS[id.slice(0, 3)] && (sala.startsWith("sudamerica") || sala === "centroamerica") ? TIPO_SUB_PAIS[id.slice(0, 3)] : TIPO_SUB[sala]; return [...t, /^(zona|provincia)/.test(t[0])]; };
+const tipoSub = (sala, id) => { const t = TIPO_SUB_PAIS[id.slice(0, 3)] && (sala.startsWith("sudamerica") || sala === "centroamerica" || sala === "caribe") ? TIPO_SUB_PAIS[id.slice(0, 3)] : TIPO_SUB[sala]; return [...t, /^(zona|provincia|comuna)/.test(t[0])]; };
 const MOVIMIENTO = !window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
 // Hora local de la línea «Válida…» (horas respecto a UTC y cómo se nombra); por defecto, la de RD.
 const HUSO = { sudamerica_norte: [-5, "hora de Colombia; en Venezuela, una hora más"], sudamerica_oeste: [-5, "hora de Ecuador y Perú"] };
@@ -621,7 +623,7 @@ function montar(root, { geo, datos, aviso }) {
   }
   async function cargarFina() {
     const g = await json(`data/subdiv/${geo.sala}/_nacional.json?v=1`).catch(() => null);
-    if (!g) return geo.sala.startsWith("sudamerica") || geo.sala === "centroamerica" ? maxSubSudamerica() : undefined;
+    if (!g) return geo.sala.startsWith("sudamerica") || geo.sala === "centroamerica" || geo.sala === "caribe" ? maxSubSudamerica() : undefined;
     await Promise.all(datos.peligros.map(pid => cargarSubNiv(pid).then(v => listos.niv.set(pid, v))));
     // Nivel del estado = el más alto de sus municipios (decisión del usuario, 10 dic): se guarda en cada registro.
     const estadoDe = new Map(g.municipios.map(m => [m.id, m.e]));
@@ -656,10 +658,11 @@ function montar(root, { geo, datos, aviso }) {
     new Set(g.municipios.map(m => m.e)).forEach(e => formas.get(e)?.p.classList.add("tiene-fina"));
     const unidad = geo.sala === "mexico" ? "municipio" : "zona del NWS de Puerto Rico";
     // Sudamérica (20 dic 2026): también el mapa completo por subdivisiones, como México.
-    if (geo.sala === "sudamerica_norte") notaLeyenda.textContent = `El mapa se pinta por municipios: cada municipio toma el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km². Cada ${singular} toma el nivel de su municipio más alto. Las Dependencias Federales van enteras.`;
-    else if (geo.sala === "sudamerica_oeste") notaLeyenda.textContent = `El mapa se pinta por cantones (Ecuador) y provincias (Perú): cada uno toma el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km². Cada ${singular} toma el nivel de su subdivisión más alta. El Callao va entero.`;
-    else if (geo.sala === "centroamerica") notaLeyenda.textContent = `El mapa se pinta por municipios (cantones en Costa Rica, distritos en Panamá): cada uno toma el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km². Cada ${singular} toma el nivel de su municipio más alto. Belice va por distritos.`;
-    else if (geo.sala === "mexico") notaLeyenda.textContent = `El mapa se pinta por municipios: cada ${unidad} toma el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km². Cada ${singular} toma el nivel de su municipio más alto.`;
+    if (geo.sala === "sudamerica_norte") notaLeyenda.textContent = `El mapa se pinta por municipios: cada municipio toma el nivel más alto cuyo contorno cubre más del 25 % de su superficie o unos 2.500 km². Cada ${singular} toma el nivel de su municipio más alto. Las Dependencias Federales van enteras.`;
+    else if (geo.sala === "sudamerica_oeste") notaLeyenda.textContent = `El mapa se pinta por cantones (Ecuador) y provincias (Perú): cada uno toma el nivel más alto cuyo contorno cubre más del 25 % de su superficie o unos 2.500 km². Cada ${singular} toma el nivel de su subdivisión más alta. El Callao va entero.`;
+    else if (geo.sala === "centroamerica") notaLeyenda.textContent = `El mapa se pinta por municipios (cantones en Costa Rica, distritos en Panamá): cada uno toma el nivel más alto cuyo contorno cubre más del 25 % de su superficie o unos 2.500 km². Cada ${singular} toma el nivel de su municipio más alto. Belice va por distritos.`;
+    else if (geo.sala === "mexico") notaLeyenda.textContent = `El mapa se pinta por municipios: cada ${unidad} toma el nivel más alto cuyo contorno cubre más del 25 % de su superficie o unos 2.500 km². Cada ${singular} toma el nivel de su municipio más alto.`;
+    else if (geo.sala === "caribe") notaLeyenda.textContent = `República Dominicana y Cuba se pintan por municipios, Haití por comunas y Puerto Rico por zonas del NWS: cada uno toma el nivel más alto cuyo contorno cubre más del 25 % de su superficie o unos 2.500 km². Cada ${singular} toma el nivel de su municipio más alto. Jamaica, Bahamas y las islas pequeñas van por provincias o enteras.`;
     else notaLeyenda.textContent += ` Puerto Rico se pinta por zonas del NWS, con el 25 % de su superficie o unos 2.500 km².`;
     fina = g; svg.classList.add("con-fina"); pintar();
   }
@@ -981,7 +984,7 @@ function montar(root, { geo, datos, aviso }) {
       der.append(el("h4", "riesgo__subtitulo", `${varios} con nivel · ${filas.length} de ${g.subdivisiones.length}`),
         filas.length ? lista : el("p", "riesgo__ayuda", `${fem ? "Ninguna" : "Ningún"} ${uno} con nivel este día.`),
         ...(filas.length > 40 ? [el("p", "riesgo__ayuda", `Y ${filas.length - 40} más en el mapa.`)] : []),
-        el("p", "riesgo__ayuda", `Cada ${uno} se pinta con el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km² (${plural.startsWith("Provincias") ? "las" : "los"} ${plural.toLowerCase()} usan el 10 %: en ${un} ${uno} no basta con rozar el borde de una zona). Cada celda del modelo (unos 25 km) cuenta por la parte exacta de su área que cae dentro. Es orientativo: no es más preciso que el modelo.`));
+        el("p", "riesgo__ayuda", `Cada ${uno} se pinta con el nivel más alto cuyo contorno cubre más del 25 % de su superficie o unos 2.500 km² (${plural.startsWith("Provincias") ? "las" : "los"} ${plural.toLowerCase()} usan el 10 %: en ${un} ${uno} no basta con rozar el borde de una zona). La zona es la del contorno del Laboratorio, la misma línea que se ve en el mapa. Es orientativo: no es más preciso que el modelo.`));
     }
     der.append(el("h4", "riesgo__subtitulo", "Los próximos días"), evol,
       el("p", "riesgo__ayuda", `Las cifras son los valores más altos dentro ${art}. Es un cálculo automático: sigue siempre los avisos oficiales de tu país.`));
@@ -1035,7 +1038,7 @@ function montar(root, { geo, datos, aviso }) {
       li.append(b); evol.append(li);
     });
     der.append(el("h4", "riesgo__subtitulo", "Los próximos días"), evol,
-      el("p", "riesgo__ayuda", `La zona se pinta con el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km². Las cifras en números (lluvia, rachas, probabilidades) todavía se dan para ${dv.nombre} entero: vuelve a la isla para verlas. Sigue siempre los avisos oficiales.`));
+      el("p", "riesgo__ayuda", `La zona se pinta con el nivel más alto cuyo contorno cubre más del 25 % de su superficie o unos 2.500 km². Las cifras en números (lluvia, rachas, probabilidades) todavía se dan para ${dv.nombre} entero: vuelve a la isla para verlas. Sigue siempre los avisos oficiales.`));
     box.append(der);
     return box;
   }
