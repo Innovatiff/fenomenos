@@ -169,6 +169,18 @@ const RAIZ = BASE.replace(/pls\/$/, "");
 // Serie cada 6 horas por provincia (series/<sala>.json). En local se puede probar con ?serie_base=<url>.
 const SERIE_BASE = (["localhost", "127.0.0.1"].includes(location.hostname) && new URLSearchParams(location.search).get("serie_base")) || RAIZ + "series/";
 const OTROS = ["viento", "calor", "frio", "tormentas"];
+// Regiones vecinas para las flechas del mapa: [dirección, sala, nombre].
+const VECINOS = {
+  caribe: [["nw", "usa", "EE. UU."], ["w", "mexico", "México"], ["sw", "centroamerica", "Centroamérica"], ["s", "sudamerica_norte", "Venezuela y Colombia"]],
+  mexico: [["n", "usa", "EE. UU."], ["e", "caribe", "Caribe"], ["se", "centroamerica", "Centroamérica"]],
+  centroamerica: [["nw", "mexico", "México"], ["ne", "caribe", "Caribe"], ["se", "sudamerica_norte", "Venezuela y Colombia"]],
+  sudamerica_norte: [["n", "caribe", "Caribe"], ["nw", "centroamerica", "Centroamérica"], ["sw", "sudamerica_oeste", "Ecuador y Perú"]],
+  sudamerica_oeste: [["n", "sudamerica_norte", "Venezuela y Colombia"], ["nw", "centroamerica", "Centroamérica"]],
+};
+const PAGINA_SALA = { usa: "fenomenos-usa.html", mexico: "fenomenos-mexico.html", caribe: "fenomenos-caribe.html",
+  centroamerica: "fenomenos-centroamerica.html", sudamerica_norte: "fenomenos-sudamerica.html#sudamerica_norte",
+  sudamerica_oeste: "fenomenos-sudamerica.html#sudamerica_oeste" };
+const FLECHA = { n: "↑", s: "↓", e: "→", w: "←", ne: "↗", nw: "↖", se: "↘", sw: "↙" };
 
 async function edicion(base) {
   const u = await json(base + "ultima.json", { cache: "no-cache" });
@@ -328,7 +340,20 @@ function montar(root, { geo, datos, aviso }) {
   salir.title = "Volver al mapa completo (Esc)";
   salir.addEventListener("click", () => { const mano = aMano; marcarMano(false); if (selec) seleccionar(null); else if (mano) animar(completo); });
   document.addEventListener("keydown", e => { if (e.key === "Escape" && selec) seleccionar(null); });
-  mapa.append(svg, tooltip, salir);
+  // Flechas a las regiones vecinas (20 dic 2026): solo con el mapa completo; en la dirección en que está cada una.
+  const flechas = el("nav", "riesgo__flechas"); flechas.setAttribute("aria-label", "Regiones vecinas");
+  for (const [dir, sala, nombre] of VECINOS[geo.sala] || []) {
+    const a = el("a", `riesgo__flecha es-${dir}`);
+    a.href = PAGINA_SALA[sala] || "#"; a.title = `Ir al mapa de ${nombre}`;
+    a.append(el("span", "riesgo__flecha-icono", FLECHA[dir]), el("span", "riesgo__flecha-texto", nombre));
+    a.addEventListener("click", e => {          // misma página (Sudamérica): cambia de pestaña sin recargar
+      const tab = document.getElementById(`pestana-${sala}`);
+      if (tab) { e.preventDefault(); tab.click(); tab.scrollIntoView({ block: "nearest", behavior: "smooth" }); history.replaceState(null, "", `#${sala}`); }
+    });
+    flechas.append(a);
+  }
+  const verFlechas = () => { flechas.hidden = !salir.hidden; };
+  mapa.append(svg, tooltip, salir, flechas);
   const panel = el("div", "riesgo__panel");
   const peligrosBar = el("div", "riesgo__peligros"); peligrosBar.setAttribute("role", "group"); peligrosBar.setAttribute("aria-label", "Peligro");
   const dias = el("div", "riesgo__dias"); dias.setAttribute("role", "group"); dias.setAttribute("aria-label", "Día");
@@ -420,7 +445,7 @@ function montar(root, { geo, datos, aviso }) {
     return [x, y, w, h];
   };
   const fijar = v => { vista = v; svg.setAttribute("viewBox", v.map(n => n.toFixed(1)).join(" ")); };
-  const marcarMano = on => { aMano = on; svg.classList.toggle("es-a-mano", on); salir.hidden = !selec && !on; };
+  const marcarMano = on => { aMano = on; svg.classList.toggle("es-a-mano", on); salir.hidden = !selec && !on; verFlechas(); };
   svg.addEventListener("touchstart", e => {
     const r = svg.getBoundingClientRect();
     if (e.touches.length === 2) {
@@ -592,7 +617,7 @@ function montar(root, { geo, datos, aviso }) {
   }
   async function cargarFina() {
     const g = await json(`data/subdiv/${geo.sala}/_nacional.json?v=1`).catch(() => null);
-    if (!g) return;
+    if (!g) return geo.sala.startsWith("sudamerica") ? maxSubSudamerica() : undefined;
     await Promise.all(datos.peligros.map(pid => cargarSubNiv(pid).then(v => listos.niv.set(pid, v))));
     // Nivel del estado = el más alto de sus municipios (decisión del usuario, 10 dic): se guarda en cada registro.
     const estadoDe = new Map(g.municipios.map(m => [m.id, m.e]));
@@ -617,10 +642,19 @@ function montar(root, { geo, datos, aviso }) {
     lineas.setAttribute("d", g.municipios.map(m => m.d).join("")); capaFinaBordes.append(lineas);
     for (const cls of ["riesgo__fina-halo", "riesgo__fina-borde"])
       g.estados.forEach(e => { const p = document.createElementNS(SVG, "path"); p.setAttribute("d", e.d); p.dataset.e = e.id; p.setAttribute("class", cls); capaFinaBordes.append(p); });
+    // Fronteras de país (Sudamérica, 20 dic 2026): de los mismos municipios y solo en tierra, más gruesas que las de
+    // estado; sustituyen a las de Natural Earth, que no coinciden con esta geometría.
+    if (g.fronteras) {
+      for (const cls of ["riesgo__fina-pais-halo", "riesgo__fina-pais"]) { const p = document.createElementNS(SVG, "path"); p.setAttribute("d", g.fronteras); p.setAttribute("class", cls); capaFinaBordes.append(p); }
+      svg.classList.add("con-fronteras-finas");
+    }
     // Las divisiones que ya se ven por subdivisiones quedan debajo sin relleno (otra fuente, otra costa).
     new Set(g.municipios.map(m => m.e)).forEach(e => formas.get(e)?.p.classList.add("tiene-fina"));
     const unidad = geo.sala === "mexico" ? "municipio" : "zona del NWS de Puerto Rico";
-    if (geo.sala === "mexico") notaLeyenda.textContent = `El mapa se pinta por municipios: cada ${unidad} toma el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km². Cada ${singular} toma el nivel de su municipio más alto.`;
+    // Sudamérica (20 dic 2026): también el mapa completo por subdivisiones, como México.
+    if (geo.sala === "sudamerica_norte") notaLeyenda.textContent = `El mapa se pinta por municipios: cada municipio toma el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km². Cada ${singular} toma el nivel de su municipio más alto. Las Dependencias Federales van enteras.`;
+    else if (geo.sala === "sudamerica_oeste") notaLeyenda.textContent = `El mapa se pinta por cantones (Ecuador) y provincias (Perú): cada uno toma el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km². Cada ${singular} toma el nivel de su subdivisión más alta. El Callao va entero.`;
+    else if (geo.sala === "mexico") notaLeyenda.textContent = `El mapa se pinta por municipios: cada ${unidad} toma el nivel más alto que cubre más del 25 % de su superficie o unos 2.500 km². Cada ${singular} toma el nivel de su municipio más alto.`;
     else notaLeyenda.textContent += ` Puerto Rico se pinta por zonas del NWS, con el 25 % de su superficie o unos 2.500 km².`;
     fina = g; svg.classList.add("con-fina"); pintar();
   }
@@ -632,7 +666,7 @@ function montar(root, { geo, datos, aviso }) {
     if (zoomDe !== grupoDe(selec)) { zoomDe = grupoDe(selec); marcarMano(false); animar(cajaDe(zoomDe ? selec : null)); }
     svg.classList.toggle("es-cerca", !!zoomDe);
     leyenda.querySelector(".riesgo__leyenda-tronadas").hidden = peligroSel !== "tormentas";
-    salir.hidden = !selec && !aMano;
+    salir.hidden = !selec && !aMano; verFlechas();
     formas.forEach(({ dv, p }, id) => {
       const { id: pid, v } = registro(id);
       // Con subdivisiones a la vista, la división de fondo queda neutra: los huecos no deben parecer un nivel.
@@ -1129,10 +1163,12 @@ function montar(root, { geo, datos, aviso }) {
   const inicial = location.hash.slice(1);
   if (datos && formas.has(inicial)) selec = inicial;
   pintar();
-  if (datos) geo.sala.startsWith("sudamerica") ? maxSubSudamerica() : cargarFina();
+  if (datos) cargarFina();
 }
 
 // Una página puede tener varios mapas (Sudamérica: uno por sala); cada uno se monta por separado.
+// Página de Sudamérica abierta con #sudamerica_oeste (desde una flecha de otra página): esa pestaña.
+{ const t = location.hash && document.getElementById(`pestana-${location.hash.slice(1)}`); if (t) t.click(); }
 document.querySelectorAll("[data-riesgo]").forEach(root => {
   cargar(root.dataset.riesgo).then(d => montar(root, d)).catch(e => {
     console.warn(e);
