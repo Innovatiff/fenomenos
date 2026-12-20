@@ -1,5 +1,428 @@
 [
   {
+    "title": "Perú: el huaico de Huancavelica deja 21 muertos y 13 desaparecidos; Ascensión, en emergencia por 60 días",
+    "titleHtml": "Perú: el huaico de Huancavelica deja 21 muertos y 13 desaparecidos; Ascensión, en emergencia por 60 días",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "El deslizamiento que cayó sobre Ascensión, en Huancavelica, deja 21 fallecidos y 13 desaparecidos, con decenas de viviendas sepultadas. El distrito fue declarado en emergencia por 60 días.",
+    "excerptHtml": "El deslizamiento que cayó sobre Ascensión, en Huancavelica, deja 21 fallecidos y 13 desaparecidos, con decenas de viviendas sepultadas. El distrito fue declarado en emergencia por 60 días.",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Centro de Operaciones de Emergencia Regional (COER) de Huancavelica, vía EFE",
+      "Agencia Andina",
+      "Decreto Supremo 160-2026-PCM",
+      "Declaraciones de Carlos Valladolid (COER) y del gobernador Leoncio Huayllani, vía EFE"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Perú cierra este domingo 20 de diciembre de 2026 una de las tragedias más duras de su temporada de lluvias: el deslizamiento de lodo y piedras que cayó el miércoles 16 sobre el distrito de <b>Ascensión, en la región Huancavelic</b>a, deja <b>21 personas fallecidas y 13 desaparecida</b>s, según el balance del Centro de Operaciones de Emergencia Regional (COER) de Huancavelica difundido el viernes y confirmado por fuentes oficiales recogidas por EFE y la Agencia Andina. La búsqueda de los desaparecidos continúa, y el Gobierno declaró el distrito en e<b>stado de emergencia por 60 días.</b>"
+      },
+      {
+        "type": "text",
+        "html": "El deslizamiento, conocido en Perú como<b> huaic</b>o, ocurrió al anochecer del miércoles, alrededor de las 18:30, cuando muchas familias ya estaban en sus viviendas. La masa de tierra, piedras y lodo bajó desde el <b>cerro Apari</b>na<b>c</b>u sobre el sector de <b>Quinta Boliviana </b>y sepultó viviendas construidas en la ladera. El viceministro de Defensa, Edwin Zegarra, informó que<b> 23 viviendas quedaron sepultad</b>as por el material que descendió desde la parte alta del cerro."
+      },
+      {
+        "type": "text",
+        "html": "El balance regional es más amplio: el COER registra<b> 190</b> <b>personas damnificadas y 132 afectadas, con 40 vivie</b>ndas destruidas, 40 inhabitables y 30 con daño<b>s. </b>Entre las víctimas mortales hay niños y adolescentes, según los reportes regionales, y dos cuerpos seguían pendientes de identificación en el último corte difundido. El Hospital Departamental de Huancavelica atendió a personas afectadas, y cerca de 400 damnificados fueron albergados en una institución educativa de la zona, donde se habilitaron aulas como refugio temporal."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/9c0b6c0106f063247524.jpg",
+        "caption": "Ascensión, en Huancavelica, en la sierra sur-central de Perú. Fuente: Fenómenos Media, con límites de Natural Earth y datos del COER.",
+        "captionHtml": "<i>Ascensión, en Huancavelica, en la sierra sur-central de Perú. Fuente: Fenómenos Media, con límites de Natural Earth y datos del COER.</i>"
+      },
+      {
+        "type": "heading",
+        "text": "La búsqueda y la emergencia de 60 días",
+        "size": "md",
+        "html": "<b>La búsqueda y la emergencia de 60 días</b>"
+      },
+      {
+        "type": "text",
+        "html": "Las labores de búsqueda y rescate se reanudaron el jueves 18 con brigadas especializadas, entre ellas el equipo USAR de la Marina de Guerra del Perú, con logística para intervenir en estructuras colapsadas. El Instituto Nacional de Defensa Civil (Indeci) trasladó cerca de dos toneladas de ayuda humanitaria a la zona, mientras la municipalidad de Ascensión empadrona a las familias damnificadas y afectadas para entregarles ayuda de emergencia."
+      },
+      {
+        "type": "text",
+        "html": "El Ejecutivo declaró el estado de emergencia en Ascensión por<b> 60 días calendario, </b>mediante el Decreto Supremo 160-2026-PCM, para aplicar medidas excepcionales e inmediatas: atender a las familias, rehabilitar las zonas dañadas y prevenir nuevos deslizamientos. La declaratoria reconoce, en la práctica, que la capacidad de respuesta regional fue rebasada por la magnitud del desastre."
+      },
+      {
+        "type": "text",
+        "html": "Las cifras han ido subiendo con cada jornada de búsqueda, y conviene decirlo con claridad: el primer balance de Indeci hablaba de 13 muertos y 4 desaparecidos; el jueves la cifra subió a 19, y el viernes el hallazgo de dos cuerpos más llevó el total a 21, con 20 cuerpos recuperados y uno en proceso de recuperación, según el COER. Es el patrón típico de un deslizamiento sobre viviendas: el balance inicial casi siempre subestima, porque parte de las víctimas queda bajo el material y solo aparece cuando la maquinaria y las brigadas avanzan."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/94fa6870a0d58ee84e7a.jpg",
+        "caption": "El balance oficial del deslizamiento de Ascensión, Huancavelica. Fuente: Fenómenos Media, con datos del COER Huancavelica vía EFE y Andina.",
+        "captionHtml": "<i>El balance oficial del deslizamiento de Ascensión, Huancavelica. Fuente: Fenómenos Media, con datos del COER Huancavelica vía EFE y Andina.</i>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué bajó el cerro: agua acumulada y un conducto roto",
+        "size": "md",
+        "html": "<b>Por qué bajó el cerro: agua acumulada y un conducto roto</b>"
+      },
+      {
+        "type": "text",
+        "html": "Todavía no hay un informe técnico definitivo, y eso hay que declararlo. Lo que las autoridades han explicado hasta ahora apunta al agua. El jefe del módulo de operaciones del COER de Huancavelica, Carlos Valladolid, declaró que el deslizamiento se originó tras <b>la rotura de un conducto de agua de un riachuelo </b>ubicado en la parte alta del cerro. El gobernador regional, Leoncio Huayllani, atribuyó el desprendimiento a la a<b>cumulación de agua de lluvia en los puquiales</b> —los manantiales y afloramientos de agua subterránea— de la parte alta del distrito."
+      },
+      {
+        "type": "text",
+        "html": "Ambas explicaciones describen el mismo mecanismo, y vale la pena entenderlo. Una ladera andina en temporada de lluvias funciona como una esponja inclinada: el agua se infiltra, llena los poros del suelo y aumenta su peso, mientras reduce la fricción que mantiene el material pegado a la pendiente. Si además un conducto o un riachuelo aporta agua de forma concentrada en un punto, ese punto se satura primero y puede fallar de golpe. Cuando la masa se desprende, ya no baja como agua: baja como una mezcla densa de lodo, piedras y tierra que arrastra lo que encuentra y sepulta lo que no puede arrastrar. Eso es un huaico, y por eso su daño se mide en viviendas sepultadas, no solo inundadas."
+      },
+      {
+        "type": "text",
+        "html": "El riesgo, además, no terminó con el primer desprendimiento. Una ladera que ya falló queda inestable: el material removido, las grietas abiertas y el agua que sigue infiltrándose pueden provocar desprendimientos secundarios, sobre todo si vuelve a llover. Por eso la búsqueda depende del clima y por eso la declaratoria de emergencia incluye prevenir nuevos deslizamientos, no solo atender a las víctimas."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/3d00d3471520b570934a.jpg",
+        "caption": "Viviendas destruidas, inhabitables y afectadas en el sector Quinta Boliviana. Fuente: Fenómenos Media, con datos del COER Huancavelica y la Agencia Andina.",
+        "captionHtml": "<i>Viviendas destruidas, inhabitables y afectadas en el sector Quinta Boliviana. Fuente: Fenómenos Media, con datos del COER Huancavelica y la Agencia Andina.</i>"
+      },
+      {
+        "type": "heading",
+        "text": "La lección de fondo: vivir bajo una ladera saturada",
+        "size": "md",
+        "html": "<b>La lección de fondo: vivir bajo una ladera saturada</b>"
+      },
+      {
+        "type": "text",
+        "html": "Huancavelica es una de las regiones más pobres y altas de Perú, y Ascensión creció, como muchas localidades andinas, con viviendas en laderas y quebradas donde el terreno plano escasea. El problema no es solo la lluvia de un día: es la combinación de suelo saturado por la temporada, agua concentrada por conductos y riachuelos, y casas ubicadas justo en la trayectoria natural del material cuando la ladera cede."
+      },
+      {
+        "type": "text",
+        "html": "Para cualquier comunidad andina en temporada de lluvias, las señales de alerta son concretas: grietas nuevas en el suelo o en las paredes, puertas y ventanas que de pronto no cierran, árboles o postes inclinados, ruidos de piedras bajando, y agua turbia o repentinamente más abundante en manantiales y riachuelos. Ante cualquiera de esas señales, la recomendación de Defensa Civil es alejarse de la ladera y avisar a las autoridades locales, no esperar a confirmar el peligro. En un huaico, el tiempo entre la primera señal y la llegada del material puede ser de minutos."
+      },
+      {
+        "type": "text",
+        "html": "Fenómenos Media seguirá este caso con los balances del COER de Huancavelica y de Indeci, actualizando solo con cifras oficiales y declarando cualquier diferencia entre fuentes."
+      },
+      {
+        "type": "text",
+        "html": "Si quieres recibir estos avisos y explicaciones en tu teléfono, sigue a Fenómenos en Facebook y activa las notificaciones. Ahí publicamos cada fenómeno importante, con mapas y datos verificados. Seguimos vigilando."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Centro de Operaciones de Emergencia Regional (COER) de Huancavelica, balance difundido el 18 de diciembre de 2026 vía EFE: 21 fallecidos, 13 desaparecidos, 190 damnificados, 132 afectados, 40 viviendas destruidas, 40 inhabitables y 30 afectadas.",
+          "Agencia Andina, 18 de diciembre de 2026: 23 viviendas sepultadas en Quinta Boliviana; viceministro de Defensa Edwin Zegarra; búsqueda con equipo USAR de la Marina; ayuda humanitaria de Indeci.",
+          "Decreto Supremo 160-2026-PCM: estado de emergencia en Ascensión por 60 días.",
+          "Declaraciones de Carlos Valladolid (COER) y del gobernador Leoncio Huayllani sobre la rotura del conducto del riachuelo y la acumulación de agua en puquiales, recogidas por EFE y medios regionales."
+        ],
+        "itemsHtml": [
+          "Centro de Operaciones de Emergencia Regional (COER) de Huancavelica, balance difundido el 18 de diciembre de 2026 vía EFE: 21 fallecidos, 13 desaparecidos, 190 damnificados, 132 afectados, 40 viviendas destruidas, 40 inhabitables y 30 afectadas.",
+          "Agencia Andina, 18 de diciembre de 2026: 23 viviendas sepultadas en Quinta Boliviana; viceministro de Defensa Edwin Zegarra; búsqueda con equipo USAR de la Marina; ayuda humanitaria de Indeci.",
+          "Decreto Supremo 160-2026-PCM: estado de emergencia en Ascensión por 60 días.",
+          "Declaraciones de Carlos Valladolid (COER) y del gobernador Leoncio Huayllani sobre la rotura del conducto del riachuelo y la acumulación de agua en puquiales, recogidas por EFE y medios regionales."
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-20T16:05:57.323Z",
+    "publishedAt": "2026-12-20T16:05:57.323Z",
+    "cover": "/img/articulos/2f6102b3bc15e91fad75.jpg",
+    "updatedAt": "2026-12-20T16:17:33.237Z",
+    "id": "OKG9iWe8CU5Gu26DAlcU",
+    "slug": "peru-el-huaico-de-huancavelica-deja-21-muertos-y-13-desaparecidos-ascension-en-emergencia-por-60-dias"
+  },
+  {
+    "title": "Ecuador: sube a 75 el balance de muertos por El Niño y San Vicente sigue buscando desaparecidos",
+    "titleHtml": "Ecuador: sube a 75 el balance de muertos por El Niño y San Vicente sigue buscando desaparecidos",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "Ecuador suma 75 fallecidos por las lluvias asociadas a El Niño y San Vicente sigue buscando a seis desaparecidos tras el aluvión del viernes. Más de 306.000 personas han sido impactadas en el país.",
+    "excerptHtml": "Ecuador suma 75 fallecidos por las lluvias asociadas a El Niño y San Vicente sigue buscando a seis desaparecidos tras el aluvión del viernes. Más de 306.000 personas han sido impactadas en el país.",
+    "footer": "",
+    "footerHtml": "",
+    "sources": [
+      "Secretaría Nacional de Gestión de Riesgos (SNGR) de Ecuador, vía EFE",
+      "SNGR, informe nacional 155",
+      "El Universo y El Diario",
+      "ReliefWeb / OCHA"
+    ],
+    "createdAt": "2026-12-20T15:41:16.353Z",
+    "publishedAt": "2026-12-20T15:51:38.342Z",
+    "author": "Fenómenos Media",
+    "sections": [
+      {
+        "type": "text",
+        "html": "Ecuador llegó a este domingo 20 de diciembre de 2026 con una cifra que sigue creciendo<b>: 75 personas</b> <b>fallecidas</b> por las lluvias asociadas al fenómeno de El Niño desde el 29 de agosto, cuando el país declaró la alerta roja. El dato lo entregó la Secretaría Nacional de Gestión de Riesgos (SNGR) en su reporte más reciente, recogido este domingo por la agencia EFE. Un día antes, el consolidado oficial era de 74 muertos, 83 heridos y 17 desaparecidos. Hoy el balance nacional marca <b>86 heridos y 10 desaparecidos.&nbsp;</b>"
+      },
+      {
+        "type": "text",
+        "html": "Esa baja en desaparecidos, de 18 a 10 según el reporte citado por EFE, no significa que la búsqueda haya terminado. La propia SNGR la atribuye a actualizaciones tras recopilar información de otras instituciones. En San Vicente, en la provincia costera de Manabí, los desaparecidos por el aluvión del viernes 18 bajaron de 14 a <b>6 </b>en el registro oficial. A ellos se suman dos personas que siguen desaparecidas en ese mismo sector tras la inundación del 5 de diciembre, una en la provincia andina de Bolívar y otra en Guayaquil, capital de Guayas."
+      },
+      {
+        "type": "text",
+        "html": "Declaramos la discrepancia que sigue abierta: medios locales ecuatorianos reportaron el sábado un balance provisional más alto en San Vicente, con hallazgos en el sector de Los Tres Ceibos que situaban en 19 los fallecidos solo en ese cantón. Ese número no es el consolidado oficial y no lo sumamos al total nacional. Como hemos hecho en cada actualización de esta emergencia, el número que manda es el de la SNGR, y cualquier diferencia entre fuentes se declara, no se suma."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/8667e12cf27995ade1eb.jpg",
+        "caption": "Manabí (en rojo) y la costa de Ecuador. San Vicente y Manta concentran la emergencia de este fin de semana. Fuente: Fenómenos Media, con límites de Natural Earth y datos de la SNGR.",
+        "captionHtml": "<i>Manabí (en rojo) y la costa de Ecuador. San Vicente y Manta concentran la emergencia de este fin de semana. Fuente: Fenómenos Media, con límites de Natural Earth y datos de la SNGR.</i>"
+      },
+      {
+        "type": "heading",
+        "text": "Más de 300.000 personas impactadas",
+        "size": "md",
+        "html": "<b>Más de 300.000 personas impactadas</b>"
+      },
+      {
+        "type": "text",
+        "html": "La magnitud nacional ya supera lo que sugiere la cifra de fallecidos. Según el reporte de la SNGR citado por EFE, <b>306.660 personas han sido impactadas </b>por El Niño desde el 29 de agosto, y de ellas <b>149.896 quedaron damnificadas</b>, es decir, perdieron su vivienda o sus medios de vida. Las lluvias afectaro<b>n 78.896 viviendas y destruyeron 310, a</b>demás de carreteras, puentes, instituciones educativas, centros de salud y miles de hectáreas de cultivos."
+      },
+      {
+        "type": "text",
+        "html": "Por provincias, el mayor impacto a la población está en la Costa:<b> Los Ríos</b> <b>con 71.329 personas impactadas, Guayas con 67.922, Manabí con 64.936 y Esmeraldas, fronteriza con Colombia, con 51.992. </b>Manabí no es la provincia con más impactados, pero sí donde la emergencia se volvió mortal este fin de semana: el viernes, el desborde de quebradas en San Vicente y las inundaciones en Manta dejaron la jornada más letal reciente, y San Vicente fue declarado zona de desastre."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/70bc7efe975537757458.jpg",
+        "caption": "El balance nacional de la emergencia por El Niño, actualizado este domingo 20 de diciembre. Fuente: Fenómenos Media, con datos de la SNGR vía EFE.",
+        "captionHtml": "<i>El balance nacional de la emergencia por El Niño, actualizado este domingo 20 de diciembre. Fuente: Fenómenos Media, con datos de la SNGR vía EFE.</i>"
+      },
+      {
+        "type": "text",
+        "html": "El Gobierno ecuatoriano mantiene vigente la<b> emergencia nacional por 90 días</b>, declarada el 13 de diciembre, y agradeció la ayuda gestionada por la Unión Europea, China, Israel, India, Alemania y Estados Unidos, mientras coordina más apoyo internacional, según el mismo reporte. En Manabí, bomberos, policías y militares continúan las labores de búsqueda en San Vicente, donde también se coordinó la evacuación preventiva de familias hacia albergues en Bahía de Caráquez."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué San Vicente se inundó dos veces en dos semanas",
+        "size": "md",
+        "html": "<b>Por qué San Vicente se inundó dos veces en dos semanas</b>"
+      },
+      {
+        "type": "text",
+        "html": "San Vicente ya había sufrido una inundación grave el 5 de diciembre, con seis fallecidos. Trece días después, el agua volvió a bajar por las mismas quebradas. Esa repetición no es casualidad: es la firma de una emergencia larga."
+      },
+      {
+        "type": "text",
+        "html": "El primer ingrediente es el <b>suelo saturado</b>. Tras meses de lluvia asociada a El Niño, el suelo de la costa manabita ya no absorbe: cada lluvia nueva corre por la superficie y llega a las quebradas casi completa. El segundo es la for<b>ma del terreno:</b> las quebradas de la zona son cortas y empinadas, recogen el agua de las colinas y la entregan a los sectores poblados en minutos, arrastrando lodo, troncos y escombros. El tercero es que la lluvia del viernes fue intensa y concentrada: en Manta se reportaron alrededor de 150 milímetros en pocas horas, equivalentes a 150 litros por metro cuadrado."
+      },
+      {
+        "type": "text",
+        "html": "Cuando esos tres ingredientes se juntan, el peligro no es solo la altura del agua. Es la velocidad y el material que trae. Por eso un aluvión puede destruir viviendas que una inundación lenta solo mojaría, y por eso la búsqueda entre lodo y escombros es lenta y peligrosa para los propios rescatistas."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/23d8ae097b8be309e511.jpg",
+        "caption": "Las cuatro provincias con más personas impactadas por El Niño en Ecuador. Fuente: Fenómenos Media, con datos de la SNGR vía EFE.",
+        "captionHtml": "<i>Las cuatro provincias con más personas impactadas por El Niño en Ecuador. Fuente: Fenómenos Media, con datos de la SNGR vía EFE.</i>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué papel juega El Niño, dicho con precisión",
+        "size": "md",
+        "html": "<b>Qué papel juega El Niño, dicho con precisión</b>"
+      },
+      {
+        "type": "text",
+        "html": "El Niño es un calentamiento periódico del Pacífico tropical central y oriental que altera la distribución de lluvias en buena parte del mundo. Frente a Ecuador, ese calentamiento favorece aire más húmedo e inestable sobre la costa y, con ello, episodios de lluvia más frecuentes e intensos. El episodio actual fue declarado a finales de agosto, y desde entonces la SNGR contabiliza esta emergencia."
+      },
+      {
+        "type": "text",
+        "html": "Ser precisos importa: ningún organismo ha establecido qué fracción exacta de la lluvia del viernes se debe a El Niño y qué fracción a la variabilidad normal del tiempo. Lo establecido es el contexto: un episodio fuerte en curso, suelos saturados tras meses de lluvia y comunidades costeras que ya venían golpeadas. En ese escenario, cada episodio nuevo encuentra menos margen de absorción que el anterior, y una quebrada que aguantó en noviembre puede desbordar en diciembre con una lluvia parecida."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que sigue y qué hacer",
+        "size": "md",
+        "html": "<b>Lo que sigue y qué hacer</b>"
+      },
+      {
+        "type": "text",
+        "html": "La búsqueda en San Vicente continúa este domingo y el balance puede cambiar con cada reporte oficial. Fenómenos Media actualizará estas cifras solo con cortes de la SNGR, declarando cualquier discrepancia en vez de sumarla, como hicimos hoy con el balance provisional de medios locales frente al consolidado oficial."
+      },
+      {
+        "type": "text",
+        "html": "Para la población de Manabí y de la Costa ecuatoriana, las recomendaciones siguen siendo concretas: no cruzar quebradas ni ríos crecidos, ni a pie ni en vehículo; alejarse de laderas con grietas, desprendimientos o árboles inclinados; tener lista una mochila de emergencia con documentos, agua y medicamentos; y atender solo la información de la SNGR, el INAMHI y los comités locales de emergencia. Si el agua empieza a subir cerca de tu casa, no esperes a ver hasta dónde llega: en una quebrada, el nivel puede cambiar en minutos."
+      },
+      {
+        "type": "text",
+        "html": "Si quieres recibir estos avisos y explicaciones en tu teléfono, sigue a Fenómenos en Facebook y activa las notificaciones. Ahí publicamos cada fenómeno importante, con mapas y datos verificados. Seguimos vigilando."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Secretaría Nacional de Gestión de Riesgos (SNGR) de Ecuador, reporte recogido por EFE el 20 de diciembre de 2026: 75 fallecidos, 86 heridos, 10 desaparecidos, 306.660 impactados y 149.896 damnificados desde el 29 de agosto; 78.896 viviendas afectadas y 310 destruidas; impacto por provincias.",
+          "SNGR, informe nacional 155: 10 fallecidos y 6 desaparecidos por el aluvión del 18 de diciembre en San Vicente, Manabí.",
+          "Reportes de El Universo y El Diario sobre el balance provisional de 19 fallecidos en San Vicente, declarado en el texto como discrepancia frente al consolidado oficial.",
+          "ReliefWeb / OCHA, Flash Update No. 04 al 19 de diciembre de 2026: emergencia nacional de 90 días declarada el 13 de diciembre."
+        ],
+        "itemsHtml": [
+          "Secretaría Nacional de Gestión de Riesgos (SNGR) de Ecuador, reporte recogido por EFE el 20 de diciembre de 2026: 75 fallecidos, 86 heridos, 10 desaparecidos, 306.660 impactados y 149.896 damnificados desde el 29 de agosto; 78.896 viviendas afectadas y 310 destruidas; impacto por provincias.",
+          "SNGR, informe nacional 155: 10 fallecidos y 6 desaparecidos por el aluvión del 18 de diciembre en San Vicente, Manabí.",
+          "Reportes de El Universo y El Diario sobre el balance provisional de 19 fallecidos en San Vicente, declarado en el texto como discrepancia frente al consolidado oficial.",
+          "ReliefWeb / OCHA, Flash Update No. 04 al 19 de diciembre de 2026: emergencia nacional de 90 días declarada el 13 de diciembre."
+        ]
+      }
+    ],
+    "status": "published",
+    "cover": "/img/articulos/e39e94db7b5c3c33c6bf.jpg",
+    "updatedAt": "2026-12-20T16:18:05.869Z",
+    "id": "CEGois5JOyiW1WAGl7ie",
+    "slug": "ecuador-sube-a-75-el-balance-de-muertos-por-el-nino-y-san-vicente-sigue-buscando-desaparecidos"
+  },
+  {
+    "title": "Río atmosférico en México: dónde habrá lluvias y nieve hoy",
+    "titleHtml": "Río atmosférico en México: dónde habrá lluvias y nieve hoy",
+    "tags": [
+      "río atmosférico",
+      "México",
+      "lluvias",
+      "nieve",
+      "frente frío 14",
+      "SMN"
+    ],
+    "categories": [
+      "Noticias",
+      "Fenómenos México"
+    ],
+    "tag": "río atmosférico",
+    "excerpt": "Río atmosférico en México este 20 de diciembre: conoce los estados con lluvias fuertes, dónde podría nevar y cuándo llega el frente frío 14.",
+    "excerptHtml": "Río atmosférico en México este 20 de diciembre: conoce los estados con lluvias fuertes, dónde podría nevar y cuándo llega el frente frío 14.",
+    "footer": "",
+    "footerHtml": "",
+    "sources": [
+      "SMN-Conagua, Pronóstico Meteorológico General, Aviso 707, 20 dic 2026 06:00 h",
+      "SMN-Conagua, Pronóstico Extendido a 96 h, Aviso 353, 19 dic 2026 14:00 h"
+    ],
+    "createdAt": "2026-12-20T14:39:54.165Z",
+    "publishedAt": "2026-12-20T14:44:30.252Z",
+    "author": "Fenómenos Media",
+    "status": "published",
+    "sections": [
+      {
+        "html": "Un río atmosférico está dejando lluvias muy fuertes este domingo 20 de diciembre en el occidente y norte de México, con posible nieve o aguanieve en las zonas serranas de cinco estados y frío de hasta −15 °C en las sierras de Durango. Esta noche se aproxima además el frente frío número 14, que podría dar origen a la segunda tormenta invernal de la temporada a partir del lunes. Así lo prevé el Servicio Meteorológico Nacional (SMN) de Conagua en su pronóstico de hoy a las 06:00 horas. En nuestros pronósticos y noticias del tiempo en México seguimos el episodio estado por estado.",
+        "type": "text"
+      },
+      {
+        "type": "heading",
+        "html": "¿Dónde habrá lluvias fuertes en México hoy?",
+        "size": "md",
+        "text": "¿Dónde habrá lluvias fuertes en México hoy?"
+      },
+      {
+        "html": "El SMN prevé lluvias fuertes con puntuales muy fuertes, de 50 a 75 milímetros, en el sur de Sinaloa, el sur de Durango, el oeste de Zacatecas, el norte de Nayarit y el norte de Jalisco. Es el nivel de lluvia más alto del día en el país y cae sobre una franja que ya recibió agua durante el fin de semana, por lo que el riesgo principal es la crecida rápida de ríos y arroyos, los deslaves en zonas serranas y las inundaciones en zonas bajas.",
+        "type": "text"
+      },
+      {
+        "type": "text",
+        "html": "<b>Un segundo escalón, de chubascos con lluvias puntuales fuertes de 25 a 50 milímetros, cubre Aguascalientes, el sureste de Coahuila, el oeste y sur de Nuevo León, el suroeste de Tamaulipas y el norte y oeste de San Luis Potosí.</b>"
+      },
+      {
+        "caption": "Representación propia de Fenómenos Media del pronóstico oficial del SMN, Aviso 707 (20 de diciembre de 2026). Mapa por municipios de las lluvias previstas en México.",
+        "type": "image",
+        "src": "/img/articulos/63e39c6c702e14b8eabe.jpg",
+        "captionHtml": "<b>Representación propia de Fenómenos Media del pronóstico oficial del SMN, Aviso 707 (20 de diciembre de 2026). Mapa por municipios de las lluvias previstas en México.</b>"
+      },
+      {
+        "html": "El pronóstico emitido el sábado 19 contemplaba acumulaciones de 75 a 150 milímetros en el sur de Sinaloa. Sin embargo, el aviso actualizado del domingo 20 redujo esa previsión a 50–75 milímetros. Este artículo utiliza las cantidades del pronóstico más reciente.",
+        "type": "text"
+      },
+      {
+        "text": "¿En qué estados podría caer nieve o aguanieve?",
+        "size": "md",
+        "type": "heading",
+        "html": "<b>¿En qué estados podría caer nieve o aguanieve?</b>"
+      },
+      {
+        "html": "Existe posibilidad de nieve o aguanieve durante la mañana de hoy, en las zonas serranas de Durango, Zacatecas, Coahuila, San Luis Potosí y Nuevo León. No es nieve en las ciudades ni en los estados completos: es en las partes altas de la sierra, donde el aire frío se encuentra con la humedad que transporta el río atmosférico.",
+        "type": "text"
+      },
+      {
+        "type": "text",
+        "html": "El frío más extremo del día está en las sierras de Durango, con mínimas de −15 a −10 °C y heladas. En las zonas serranas de Baja California, Sonora, Chihuahua y Coahuila las mínimas van de −10 a −5 °C. El contraste es típico de diciembre en México: mientras el norte amanece bajo cero, las costas del Pacífico registran máximas de 35 a 40 °C."
+      },
+      {
+        "html": "<b>¿Qué es un río atmosférico y cómo afecta a México?</b>",
+        "type": "heading",
+        "text": "¿Qué es un río atmosférico y cómo afecta a México?",
+        "size": "md"
+      },
+      {
+        "type": "text",
+        "html": "Un río atmosférico es una franja larga y estrecha de vapor de agua que viaja por la atmósfera, como un río en el cielo. Puede medir más de 2.500 kilómetros de largo y entre 300 y 700 kilómetros de ancho, y transporta una cantidad de humedad comparable a la de los ríos más grandes del planeta."
+      },
+      {
+        "html": "No es un huracán ni una tormenta con nombre: es el suministro de humedad. Cuando esa humedad interactúa con otros sistemas atmosféricos, como una vaguada, el aire puede ascender, enfriarse y formar nubes y precipitaciones. Si las temperaturas son suficientemente bajas, especialmente en las montañas, parte de esa precipitación puede caer como nieve o aguanieve. Por eso un mismo sistema puede dejar riesgo de inundaciones en Sinaloa y posible nieve en las sierras de Durango el mismo día.",
+        "type": "text"
+      },
+      {
+        "type": "heading",
+        "html": "<b>¿Cuándo llega el frente frío 14?</b>",
+        "size": "md",
+        "text": "¿Cuándo llega el frente frío 14?"
+      },
+      {
+        "html": "<b>Esta noche, el frente frío número 14 se aproxima al norte de Baja California. No ingresa hoy: su entrada al noroeste del país se espera el lunes 21 de diciembre, asociado a una vaguada en niveles medios y altos.</b>",
+        "type": "text"
+      },
+      {
+        "html": "Esa combinación, advierte el SMN, podría dar origen a la segunda tormenta invernal de la temporada sobre el norte de México a partir del lunes. Es un escenario posible, no un hecho confirmado. Si se forma, el foco de posible nieve se desplazaría hacia las sierras de Baja California, Sonora, Chihuahua y Durango entre la noche del lunes y el martes 22, con un marcado descenso de temperatura desde la madrugada del martes en el noroeste, norte, noreste y centro del país. El detalle fino de ese tramo proviene del pronóstico extendido emitido ayer y debe confirmarse con las emisiones de hoy y mañana.",
+        "type": "text"
+      },
+      {
+        "html": "<b>¿Hasta cuándo durarán las lluvias y el frío?</b>",
+        "type": "heading",
+        "size": "md",
+        "text": "¿Hasta cuándo durarán las lluvias y el frío?"
+      },
+      {
+        "type": "text",
+        "html": "El río atmosférico se desplazará hacia el golfo de México durante el lunes 21 y dejará de afectar al territorio nacional, según el SMN. Sin embargo, las lluvias no desaparecerán por completo: el frente frío 14 y otros sistemas atmosféricos mantendrán condiciones para precipitaciones en distintas regiones durante los próximos días. Para el lunes 21, el pronóstico extendido del SMN (aviso 353, emitido el 19 de diciembre a las 14:00 h) mantiene chubascos con lluvias puntuales fuertes de 25 a 50 milímetros en el noroeste de Baja California, el suroeste de Durango, el sur de Sinaloa y el norte de Nayarit."
+      },
+      {
+        "type": "text",
+        "html": "El frío severo de −15 a −10 °C se mantendría en las sierras de Durango y se extendería a Chihuahua en la madrugada del lunes, según el pronóstico extendido. Sobre Navidad, a cinco días de distancia todavía no hay un pronóstico suficientemente específico para afirmar si nevará el 24 o 25 de diciembre; ese escenario puede cambiar de intensidad y de estados afectados, y lo confirmaremos cuando el SMN emita el pronóstico de esos días."
+      },
+      {
+        "text": "¿Qué riesgos existen y qué precauciones tomar?",
+        "size": "md",
+        "type": "heading",
+        "html": "<b>¿Qué riesgos existen y qué precauciones tomar?</b>"
+      },
+      {
+        "type": "text",
+        "html": "Con acumulaciones previstas de 50 a 75 milímetros, el SMN advierte incremento en niveles de ríos y arroyos, deslaves, inundaciones y encharcamientos, además de descargas eléctricas y rachas de viento asociadas a las lluvias. En zonas serranas, la posible nieve y las heladas reducen la visibilidad y vuelven resbalosas las carreteras de montaña."
+      },
+      {
+        "html": "Si vives en las zonas de lluvia muy fuerte, evita cruzar ríos, arroyos o calles inundadas y mantente atento a los avisos de Protección Civil de tu estado. En las sierras con posible nieve, maneja con precaución y abrígate: el frío de −15 °C es peligroso para personas mayores, niños y mascotas que duermen fuera.",
+        "type": "text"
+      },
+      {
+        "type": "text",
+        "html": "<b>Fenómenos Media actualizará esta cobertura cuando el frente frío 14 ingrese al país y se confirme o descarte la segunda tormenta invernal. Seguimos vigilando.</b>"
+      }
+    ],
+    "cover": "/img/articulos/ff0bf30d4cf3bf03b81f.jpg",
+    "updatedAt": "2026-12-20T16:18:39.536Z",
+    "id": "DCcr1to0yd4OEQuMKJXW",
+    "slug": "rio-atmosferico-en-mexico-donde-habra-lluvias-y-nieve-hoy"
+  },
+  {
     "title": "Este lunes llega el día más corto del año: el solsticio de diciembre, explicado",
     "titleHtml": "Este lunes llega el día más corto del año: el solsticio de diciembre, explicado",
     "tags": [],
@@ -268,9 +691,6 @@
     "title": "Guatemala: sismo de magnitud 5,5 frente a Champerico, sin daños ni tsunami",
     "titleHtml": "Guatemala: sismo de magnitud 5,5 frente a Champerico, sin daños ni tsunami",
     "tags": [],
-    "categories": [
-      "Noticias"
-    ],
     "tag": "",
     "excerpt": "Un sismo de magnitud 5,5 sacudió la costa de Guatemala frente a Champerico la noche del viernes. Sin daños, sin tsunami: así fue la secuencia.",
     "excerptHtml": "Un sismo de magnitud 5,5 sacudió la costa de Guatemala frente a Champerico la noche del viernes. Sin daños, sin tsunami: así fue la secuencia.",
@@ -399,7 +819,11 @@
     "status": "published",
     "createdAt": "2026-12-19T16:24:36.062Z",
     "publishedAt": "2026-12-19T16:24:36.062Z",
-    "updatedAt": "2026-12-19T16:24:36.062Z",
+    "categories": [
+      "Noticias",
+      "Fenómenos Centroamérica"
+    ],
+    "updatedAt": "2026-12-20T14:10:29.786Z",
     "id": "lU2dDlOBJn281YvIi9Ml",
     "slug": "guatemala-sismo-de-magnitud-5-5-frente-a-champerico-sin-danos-ni-tsunami"
   },
@@ -407,9 +831,6 @@
     "title": "México: un río atmosférico deja lluvias de hasta 150 milímetros este sábado en el occidente",
     "titleHtml": "México: un río atmosférico deja lluvias de hasta 150 milímetros este sábado en el occidente",
     "tags": [],
-    "categories": [
-      "Noticias"
-    ],
     "tag": "",
     "excerpt": "Un río atmosférico deja hoy en México lluvias de 75 a 150 mm en Sinaloa, Durango, Nayarit y Jalisco, con nieve en sierras y Norte en Tehuantepec.",
     "excerptHtml": "Un río atmosférico deja hoy en México lluvias de 75 a 150 mm en Sinaloa, Durango, Nayarit y Jalisco, con nieve en sierras y Norte en Tehuantepec.",
@@ -537,7 +958,11 @@
     "status": "published",
     "createdAt": "2026-12-19T16:11:28.982Z",
     "publishedAt": "2026-12-19T16:11:28.982Z",
-    "updatedAt": "2026-12-19T16:11:28.982Z",
+    "categories": [
+      "Noticias",
+      "Fenómenos México"
+    ],
+    "updatedAt": "2026-12-20T14:09:23.158Z",
     "id": "MXPstjm15eQ3VZzBz7Os",
     "slug": "mexico-un-rio-atmosferico-deja-lluvias-de-hasta-150-milimetros-este-sabado-en-el-occidente"
   },
@@ -701,9 +1126,6 @@
     "title": "México: Chetumal amanece inundado tras el desbordamiento de La Sabana por el frente frío 13",
     "titleHtml": "México: Chetumal amanece inundado tras el desbordamiento de La Sabana por el frente frío 13",
     "tags": [],
-    "categories": [
-      "Noticias"
-    ],
     "tag": "",
     "excerpt": "Frente frío 13: La Sabana se desbordó e inundó el fraccionamiento Caribe en Chetumal. Lluvias de 25 a 50 mm en la costa de Quintana Roo.",
     "excerptHtml": "Frente frío 13: La Sabana se desbordó e inundó el fraccionamiento Caribe en Chetumal. Lluvias de 25 a 50 mm en la costa de Quintana Roo.",
@@ -811,7 +1233,11 @@
     "status": "published",
     "createdAt": "2026-12-18T20:42:14.930Z",
     "publishedAt": "2026-12-18T20:42:14.930Z",
-    "updatedAt": "2026-12-18T20:42:14.930Z",
+    "categories": [
+      "Noticias",
+      "Fenómenos México"
+    ],
+    "updatedAt": "2026-12-20T14:09:02.461Z",
     "id": "D3q0OmSrP7lqIoNaNzQf",
     "slug": "mexico-chetumal-amanece-inundado-tras-el-desbordamiento-de-la-sabana-por-el-frente-frio-13"
   },
@@ -948,9 +1374,6 @@
     "title": "Panamá: mar picado en el Caribe con olas de hasta 2,5 metros y ráfagas de 65 km/h",
     "titleHtml": "Panamá: mar picado en el Caribe con olas de hasta 2,5 metros y ráfagas de 65 km/h",
     "tags": [],
-    "categories": [
-      "Noticias"
-    ],
     "tag": "",
     "excerpt": "IMHPA mantiene vigilancia en Panamá: olas de 1,6 a 2,5 m en el Caribe y ráfagas de 45 a 65 km/h hasta el sábado 19 de diciembre.",
     "excerptHtml": "IMHPA mantiene vigilancia en Panamá: olas de 1,6 a 2,5 m en el Caribe y ráfagas de 45 a 65 km/h hasta el sábado 19 de diciembre.",
@@ -1067,7 +1490,11 @@
     "status": "published",
     "createdAt": "2026-12-18T20:22:11.206Z",
     "publishedAt": "2026-12-18T20:22:11.206Z",
-    "updatedAt": "2026-12-18T20:22:11.206Z",
+    "categories": [
+      "Noticias",
+      "Fenómenos Centroamérica"
+    ],
+    "updatedAt": "2026-12-20T14:10:06.641Z",
     "id": "asxzsgnGWF9n49rjJGFx",
     "slug": "panama-mar-picado-en-el-caribe-con-olas-de-hasta-2-5-metros-y-rafagas-de-65-km-h"
   },
@@ -1075,9 +1502,6 @@
     "title": "Costa Rica: empuje frío #7 deja ráfagas de hasta 95 km/h en zonas montañosas",
     "titleHtml": "Costa Rica: empuje frío #7 deja ráfagas de hasta 95 km/h en zonas montañosas",
     "tags": [],
-    "categories": [
-      "Noticias"
-    ],
     "tag": "",
     "excerpt": "Empuje frío #7 en Costa Rica: ráfagas de 40-60 km/h en zonas bajas y 70-95 km/h en montaña este viernes 18 de diciembre, según el IMN.",
     "excerptHtml": "Empuje frío #7 en Costa Rica: ráfagas de 40-60 km/h en zonas bajas y 70-95 km/h en montaña este viernes 18 de diciembre, según el IMN.",
@@ -1165,7 +1589,11 @@
     "status": "published",
     "createdAt": "2026-12-18T16:04:43.845Z",
     "publishedAt": "2026-12-18T16:04:43.845Z",
-    "updatedAt": "2026-12-18T16:04:43.845Z",
+    "categories": [
+      "Noticias",
+      "Fenómenos Centroamérica"
+    ],
+    "updatedAt": "2026-12-20T14:09:45.249Z",
     "id": "fxXmJUcMUxTh9BOhffLd",
     "slug": "costa-rica-empuje-frio-7-deja-rafagas-de-hasta-95-km-h-en-zonas-montanosas"
   },
@@ -1287,9 +1715,6 @@
     "title": "México: frente frío 13 y río atmosférico dejan lluvias fuertes, Norte y heladas",
     "titleHtml": "México: frente frío 13 y río atmosférico dejan lluvias fuertes, Norte y heladas",
     "tags": [],
-    "categories": [
-      "Noticias"
-    ],
     "tag": "",
     "excerpt": "Frente frío 13 y río atmosférico: lluvias muy fuertes en Veracruz, Norte en Tehuantepec y heladas en el norte de México este 18 de diciembre.",
     "excerptHtml": "Frente frío 13 y río atmosférico: lluvias muy fuertes en Veracruz, Norte en Tehuantepec y heladas en el norte de México este 18 de diciembre.",
@@ -1387,7 +1812,11 @@
     "status": "published",
     "createdAt": "2026-12-18T15:44:27.262Z",
     "publishedAt": "2026-12-18T15:44:27.262Z",
-    "updatedAt": "2026-12-18T15:44:27.262Z",
+    "categories": [
+      "Noticias",
+      "Fenómenos México"
+    ],
+    "updatedAt": "2026-12-20T14:08:33.936Z",
     "id": "yU5YIaeEMydeUJNhREOv",
     "slug": "mexico-frente-frio-13-y-rio-atmosferico-dejan-lluvias-fuertes-norte-y-heladas"
   },
@@ -1395,9 +1824,6 @@
     "title": "Oleaje peligroso en Puerto Rico: olas de hasta 15 pies y corrientes mortales este fin de semana",
     "titleHtml": "Oleaje peligroso en Puerto Rico: olas de hasta 15 pies y corrientes mortales este fin de semana",
     "tags": [],
-    "categories": [
-      "Alertas"
-    ],
     "tag": "",
     "excerpt": "Advertencia de resaca fuerte en Puerto Rico: olas rompientes de 10 a 15 pies en la costa norte, riesgo alto de corrientes marinas e inundación costera menor hasta el sábado.",
     "excerptHtml": "Advertencia de resaca fuerte en Puerto Rico: olas rompientes de 10 a 15 pies en la costa norte, riesgo alto de corrientes marinas e inundación costera menor hasta el sábado.",
@@ -1504,7 +1930,11 @@
     "createdAt": "2026-12-18T15:16:10.902Z",
     "publishedAt": "2026-12-18T15:16:10.902Z",
     "cover": "/img/articulos/55e05d968eb75ec48f46.jpg",
-    "updatedAt": "2026-12-18T15:58:56.995Z",
+    "categories": [
+      "Alertas",
+      "Fenómenos del Caribe"
+    ],
+    "updatedAt": "2026-12-20T14:10:59.496Z",
     "id": "fiHBlbEPt4INDJVnQVZ3",
     "slug": "oleaje-peligroso-en-puerto-rico-olas-de-hasta-15-pies-y-corrientes-mortales-este-fin-de-semana"
   },
