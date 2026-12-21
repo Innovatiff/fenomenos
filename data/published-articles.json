@@ -1,5 +1,663 @@
 [
   {
+    "title": "Actualización: el SPC duplica a 30 % el riesgo de viento dañino para mañana martes en Estados Unidos",
+    "titleHtml": "Actualización: el SPC duplica a 30 % el riesgo de viento dañino para mañana martes en Estados Unidos",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "Actualización del SPC: el viento dañino del martes 22 sube de 15 % a 30 % en las llanuras del sur, con tornado de 5 % en Texas y Oklahoma.",
+    "excerptHtml": "Actualización del SPC: el viento dañino del martes 22 sube de 15 % a 30 % en las llanuras del sur, con tornado de 5 % en Texas y Oklahoma.",
+    "cover": "/img/articulos/b27535f05cea896dd3c4.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Centro de Predicción de Tormentas (SPC/NOAA), actualización del mediodía del lunes 21 de diciembre de 2026 para el martes 22: riesgo leve 2 de 5 de las llanuras del sur a la costa central del Golfo; viento dañino sube de 15 % a 30 %; tornado 5 % en el norte de Texas y el centro de Oklahoma en la noche; granizo, viento y tornados, algunos posiblemente fuertes, en la tarde y la noche.",
+      "SPC/NOAA, perspectiva para el miércoles 23 de diciembre de 2026: área de 15 % en el Sureste, incluyendo Atlanta, Birmingham y Tallahassee.",
+      "Pronóstico de inundación repentina nivel 2 de 4 para el martes 22 en Florida, Alabama y Mississippi.",
+      "Servicio Nacional de Meteorología de Estados Unidos (NWS), contexto general: significado de los porcentajes del SPC (probabilidad a menos de 25 millas de un punto), diferencia entre vigilancia (watch) y aviso (warning) y seguridad nocturna ante tornados e inundación."
+    ],
+    "status": "published",
+    "createdAt": "2026-12-21T20:27:53.861Z",
+    "publishedAt": "2026-12-21T20:27:53.861Z",
+    "sections": [
+      {
+        "html": "Esta es una actualización, y el cambio es la noticia. Esta mañana ya contamos que el Centro de Predicción de Tormentas (SPC) mantenía un riesgo leve, nivel 2 de 5, para mañana martes 22 de diciembre de 2026. Al mediodía, el SPC subió la probabilidad de viento dañino de 15 % a 30 %: se duplicó. Cuando un pronóstico de tormentas severas duplica su peligro principal de un día para otro, no es un ajuste menor de redacción; significa que los meteorólogos ven hoy un ambiente más favorable para que las tormentas produzcan ráfagas capaces de dañar techos, tumbar árboles y cortar el tendido eléctrico.<br><br>El área del riesgo leve va de las llanuras del sur a la costa central del Golfo, con granizo, viento dañino y tornados —algunos posiblemente fuertes— durante la tarde y la noche del martes. La probabilidad de tornado llega a 5 % en el norte de Texas y el centro de Oklahoma, en horas de la noche, el horario más peligroso porque la gente duerme y no ve venir la tormenta. Todo esto es pronóstico del SPC, el organismo oficial estadounidense para tormentas severas; ningún nivel del laboratorio de Fenómenos se le atribuye.",
+        "type": "text"
+      },
+      {
+        "captionHtml": "<b>Zonas esquemáticas según la descripción del SPC: martes 22 en las llanuras del sur y la costa central del Golfo; miércoles 23, área de 15 % en el Sureste. Fuente: Fenómenos Media, con datos del SPC/NOAA. No son los polígonos oficiales.</b>",
+        "src": "/img/articulos/55b2d5296a8bc647461b.jpg",
+        "caption": "Zonas esquemáticas según la descripción del SPC: martes 22 en las llanuras del sur y la costa central del Golfo; miércoles 23, área de 15 % en el Sureste. Fuente: Fenómenos Media, con datos del SPC/NOAA. No son los polígonos oficiales.",
+        "type": "image"
+      },
+      {
+        "text": "Qué cambió exactamente y por qué importa",
+        "html": "<b>Qué cambió exactamente y por qué importa</b>",
+        "size": "md",
+        "type": "heading"
+      },
+      {
+        "html": "El cambio concreto es uno solo, pero es grande: viento dañino de 15 % a 30 % para el martes 22. En el lenguaje del SPC, esos porcentajes no son la probabilidad de que llueva, ni la fracción del área que será afectada: son la probabilidad de que el peligro ocurra a menos de 25 millas (unos 40 kilómetros) de cualquier punto dentro del área señalada. Un 30 % de viento dañino quiere decir que, parado en un punto del área, hay casi una posibilidad entre tres de que una ráfaga dañina pase cerca de ti. Para viento, el SPC rara vez dibuja valores así de altos con un día de anticipación sin una señal clara en los modelos.<br><br>Que la subida ocurra al mediodía del lunes, a un día del evento, también tiene lectura práctica: todavía hay tiempo de prepararse, pero ya no es un escenario lejano que pueda desvanecerse. El riesgo leve 2 de 5 se mantiene como categoría general —el SPC no subió el nivel categórico—, pero dentro de esa categoría, el peligro de viento se reforzó. Categoría y probabilidad cuentan cosas distintas: la categoría resume el panorama; la probabilidad dice qué peligro manda, y mañana manda el viento, con el tornado nocturno como peligro secundario pero serio en Texas y Oklahoma.",
+        "type": "text"
+      },
+      {
+        "caption": "La actualización del mediodía duplica la probabilidad de viento dañino para el martes 22. Fuente: Fenómenos Media, con datos del SPC/NOAA.",
+        "src": "/img/articulos/3c8dc9cef9610053b2c7.jpg",
+        "type": "image",
+        "captionHtml": "<b>La actualización del mediodía duplica la probabilidad de viento dañino para el martes 22. Fuente: Fenómenos Media, con datos del SPC/NOAA.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "El miércoles el foco se mueve al Sureste, y la lluvia también cuenta",
+        "html": "<b>El miércoles el foco se mueve al Sureste, y la lluvia también cuenta</b>",
+        "size": "md"
+      },
+      {
+        "html": "El episodio no termina el martes. Para el miércoles 23, el SPC señala un área de 15 % en el Sureste, que incluye ciudades como Atlanta, Birmingham y Tallahassee. Es el patrón clásico de estos sistemas: las tormentas nacen en las llanuras, avanzan hacia el este durante la noche y al día siguiente el riesgo se traslada a los estados del Golfo y el Sureste. Quien viva en esa zona tiene un día extra de preparación, y conviene usarlo, porque el miércoles el peligro llegará con el sistema ya organizado.<br><br>Además del viento y los tornados, hay un peligro de agua: el pronóstico incluye inundación repentina de nivel 2 de 4 para el martes en Florida, Alabama y Mississippi. Nivel 2 de 4 es un riesgo leve a moderado de que la lluvia caiga más rápido de lo que el suelo y los drenajes pueden evacuarla, con inundaciones locales en zonas bajas, arroyos y calles. En la costa del Golfo, donde el terreno es plano y el suelo suele estar húmedo en diciembre, una ronda de tormentas con lluvia intensa puede inundar pasos bajos aunque el viento sea el titular del día. La regla general de seguridad del Servicio Nacional de Meteorología (NWS) no cambia: nunca cruzar una calle o un puente cubierto de agua, ni a pie ni en vehículo.",
+        "type": "text"
+      },
+      {
+        "captionHtml": "<b>Un 30 % del SPC es la probabilidad del peligro a menos de 25 millas de un punto. Vigilancia es prepararse; aviso es actuar ya. Fuente: Fenómenos Media, explicación general del sistema SPC/NWS.</b>",
+        "type": "image",
+        "src": "/img/articulos/f1bc90caaf1bc290dd23.jpg",
+        "caption": "Un 30 % del SPC es la probabilidad del peligro a menos de 25 millas de un punto. Vigilancia es prepararse; aviso es actuar ya. Fuente: Fenómenos Media, explicación general del sistema SPC/NWS."
+      },
+      {
+        "type": "heading",
+        "html": "<b>Vigilancia no es aviso: cómo leer mañana martes</b>",
+        "text": "Vigilancia no es aviso: cómo leer mañana martes",
+        "size": "md"
+      },
+      {
+        "html": "Mañana probablemente verás dos palabras en inglés en los boletines: watch y warning. En Fenómenos las traducimos siempre igual: vigilancia para el watch y aviso para el warning. Una vigilancia significa que las condiciones son favorables y hay que prepararse: se emite para áreas amplias y por varias horas. Un aviso significa que el peligro está ocurriendo o es inminente en un lugar concreto, y hay que actuar de inmediato: se emite para zonas pequeñas y por menos de una hora, normalmente. Confundirlas cuesta tiempo en los dos sentidos: tratar una vigilancia como emergencia agota, y tratar un aviso como «solo una vigilancia» puede costar la vida.<br><br>El detalle que más preocupa de este episodio es el horario. El 5 % de tornado en el norte de Texas y el centro de Oklahoma es nocturno, y los tornados de noche son históricamente más mortales porque no se ven, mucha gente duerme y las sirenas exteriores no están diseñadas para despertar a nadie dentro de casa. Como contexto general de seguridad del NWS, la preparación que funciona es tener dos formas de recibir avisos —por ejemplo, las alertas inalámbricas del teléfono activadas y una radio meteorológica o una aplicación confiable—, saber de antemano cuál es el cuarto más seguro de la casa, lejos de ventanas y en la planta más baja, y no esperar a ver el cielo para decidir. Con el viento dañino en 30 %, además, conviene asegurar hoy lo que el viento pueda convertir en proyectil: muebles de patio, contenedores y objetos sueltos.<br><br>Fenómenos Media seguirá la evolución del SPC durante el martes y actualizará si el nivel categórico sube o si se emiten vigilancias. Si quieres recibir estos avisos y explicaciones en tu teléfono, sigue a Fenómenos en Facebook y activa las notificaciones. Ahí publicamos cada fenómeno importante, con mapas y datos verificados. Seguimos vigilando.",
+        "type": "text"
+      }
+    ],
+    "updatedAt": "2026-12-21T20:31:01.974Z",
+    "id": "5etRPJdGMbWtX4AkcNSn",
+    "slug": "actualizacion-el-spc-duplica-a-30-el-riesgo-de-viento-danino-para-manana-martes-en-estados-unidos"
+  },
+  {
+    "title": "Perú: sube a 23 el balance de muertos por el huaico de Ascensión, en Huancavelica",
+    "titleHtml": "Perú: sube a 23 el balance de muertos por el huaico de Ascensión, en Huancavelica",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "El huaico de Ascensión, Huancavelica, deja 23 muertos, 7 desaparecidos y 9 heridos. La zona podría declararse inhabitable por muy alto riesgo.",
+    "excerptHtml": "El huaico de Ascensión, Huancavelica, deja 23 muertos, 7 desaparecidos y 9 heridos. La zona podría declararse inhabitable por muy alto riesgo.",
+    "cover": "/img/articulos/ee5680f2244c782ba0b0.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Diresa Huancavelica, vía agencia Andina, confirmado el lunes 21 de diciembre de 2026: sube a 23 el balance de fallecidos tras el hallazgo, el domingo 20 por la tarde, del cuerpo de un niño de 6 años en el sector Cceracucho; 940 atenciones médicas y psicológicas desde el miércoles 16.",
+      "INDECI, reporte del domingo 20 de diciembre de 2026: 7 desaparecidos, 9 heridos o lesionados, 127 personas damnificadas, 176 afectadas, 34 viviendas destruidas, 5 inhabitables, 65 afectadas y 250 metros de vía vecinal dañados.",
+      "Huaico del miércoles 16 de diciembre de 2026 al anochecer, cerro Aparinacu, sector Quinta Boliviana, distrito de Ascensión, Huancavelica, con rotura de un conducto de agua de un riachuelo; canalización del riachuelo y del ojo de agua; 31 efectivos y perros de rescate Jazz e India en las labores.",
+      "INGEMMET: viviendas al pie de una ladera escarpada, zona crítica de muy alto peligro por movimientos en masa. Cenepred: evaluación de zona inhabitable de muy alto riesgo no mitigable y posible reasentamiento.",
+      "Estado de emergencia por 60 días, Decreto Supremo 160-2026-PCM."
+    ],
+    "status": "published",
+    "createdAt": "2026-12-21T20:22:16.439Z",
+    "publishedAt": "2026-12-21T20:22:16.439Z",
+    "sections": [
+      {
+        "html": "El balance del huaico de Ascensión volvió a subir. Este lunes 21 de diciembre de 2026 se confirmó que ya son 23 las personas fallecidas, después de que el domingo 20 por la tarde fuera hallado el cuerpo de un niño de 6 años en el sector Cceracucho, según informó la Dirección Regional de Salud (Diresa) de Huancavelica a través de la agencia Andina. Cada cifra nueva en esta emergencia tiene detrás a una familia que esperaba otra noticia, y por eso este artículo se limita a los datos oficiales confirmados, sin detalles innecesarios.<br><br>El desastre ocurrió el miércoles 16 de diciembre al anochecer, cuando un huaico —un flujo de lodo, agua y piedras— bajó por el cerro Aparinacu sobre el sector Quinta Boliviana, en el distrito de Ascensión, provincia y región de Huancavelica. En el origen del flujo se reportó la rotura de un conducto de agua de un riachuelo de la zona, un detalle que ayuda a entender por qué el material bajó con tanta fuerza y tan poca advertencia.",
+        "type": "text"
+      },
+      {
+        "type": "image",
+        "caption": "Ascensión está junto a la ciudad de Huancavelica, en la sierra central del Perú. Fuente: Fenómenos Media, con límites de Natural Earth.",
+        "captionHtml": "<b>Ascensión está junto a la ciudad de Huancavelica, en la sierra central del Perú. Fuente: Fenómenos Media, con límites de Natural Earth.</b>",
+        "src": "/img/articulos/0e00e2391792580c67f3.jpg"
+      },
+      {
+        "size": "md",
+        "html": "<b>El balance oficial: 23 muertos, 7 desaparecidos y 34 viviendas destruidas</b>",
+        "type": "heading",
+        "text": "El balance oficial: 23 muertos, 7 desaparecidos y 34 viviendas destruidas"
+      },
+      {
+        "type": "text",
+        "html": "El Instituto Nacional de Defensa Civil (INDECI), en su reporte del domingo, contabilizaba además 7 personas desaparecidas y 9 heridas o lesionadas, junto con 127 personas damnificadas y 176 afectadas. En daños materiales, el reporte registra 34 viviendas destruidas, 5 inhabitables y 65 afectadas, además de 250 metros de vía vecinal dañados. La diferencia entre «damnificada» y «afectada» importa: la persona damnificada perdió su vivienda o sus medios de vida y necesita ayuda directa para subsistir; la afectada sufrió un daño parcial. Son dos niveles de una misma emergencia, no cifras que se sumen sin más.<br><br>La respuesta sanitaria también da la medida del golpe: la Diresa Huancavelica reporta 940 atenciones médicas y psicológicas desde el miércoles. Que casi mil atenciones incluyan apoyo psicológico dice mucho del tipo de herida que deja un huaico en una comunidad pequeña, donde las víctimas, los rescatistas y los vecinos que buscan entre el lodo suelen conocerse entre sí. En las labores de búsqueda participaron 31 efectivos, con el apoyo de los perros de rescate Jazz e India, que ayudaron en el hallazgo del domingo. También se trabaja en la canalización del riachuelo y del ojo de agua de la zona, para reducir el riesgo de un nuevo flujo mientras continúan las labores."
+      },
+      {
+        "src": "/img/articulos/9812d76e9ebb921c9c70.jpg",
+        "type": "image",
+        "caption": "El balance oficial de personas al domingo 20, con el fallecido confirmado el lunes 21 ya incluido en los 23. Fuente: Fenómenos Media, con datos de INDECI y la Diresa Huancavelica, vía Andina.",
+        "captionHtml": "<b>El balance oficial de personas al domingo 20, con el fallecido confirmado el lunes 21 ya incluido en los 23. Fuente: Fenómenos Media, con datos de INDECI y la Diresa Huancavelica, vía Andina.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué es un huaico y por qué baja tan rápido",
+        "size": "md",
+        "html": "<b>Qué es un huaico y por qué baja tan rápido</b>"
+      },
+      {
+        "html": "Un huaico es un flujo de detritos: agua mezclada con lodo, piedras, troncos y escombros que desciende por una quebrada o una ladera empinada a gran velocidad. No es una inundación lenta que sube centímetro a centímetro y da tiempo a salir; es una masa que se mueve como un río sólido y que puede arrasar viviendas en minutos. Su peligro no es solo la altura del material, sino su velocidad y su peso: una pared que resistiría agua limpia no resiste una corriente cargada de piedras.<br><br>El mecanismo tiene tres ingredientes. El primero es el suelo saturado: cuando la tierra de una ladera ya absorbió toda el agua que puede, cada aporte nuevo corre por la superficie o aumenta la presión dentro del suelo, que pierde firmeza y se comporta casi como un líquido. El segundo es la pendiente: en una ladera escarpada, la gravedad convierte ese material suelto en un flujo que gana velocidad ladera abajo. El tercero es un aporte concentrado de agua, como el de un riachuelo o un conducto roto, que actúa de disparador: el agua adicional moviliza de golpe el material que ya estaba al límite. En Ascensión, los tres elementos estaban presentes según los reportes oficiales.",
+        "type": "text"
+      },
+      {
+        "captionHtml": "<b>Esquema explicativo: ladera escarpada, suelo saturado y un aporte de agua que moviliza lodo y piedras hacia las viviendas al pie. Fuente: Fenómenos Media. Es un esquema, no una foto ni una medición del cerro Aparinacu.</b>",
+        "type": "image",
+        "caption": "Esquema explicativo: ladera escarpada, suelo saturado y un aporte de agua que moviliza lodo y piedras hacia las viviendas al pie. Fuente: Fenómenos Media. Es un esquema, no una foto ni una medición del cerro Aparinacu.",
+        "src": "/img/articulos/c73d34bbd3fca455f325.jpg"
+      },
+      {
+        "html": "<b>Una zona crítica: por qué las autoridades evalúan que no se vuelva</b>",
+        "size": "md",
+        "text": "Una zona crítica: por qué las autoridades evalúan que no se vuelva",
+        "type": "heading"
+      },
+      {
+        "html": "El Instituto Geológico, Minero y Metalúrgico (INGEMMET) ya había identificado el problema de fondo: las viviendas de Quinta Boliviana están al pie de una ladera escarpada, en una zona crítica de muy alto peligro por movimientos en masa. Dicho en lenguaje claro, el terreno mismo —su pendiente, su material y su agua— hace que un flujo como el del miércoles pueda repetirse, y ninguna vivienda construida en la trayectoria queda a salvo por estar mejor hecha.<br><br>Por eso el Centro Nacional de Estimación, Prevención y Reducción del Riesgo de Desastres (Cenepred) evalúa declarar la zona inhabitable, de muy alto riesgo no mitigable, con un posible reasentamiento de las familias. «No mitigable» es la frase clave: significa que no existe una obra razonable —un muro, un canal, una malla— que reduzca el peligro a un nivel aceptable para vivir allí. Cuando el riesgo es no mitigable, la única protección real es no estar en el camino del próximo flujo. Mientras tanto, el distrito está bajo estado de emergencia por 60 días, declarado mediante el Decreto Supremo 160-2026-PCM, lo que habilita la respuesta y la ayuda a las familias damnificadas.<br><br>Para las familias de Ascensión, la recomendación oficial es no regresar a las viviendas dañadas ni a la zona del flujo mientras duren las evaluaciones, aunque sea para recuperar pertenencias: una ladera que ya se movió puede seguir desprendiendo material, y el suelo saturado no se estabiliza de un día para otro. Fenómenos Media actualizará este balance solo con reportes oficiales de INDECI, la Diresa Huancavelica y las agencias del Estado peruano.<br><br>Si quieres recibir estos avisos y explicaciones en tu teléfono, sigue a Fenómenos en Facebook y activa las notificaciones. Ahí publicamos cada fenómeno importante, con mapas y datos verificados. Seguimos vigilando.",
+        "type": "text"
+      }
+    ],
+    "updatedAt": "2026-12-21T20:30:18.246Z",
+    "id": "AVeXM1oPpU9aW9iZ55ef",
+    "slug": "peru-sube-a-23-el-balance-de-muertos-por-el-huaico-de-ascension-en-huancavelica"
+  },
+  {
+    "title": "Tronadas fuertes hoy en el sur de Bahamas y Turcas y Caicos; mañana el foco baja al norte de República Dominicana",
+    "titleHtml": "Tronadas fuertes hoy en el sur de Bahamas y Turcas y Caicos; mañana el foco baja al norte de República Dominicana",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos del Caribe"
+    ],
+    "tag": "",
+    "excerpt": "Riesgo elevado de tronadas hoy en el sur de Bahamas y Turcas y Caicos. Mañana el foco pasa a Turcas y Caicos y al norte de República Dominicana.",
+    "excerptHtml": "Riesgo elevado de tronadas hoy en el sur de Bahamas y Turcas y Caicos. Mañana el foco pasa a Turcas y Caicos y al norte de República Dominicana.",
+    "cover": "/img/articulos/e1e270a7dffeb4ee8e82.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Lab Fenómenos, producto experimental semicalibrado (no es un aviso oficial), lunes 21 de diciembre de 2026: riesgo elevado de tronadas en el sur de Bahamas y Turcas y Caicos; Mayaguana 49 % de tronadas y 32 % severas, Acklins 44/24, Crooked 40/22, Gran Turca, Cayo Sal y Caicos Sur-Este 27–36/23–27; sala Caribe día 1: tronadas 49 %, viento dañino 29 %, tornado 1 %, granizo 0 %; martes 22, Turcas y Caicos y norte de República Dominicana, con Puerto Plata en elevado.",
+      "Indomet, informe del lunes 21 de diciembre de 2026, 1:00 p. m., válido hasta el miércoles 23, 1:00 p. m.: sistema frontal en disipación en el Atlántico alejándose; anticiclón desfavorece nubes de gran desarrollo; viento este/sureste y efectos locales con lluvias pasajeras aisladas débiles a localmente moderadas en el litoral caribeño y la costa noreste; precaución a embarcaciones frágiles en la costa atlántica; chubascos el martes por la tarde en el norte y noreste; miércoles con humedad reducida y lluvias significativas limitadas.",
+      "Servicio Nacional de Meteorología de Estados Unidos (NWS), contexto general de seguridad ante rayos e inundación urbana."
+    ],
+    "status": "published",
+    "createdAt": "2026-12-21T20:16:27.912Z",
+    "publishedAt": "2026-12-21T20:16:27.912Z",
+    "sections": [
+      {
+        "type": "text",
+        "html": "El Caribe norte no está en calma este lunes 21 de diciembre de 2026. El Lab Fenómenos marca hoy un riesgo elevado de tronadas en el sur de Bahamas y en Turcas y Caicos, y para mañana martes 22 desplaza el foco hacia Turcas y Caicos y el norte de República Dominicana, con Puerto Plata en nivel elevado según la pieza del laboratorio. Es un episodio de tormentas eléctricas, no un ciclón tropical: no hay un centro organizado ni un sistema con nombre, pero una tronada fuerte puede producir rayos, ráfagas de viento dañinas y aguaceros intensos en poco tiempo, y eso basta para crear peligro local.<br><br>Conviene decirlo con claridad desde el principio: el nivel «elevado» es del producto experimental semicalibrado del Lab Fenómenos, que estima probabilidades y todavía se está calibrando contra eventos reales. No es un aviso oficial de ningún servicio meteorológico. Su utilidad es señalar dónde conviene vigilar el cielo y estar atento a los boletines oficiales de cada país."
+      },
+      {
+        "src": "/img/articulos/9647759371ea0ab7c308.jpg",
+        "type": "image",
+        "captionHtml": "<b>Probabilidades de tronadas y de tronadas severas para hoy lunes 21 en el sur de Bahamas y Turcas y Caicos. Fuente: Fenómenos Media, con datos del Lab Fenómenos, producto experimental semicalibrado; no es un aviso oficial.</b>",
+        "caption": "Probabilidades de tronadas y de tronadas severas para hoy lunes 21 en el sur de Bahamas y Turcas y Caicos. Fuente: Fenómenos Media, con datos del Lab Fenómenos, producto experimental semicalibrado; no es un aviso oficial."
+      },
+      {
+        "html": "<b>Dónde está el riesgo hoy, isla por isla</b>",
+        "size": "md",
+        "type": "heading",
+        "text": "Dónde está el riesgo hoy, isla por isla"
+      },
+      {
+        "html": "La probabilidad más alta de hoy está en Mayaguana, con 49 % de tronadas y 32 % de que sean severas. Le siguen Acklins, con 44 % y 24 %, y Crooked Island, con 40 % y 22 %. En el archipiélago de Turcas y Caicos, Gran Turca, Cayo Sal y los Caicos del Sur y del Este se mueven entre 27 % y 36 % de tronadas, con 23 % a 27 % de severas. Que la probabilidad de tronada severa sea una fracción tan grande de la probabilidad total dice algo importante: si una tormenta se forma en esa zona hoy, tiene una posibilidad apreciable de organizarse lo suficiente para producir viento dañino, no solo lluvia y truenos.<br><br>La lectura por peligros de la sala Caribe para el día 1 lo resume así: tronadas 49 %, viento dañino 29 %, tornado 1 % y granizo 0 %, con nivel elevado de tronadas. Es decir, el peligro dominante es la combinación de actividad eléctrica y ráfagas; el tornado es una posibilidad muy baja, pero no cero, y el granizo no aparece en el panorama de hoy.",
+        "type": "text"
+      },
+      {
+        "captionHtml": "<b>El peligro de hoy es la tronada con viento dañino; tornado 1 % y granizo 0 %. Fuente: Fenómenos Media, con datos del Lab Fenómenos, experimental semicalibrado; no es un aviso oficial.</b>",
+        "caption": "El peligro de hoy es la tronada con viento dañino; tornado 1 % y granizo 0 %. Fuente: Fenómenos Media, con datos del Lab Fenómenos, experimental semicalibrado; no es un aviso oficial.",
+        "type": "image",
+        "src": "/img/articulos/aeaaf2310cabc3c3057d.jpg"
+      },
+      {
+        "text": "La meteorología detrás: un frente que se disipa y humedad que queda",
+        "type": "heading",
+        "html": "<b>La meteorología detrás: un frente que se disipa y humedad que queda</b>",
+        "size": "md"
+      },
+      {
+        "html": "El Instituto Dominicano de Meteorología (Indomet), en su informe de este lunes 21 a la 1:00 p. m., válido hasta el miércoles 23 a la 1:00 p. m., describe el escenario regional: un sistema frontal en disipación sobre el Atlántico, alejándose, y un anticiclón que desfavorece las nubes de gran desarrollo sobre República Dominicana. Un frente en disipación ya no empuja el aire con la fuerza de un frente activo, pero deja detrás una masa de aire húmeda e inestable; donde esa humedad encuentra un mecanismo de ascenso —una convergencia de vientos, el calentamiento diurno de la superficie o el relieve de una isla—, las nubes crecen y pueden convertirse en tronadas.<br><br>Esa es la diferencia entre el sur de Bahamas y Turcas y Caicos, donde hoy el laboratorio concentra el riesgo elevado, y República Dominicana, donde Indomet espera algo más modesto: con viento del este y sureste y los efectos locales, lluvias pasajeras aisladas, de débiles a localmente moderadas, en el litoral caribeño y la costa noreste durante la tarde y la noche. Las provincias citadas para hoy son Samaná, Hato Mayor, María Trinidad Sánchez, San Pedro de Macorís, La Romana, La Altagracia, San Cristóbal y Barahona, además de sectores de Santo Domingo. El calentamiento de la tarde es el disparador típico: el suelo caliente hace subir el aire húmedo, y si la atmósfera lo permite, ese ascenso termina en aguacero con truenos antes de que caiga la noche.<br><br>Indomet también advierte a la navegación: en la costa atlántica, las embarcaciones frágiles deben navegar con precaución cerca del perímetro costero, por viento y olas anormales mar adentro. Para el martes por la tarde, el informe prevé chubascos en Hato Mayor, Samaná, María Trinidad Sánchez, Duarte, Puerto Plata, Santiago, Dajabón y Santiago Rodríguez —coherente con el desplazamiento del foco que marca el laboratorio hacia el norte dominicano—, y para el miércoles, el anticiclón reduce la humedad y limita las lluvias significativas.",
+        "type": "text"
+      },
+      {
+        "caption": "Provincias con lluvias pasajeras hoy tarde y noche, chubascos el martes por la tarde, o ambos días, según el informe de Indomet. Fuente: Fenómenos Media, con datos de Indomet y límites provinciales de geoBoundaries.",
+        "type": "image",
+        "src": "/img/articulos/42c1b13b0788b1785b75.jpg",
+        "captionHtml": "<b>Provincias con lluvias pasajeras hoy tarde y noche, chubascos el martes por la tarde, o ambos días, según el informe de Indomet. Fuente: Fenómenos Media, con datos de Indomet y límites provinciales de geoBoundaries.</b>"
+      },
+      {
+        "html": "<b>Tronada no es huracán, pero el rayo sí mata</b>",
+        "size": "md",
+        "type": "heading",
+        "text": "Tronada no es huracán, pero el rayo sí mata"
+      },
+      {
+        "type": "text",
+        "html": "Vale la pena repetirlo porque en el Caribe toda nube oscura se lee en clave de huracán: esto no es un ciclón. No hay circulación cerrada, no hay trayectoria, no hay categoría. Lo que hay es inestabilidad local capaz de producir tormentas eléctricas fuertes durante horas concretas del día. El peligro principal de una tronada es el rayo, que puede caer a kilómetros de donde llueve; como contexto general de seguridad del Servicio Nacional de Meteorología de Estados Unidos (NWS), si se escucha el trueno, hay que entrar a un edificio sólido o a un vehículo cerrado y esperar al menos 30 minutos desde el último trueno antes de volver afuera.<br><br>El segundo peligro es el agua en la calle. Un aguacero localmente moderado o fuerte sobre una ciudad con drenaje deficiente produce inundación urbana rápida, y el NWS recuerda como regla general no cruzar nunca una calle inundada, ni a pie ni en vehículo, porque no se puede saber la profundidad ni si el pavimento sigue debajo. Y el tercero es la ráfaga: el viento dañino de una tronada puede tumbar ramas, carteles y tendido eléctrico sin aviso previo, que es precisamente lo que el 29 % de hoy está señalando en la zona de Bahamas y Turcas y Caicos.<br><br>Para mañana martes, la vigilancia se mueve con el foco: Turcas y Caicos y el norte dominicano, con Puerto Plata en elevado según el laboratorio, mientras Indomet mantiene los chubascos de la tarde en las provincias del norte y el noreste. El miércoles, con el anticiclón reduciendo la humedad, el episodio debería perder fuerza. Fenómenos Media actualizará si el laboratorio o Indomet cambian el panorama.<br><br>Si quieres recibir estos avisos y explicaciones en tu teléfono, sigue a Fenómenos en Facebook y activa las notificaciones. Ahí publicamos cada fenómeno importante, con mapas y datos verificados. Seguimos vigilando."
+      }
+    ],
+    "updatedAt": "2026-12-21T20:29:29.260Z",
+    "id": "duajdKoRNlvfqYyVNQFl",
+    "slug": "tronadas-fuertes-hoy-en-el-sur-de-bahamas-y-turcas-y-caicos-manana-el-foco-baja-al-norte-de-republica-dominicana"
+  },
+  {
+    "title": "Estados Unidos: riesgo leve de tornados y granizo grande este martes, con la noche como momento crítico",
+    "titleHtml": "Estados Unidos: riesgo leve de tornados y granizo grande este martes, con la noche como momento crítico",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "El SPC amplió el riesgo leve del martes: tornados, granizo grande y viento dañino de las Planicies a la costa del Golfo, sobre todo de noche.",
+    "excerptHtml": "El SPC amplió el riesgo leve del martes: tornados, granizo grande y viento dañino de las Planicies a la costa del Golfo, sobre todo de noche.",
+    "cover": "/img/articulos/f59d7e67347e8432f68d.jpg",
+    "footer": "El riesgo del martes se extiende de las Planicies centrales y del sur al valle bajo del Mississippi y la costa central del Golfo. Fuente: Fenómenos Media, con datos del Storm Prediction Center (SPC).",
+    "footerHtml": "El riesgo del martes se extiende de las Planicies centrales y del sur al valle bajo del Mississippi y la costa central del Golfo. Fuente: Fenómenos Media, con datos del Storm Prediction Center (SPC).",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Storm Prediction Center (SPC), perspectiva de Día 2 emitida el lunes 21 de diciembre de 2026 a las 12:32 a.m. CST"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Estados Unidos enfrenta este martes 22 de diciembre de 2026 una jornada de tormentas severas que el Storm Prediction Center (SPC) ya amplió antes de que empiece. En su perspectiva de Día 2, emitida este lunes 21 a las 12:32 a.m. hora central (CST) y válida desde el martes 22 a las 12Z hasta el miércoles 23 a las 12Z, el SPC mantiene un riesgo Leve (Slight), nivel 2 de 5, desde las Planicies centrales y del sur hasta el valle bajo del Mississippi y la costa central del Golfo."
+      },
+      {
+        "type": "text",
+        "html": "Lo nuevo de esta emisión es la expansión en dos direcciones. Hacia el norte, el riesgo se amplió hasta el este de Kansas, donde la amenaza principal es el granizo y el viento. Hacia el sur y el este, se extendió por la costa de Luisiana, Mississippi y Alabama, donde la preocupación es el viento dañino y los tornados durante la noche del martes. El SPC espera granizo grande, vientos dañinos y algunos tornados —un par de los cuales podrían ser fuertes— durante la tarde y la noche del martes."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/bf46f1101a2047d684bb.jpg",
+        "caption": "Ciudades dentro de las áreas de probabilidad de tornado (5 %) y de granizo grande (15 %) para el martes. Fuente: Fenómenos Media, con límites de Natural Earth y datos del SPC.",
+        "captionHtml": "<b>Ciudades dentro de las áreas de probabilidad de tornado (5 %) y de granizo grande (15 %) para el martes. Fuente: Fenómenos Media, con límites de Natural Earth y datos del SPC.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Las ciudades en riesgo, amenaza por amenaza",
+        "size": "md",
+        "html": "<b>Las ciudades en riesgo, amenaza por amenaza</b>"
+      },
+      {
+        "type": "text",
+        "html": "El SPC dibuja dos probabilidades principales. La de tornado es del 5 % e incluye a Nueva Orleans, Baton Rouge, Lafayette y Shreveport en Luisiana; Jackson en Mississippi; Mobile en Alabama, y Little Rock en Arkansas. Esa área lleva además un rayado de intensidad condicional, un detalle que importa mucho: significa que, si un tornado se forma dentro de esa zona, podría ser fuerte. No es que el tornado sea seguro; es que el ambiente permitiría uno intenso."
+      },
+      {
+        "type": "text",
+        "html": "La probabilidad de granizo grande es del 15 % e incluye a Dallas–Fort Worth, Waco y Tyler en Texas, y Oklahoma City y Tulsa en Oklahoma. El granizo grande es la amenaza típica de las supercélulas de las Planicies: tormentas con rotación persistente cuya corriente ascendente es tan fuerte que sostiene las piedras de hielo en altura el tiempo suficiente para que crezcan antes de caer."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/912d1df930b1592ba6cd.jpg",
+        "caption": "Probabilidades de granizo grande y de tornado en la perspectiva de Día 2 del SPC. El área de tornado lleva rayado de intensidad condicional. Fuente: Fenómenos Media, con datos del SPC.",
+        "captionHtml": "<b>Probabilidades de granizo grande y de tornado en la perspectiva de Día 2 del SPC. El área de tornado lleva rayado de intensidad condicional. Fuente: Fenómenos Media, con datos del SPC.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Dos regímenes de tormentas el mismo día",
+        "size": "md",
+        "html": "<b>Dos regímenes de tormentas el mismo día</b>"
+      },
+      {
+        "type": "text",
+        "html": "El SPC describe dos zonas de formación distintas. En el sur, se esperan supercélulas en superficie durante la tarde y la noche, alimentadas por la humedad que llega desde el golfo de México. El riesgo de tornado fuerte aumenta durante la noche desde el río Sabine —la frontera entre Texas y Luisiana— hacia el valle bajo del Mississippi y la costa del Golfo. Es el patrón clásico y peligroso de diciembre en el sur: la humedad del Golfo no se retira al caer el sol, y las tormentas que se forman de noche encuentran un ambiente todavía favorable."
+      },
+      {
+        "type": "text",
+        "html": "El segundo régimen se ubica más al norte y al oeste: cerca del punto triple en el Texas Panhandle y el oeste de Oklahoma, extendiéndose hacia el este de Kansas y el oeste de Missouri. El punto triple es el lugar donde se encuentran el frente frío, el frente cálido y la línea seca; es un foco clásico de formación de supercélulas, y ahí la amenaza dominante es el granizo grande y el viento, con tornados posibles."
+      },
+      {
+        "type": "text",
+        "html": "<b>Y esto no termina el martes: para el miércoles 23, el SPC ya anticipa otro riesgo Leve en la costa del Golfo y también en Illinois e Indiana. Es una secuencia de varios días, no un episodio aislado.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa un riesgo Leve 2 de 5",
+        "size": "md",
+        "html": "<b>Qué significa un riesgo Leve 2 de 5</b>"
+      },
+      {
+        "type": "text",
+        "html": "La escala del SPC tiene cinco niveles: Marginal (1), Leve o Slight (2), Mejorado (3), Moderado (4) y Alto (5). Un nivel 2 no es una emergencia generalizada, pero tampoco es un día cualquiera: significa que se esperan tormentas severas dispersas, capaces de producir granizo grande, viento dañino y tornados. La mayoría de las personas dentro del área no verá una tormenta severa en su casa; las que la vean pueden enfrentarse a una supercélula completa. Por eso el nivel se lee junto con las probabilidades: un 5 % de tornado con rayado de intensidad condicional merece más atención que un 5 % sin rayado."
+      },
+      {
+        "type": "text",
+        "html": "Detrás de este pronóstico hay tres ingredientes. El primero es la humedad del Golfo, que aporta el combustible cerca del suelo. El segundo es la cizalladura del viento: el viento cambia de dirección y de velocidad con la altura, y ese giro es lo que permite que una tormenta empiece a rotar y se convierta en supercélula. El tercero es el levantamiento, aportado por los frentes y el punto triple, que dispara las tormentas. Cuando los tres coinciden de noche, como se espera del Sabine al bajo Mississippi, el riesgo de tornado se mantiene o sube aunque la temperatura baje."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/5f1df4b5e7b44e3c4270.jpg",
+        "caption": "Las tres amenazas del martes según el SPC: tornados, granizo grande y vientos dañinos. Fuente: Fenómenos Media, con datos del SPC.",
+        "captionHtml": "<b>Las tres amenazas del martes según el SPC: tornados, granizo grande y vientos dañinos. Fuente: Fenómenos Media, con datos del SPC.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Seguridad, sobre todo de noche",
+        "size": "md",
+        "html": "<b>Seguridad, sobre todo de noche</b>"
+      },
+      {
+        "type": "text",
+        "html": "El peligro mayor de este episodio es el horario. Los tornados nocturnos son más mortales porque la gente duerme, no ve venir la tormenta y tarda más en reaccionar. Si vives en Luisiana, Mississippi, Alabama, Arkansas o el este de Texas, deja activadas las alertas de tu teléfono antes de dormir y ten identificado tu refugio: la habitación interior más pequeña y sin ventanas, en el piso más bajo. Una vigilancia significa que las condiciones son favorables y hay que estar listo; un aviso significa que el tornado está ocurriendo o es inminente y hay que refugiarse de inmediato."
+      },
+      {
+        "type": "text",
+        "html": "Para el granizo grande en Texas y Oklahoma, la recomendación es guardar los vehículos bajo techo durante la tarde y alejarse de ventanas si la tormenta llega. Y para todos: no manejes a través de una tormenta severa de noche, porque el viento y la lluvia pueden ocultar el peligro hasta que es demasiado tarde."
+      },
+      {
+        "type": "text",
+        "html": "<b>Si quieres recibir estos avisos y explicaciones en tu teléfono, sigue a Fenómenos en Facebook y activa las notificaciones. Ahí publicamos cada fenómeno importante, con mapas y datos verificados. Seguimos vigilando.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Storm Prediction Center (SPC), perspectiva de Día 2 emitida el lunes 21 de diciembre de 2026 a las 12:32 a.m. CST, válida del martes 22 a las 12Z al miércoles 23 a las 12Z: riesgo Leve (Slight) 2 de 5 de las Planicies centrales y del sur al valle bajo del Mississippi y la costa central del Golfo, expandido al este de Kansas y a la costa de Luisiana, Mississippi y Alabama.",
+          "SPC, Día 2: granizo grande, vientos dañinos y algunos tornados, un par podrían ser fuertes, en la tarde y noche del martes; tornado 5 % con área rayada de intensidad condicional en Nueva Orleans, Baton Rouge, Lafayette, Shreveport, Jackson, Mobile y Little Rock; granizo 15 % en Dallas–Fort Worth, Oklahoma City, Tulsa, Waco y Tyler.",
+          "SPC, Día 2: supercélulas en superficie en la tarde y noche, riesgo de tornado fuerte en aumento durante la noche del Sabine al bajo Mississippi y la costa del Golfo; segundo régimen en el punto triple del Texas Panhandle y oeste de Oklahoma hacia el este de Kansas y oeste de Missouri.",
+          "SPC: otro riesgo Leve el miércoles 23 en la costa del Golfo y en Illinois e Indiana."
+        ],
+        "itemsHtml": [
+          "Storm Prediction Center (SPC), perspectiva de Día 2 emitida el lunes 21 de diciembre de 2026 a las 12:32 a.m. CST, válida del martes 22 a las 12Z al miércoles 23 a las 12Z: riesgo Leve (Slight) 2 de 5 de las Planicies centrales y del sur al valle bajo del Mississippi y la costa central del Golfo, expandido al este de Kansas y a la costa de Luisiana, Mississippi y Alabama.",
+          "SPC, Día 2: granizo grande, vientos dañinos y algunos tornados, un par podrían ser fuertes, en la tarde y noche del martes; tornado 5 % con área rayada de intensidad condicional en Nueva Orleans, Baton Rouge, Lafayette, Shreveport, Jackson, Mobile y Little Rock; granizo 15 % en Dallas–Fort Worth, Oklahoma City, Tulsa, Waco y Tyler.",
+          "SPC, Día 2: supercélulas en superficie en la tarde y noche, riesgo de tornado fuerte en aumento durante la noche del Sabine al bajo Mississippi y la costa del Golfo; segundo régimen en el punto triple del Texas Panhandle y oeste de Oklahoma hacia el este de Kansas y oeste de Missouri.",
+          "SPC: otro riesgo Leve el miércoles 23 en la costa del Golfo y en Illinois e Indiana."
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-21T16:04:38.229Z",
+    "publishedAt": "2026-12-21T16:04:38.229Z",
+    "updatedAt": "2026-12-21T16:04:38.229Z",
+    "id": "SgazQdoOp2IMf2ctAgr6",
+    "slug": "estados-unidos-riesgo-leve-de-tornados-y-granizo-grande-este-martes-con-la-noche-como-momento-critico"
+  },
+  {
+    "title": "México: nace la Segunda Tormenta Invernal, con nieve en sierras y lluvia fuerte en el noroeste",
+    "titleHtml": "México: nace la Segunda Tormenta Invernal, con nieve en sierras y lluvia fuerte en el noroeste",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos México"
+    ],
+    "tag": "",
+    "excerpt": "El frente frío 14 da origen a la Segunda Tormenta Invernal en México: lluvia fuerte de 25 a 50 mm, nieve en sierras y mínimas de -10 °C.",
+    "excerptHtml": "El frente frío 14 da origen a la Segunda Tormenta Invernal en México: lluvia fuerte de 25 a 50 mm, nieve en sierras y mínimas de -10 °C.",
+    "cover": "/img/articulos/9dd8a54bf30ed23c56ce.jpg",
+    "footer": "El noroeste de México recibe hoy el frente frío 14 y el nacimiento de la Segunda Tormenta Invernal. Fuente: Fenómenos Media, con datos del Servicio Meteorológico Nacional (SMN) / Conagua.",
+    "footerHtml": "El noroeste de México recibe hoy el frente frío 14 y el nacimiento de la Segunda Tormenta Invernal. Fuente: Fenómenos Media, con datos del Servicio Meteorológico Nacional (SMN) / Conagua.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Servicio Meteorológico Nacional (SMN) / Conagua, pronóstico del 21 de diciembre de 2026"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "México entra este lunes 21 de diciembre de 2026 en un episodio invernal completo. El frente frío número 14 ingresa hoy por el noroeste del país y, al interactuar con una vaguada en niveles medios y altos de la atmósfera y con las corrientes en chorro polar y subtropical, da origen a la Segunda Tormenta Invernal de la temporada, según el Servicio Meteorológico Nacional (SMN) de la Conagua. No es solo un frente que pasa: es un sistema que combina lluvia fuerte, nieve en las sierras, viento con tolvaneras y un marcado descenso de temperatura durante varios días."
+      },
+      {
+        "type": "text",
+        "html": "Para hoy lunes, el SMN prevé lluvias fuertes de 25 a 50 milímetros en el noroeste de Baja California, el suroeste de Durango, el sur de Sinaloa y el norte de Nayarit. La nieve y el aguanieve llegan primero a las sierras de Baja California esta noche, y durante la madrugada del martes alcanzan las sierras de Sonora y Chihuahua; el martes también se espera nieve en sierras de Durango."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/42649924fee5dc4596f9.jpg",
+        "caption": "Estados en la trayectoria del frente frío 14 y la Segunda Tormenta Invernal entre el lunes y el miércoles. Fuente: Fenómenos Media, con límites de Natural Earth y datos del SMN / Conagua.",
+        "captionHtml": "<b>Estados en la trayectoria del frente frío 14 y la Segunda Tormenta Invernal entre el lunes y el miércoles. Fuente: Fenómenos Media, con límites de Natural Earth y datos del SMN / Conagua.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué pasa el martes y el miércoles",
+        "size": "md",
+        "html": "<b>Qué pasa el martes y el miércoles</b>"
+      },
+      {
+        "type": "text",
+        "html": "El martes 22, el frente recorre el noroeste y el norte del país. El SMN prevé lluvias fuertes en el este de Sonora, el oeste de Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas, acompañadas de rachas muy fuertes de viento y tolvaneras, además de un marcado descenso de temperatura. Ese mismo martes se espera un evento de Norte muy fuerte en las costas de Tamaulipas y Veracruz, es decir, viento intenso del norte sobre el litoral del golfo de México."
+      },
+      {
+        "type": "text",
+        "html": "El miércoles 23, el frente, reforzado por una masa de aire polar, se desplaza hacia el noreste y el golfo de México, con chubascos en el oriente y el sureste del país. El frío, en cambio, se queda: las temperaturas mínimas previstas son de -10 a -5 °C con heladas en las sierras de Durango y Chihuahua, de -5 a 0 °C en Baja California y Sonora, y de 0 a 5 °C en muchas sierras del centro del país."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/7e090e6d0c0642c66121.jpg",
+        "caption": "El episodio día por día, del ingreso del frente el lunes a su reforzamiento polar el miércoles. Fuente: Fenómenos Media, con datos del SMN / Conagua.",
+        "captionHtml": "<b>El episodio día por día, del ingreso del frente el lunes a su reforzamiento polar el miércoles. Fuente: Fenómenos Media, con datos del SMN / Conagua.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Tormenta invernal no es lo mismo que frente frío",
+        "size": "md",
+        "html": "<b>Tormenta invernal no es lo mismo que frente frío</b>"
+      },
+      {
+        "type": "text",
+        "html": "Vale la pena distinguir los dos nombres, porque describen cosas distintas. Un frente frío es el borde delantero de una masa de aire frío que avanza y desplaza al aire más cálido. Al pasar, suele traer un cambio brusco de viento, descenso de temperatura y, si hay humedad, lluvia. Es una línea que se mueve."
+      },
+      {
+        "type": "text",
+        "html": "Una tormenta invernal, en cambio, es un sistema más organizado: una circulación en la atmósfera que combina el aire frío con humedad y con el levantamiento necesario para producir precipitación extendida, incluida la nieve. En este caso, el SMN explica que el frente 14 no actúa solo. Interactúa con una vaguada en niveles medios y altos —una zona alargada de baja presión en altura que favorece que el aire ascienda y forme nubes— y con dos corrientes en chorro: la polar y la subtropical. Los chorros son ríos de viento muy rápido en la parte alta de la atmósfera; cuando se combinan sobre una región, ayudan a organizar el ascenso del aire y a sostener la precipitación durante más tiempo. Esa combinación es la que convierte un frente más en una tormenta invernal con nombre propio."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué nieva en las sierras y llueve en los valles",
+        "size": "md",
+        "html": "<b>Por qué nieva en las sierras y llueve en los valles</b>"
+      },
+      {
+        "type": "text",
+        "html": "La nieve de este episodio es un fenómeno de altura, y tiene una explicación sencilla. La temperatura del aire baja a medida que se sube: por eso, con la misma masa de aire frío, en los valles puede llover mientras en las cumbres la precipitación cae como nieve o aguanieve. Las sierras de Baja California, Sonora, Chihuahua y Durango son lo bastante altas para que la columna de aire sobre ellas esté bajo cero en buena parte de su espesor, y el copo llega al suelo sin derretirse."
+      },
+      {
+        "type": "text",
+        "html": "El aguanieve es el caso intermedio: el copo se derrite parcialmente al bajar y llega como mezcla de agua y hielo. Es típico de las zonas y las horas de transición, cuando el frío en altura ya llegó pero el aire cerca del suelo todavía no está tan frío. Por eso el pronóstico habla de nieve y aguanieve a la vez: no es indecisión, es que la frontera entre una y otra se mueve con la altura y con la hora."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/8575ddd973fc5bf22b00.jpg",
+        "caption": "Rangos de temperatura mínima previstos en las sierras del norte y el centro. Fuente: Fenómenos Media, con datos del SMN / Conagua.",
+        "captionHtml": "<b>Rangos de temperatura mínima previstos en las sierras del norte y el centro. Fuente: Fenómenos Media, con datos del SMN / Conagua.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Riesgos y recomendaciones",
+        "size": "md",
+        "html": "<b>Riesgos y recomendaciones</b>"
+      },
+      {
+        "type": "text",
+        "html": "La Conagua advierte que las lluvias fuertes pueden provocar crecidas de ríos y arroyos, deslaves e inundaciones en zonas bajas, y que la nieve, el aguanieve y las tolvaneras reducen la visibilidad en carreteras de sierra. El viento muy fuerte del martes, incluido el evento de Norte en Tamaulipas y Veracruz, añade riesgo para la navegación y para estructuras ligeras en la costa."
+      },
+      {
+        "type": "text",
+        "html": "Las recomendaciones son concretas: no cruzar ríos ni arroyos crecidos; manejar con extrema precaución en sierras con nieve o tolvaneras, o posponer el viaje si no es indispensable; abrigarse por capas y proteger a niños, adultos mayores y mascotas del frío nocturno, sobre todo donde se esperan heladas de -10 a -5 °C; y ventilar bien cualquier calefacción de combustión dentro de casa. Sigue los avisos del SMN y de Protección Civil de tu estado, porque la trayectoria del frente puede ajustar los estados con lluvia fuerte de un día para otro."
+      },
+      {
+        "type": "text",
+        "html": "<b>Si quieres recibir estos avisos y explicaciones en tu teléfono, sigue a Fenómenos en Facebook y activa las notificaciones. Ahí publicamos cada fenómeno importante, con mapas y datos verificados. Seguimos vigilando.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Servicio Meteorológico Nacional (SMN) / Conagua, pronóstico del 21 de diciembre de 2026: ingreso del frente frío 14 por el noroeste; interacción con vaguada en niveles medios y altos y corrientes en chorro polar y subtropical que da origen a la Segunda Tormenta Invernal.",
+          "SMN / Conagua: lluvias fuertes de 25 a 50 mm el lunes en el noroeste de Baja California, suroeste de Durango, sur de Sinaloa y norte de Nayarit; nieve y aguanieve en sierras de Baja California la noche del lunes, Sonora y Chihuahua la madrugada del martes y Durango el martes.",
+          "SMN / Conagua: martes con lluvias fuertes en el este de Sonora, oeste de Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas, rachas muy fuertes, tolvaneras, marcado descenso térmico y evento de Norte muy fuerte en costas de Tamaulipas y Veracruz; miércoles con frente reforzado por masa polar hacia el noreste y el golfo, y chubascos en oriente y sureste.",
+          "SMN / Conagua: mínimas de -10 a -5 °C con heladas en sierras de Durango y Chihuahua, -5 a 0 °C en Baja California y Sonora, y 0 a 5 °C en muchas sierras del centro; advertencia por ríos y arroyos, deslaves, inundaciones y reducción de visibilidad."
+        ],
+        "itemsHtml": [
+          "Servicio Meteorológico Nacional (SMN) / Conagua, pronóstico del 21 de diciembre de 2026: ingreso del frente frío 14 por el noroeste; interacción con vaguada en niveles medios y altos y corrientes en chorro polar y subtropical que da origen a la Segunda Tormenta Invernal.",
+          "SMN / Conagua: lluvias fuertes de 25 a 50 mm el lunes en el noroeste de Baja California, suroeste de Durango, sur de Sinaloa y norte de Nayarit; nieve y aguanieve en sierras de Baja California la noche del lunes, Sonora y Chihuahua la madrugada del martes y Durango el martes.",
+          "SMN / Conagua: martes con lluvias fuertes en el este de Sonora, oeste de Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas, rachas muy fuertes, tolvaneras, marcado descenso térmico y evento de Norte muy fuerte en costas de Tamaulipas y Veracruz; miércoles con frente reforzado por masa polar hacia el noreste y el golfo, y chubascos en oriente y sureste.",
+          "SMN / Conagua: mínimas de -10 a -5 °C con heladas en sierras de Durango y Chihuahua, -5 a 0 °C en Baja California y Sonora, y 0 a 5 °C en muchas sierras del centro; advertencia por ríos y arroyos, deslaves, inundaciones y reducción de visibilidad."
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-21T15:57:03.519Z",
+    "publishedAt": "2026-12-21T15:57:03.519Z",
+    "updatedAt": "2026-12-21T15:57:03.519Z",
+    "id": "0uvPIOoCrzPqpfz1muEz",
+    "slug": "mexico-nace-la-segunda-tormenta-invernal-con-nieve-en-sierras-y-lluvia-fuerte-en-el-noroeste"
+  },
+  {
+    "title": "Ecuador: sube a 85 el balance de muertos por El Niño y la lluvia sigue hasta Navidad",
+    "titleHtml": "Ecuador: sube a 85 el balance de muertos por El Niño y la lluvia sigue hasta Navidad",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "Ecuador suma 85 muertos, 86 heridos y 307.746 impactados por El Niño. El INAMHI advierte lluvia fuerte en el Litoral hasta el 25 de diciembre.",
+    "excerptHtml": "Ecuador suma 85 muertos, 86 heridos y 307.746 impactados por El Niño. El INAMHI advierte lluvia fuerte en el Litoral hasta el 25 de diciembre.",
+    "cover": "/img/articulos/5e5f120959fae39704ef.jpg",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Secretaría Nacional de Gestión de Riesgos (SNGR) de Ecuador, corte del domingo 20 de diciembre de 2026 por la noche",
+      "SNGR, SitRep 157",
+      "INAMHI, Advertencia 94"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Ecuador amaneció este lunes 21 de diciembre de 2026 con un balance más grave que el de ayer. La Secretaría Nacional de Gestión de Riesgos (SNGR), en su corte del domingo 20 por la noche, elevó a 85 las personas fallecidas por la emergencia asociada al fenómeno de El Niño desde el 29 de agosto, cuando el país declaró la alerta roja. Ayer el consolidado era de 75: el total subió 10 muertos en un solo día, al confirmarse el balance del aluvión de San Vicente, en Manabí, ocurrido el 18 de diciembre."
+      },
+      {
+        "type": "text",
+        "html": "Ese punto es importante para leer bien la cifra: los 19 muertos de San Vicente están dentro del total nacional de 85, no se suman aparte. Sumarlos sería contar dos veces a las mismas víctimas. El corte de la SNGR también registra 86 heridos y 4 desaparecidos —tres en Manabí y uno en Guayas—, además de 307.746 personas impactadas y 150.009 damnificadas en todo el país."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/b1da9a814fad88fded6f.jpg",
+        "caption": "Muertos por provincia según el corte de la SNGR del 20 de diciembre. Manabí concentra 32 de los 85 fallecidos. Fuente: Fenómenos Media, con límites de Natural Earth y datos de la SNGR.",
+        "captionHtml": "<b>Muertos por provincia según el corte de la SNGR del 20 de diciembre. Manabí concentra 32 de los 85 fallecidos. Fuente: Fenómenos Media, con límites de Natural Earth y datos de la SNGR.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Manabí concentra la tragedia, pero el daño es nacional",
+        "size": "md",
+        "html": "<b>Manabí concentra la tragedia, pero el daño es nacional</b>"
+      },
+      {
+        "type": "text",
+        "html": "Por provincias, Manabí suma 32 muertos, más de un tercio del total nacional. Le siguen Guayas con 13, Los Ríos con 7, Santa Elena con 6, Santo Domingo con 5, y El Oro y Azuay con 4 cada una. El resto de los fallecidos se reparte en otras provincias del país, porque esta no es una emergencia de un solo cantón: la SNGR contabiliza 3.381 eventos adversos en las 24 provincias del Ecuador, según su SitRep 157."
+      },
+      {
+        "type": "text",
+        "html": "La magnitud del daño material ayuda a entender por qué el Gobierno mantiene la emergencia nacional por 90 días, declarada el 13 de diciembre y vigente hasta el 13 de marzo de 2027. Hasta el corte del domingo se reportan 98 kilómetros de vías destruidas y 22.300 hectáreas de cultivos perdidas. Cuando una vía se corta en plena emergencia, no solo se pierde el asfalto: se complica llevar ayuda, evacuar familias y sacar la producción agrícola de las zonas afectadas."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/98e50b588af8c3337076.jpg",
+        "caption": "El balance nacional de la emergencia, con el corte de la SNGR del domingo 20 de diciembre por la noche. Fuente: Fenómenos Media, con datos de la SNGR.",
+        "captionHtml": "<b>El balance nacional de la emergencia, con el corte de la SNGR del domingo 20 de diciembre por la noche. Fuente: Fenómenos Media, con datos de la SNGR.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué cada lluvia nueva hace más daño que la anterior",
+        "size": "md",
+        "html": "<b>Por qué cada lluvia nueva hace más daño que la anterior</b>"
+      },
+      {
+        "type": "text",
+        "html": "La pregunta que muchos se hacen es por qué una lluvia parecida a otras termina en aluvión. La respuesta está en el estado del terreno después de meses de emergencia. El primer ingrediente es el suelo saturado: tras semanas de lluvia, la tierra ya no absorbe el agua como una esponja seca. Casi todo lo que cae corre por la superficie y llega a las quebradas y ríos en poco tiempo."
+      },
+      {
+        "type": "text",
+        "html": "El segundo ingrediente es la forma de las quebradas costeras. Son cauces cortos y empinados que recogen el agua de las colinas y la entregan a los sectores poblados en minutos. Cuando ese caudal baja de golpe, no baja agua limpia: arrastra lodo, troncos, piedras y escombros. Eso es un aluvión, y su peligro no es solo la altura del agua, sino la velocidad y el material que trae. Una vivienda que resistiría una inundación lenta puede ser destruida por esa corriente cargada de sólidos."
+      },
+      {
+        "type": "text",
+        "html": "El tercer ingrediente es que el suelo saturado también pierde firmeza. Las laderas mojadas durante semanas pesan más y se agarran menos, y por eso los deslizamientos pueden ocurrir incluso cuando la lluvia del momento ya no parece extrema. En una emergencia larga, el riesgo no se reinicia cada mañana: se acumula."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/d433c1fe52718b09efd3.jpg",
+        "caption": "Las provincias con más fallecidos. Los 19 muertos de San Vicente ya están incluidos en los 32 de Manabí y en los 85 del país. Fuente: Fenómenos Media, con datos de la SNGR.",
+        "captionHtml": "<b>Las provincias con más fallecidos. Los 19 muertos de San Vicente ya están incluidos en los 32 de Manabí y en los 85 del país. Fuente: Fenómenos Media, con datos de la SNGR.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué papel juega El Niño, dicho con precisión",
+        "size": "md",
+        "html": "<b>Qué papel juega El Niño, dicho con precisión</b>"
+      },
+      {
+        "type": "text",
+        "html": "El Niño es un calentamiento periódico del Pacífico tropical central y oriental que altera la distribución de la lluvia en buena parte del mundo. Frente a la costa de Ecuador, ese calentamiento favorece aire más húmedo e inestable, y con ello episodios de lluvia más frecuentes e intensos. Por eso la SNGR contabiliza esta emergencia desde el 29 de agosto, en el marco del episodio en curso."
+      },
+      {
+        "type": "text",
+        "html": "Ser precisos importa. Ningún organismo ha establecido qué fracción exacta de una lluvia concreta —por ejemplo, la que provocó el aluvión de San Vicente— se debe a El Niño y qué fracción a la variabilidad normal del tiempo. Lo que sí está establecido es el contexto: un episodio de El Niño en curso, suelos saturados tras meses de lluvia y comunidades costeras que ya venían golpeadas. En ese escenario, cada episodio nuevo encuentra menos margen de absorción que el anterior, y una quebrada que aguantó en noviembre puede desbordar en diciembre con una lluvia parecida."
+      },
+      {
+        "type": "heading",
+        "text": "La lluvia no da tregua: advertencia hasta el 25 de diciembre",
+        "size": "md",
+        "html": "<b>La lluvia no da tregua: advertencia hasta el 25 de diciembre</b>"
+      },
+      {
+        "type": "text",
+        "html": "El problema inmediato es que el tiempo no acompaña. El Instituto Nacional de Meteorología e Hidrología (INAMHI) mantiene su Advertencia 94, que prevé lluvias fuertes y tormentas ocasionales desde la tarde de este lunes 21 hasta las 16:00 del 25 de diciembre en el Litoral y la región Insular. Es decir, la costa ecuatoriana —la misma zona donde están Manabí, Guayas, Los Ríos y Santa Elena— enfrenta varios días más de lluvia sobre suelos que ya no absorben."
+      },
+      {
+        "type": "text",
+        "html": "Para la población de la Costa, las recomendaciones siguen siendo concretas: no cruzar quebradas ni ríos crecidos, ni a pie ni en vehículo; alejarse de laderas con grietas, desprendimientos o árboles inclinados; tener lista una mochila de emergencia con documentos, agua y medicamentos; y atender solo la información de la SNGR, el INAMHI y los comités locales de emergencia. Si el agua empieza a subir cerca de tu casa, no esperes a ver hasta dónde llega: en una quebrada, el nivel puede cambiar en minutos."
+      },
+      {
+        "type": "text",
+        "html": "<b>Fenómenos Media actualizará estas cifras solo con cortes oficiales de la SNGR, declarando cualquier diferencia entre fuentes en vez de sumarla, como hacemos hoy con los 19 muertos de San Vicente dentro del total nacional.</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Si quieres recibir estos avisos y explicaciones en tu teléfono, sigue a Fenómenos en Facebook y activa las notificaciones. Ahí publicamos cada fenómeno importante, con mapas y datos verificados. Seguimos vigilando.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Secretaría Nacional de Gestión de Riesgos (SNGR) de Ecuador, corte del domingo 20 de diciembre de 2026 por la noche: 85 muertos, 86 heridos, 4 desaparecidos (3 en Manabí y 1 en Guayas), 307.746 impactados y 150.009 damnificados desde el 29 de agosto; 19 muertos en San Vicente dentro del total; muertos por provincia; 98 km de vías destruidas y 22.300 hectáreas de cultivos perdidas.",
+          "SNGR, SitRep 157: 3.381 eventos adversos en 24 provincias.",
+          "Emergencia nacional de 90 días declarada el 13 de diciembre de 2026, vigente hasta el 13 de marzo de 2027.",
+          "INAMHI, Advertencia 94: lluvias fuertes y tormentas ocasionales desde la tarde del 21 hasta las 16:00 del 25 de diciembre de 2026 en el Litoral y la región Insular."
+        ],
+        "itemsHtml": [
+          "Secretaría Nacional de Gestión de Riesgos (SNGR) de Ecuador, corte del domingo 20 de diciembre de 2026 por la noche: 85 muertos, 86 heridos, 4 desaparecidos (3 en Manabí y 1 en Guayas), 307.746 impactados y 150.009 damnificados desde el 29 de agosto; 19 muertos en San Vicente dentro del total; muertos por provincia; 98 km de vías destruidas y 22.300 hectáreas de cultivos perdidas.",
+          "SNGR, SitRep 157: 3.381 eventos adversos en 24 provincias.",
+          "Emergencia nacional de 90 días declarada el 13 de diciembre de 2026, vigente hasta el 13 de marzo de 2027.",
+          "INAMHI, Advertencia 94: lluvias fuertes y tormentas ocasionales desde la tarde del 21 hasta las 16:00 del 25 de diciembre de 2026 en el Litoral y la región Insular."
+        ]
+      }
+    ],
+    "createdAt": "2026-12-21T15:47:41.616Z",
+    "footerHtml": "San Vicente, en Manabí, es el punto más letal de la emergencia ecuatoriana. Fuente: Fenómenos Media, con datos de la Secretaría Nacional de Gestión de Riesgos (SNGR).",
+    "footer": "San Vicente, en Manabí, es el punto más letal de la emergencia ecuatoriana. Fuente: Fenómenos Media, con datos de la Secretaría Nacional de Gestión de Riesgos (SNGR).",
+    "publishedAt": "2026-12-21T15:49:41.224Z",
+    "status": "published",
+    "updatedAt": "2026-12-21T15:49:41.224Z",
+    "id": "BUqtbyeNXihqV7r3W79c",
+    "slug": "ecuador-sube-a-85-el-balance-de-muertos-por-el-nino-y-la-lluvia-sigue-hasta-navidad"
+  },
+  {
     "title": "Perú: sube a 22 el número de muertos por el deslizamiento de Ascensión, Huancavelica, y siguen buscando a 7 desaparecidos",
     "titleHtml": "Perú: sube a 22 el número de muertos por el deslizamiento de Ascensión, Huancavelica, y siguen buscando a 7 desaparecidos",
     "tags": [],
