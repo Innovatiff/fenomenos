@@ -1,5 +1,378 @@
 [
   {
+    "title": "Estados Unidos: riesgo moderado de inundación repentina el miércoles en Alabama y Georgia, con más de 150 mm posibles",
+    "titleHtml": "Estados Unidos: riesgo moderado de inundación repentina el miércoles en Alabama y Georgia, con más de 150 mm posibles",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "WPC eleva a moderado 3 de 4 el riesgo de lluvia excesiva el miércoles en Alabama y Georgia: más de 150 mm en la banda principal.",
+    "excerptHtml": "WPC eleva a moderado 3 de 4 el riesgo de lluvia excesiva el miércoles en Alabama y Georgia: más de 150 mm en la banda principal.",
+    "cover": "/img/articulos/27fa9ceabc334f1cf2ef.jpg",
+    "footer": "La banda de lluvia más extrema del miércoles se espera entre Andalusia, Alabama, y Tifton, Georgia, con riesgo moderado 3 de 4. Fuente: Fenómenos Media, con datos del WPC/NOAA.",
+    "footerHtml": "La banda de lluvia más extrema del miércoles se espera entre Andalusia, Alabama, y Tifton, Georgia, con riesgo moderado 3 de 4. Fuente: Fenómenos Media, con datos del WPC/NOAA.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Centro de Predicción Meteorológica (WPC/NOAA), discusión de lluvia excesiva del martes 22 de diciembre de 2026. SPC/NOAA, discusión de corto plazo del 22 de diciembre de 2026."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Estados Unidos entra en su semana de Navidad con un peligro que no es la nieve, sino el agua. El Centro de Predicción Meteorológica (WPC) de la NOAA elevó a moderado, nivel 3 de 4, el riesgo de lluvia excesiva para el miércoles 23 de diciembre en una franja que va desde cerca de Andalusia, Alabama, hasta Tifton, Georgia, y en una segunda zona pequeña de los Apalaches del sur. En la banda principal, los modelos de alta resolución muestran acumulados que pueden superar las 6 pulgadas, unos 152 mm, con tasas de lluvia de más de 2 pulgadas por hora, unos 50 mm por hora, en los momentos más intensos. Fuera de esa banda, los totales bajan a menos de 3 pulgadas, unos 76 mm: la diferencia entre inundación grave y lluvia manejable puede estar a pocas millas de distancia."
+      },
+      {
+        "type": "text",
+        "html": "Este artículo actualiza el panorama de hoy martes. Esta mañana contamos el riesgo leve 2 de 5 de tormentas severas del SPC en dos corredores del país. El desarrollo mayor de la tarde es otro: mientras las tormentas severas ocupan el martes, el WPC ya marca el miércoles como el día de la inundación repentina en el sureste. Son dos peligros distintos del mismo sistema, y el segundo puede ser el más dañino."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/7f817c401ead4144cf97.jpg",
+        "caption": "Lluvia posible el miércoles: más de 152 mm en la banda principal de Alabama a Georgia, 76 a 127 mm en los Apalaches del sur y menos de 76 mm fuera de la banda. Fuente: Fenómenos Media, con datos del WPC/NOAA.",
+        "captionHtml": "<b>Lluvia posible el miércoles: más de 152 mm en la banda principal de Alabama a Georgia, 76 a 127 mm en los Apalaches del sur y menos de 76 mm fuera de la banda. Fuente: Fenómenos Media, con datos del WPC/NOAA.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué lloverá tanto: tormentas que se entrenan",
+        "size": "md",
+        "html": "<b>Por qué lloverá tanto: tormentas que se entrenan</b>"
+      },
+      {
+        "type": "text",
+        "html": "El mecanismo tiene nombre propio en meteorología: entrenamiento. Como contexto general, ocurre cuando una línea de tormentas se alinea paralela al viento que la empuja, de modo que cada tormenta nueva nace sobre el mismo lugar que la anterior y pasa por la misma franja, como vagones de un tren sobre la misma vía. El WPC explica que el sistema convectivo de línea —una fila organizada de tormentas— se volverá más paralelo al flujo medio e interceptará aire cada vez más húmedo desde el Golfo, con múltiples rondas de convección sobre el sur de Alabama y el suroeste de Georgia."
+      },
+      {
+        "type": "text",
+        "html": "El resultado es una franja estrecha de lluvia extrema. El propio WPC advierte la incertidumbre: más de 6 pulgadas dentro de la banda y menos de 3 fuera de ella, y la posición exacta del eje más pesado aún puede ajustarse en las próximas actualizaciones. Por eso el riesgo moderado se dibujó de forma dirigida, tras consultar a las oficinas locales del Servicio Meteorológico Nacional, y no como una mancha enorme: es una señal de confianza creciente en el mecanismo, con incertidumbre honesta sobre el punto exacto. Para quien vive entre Andalusia y Tifton, la lectura práctica es prepararse como si la banda fuera a pasar por su comunidad, porque a esta distancia no hay forma de descartarlo."
+      },
+      {
+        "type": "text",
+        "html": "En los Apalaches del sur, el mecanismo es distinto: el viento cargado de humedad choca contra la escarpa montañosa del noroeste de Carolina del Sur y el condado de Transylvania, en Carolina del Norte, y se ve obligado a subir, lo que exprime de 3 a 5 pulgadas, unos 76 a 127 mm. Es la lluvia orográfica clásica: la montaña hace de rampa y concentra el agua en sus laderas, donde los arroyos responden en minutos."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/08b82b4cc0faa5c29d72.jpg",
+        "caption": "Cuando la línea de tormentas se alinea con el viento, las tormentas pasan una y otra vez sobre la misma franja y las tasas superan los 50 mm por hora. Fuente: Fenómenos Media, con datos del WPC/NOAA.",
+        "captionHtml": "<b>Cuando la línea de tormentas se alinea con el viento, las tormentas pasan una y otra vez sobre la misma franja y las tasas superan los 50 mm por hora. Fuente: Fenómenos Media, con datos del WPC/NOAA.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "La secuencia: martes de tormentas, miércoles de agua",
+        "size": "md",
+        "html": "<b>La secuencia: martes de tormentas, miércoles de agua</b>"
+      },
+      {
+        "type": "text",
+        "html": "La lluvia no espera al miércoles. El WPC mantiene hoy martes un riesgo leve 2 de 4 de lluvia excesiva para la costa central del Golfo, extendido ligeramente hacia el sureste de Alabama, válido hasta el miércoles a las 12Z. Es decir, el suelo del sur de Alabama y el Panhandle de Florida recibirá su primera ronda esta noche y madrugada, y la banda extrema del miércoles caerá sobre terreno ya mojado. Como contexto general, un suelo saturado convierte casi toda la lluvia nueva en escorrentía: lo que en suelo seco sería un aguacero fuerte, en suelo empapado es una inundación repentina."
+      },
+      {
+        "type": "text",
+        "html": "A eso se suma el frente severo. El SPC mantiene para el miércoles un riesgo leve 2 de 5 de tormentas severas en los estados de la costa del Golfo y en partes de Illinois e Indiana, con supercélulas y tornados posiblemente fuertes en el sur. En lenguaje de Fenómenos Media: el miércoles combina vigilancia de inundación y de tormentas severas en la misma región, a dos días de Navidad y con millones de personas viajando. El jueves, el riesgo leve de lluvia excesiva se traslada al noreste y el Atlántico medio, según la discusión de corto plazo del WPC."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/a38707195480b4eb46d2.jpg",
+        "caption": "Reglas básicas: nunca cruzar agua sobre la vía, no manejar de noche por zonas inundables y distinguir vigilancia de aviso. Fuente: Fenómenos Media, contexto general del NWS.",
+        "captionHtml": "<b>Reglas básicas: nunca cruzar agua sobre la vía, no manejar de noche por zonas inundables y distinguir vigilancia de aviso. Fuente: Fenómenos Media, contexto general del NWS.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer entre Alabama y Georgia",
+        "size": "md",
+        "html": "<b>Qué hacer entre Alabama y Georgia</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general de seguridad del NWS: una vigilancia de inundación significa prepararse; un aviso significa actuar ya. Nunca se debe cruzar agua sobre una vía, ni a pie ni en vehículo: unos 15 cm de agua en movimiento pueden tumbar a una persona y unos 30 cm pueden arrastrar un automóvil. De noche el peligro se multiplica porque el agua no se ve; si el viaje de Navidad pasa por el sur de Alabama o el suroeste de Georgia el miércoles, vale más salir antes, desviarse por rutas altas o esperar. En casa, subir documentos y objetos de valor a pisos altos si la vivienda está cerca de un arroyo, y tener dos vías de alerta activas para avisos nocturnos."
+      },
+      {
+        "type": "text",
+        "html": "<b>Fenómenos Media seguirá cada actualización del WPC y del SPC hasta que pase el miércoles. Si quieres recibir estas actualizaciones y las explicaciones de lo que viene, sigue a Fenómenos en Facebook y activa las notificaciones. Seguimos vigilando.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Centro de Predicción Meteorológica (WPC/NOAA), discusión de lluvia excesiva del martes 22 de diciembre de 2026, 11:18 a. m. EST: Día 1 riesgo leve costa central del Golfo; Día 2 riesgo moderado Apalaches del sur y Deep South, válido 12Z mié 23 a 12Z jue 24.",
+          "WPC/NOAA: banda de más de 6 pulgadas en el sur de Alabama y suroeste de Georgia, tasas de más de 2 pulgadas por hora, menos de 3 pulgadas fuera de la banda; riesgo moderado dirigido de cerca de Andalusia, AL, a Tifton, GA.",
+          "WPC/NOAA: Apalaches del sur, 3 a 5 pulgadas por ascenso orográfico, con zona moderada pequeña en la escarpa.",
+          "SPC/NOAA y WPC, discusión de corto plazo del 22 de diciembre: miércoles riesgo leve 2 de 5 de tormentas severas en la costa del Golfo y partes de Illinois e Indiana; jueves riesgo leve de lluvia excesiva en el noreste y Atlántico medio.",
+          "Contexto general: entrenamiento de tormentas, lluvia orográfica, suelo saturado y seguridad ante inundación repentina, sin cifras adicionales."
+        ],
+        "itemsHtml": [
+          "Centro de Predicción Meteorológica (WPC/NOAA), discusión de lluvia excesiva del martes 22 de diciembre de 2026, 11:18 a. m. EST: Día 1 riesgo leve costa central del Golfo; Día 2 riesgo moderado Apalaches del sur y Deep South, válido 12Z mié 23 a 12Z jue 24.",
+          "WPC/NOAA: banda de más de 6 pulgadas en el sur de Alabama y suroeste de Georgia, tasas de más de 2 pulgadas por hora, menos de 3 pulgadas fuera de la banda; riesgo moderado dirigido de cerca de Andalusia, AL, a Tifton, GA.",
+          "WPC/NOAA: Apalaches del sur, 3 a 5 pulgadas por ascenso orográfico, con zona moderada pequeña en la escarpa.",
+          "SPC/NOAA y WPC, discusión de corto plazo del 22 de diciembre: miércoles riesgo leve 2 de 5 de tormentas severas en la costa del Golfo y partes de Illinois e Indiana; jueves riesgo leve de lluvia excesiva en el noreste y Atlántico medio.",
+          "Contexto general: entrenamiento de tormentas, lluvia orográfica, suelo saturado y seguridad ante inundación repentina, sin cifras adicionales."
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-22T20:26:27.846Z",
+    "publishedAt": "2026-12-22T20:26:27.846Z",
+    "updatedAt": "2026-12-22T20:26:27.846Z",
+    "id": "oN88nfp6RCdiQNYeG5ko",
+    "slug": "estados-unidos-riesgo-moderado-de-inundacion-repentina-el-miercoles-en-alabama-y-georgia-con-mas-de-150-mm-posibles"
+  },
+  {
+    "title": "Caribe este martes: tronadas sobre Bahamas y Turcas, lluvia leve en Guantánamo y República Dominicana sin alerta",
+    "titleHtml": "Caribe este martes: tronadas sobre Bahamas y Turcas, lluvia leve en Guantánamo y República Dominicana sin alerta",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos del Caribe"
+    ],
+    "tag": "",
+    "excerpt": "Caribe hoy martes 22: tronadas con riesgo elevado en el sur de Bahamas, leve en Turcas y lluvia en Guantánamo; RD sin alerta de Indomet.",
+    "excerptHtml": "Caribe hoy martes 22: tronadas con riesgo elevado en el sur de Bahamas, leve en Turcas y lluvia en Guantánamo; RD sin alerta de Indomet.",
+    "cover": "/img/articulos/86ca0146b078df2fc2b0.jpg",
+    "footer": "El Caribe norte concentra hoy la actividad de tronadas, con el sur de Bahamas como foco principal y República Dominicana sin alerta. Fuente: Fenómenos Media, con datos de su laboratorio e Indomet.",
+    "footerHtml": "El Caribe norte concentra hoy la actividad de tronadas, con el sur de Bahamas como foco principal y República Dominicana sin alerta. Fuente: Fenómenos Media, con datos de su laboratorio e Indomet.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Laboratorio de Fenómenos Media, sala de tormentas del Caribe, edición del 22 de diciembre de 2026. Instituto Dominicano de Meteorología (Indomet), parte del 22 de diciembre de 2026."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "El Caribe amanece este martes 22 de diciembre de 2026 con un panorama dividido. En el norte de la región, el sur de Bahamas concentra el riesgo elevado de tronadas y las islas Turcas y Caicos quedan en riesgo leve, según la sala de tormentas del laboratorio de Fenómenos Media. En el oriente de Cuba, Guantánamo registra lluvia leve, con un percentil 25 de 13,4 mm en la ventana analizada. Y en República Dominicana, el Instituto Dominicano de Meteorología (Indomet) no mantiene alerta, con chubascos dispersos durante el día. Es un martes de actividad localizada, no de un sistema generalizado sobre la región."
+      },
+      {
+        "type": "text",
+        "html": "Hay un dato que exige transparencia. La sala del laboratorio marca para el Caribe un nivel Alto de tormentas en su ventana de 24 horas, con probabilidades de tronadas de 50 %, viento dañino de 31 %, tornado de 1 % y granizo de 0 %. Pero esa señal alta no se puede localizar por provincia: el producto no dice en qué territorio concreto se concentra. En Fenómenos Media no atribuimos una señal así a Cuba, Jamaica, Puerto Rico ni República Dominicana sin evidencia localizada, porque hacerlo sería inventar. Lo que publicamos es lo que sí está localizado y verificado: Bahamas, Turcas y Caicos, Guantánamo y el parte oficial dominicano."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/763b344b5cd179307985.jpg",
+        "caption": "Probabilidades de la sala de tormentas del laboratorio para el Caribe: tronadas 50 %, viento dañino 31 %, tornado 1 % y granizo 0 %. Producto experimental semicalibrado, no es un aviso oficial. Fuente: Fenómenos Media.",
+        "captionHtml": "<b>Probabilidades de la sala de tormentas del laboratorio para el Caribe: tronadas 50 %, viento dañino 31 %, tornado 1 % y granizo 0 %. Producto experimental semicalibrado, no es un aviso oficial. Fuente: Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Bahamas y Turcas: el foco del norte",
+        "size": "md",
+        "html": "<b>Bahamas y Turcas: el foco del norte</b>"
+      },
+      {
+        "type": "text",
+        "html": "En la ventana que cierra hoy, las islas del sur de Bahamas muestran las probabilidades más altas de la región: Mayaguana con 45 % de tronadas y 30 % de viento dañino, Acklins con 41 % y 25 %, y Crooked Island con 36 % y 23 %, lo que sostiene el nivel elevado para esa zona. Las islas Turcas y Caicos quedan en nivel leve, con tronadas de 20 a 23 % y viento de 16 a 19 %. También se registra lluvia leve en Acklins e Inagua. Para comunidades insulares pequeñas, una tronada fuerte significa sobre todo rachas repentinas sobre el mar y aguaceros breves pero intensos: el riesgo práctico es para embarcaciones menores y para quien esté en la costa cuando la tormenta se forma, porque en el trópico estas células nacen y maduran en menos de una hora."
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, en diciembre el Caribe norte queda bajo la influencia de frentes fríos que bajan desde Norteamérica y se estancan sobre Bahamas y el Atlántico occidental. El borde de ese aire más fresco, al encontrarse con el aire cálido y húmedo del mar, actúa como una rampa que obliga al aire a subir: ahí nacen las tronadas. Por eso la actividad se concentra en el norte de la región y no sobre las Antillas centrales, donde el aire sigue más estable. Es el patrón típico de la temporada de frentes, distinto al de la temporada ciclónica, que ya terminó."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/efa0204eb79c8ff74537.jpg",
+        "caption": "Lo localizado hoy: Bahamas sur en riesgo elevado de tronadas, Turcas y Caicos en leve, Guantánamo con lluvia leve y República Dominicana sin alerta. Fuente: Fenómenos Media, con datos de su laboratorio e Indomet.",
+        "captionHtml": "<b>Lo localizado hoy: Bahamas sur en riesgo elevado de tronadas, Turcas y Caicos en leve, Guantánamo con lluvia leve y República Dominicana sin alerta. Fuente: Fenómenos Media, con datos de su laboratorio e Indomet.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Cuba y República Dominicana: calma relativa",
+        "size": "md",
+        "html": "<b>Cuba y República Dominicana: calma relativa</b>"
+      },
+      {
+        "type": "text",
+        "html": "En Cuba, el dato localizado es Guantánamo, con lluvia leve y un percentil 25 de 13,4 mm, por encima de lo que marcaba Holguín la noche anterior. Un percentil 25, en lenguaje claro, es el valor que se supera en tres de cada cuatro escenarios del conjunto de modelos: no es el máximo posible, sino una referencia conservadora de lo que puede caer. Trece milímetros en un día no es una lluvia extrema, pero en zonas de montaña del oriente cubano, con suelos que han recibido agua en semanas recientes, basta para mantener ríos crecidos y caminos resbalosos. Jamaica y Puerto Rico, en cambio, no presentan filas de riesgo en el producto de hoy."
+      },
+      {
+        "type": "text",
+        "html": "En República Dominicana, Indomet no mantiene alerta y pronostica chubascos dispersos durante el día. El monitoreo de Fenómenos Media sigue a Puerto Plata, Santiago y Santo Domingo, sin candidatas de impacto localizado al cierre de este artículo. Que no haya alerta no significa cielo despejado todo el día: en el Caribe, un chubasco de tarde puede dejar un aguacero fuerte de veinte minutos sobre un barrio y nada a cinco kilómetros. La diferencia entre eso y una alerta es la extensión y la persistencia: Indomet emite alerta cuando la lluvia amenaza a una provincia entera, no por un aguacero aislado."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/826b137d788022361c73.jpg",
+        "caption": "La sala del laboratorio marca nivel Alto para el Caribe sin localizarlo por provincia; por eso no se atribuye a ningún país concreto. Fuente: Fenómenos Media, transparencia editorial.",
+        "captionHtml": "<b>La sala del laboratorio marca nivel Alto para el Caribe sin localizarlo por provincia; por eso no se atribuye a ningún país concreto. Fuente: Fenómenos Media, transparencia editorial.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa el producto del laboratorio",
+        "size": "md",
+        "html": "<b>Qué significa el producto del laboratorio</b>"
+      },
+      {
+        "type": "text",
+        "html": "El laboratorio de Fenómenos Media es un producto experimental semicalibrado: estima probabilidades a partir de conjuntos de modelos y se está calibrando contra eventos reales. No es un aviso oficial y no sustituye a Indomet ni a los servicios meteorológicos de cada país. Su valor está en señalar dónde mirar antes: hoy señaló Bahamas y Turcas, y ahí está la actividad. Su límite, que declaramos, es que la señal regional alta no baja a provincia, y sin esa localización no la convertimos en titular contra un país concreto."
+      },
+      {
+        "type": "text",
+        "html": "Para hoy, la recomendación práctica es sencilla. En Bahamas y Turcas y Caicos: atención a tronadas con rachas, especialmente en el mar. En Guantánamo: precaución en caminos de montaña por lluvia. En República Dominicana: paraguas a mano por chubascos dispersos, sin motivo de alarma. Y en toda la región, como contexto general de seguridad, ante una tronada cercana rige la regla de siempre: si se escucha el trueno, hay que buscar refugio bajo techo y esperar 30 minutos desde el último trueno antes de volver al agua o a espacios abiertos."
+      },
+      {
+        "type": "text",
+        "html": "Fenómenos Media seguirá el Caribe con cada actualización del laboratorio y de los servicios oficiales. Si quieres recibir estas actualizaciones y las explicaciones de lo que viene, sigue a Fenómenos en Facebook y activa las notificaciones. Seguimos vigilando."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Laboratorio de Fenómenos Media, sala de tormentas del Caribe, edición del 22 de diciembre de 2026: nivel Alto regional sin localizar por provincia; tronadas 50 %, viento dañino 31 %, tornado 1 %, granizo 0 %. Producto experimental semicalibrado.",
+          "Laboratorio de Fenómenos Media, ventana que cierra el 22 de diciembre: Bahamas sur elevado (Mayaguana 45/30, Acklins 41/25, Crooked 36/23), Turcas y Caicos leve (20-23/16-19), lluvia leve en Acklins, Inagua y Guantánamo, Cuba (p25 13,4 mm).",
+          "Instituto Dominicano de Meteorología (Indomet), parte del 22 de diciembre de 2026: sin alerta en República Dominicana, chubascos dispersos.",
+          "Contexto general: frentes fríos de diciembre sobre el Caribe norte y seguridad ante rayos, sin cifras adicionales."
+        ],
+        "itemsHtml": [
+          "Laboratorio de Fenómenos Media, sala de tormentas del Caribe, edición del 22 de diciembre de 2026: nivel Alto regional sin localizar por provincia; tronadas 50 %, viento dañino 31 %, tornado 1 %, granizo 0 %. Producto experimental semicalibrado.",
+          "Laboratorio de Fenómenos Media, ventana que cierra el 22 de diciembre: Bahamas sur elevado (Mayaguana 45/30, Acklins 41/25, Crooked 36/23), Turcas y Caicos leve (20-23/16-19), lluvia leve en Acklins, Inagua y Guantánamo, Cuba (p25 13,4 mm).",
+          "Instituto Dominicano de Meteorología (Indomet), parte del 22 de diciembre de 2026: sin alerta en República Dominicana, chubascos dispersos.",
+          "Contexto general: frentes fríos de diciembre sobre el Caribe norte y seguridad ante rayos, sin cifras adicionales."
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-22T20:17:20.355Z",
+    "publishedAt": "2026-12-22T20:17:20.355Z",
+    "updatedAt": "2026-12-22T20:17:20.355Z",
+    "id": "CxjPZ5xr4UCRTh3OVTpt",
+    "slug": "caribe-este-martes-tronadas-sobre-bahamas-y-turcas-lluvia-leve-en-guantanamo-y-republica-dominicana-sin-alerta"
+  },
+  {
+    "title": "México: frente frío 14 y segunda tormenta invernal traen nieve a las sierras y rachas de hasta 90 km/h",
+    "titleHtml": "México: frente frío 14 y segunda tormenta invernal traen nieve a las sierras y rachas de hasta 90 km/h",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos México"
+    ],
+    "tag": "",
+    "excerpt": "México hoy martes 22: frente frío 14 y segunda tormenta invernal, nieve en sierras del noroeste y rachas de hasta 90 km/h en Chihuahua y Coahuila.",
+    "excerptHtml": "México hoy martes 22: frente frío 14 y segunda tormenta invernal, nieve en sierras del noroeste y rachas de hasta 90 km/h en Chihuahua y Coahuila.",
+    "cover": "/img/articulos/33ee2ee5c3cb4b70e48c.jpg",
+    "footer": "El noroeste y el norte de México concentran hoy el viento más fuerte, la nieve en sierra y el frío más intenso. Fuente: Fenómenos Media, con datos del SMN, aviso 711.",
+    "footerHtml": "El noroeste y el norte de México concentran hoy el viento más fuerte, la nieve en sierra y el frío más intenso. Fuente: Fenómenos Media, con datos del SMN, aviso 711.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Servicio Meteorológico Nacional (SMN), Pronóstico Meteorológico General, aviso 711, emitido el martes 22 de diciembre de 2026 a las 06:00 horas."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "México vive este martes 22 de diciembre de 2026 una jornada plenamente invernal en su mitad norte. El Servicio Meteorológico Nacional (SMN), en su aviso 711 emitido a las 06:00 horas, confirma que el frente frío número 14 se desplaza sobre el norte del país mientras la segunda tormenta invernal de la temporada se localiza en el noroeste del territorio. La combinación de ambos sistemas favorece un marcado descenso de temperatura, rachas de viento fuertes a muy fuertes y la posible caída de nieve o aguanieve en las sierras de Baja California, Sonora, Chihuahua y Durango."
+      },
+      {
+        "type": "text",
+        "html": "No se trata de un solo fenómeno, sino de tres piezas que encajan. Como contexto general, una tormenta invernal es un sistema de baja presión en altura que arrastra aire muy frío sobre el noroeste; el frente frío es el borde delantero de esa masa de aire frío avanzando hacia el sur; y la humedad que entra desde el Pacífico aporta el agua que, al encontrarse con ese aire frío en las montañas, cae como nieve o aguanieve. Por eso el mismo día puede nevar en la sierra de Durango mientras en el sur del país el termómetro sigue en valores de verano: México es un país de contrastes y este martes los muestra todos a la vez."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/aadef0e4a1c1f0a0358b.jpg",
+        "caption": "Rachas máximas previstas para hoy: 70 a 90 km/h en Chihuahua y Coahuila, y 60 a 80 km/h en Sonora, Nuevo León, San Luis Potosí, Zacatecas, Durango y Aguascalientes. Fuente: Fenómenos Media, con datos del SMN, aviso 711.",
+        "captionHtml": "<b>Rachas máximas previstas para hoy: 70 a 90 km/h en Chihuahua y Coahuila, y 60 a 80 km/h en Sonora, Nuevo León, San Luis Potosí, Zacatecas, Durango y Aguascalientes. Fuente: Fenómenos Media, con datos del SMN, aviso 711.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "El viento, el peligro más extendido del día",
+        "size": "md",
+        "html": "<b>El viento, el peligro más extendido del día</b>"
+      },
+      {
+        "type": "text",
+        "html": "El dato que más gente va a sentir hoy no es la nieve, sino el viento. El SMN pronostica rachas de 70 a 90 km/h con posibles tolvaneras en Chihuahua y Coahuila, y de 60 a 80 km/h en Sonora, Nuevo León, San Luis Potosí, Zacatecas, Durango y Aguascalientes. Más al sur, las rachas de 40 a 60 km/h alcanzan a Baja California, Baja California Sur, Jalisco, Michoacán, Guanajuato, Querétaro, Hidalgo, Tlaxcala, Estado de México, Ciudad de México, Morelos, Puebla y Oaxaca. En la costa occidental de la península de Baja California, además, el oleaje sube a 4 a 5 metros."
+      },
+      {
+        "type": "text",
+        "html": "Conviene entender qué significa una racha de 90 km/h. Como contexto general, el viento sostenido es el promedio constante, pero el daño lo hacen las rachas: golpes breves que arrancan láminas mal aseguradas, tumban anuncios y árboles debilitados y empujan lateralmente a los vehículos altos en carretera. Las tolvaneras añaden otro riesgo: en tramos desérticos de Chihuahua y Coahuila, el polvo levantado puede reducir la visibilidad a casi cero en segundos. Si hoy toca manejar por el norte, la recomendación práctica es bajar la velocidad, aumentar la distancia y detenerse en un lugar seguro si la visibilidad se pierde, nunca sobre el carril."
+      },
+      {
+        "type": "heading",
+        "text": "Nieve en cuatro sierras y heladas de -10 °C",
+        "size": "md",
+        "html": "<b>Nieve en cuatro sierras y heladas de -10 °C</b>"
+      },
+      {
+        "type": "text",
+        "html": "La nieve o aguanieve queda reservada a las zonas altas: sierras de Baja California, Sonora, Chihuahua y Durango. En esas mismas serranías, las temperaturas mínimas de hoy se ubican entre -10 y -5 °C con heladas, mientras que en las zonas serranas de Coahuila, Nuevo León, Zacatecas, Estado de México, Tlaxcala y Puebla las mínimas van de -5 a 0 °C, también con heladas. En el Valle de México el panorama es más benigno: la Ciudad de México espera mínimas de 10 a 12 °C y máximas de 24 a 26 °C, con rachas de 40 a 60 km/h."
+      },
+      {
+        "type": "text",
+        "html": "La lluvia de hoy es moderada y bajó respecto a lo que se citaba en la mañana. El aviso 711 pronostica intervalos de chubascos de 5 a 25 mm en Sonora, Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas, y lluvias aisladas en la península de Baja California y en estados del noreste, oriente y sureste, incluida la península de Yucatán. Es decir: el sistema se está quedando sin humedad en niveles bajos, y su energía se expresa hoy más como viento y frío que como lluvia. Aun así, en carreteras de sierra el agua que cae como chubasco puede helarse al anochecer y convertir el pavimento en una pista de hielo, el riesgo clásico de estos episodios."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/3f5fdc6f51add17f4cbd.jpg",
+        "caption": "Nieve o aguanieve en sierras de Baja California, Sonora, Chihuahua y Durango, con mínimas de -10 a -5 °C y chubascos de 5 a 25 mm en siete estados. Fuente: Fenómenos Media, con datos del SMN, aviso 711.",
+        "captionHtml": "<b>Nieve o aguanieve en sierras de Baja California, Sonora, Chihuahua y Durango, con mínimas de -10 a -5 °C y chubascos de 5 a 25 mm en siete estados. Fuente: Fenómenos Media, con datos del SMN, aviso 711.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué pasa esto, en lenguaje claro",
+        "size": "md",
+        "html": "<b>Por qué pasa esto, en lenguaje claro</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, en diciembre el aire polar de Norteamérica empuja cada vez más al sur. Cuando una vaguada —un canal de baja presión en altura— se descuelga sobre el noroeste de México, el aire frío desciende y se organiza: eso es la tormenta invernal. El frente frío 14 es su expresión en superficie, la línea donde el aire frío desplaza al aire templado. Detrás del frente, el viento del norte se acelera porque la diferencia de presión entre el aire frío y denso y el aire cálido del sur es grande; de ahí las rachas. Y donde la humedad del Pacífico asciende por las laderas de la Sierra Madre Occidental hasta niveles donde la temperatura ya está bajo cero, el agua cae congelada: nieve."
+      },
+      {
+        "type": "text",
+        "html": "Este patrón es típico de la temporada y no, por sí solo, una señal extraordinaria. Lo que lo vuelve noticia es la combinación simultánea: nieve en cuatro estados, heladas de dos dígitos bajo cero, viento capaz de dañar y oleaje de 4 a 5 metros, todo el mismo día y a dos días de la Navidad, cuando millones de personas viajan por carretera. El SMN vigila los efectos de ambos sistemas sobre el noroeste y el norte, y actualizará el pronóstico en su aviso vespertino."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/c797dc300252347e95d3.jpg",
+        "caption": "Medidas básicas para hoy en el norte: viajar de día por sierra, asegurar techos y anuncios, y no usar braseros en cuartos cerrados. Fuente: Fenómenos Media, contexto general de seguridad.",
+        "captionHtml": "<b>Medidas básicas para hoy en el norte: viajar de día por sierra, asegurar techos y anuncios, y no usar braseros en cuartos cerrados. Fuente: Fenómenos Media, contexto general de seguridad.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer hoy",
+        "size": "md",
+        "html": "<b>Qué hacer hoy</b>"
+      },
+      {
+        "type": "text",
+        "html": "En carretera de sierra: salir de día, con tanque lleno, agua y cobija, y avisar la ruta a un familiar. En casa: asegurar láminas, macetas y objetos que el viento pueda convertir en proyectiles, y revisar que los calentadores tengan ventilación; como contexto general de seguridad, nunca se debe dormir con un brasero o estufa de leña encendidos en un cuarto cerrado, por el riesgo de monóxido de carbono, un gas sin olor que mata cada invierno. Con el frío de -10 °C, abrigar especialmente a niños, adultos mayores y mascotas, y proteger tuberías expuestas. Y atender los avisos del SMN, de Conagua y de Protección Civil de cada estado, que son la fuente oficial para cierres de carretera y refugios."
+      },
+      {
+        "type": "text",
+        "html": "Fenómenos Media seguirá la evolución del frente frío 14 y de la segunda tormenta invernal con cada aviso nuevo del SMN. Si quieres recibir estas actualizaciones y las explicaciones de lo que viene, sigue a Fenómenos en Facebook y activa las notificaciones. Seguimos vigilando."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Servicio Meteorológico Nacional (SMN), Pronóstico Meteorológico General, aviso 711, emitido el martes 22 de diciembre de 2026 a las 06:00 horas: frente frío 14 sobre el norte y segunda tormenta invernal en el noroeste.",
+          "SMN, aviso 711: chubascos de 5 a 25 mm en Sonora, Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas; nieve o aguanieve en sierras de Baja California, Sonora, Chihuahua y Durango.",
+          "SMN, aviso 711: mínimas de -10 a -5 °C con heladas en zonas serranas de Baja California, Sonora, Chihuahua y Durango; -5 a 0 °C en serranías de Coahuila, Nuevo León, Zacatecas, Estado de México, Tlaxcala y Puebla.",
+          "SMN, aviso 711: rachas de 70 a 90 km/h en Chihuahua y Coahuila; 60 a 80 km/h en Sonora, Nuevo León, San Luis Potosí, Zacatecas, Durango y Aguascalientes; oleaje de 4 a 5 m en la costa occidental de Baja California.",
+          "Contexto general: explicación de tormenta invernal, frente frío, rachas, tolvaneras y seguridad invernal, sin cifras adicionales."
+        ],
+        "itemsHtml": [
+          "Servicio Meteorológico Nacional (SMN), Pronóstico Meteorológico General, aviso 711, emitido el martes 22 de diciembre de 2026 a las 06:00 horas: frente frío 14 sobre el norte y segunda tormenta invernal en el noroeste.",
+          "SMN, aviso 711: chubascos de 5 a 25 mm en Sonora, Chihuahua, Durango, Sinaloa, Nayarit, Jalisco y Zacatecas; nieve o aguanieve en sierras de Baja California, Sonora, Chihuahua y Durango.",
+          "SMN, aviso 711: mínimas de -10 a -5 °C con heladas en zonas serranas de Baja California, Sonora, Chihuahua y Durango; -5 a 0 °C en serranías de Coahuila, Nuevo León, Zacatecas, Estado de México, Tlaxcala y Puebla.",
+          "SMN, aviso 711: rachas de 70 a 90 km/h en Chihuahua y Coahuila; 60 a 80 km/h en Sonora, Nuevo León, San Luis Potosí, Zacatecas, Durango y Aguascalientes; oleaje de 4 a 5 m en la costa occidental de Baja California.",
+          "Contexto general: explicación de tormenta invernal, frente frío, rachas, tolvaneras y seguridad invernal, sin cifras adicionales."
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-22T20:09:03.130Z",
+    "publishedAt": "2026-12-22T20:09:03.130Z",
+    "updatedAt": "2026-12-22T20:09:03.130Z",
+    "id": "8OTVjjUG7kzRoEwPWWj2",
+    "slug": "mexico-frente-frio-14-y-segunda-tormenta-invernal-traen-nieve-a-las-sierras-y-rachas-de-hasta-90-km-h"
+  },
+  {
     "title": "Perú: cierra en 25 la cifra final de muertos del huaico de Ascensión, Huancavelica, y ya no quedan desaparecidos",
     "titleHtml": "Perú: cierra en 25 la cifra final de muertos del huaico de Ascensión, Huancavelica, y ya no quedan desaparecidos",
     "tags": [],
