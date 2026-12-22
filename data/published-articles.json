@@ -7372,7 +7372,6 @@
     "tag": "Prevención",
     "excerpt": "El sistema automático de riesgo marca frío nivel 3 en Chihuahua y nivel 2 en Sonora este 7 de diciembre. Qué significa y cómo protegerse ante las heladas.",
     "excerptHtml": "El sistema automático de riesgo marca frío nivel 3 en Chihuahua y nivel 2 en Sonora este 7 de diciembre. Qué significa y cómo protegerse ante las heladas.",
-    "cover": "",
     "footer": "",
     "footerHtml": "",
     "author": "Fenómenos Media",
@@ -7380,20 +7379,24 @@
       "Sistema automático de riesgo por provincia de Fenómenos Media (laboratorio Severe Weather), edición generada el 7 de diciembre de 2026, 15:00 UTC.",
       "Guías generales de seguridad ante frío del National Weather Service (contexto general de prevención)."
     ],
+    "status": "published",
+    "createdAt": "2026-12-07T15:53:48.026Z",
+    "publishedAt": "2026-12-07T15:53:48.026Z",
+    "cover": "/img/articulos/18b6e38ec6f021fa6164.jpg",
     "sections": [
       {
-        "type": "heading",
+        "html": "<b>Lo que marca el sistema este lunes</b>",
         "text": "Lo que marca el sistema este lunes",
-        "size": "md",
-        "html": "<b>Lo que marca el sistema este lunes</b>"
-      },
-      {
-        "type": "text",
-        "html": "Este lunes 7 de diciembre, el sistema automático de riesgo por provincia que alimenta la sección «Peligro inminente» de Fenómenos Media marca el frío como el peligro dominante de la región México–Centroamérica–Caribe: Chihuahua registra nivel 3 —el más alto de toda la región hoy— y Sonora nivel 2, en la ventana de 24 horas que corre de 12Z a 12Z. El resto de la región está en niveles mínimos: lluvia nivel 1 dispersa y viento nivel 1, sin ninguna otra señal comparable.<br><br>En la escala de riesgo de 1 a 6 de nuestro sistema, un nivel 3 no es una noche fresca más: es frío con capacidad de producir heladas dañinas en zonas altas y afectaciones a personas expuestas, cultivos sensibles y ganado sin resguardo, sobre todo en la sierra chihuahuense."
-      },
-      {
         "type": "heading",
+        "size": "md"
+      },
+      {
+        "html": "Este lunes 7 de diciembre, el sistema automático de riesgo por provincia que alimenta la sección «Peligro inminente» de Fenómenos Media marca el frío como el peligro dominante de la región México–Centroamérica–Caribe: Chihuahua registra nivel 3 —el más alto de toda la región hoy— y Sonora nivel 2, en la ventana de 24 horas que corre de 12Z a 12Z. El resto de la región está en niveles mínimos: lluvia nivel 1 dispersa y viento nivel 1, sin ninguna otra señal comparable.<br><br>En la escala de riesgo de 1 a 6 de nuestro sistema, un nivel 3 no es una noche fresca más: es frío con capacidad de producir heladas dañinas en zonas altas y afectaciones a personas expuestas, cultivos sensibles y ganado sin resguardo, sobre todo en la sierra chihuahuense.",
+        "type": "text"
+      },
+      {
         "text": "Por qué el norte de México se enfría tanto en diciembre",
+        "type": "heading",
         "size": "md",
         "html": "<b>Por qué el norte de México se enfría tanto en diciembre</b>"
       },
@@ -7402,13 +7405,12 @@
         "html": "Tras el paso de los frentes fríos, el norte de México queda bajo masas de aire polar continental. Chihuahua añade dos factores propios: su altitud —gran parte del estado está entre 1.000 y 2.500 metros— y sus noches despejadas y secas, que permiten que el calor del suelo se escape al espacio. El resultado es el enfriamiento radiativo: mínimas que se desploman de madrugada y heladas en valles. Sonora comparte el patrón en su franja norte y serrana."
       },
       {
-        "type": "heading",
         "text": "Qué significa para la gente de la sierra y las ciudades",
         "size": "md",
+        "type": "heading",
         "html": "<b>Qué significa para la gente de la sierra y las ciudades</b>"
       },
       {
-        "type": "list",
         "items": [
           "Personas: el riesgo principal es la hipotermia en viviendas mal aisladas y el uso inseguro de braseros y calentones de gas en espacios cerrados, causa recurrente de intoxicaciones por monóxido de carbono. Nunca duermas con un brasero encendido en un cuarto sin ventilación.",
           "Agua y tuberías: las mínimas bajo cero rompen tuberías expuestas; cúbrelas o deja un hilo de agua corriendo en las noches de helada fuerte.",
@@ -7420,11 +7422,12 @@
           "Agua y tuberías: las mínimas bajo cero rompen tuberías expuestas; cúbrelas o deja un hilo de agua corriendo en las noches de helada fuerte.",
           "Campo: cultivos sensibles y ganado joven necesitan resguardo en las madrugadas de helada.",
           "Carreteras: la niebla de valle y la escarcha en puentes son el peligro silencioso de las primeras horas del día."
-        ]
+        ],
+        "type": "list"
       },
       {
-        "type": "heading",
         "text": "Contexto general de prevención ante frío extremo",
+        "type": "heading",
         "size": "md",
         "html": "<b>Contexto general de prevención ante frío extremo</b>"
       },
@@ -7433,37 +7436,40 @@
         "html": "Como contexto general (guías estándar del NWS y de protección civil): viste por capas con la capa exterior cortaviento; cubre cabeza y manos; limita el tiempo al aire libre de niños y adultos mayores en la madrugada; y revisa a vecinos ancianos que vivan solos en noches de helada. Si una persona presenta confusión, habla arrastrada o deja de tiritar pese al frío, puede ser hipotermia: es una emergencia médica."
       },
       {
+        "size": "md",
         "type": "heading",
         "text": "Lo que vigilamos ahora",
-        "size": "md",
         "html": "<b>Lo que vigilamos ahora</b>"
       },
       {
-        "type": "text",
-        "html": "Vigilamos la edición de esta tarde del sistema automático: si el nivel de Chihuahua se mantiene o sube mañana, o si la señal se extiende a Durango y Coahuila, ampliaremos esta cobertura.<br><br>Sigue el monitoreo de tu provincia en la sección «Peligro inminente» de fenomenosmedia.org y en Fenómenos Media en Facebook."
+        "html": "Vigilamos la edición de esta tarde del sistema automático: si el nivel de Chihuahua se mantiene o sube mañana, o si la señal se extiende a Durango y Coahuila, ampliaremos esta cobertura.<br><br>Sigue el monitoreo de tu provincia en la sección «Peligro inminente» de fenomenosmedia.org y en Fenómenos Media en Facebook.",
+        "type": "text"
       },
       {
-        "type": "heading",
+        "type": "image",
+        "src": "/img/articulos/128b58e71e14fb9026c6.jpg",
+        "caption": "Mapa de zona del norte de México: Chihuahua nivel 3 y Sonora nivel 2 de frío. Fuente: sistema de riesgo Fenómenos Media, 7 de diciembre de 2026.",
+        "captionHtml": "Mapa de zona del norte de México: Chihuahua nivel 3 y Sonora nivel 2 de frío. Fuente: sistema de riesgo Fenómenos Media, 7 de diciembre de 2026."
+      },
+      {
         "text": "Fuentes",
+        "type": "heading",
         "size": "md",
         "html": "<b>Fuentes</b>"
       },
       {
         "type": "list",
-        "items": [
-          "Sistema automático de riesgo por provincia de Fenómenos Media (laboratorio Severe Weather), edición generada el 7 de diciembre de 2026, 15:00 UTC.",
-          "Guías generales de seguridad ante frío del National Weather Service (contexto general de prevención)."
-        ],
         "itemsHtml": [
           "<b>Sistema automático de riesgo por provincia de Fenómenos Media (laboratorio Severe Weather), edición generada el 7 de diciembre de 2026, 15:00 UTC.</b>",
           "<b>Guías generales de seguridad ante frío del National Weather Service (contexto general de prevención).</b>"
+        ],
+        "items": [
+          "Sistema automático de riesgo por provincia de Fenómenos Media (laboratorio Severe Weather), edición generada el 7 de diciembre de 2026, 15:00 UTC.",
+          "Guías generales de seguridad ante frío del National Weather Service (contexto general de prevención)."
         ]
       }
     ],
-    "status": "published",
-    "createdAt": "2026-12-07T15:53:48.026Z",
-    "publishedAt": "2026-12-07T15:53:48.026Z",
-    "updatedAt": "2026-12-07T15:53:48.026Z",
+    "updatedAt": "2026-12-22T03:50:50.833Z",
     "id": "tYsNSgURBDWciQXcNsq1",
     "slug": "frio-significativo-en-el-norte-de-mexico-chihuahua-marca-el-nivel-mas-alto-de-la-region-hoy-y-sonora-le-sigue"
   },
