@@ -7479,7 +7479,6 @@
     "tag": "Tormentas invernales",
     "excerpt": "El WSSI del WPC anticipa impactos Extremos en Washington el martes y en Montana el miércoles por la próxima tormenta invernal. Colorado ya dejó hasta 20 pulgadas.",
     "excerptHtml": "El WSSI del WPC anticipa impactos Extremos en Washington el martes y en Montana el miércoles por la próxima tormenta invernal. Colorado ya dejó hasta 20 pulgadas.",
-    "cover": "",
     "footer": "",
     "footerHtml": "",
     "author": "Fenómenos Media",
@@ -7488,11 +7487,15 @@
       "NWS: listado de avisos en vigor leído el 7 de diciembre de 2026, 08:52 UTC.",
       "CoCoRaHS vía parte diario de tormentas del 7 de diciembre de 2026."
     ],
+    "status": "published",
+    "createdAt": "2026-12-07T15:47:39.178Z",
+    "publishedAt": "2026-12-07T15:47:39.178Z",
+    "cover": "/img/articulos/aee703c60ad8e38d84ac.jpg",
     "sections": [
       {
-        "type": "heading",
-        "text": "La señal más fuerte del mapa invernal está en el noroeste",
         "size": "md",
+        "text": "La señal más fuerte del mapa invernal está en el noroeste",
+        "type": "heading",
         "html": "<b>La señal más fuerte del mapa invernal está en el noroeste</b>"
       },
       {
@@ -7500,50 +7503,50 @@
         "html": "Este lunes 7 de diciembre, el Índice de Severidad de Tormentas Invernales (WSSI) del Centro de Predicción Meteorológica (WPC) marca el nivel más alto de su escala —Extremo, 5 de 5— para zonas de Washington el día 2 (martes 8) y de Montana el día 3 (miércoles 9). En la misma ventana de tres días, el índice anticipa impactos Mayores (4 de 5) en áreas pequeñas de Nuevo Hampshire hoy, y de Oregón y Wyoming el miércoles, e impactos Moderados en partes de Nueva York, Maine e Idaho.<br><br>El WSSI no mide solo cuánta nieve cae: combina nieve, hielo y nieve arrastrada por el viento para estimar el impacto real sobre carreteras, servicios y la vida diaria. Un nivel Extremo significa que el WPC espera condiciones en las que viajar puede volverse imposible y los cortes de luz, probables en las zonas señaladas."
       },
       {
-        "type": "heading",
-        "text": "Alaska ya está bajo aviso de ventisca",
         "size": "md",
+        "text": "Alaska ya está bajo aviso de ventisca",
+        "type": "heading",
         "html": "<b>Alaska ya está bajo aviso de ventisca</b>"
       },
       {
-        "type": "text",
-        "html": "<b>A las 08:52 UTC de hoy había en vigor un aviso de tormenta invernal y un aviso de ventisca en Alaska, los únicos de su tipo en todo el país a esa hora según el listado del NWS.</b>"
+        "html": "<b>A las 08:52 UTC de hoy había en vigor un aviso de tormenta invernal y un aviso de ventisca en Alaska, los únicos de su tipo en todo el país a esa hora según el listado del NWS.</b>",
+        "type": "text"
       },
       {
+        "html": "<b>Colorado muestra lo que este patrón puede dejar</b>",
         "type": "heading",
         "text": "Colorado muestra lo que este patrón puede dejar",
-        "size": "md",
-        "html": "<b>Colorado muestra lo que este patrón puede dejar</b>"
+        "size": "md"
       },
       {
-        "type": "text",
-        "html": "<b>Los reportes de nieve de las últimas 24 horas incluyen 20,3 pulgadas cerca de Aspen Park y 19 pulgadas al sur de Evergreen, Colorado, según reportes de la red CoCoRaHS recogidos en el parte de tormentas de hoy.</b>"
+        "html": "<b>Los reportes de nieve de las últimas 24 horas incluyen 20,3 pulgadas cerca de Aspen Park y 19 pulgadas al sur de Evergreen, Colorado, según reportes de la red CoCoRaHS recogidos en el parte de tormentas de hoy.</b>",
+        "type": "text"
       },
       {
-        "type": "heading",
+        "html": "<b>Por qué el noroeste es vulnerable a estos sistemas</b>",
         "text": "Por qué el noroeste es vulnerable a estos sistemas",
-        "size": "md",
-        "html": "<b>Por qué el noroeste es vulnerable a estos sistemas</b>"
+        "type": "heading",
+        "size": "md"
       },
       {
         "type": "text",
         "html": "Los sistemas que llegan a Washington y Montana desde el Pacífico traen aire húmedo que, al chocar con aire frío continental y subir por las Cascadas y las Rocosas, descarga nieve intensa en cotas medias y altas. Cuando además sopla viento fuerte, la nieve caída se levanta y la visibilidad cae a casi cero: esa combinación —nieve, hielo y viento— es exactamente la que el WSSI pondera para subir una zona a Mayor o Extremo."
       },
       {
+        "size": "md",
         "type": "heading",
         "text": "Qué hacer si estás en Washington, Montana o las Rocosas del norte",
-        "size": "md",
         "html": "<b>Qué hacer si estás en Washington, Montana o las Rocosas del norte</b>"
       },
       {
-        "type": "list",
-        "items": [
+        "itemsHtml": [
           "Revisa hoy el pronóstico de tu oficina local del NWS y el estado de las carreteras estatales antes de planear viajes del martes y el miércoles.",
           "Si debes viajar, lleva kit de invierno en el vehículo: manta, agua, linterna, cargador y pala pequeña.",
           "Carga combustible y baterías: los impactos Extremos incluyen cortes de luz prolongados.",
           "Evita viajar durante el pico del sistema si tu oficina local emite avisos de tormenta invernal o de ventisca."
         ],
-        "itemsHtml": [
+        "type": "list",
+        "items": [
           "Revisa hoy el pronóstico de tu oficina local del NWS y el estado de las carreteras estatales antes de planear viajes del martes y el miércoles.",
           "Si debes viajar, lleva kit de invierno en el vehículo: manta, agua, linterna, cargador y pala pequeña.",
           "Carga combustible y baterías: los impactos Extremos incluyen cortes de luz prolongados.",
@@ -7551,14 +7554,20 @@
         ]
       },
       {
-        "type": "heading",
-        "text": "Lo que vigilamos ahora",
         "size": "md",
+        "text": "Lo que vigilamos ahora",
+        "type": "heading",
         "html": "<b>Lo que vigilamos ahora</b>"
       },
       {
         "type": "text",
         "html": "Vigilamos la próxima actualización del WSSI y los primeros avisos de tormenta invernal que emitan las oficinas del NWS de Seattle, Spokane, Great Falls y Missoula. Si el área Extrema se expande o aparecen avisos de ventisca para el territorio continental, publicaremos la actualización el mismo día.<br><br>Sigue la cobertura del invierno en Estados Unidos en Fenómenos USA y Fenómenos Media en Facebook."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/d1893a4df383351d8a4a.jpg",
+        "caption": "Mapa de zona del Pacífico Noroeste y Montana. Fuente: WPC, 7 de diciembre de 2026. Fenómenos Media.",
+        "captionHtml": "Mapa de zona del Pacífico Noroeste y Montana. Fuente: WPC, 7 de diciembre de 2026. Fenómenos Media."
       },
       {
         "type": "heading",
@@ -7567,12 +7576,12 @@
         "html": "<b>Fuentes</b>"
       },
       {
-        "type": "list",
         "items": [
           "WPC / NWS: Winter Storm Severity Index emitido el 7 de diciembre de 2026 (05:15 UTC).",
           "NWS: listado de avisos en vigor leído el 7 de diciembre de 2026, 08:52 UTC.",
           "CoCoRaHS vía parte diario de tormentas del 7 de diciembre de 2026."
         ],
+        "type": "list",
         "itemsHtml": [
           "<b>WPC / NWS: Winter Storm Severity Index emitido el 7 de diciembre de 2026 (05:15 UTC).</b>",
           "<b>NWS: listado de avisos en vigor leído el 7 de diciembre de 2026, 08:52 UTC.</b>",
@@ -7580,10 +7589,7 @@
         ]
       }
     ],
-    "status": "published",
-    "createdAt": "2026-12-07T15:47:39.178Z",
-    "publishedAt": "2026-12-07T15:47:39.178Z",
-    "updatedAt": "2026-12-07T15:47:39.178Z",
+    "updatedAt": "2026-12-22T03:03:48.623Z",
     "id": "dRNQaaTRhyDTa6GRjZu9",
     "slug": "tormenta-invernal-en-camino-al-pacifico-noroeste-y-montana-el-indice-del-wpc-anticipa-impactos-extremos-entre-el-martes-y-el-miercoles"
   },
@@ -7599,66 +7605,69 @@
     "tag": "Inundaciones",
     "excerpt": "El St. Johns sigue en inundación mayor de Cocoa a Astor este 7 de diciembre: Sanford en 9,04 ft y DeLand en 6,43 ft, sobre sus récords, con descenso muy lento.",
     "excerptHtml": "El St. Johns sigue en inundación mayor de Cocoa a Astor este 7 de diciembre: Sanford en 9,04 ft y DeLand en 6,43 ft, sobre sus récords, con descenso muy lento.",
-    "cover": "",
     "footer": "",
     "footerHtml": "",
     "sources": [
       "NOAA / National Water Prediction Service (NWPS): lecturas de los medidores del St. Johns, 7 de diciembre de 2026, 7:30 a. m. ET, y pronósticos de descenso.",
       "NWS Melbourne: avisos de inundación vigentes para el St. Johns cerca de Sanford y de DeLand."
     ],
+    "createdAt": "2026-12-07T15:39:05.669Z",
+    "publishedAt": "2026-12-07T15:39:39.011Z",
+    "author": "Fenómenos Media",
+    "status": "published",
+    "cover": "/img/articulos/080b2906a30959512e58.jpg",
     "sections": [
       {
-        "type": "heading",
-        "text": "Una semana después de la crecida, el río apenas cede",
+        "html": "<b>Una semana después de la crecida, el río apenas cede</b>",
         "size": "md",
-        "html": "<b>Una semana después de la crecida, el río apenas cede</b>"
+        "text": "Una semana después de la crecida, el río apenas cede",
+        "type": "heading"
       },
       {
         "type": "text",
         "html": "Este lunes 7 de diciembre, el río St. Johns continúa en inundación mayor en todo su tramo central de Florida, de Cocoa a Astor, según las lecturas de esta mañana del Servicio Nacional de Predicción de Agua (NWPS) de la NOAA y los avisos de inundación que el Servicio Meteorológico Nacional (NWS) de Melbourne mantiene vigentes hasta nuevo aviso."
       },
       {
-        "type": "text",
-        "html": "Los números de las 7:30 de la mañana, hora del este, lo dicen todo: cerca de Sanford, sobre el lago Monroe, el río marcó 9,04 pies; cerca de DeLand marcó 6,43 pies; cerca de Cocoa, 17,46 pies; sobre el lago Harney, 12,25 pies, y en Astor, 4,15 pies. Los cinco medidores están en etapa de inundación mayor."
+        "html": "Los números de las 7:30 de la mañana, hora del este, lo dicen todo: cerca de Sanford, sobre el lago Monroe, el río marcó 9,04 pies; cerca de DeLand marcó 6,43 pies; cerca de Cocoa, 17,46 pies; sobre el lago Harney, 12,25 pies, y en Astor, 4,15 pies. Los cinco medidores están en etapa de inundación mayor.",
+        "type": "text"
       },
       {
-        "type": "heading",
+        "html": "<b>Sanford y DeLand siguen por encima de sus récords</b>",
+        "size": "md",
         "text": "Sanford y DeLand siguen por encima de sus récords",
-        "size": "md",
-        "html": "<b>Sanford y DeLand siguen por encima de sus récords</b>"
+        "type": "heading"
       },
       {
-        "type": "text",
-        "html": "Cerca de Sanford, el río creció hasta 9,24 pies el 1 de diciembre, por encima del récord anterior de 8,96 pies. Cerca de DeLand, la crecida llegó a 6,51 pies el 2 de diciembre, superando el récord anterior de 6,33 pies, que databa de octubre de 2022. Una semana después de la crecida, ambos medidores siguen por encima de los niveles que antes eran los más altos jamás registrados en esos puntos. En DeLand, la etapa de inundación mayor comienza a los 5,3 pies."
+        "html": "Cerca de Sanford, el río creció hasta 9,24 pies el 1 de diciembre, por encima del récord anterior de 8,96 pies. Cerca de DeLand, la crecida llegó a 6,51 pies el 2 de diciembre, superando el récord anterior de 6,33 pies, que databa de octubre de 2022. Una semana después de la crecida, ambos medidores siguen por encima de los niveles que antes eran los más altos jamás registrados en esos puntos. En DeLand, la etapa de inundación mayor comienza a los 5,3 pies.",
+        "type": "text"
       },
       {
-        "type": "heading",
+        "html": "<b>Por qué el St. Johns baja tan lento</b>",
         "text": "Por qué el St. Johns baja tan lento",
-        "size": "md",
-        "html": "<b>Por qué el St. Johns baja tan lento</b>"
-      },
-      {
-        "type": "text",
-        "html": "El St. Johns es uno de los ríos más planos de Estados Unidos: recorre unas 310 millas hacia el norte con una caída total de apenas unos 30 pies. Cuando una tormenta lenta deja más de 24 pulgadas de lluvia —como ocurrió sobre la Costa Espacial y el condado de Volusia entre el 17 y el 20 de noviembre, según el conteo del NWS—, ese volumen de agua avanza tramo a tramo, lago a lago. Los lagos anchos —Harney, Monroe, George— funcionan como embalses naturales. Por eso el pronóstico del NWS es de un descenso muy lento: hacia 8,8 pies en Sanford y 6,2 pies en DeLand para principios de la próxima semana, y pasarán varias semanas antes de que DeLand baje de la etapa mayor."
-      },
-      {
         "type": "heading",
-        "text": "Qué significa «inundación mayor» en la práctica",
+        "size": "md"
+      },
+      {
+        "html": "El St. Johns es uno de los ríos más planos de Estados Unidos: recorre unas 310 millas hacia el norte con una caída total de apenas unos 30 pies. Cuando una tormenta lenta deja más de 24 pulgadas de lluvia —como ocurrió sobre la Costa Espacial y el condado de Volusia entre el 17 y el 20 de noviembre, según el conteo del NWS—, ese volumen de agua avanza tramo a tramo, lago a lago. Los lagos anchos —Harney, Monroe, George— funcionan como embalses naturales. Por eso el pronóstico del NWS es de un descenso muy lento: hacia 8,8 pies en Sanford y 6,2 pies en DeLand para principios de la próxima semana, y pasarán varias semanas antes de que DeLand baje de la etapa mayor.",
+        "type": "text"
+      },
+      {
+        "html": "<b>Qué significa «inundación mayor» en la práctica</b>",
         "size": "md",
-        "html": "<b>Qué significa «inundación mayor» en la práctica</b>"
+        "text": "Qué significa «inundación mayor» en la práctica",
+        "type": "heading"
       },
       {
         "type": "text",
         "html": "En la escala del NWS, la inundación mayor es la categoría más alta de sus etapas fluviales: implica inundación extensa de estructuras y caminos, y evacuaciones posibles en las zonas ribereñas. En DeLand, a los 5,3 pies ya hay inundación mayor de muchas estructuras y marinas a lo largo del río y en el área de la isla Hontoon. En Sanford, a los 9,0 pies el agua se acerca a las zonas bajas del frente lacustre de la ciudad."
       },
       {
-        "type": "heading",
-        "text": "Qué hacer si vives junto al río",
+        "html": "<b>Qué hacer si vives junto al río</b>",
         "size": "md",
-        "html": "<b>Qué hacer si vives junto al río</b>"
+        "type": "heading",
+        "text": "Qué hacer si vives junto al río"
       },
       {
-        "type": "list",
         "items": [
           "No cruces caminos inundados, a pie ni en vehículo: la mayoría de las muertes por inundación ocurren en automóviles.",
           "No retires pertenencias de estructuras inundadas si el agua sigue en contacto con instalaciones eléctricas.",
@@ -7670,17 +7679,24 @@
           "No retires pertenencias de estructuras inundadas si el agua sigue en contacto con instalaciones eléctricas.",
           "Documenta daños con fotos fechadas para seguros y ayudas, solo cuando sea seguro entrar.",
           "Sigue los avisos del NWS de Melbourne y de la gestión de emergencias de tu condado."
-        ]
+        ],
+        "type": "list"
       },
       {
-        "type": "heading",
+        "html": "<b>Lo que vigilamos ahora</b>",
         "text": "Lo que vigilamos ahora",
-        "size": "md",
-        "html": "<b>Lo que vigilamos ahora</b>"
+        "type": "heading",
+        "size": "md"
       },
       {
-        "type": "text",
-        "html": "Vigilamos las lecturas de la tarde del NWS y cualquier cambio en el ritmo de descenso. Si el río acelera su bajada o si un nuevo sistema de lluvia entra en la cuenca, actualizaremos este seguimiento el mismo día.<br><br>¿Te afecta esta inundación o sigues el tiempo severo de tu región? Síguenos en Facebook en Fenómenos Media y Huracanes Caribe para avisos y actualizaciones en tiempo real."
+        "html": "Vigilamos las lecturas de la tarde del NWS y cualquier cambio en el ritmo de descenso. Si el río acelera su bajada o si un nuevo sistema de lluvia entra en la cuenca, actualizaremos este seguimiento el mismo día.<br><br>¿Te afecta esta inundación o sigues el tiempo severo de tu región? Síguenos en Facebook en Fenómenos Media y Huracanes Caribe para avisos y actualizaciones en tiempo real.",
+        "type": "text"
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/8cf5d6bd0e0efcece78b.jpg",
+        "caption": "Mapa de zona del río St. Johns, Florida. Fuente: NWS, 7 de diciembre de 2026. Fenómenos Media.",
+        "captionHtml": "Mapa de zona del río St. Johns, Florida. Fuente: NWS, 7 de diciembre de 2026. Fenómenos Media."
       },
       {
         "type": "heading",
@@ -7700,11 +7716,7 @@
         ]
       }
     ],
-    "createdAt": "2026-12-07T15:39:05.669Z",
-    "publishedAt": "2026-12-07T15:39:39.011Z",
-    "author": "Fenómenos Media",
-    "status": "published",
-    "updatedAt": "2026-12-07T15:39:39.011Z",
+    "updatedAt": "2026-12-22T03:05:07.430Z",
     "id": "h1RtKKJC6v3F2Hafsbzv",
     "slug": "el-rio-st-johns-sigue-en-inundacion-mayor-este-lunes-en-florida-sanford-y-deland-sobre-sus-records-bajan-a-ritmo-de-centimetros"
   },
