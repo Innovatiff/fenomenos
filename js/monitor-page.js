@@ -1,9 +1,10 @@
 // Actualiza en vivo los monitores que la publicación dejó ya escritos en el HTML.
 import { renderSismos, renderResumenSismos, renderAnalisisSismos, cargarSismos } from "./monitores/sismos.js";
+import { renderSismosPublico } from "./monitores/sismos-publico.js";
 import { renderCiclones, renderResumenCiclones, extraerCDATA } from "./monitores/ciclones.js";
 
 const cajas = (tipo) => [...document.querySelectorAll(`[data-monitor="${tipo}"]`)];
-const RENDER = { sismos: renderSismos, "resumen-sismos": renderResumenSismos, "analisis-sismos": renderAnalisisSismos };
+const RENDER = { sismos: renderSismos, "resumen-sismos": renderResumenSismos, "analisis-sismos": renderAnalisisSismos, "sismos-publico": renderSismosPublico };
 
 async function sismos() {
   try {

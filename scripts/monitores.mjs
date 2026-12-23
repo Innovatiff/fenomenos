@@ -5,7 +5,8 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
-import { renderSismos, renderResumenSismos, renderAnalisisSismos, cargarSismos } from "../js/monitores/sismos.js";
+import { renderResumenSismos, cargarSismos } from "../js/monitores/sismos.js";
+import { renderSismosPublico } from "../js/monitores/sismos-publico.js";
 import { renderResumenCiclones, renderTemporada } from "../js/monitores/ciclones.js";
 import { cargarTropico, renderSituacion, renderTextosTWO } from "../js/monitores/tropico.js";
 import { generarEstaciones } from "./estaciones.mjs";
@@ -31,8 +32,7 @@ const tareas = [
   ["sismos", async () => {
     const g = await cargarSismos(Date.now(), { signal: AbortSignal.timeout(25000), headers: { "User-Agent": "FenomenosMedia-build (fenomenosmedia.org)" } });
     if (!g) throw new Error("USGS y EMSC sin respuesta");
-    await inyectar("laboratorio-terremotos.html", "sismos", renderSismos(g));
-    await inyectar("laboratorio-terremotos.html", "analisis-sismos", renderAnalisisSismos(g));
+    await inyectar("laboratorio-terremotos.html", "sismos-publico", renderSismosPublico(g));
     await inyectar("terremotos-caribe.html", "resumen-sismos", renderResumenSismos(g));
   }],
   ["ciclones", async () => {

@@ -90,3 +90,21 @@ test("combina USGS y EMSC sin duplicar", () => {
   if (tr.colorRiesgo(60) !== "#ff9845" || tr.colorRiesgo(70) !== "#ef4444") throw new Error("colores del TWO");
   console.log("ok sismologia");
 }
+
+// Página pública de sismos
+import { renderSismosPublico, enCaribe, sinRepetir } from "../js/monitores/sismos-publico.js";
+test("página pública: separa Caribe y Centroamérica y avisa si falta un catálogo", () => {
+  const ahora = Date.UTC(2026, 11, 10, 12);
+  const e = (mag, horas, pais) => ({ id: `${mag}${pais}`, mag, tiempo: ahora - horas * 3600000, lugar: `cerca de ${pais}`, pais, prof: 10, lon: -70, lat: 18, url: "https://x", sentido: 0, fuentes: [{ catalogo: "USGS", red: "x", mag }] });
+  const eventos = [e(3.1, 2, "Puerto Rico"), e(5.2, 30, "Guatemala"), e(6, 24 * 40, "Cuba")];
+  const html = renderSismosPublico({ eventos, catalogos: { USGS: true, EMSC: false } }, ahora);
+  assert.match(html, /Sí, 1 sismo</);
+  assert.match(html, /<p class="hoy__si">No<\/p>/);
+  assert.match(html, /no responde el EMSC/);
+  assert.ok(html.indexOf("5,2") < html.indexOf("Los 2 más fuertes") + 900);
+  assert.doesNotMatch(html, /6,0/);
+  assert.ok(enCaribe(eventos[0]) && !enCaribe(eventos[1]));
+  assert.match(renderSismosPublico({ eventos: [] }, ahora), /No hubo sismos/);
+  const doble = [{ ...e(4.9, 1, "Panamá"), fuentes: [{ catalogo: "EMSC" }] }, { ...e(4.7, 1, "Panamá"), lon: -71.5 }, e(3, 1.5, "Panamá")];
+  assert.deepEqual(sinRepetir(doble).map((s) => s.mag), [4.7, 3]);
+});
