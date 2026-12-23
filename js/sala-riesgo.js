@@ -288,7 +288,12 @@ function montar(root, { geo, datos, aviso }) {
   // Contornos de riesgo (opcional): las zonas de cada nivel tal como salen del cálculo, encima de las divisiones.
   const capaContornos = document.createElementNS(SVG, "g"); capaContornos.setAttribute("class", "riesgo__contornos");
   capaContornos.setAttribute("aria-hidden", "true");
-  svg.append(capaContornos);
+  // Como en el mapa del Laboratorio: las zonas siguen por el mar y aquí se cortan en la costa, sin línea a lo largo de ella.
+  const recorteTierra = document.createElementNS(SVG, "clipPath"), tierraD = document.createElementNS(SVG, "path");
+  recorteTierra.id = `riesgo-tierra-${Math.random().toString(36).slice(2, 8)}`;
+  tierraD.setAttribute("d", geo.divisiones.map(d => d.d).join("")); recorteTierra.append(tierraD);
+  capaContornos.setAttribute("clip-path", `url(#${recorteTierra.id})`);
+  svg.append(recorteTierra, capaContornos);
   let conContornos = false;
   const hayContornos = Object.keys(datos?.contornos || {}).length > 0;
   function pintarContornos() {
