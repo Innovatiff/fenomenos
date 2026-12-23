@@ -5,9 +5,12 @@ import { esc, horaRD, numero } from "./comun.js";
 export const AREA = { minlatitude: 7, maxlatitude: 27.5, minlongitude: -92, maxlongitude: -58 };
 export const MAG_MIN = 2.5;
 
-export function urlUSGS(ahora = Date.now(), dias = 30) {
+// Página pública: Caribe, Centroamérica, México, Estados Unidos contiguos y Sudamérica hasta el sur de Perú.
+export const AREA_AMPLIA = { minlatitude: -19, maxlatitude: 49.6, minlongitude: -125.5, maxlongitude: -57.5 };
+
+export function urlUSGS(ahora = Date.now(), dias = 30, area = AREA) {
   const inicio = new Date(ahora - dias * 86400000).toISOString().slice(0, 10);
-  const q = new URLSearchParams({ format: "geojson", starttime: inicio, minmagnitude: MAG_MIN, orderby: "time", eventtype: "earthquake", ...AREA });
+  const q = new URLSearchParams({ format: "geojson", starttime: inicio, minmagnitude: MAG_MIN, orderby: "time", eventtype: "earthquake", ...area });
   return `https://earthquake.usgs.gov/fdsnws/event/1/query?${q}`;
 }
 
@@ -23,7 +26,13 @@ const PAISES = {
   "Saint Vincent and the Grenadines": "San Vicente y las Granadinas", "Barbados": "Barbados", "Grenada": "Granada",
   "Trinidad and Tobago": "Trinidad y Tobago", "Aruba": "Aruba", "Curaçao": "Curazao", "Sint Maarten": "Sint Maarten",
   "Saint Martin": "San Martín", "Saint Barthelemy": "San Bartolomé", "Bonaire, Saint Eustatius and Saba": "Caribe Neerlandés",
+  "MX": "México", "Ecuador": "Ecuador", "Peru": "Perú", "Bolivia": "Bolivia", "Brazil": "Brasil", "Chile": "Chile", "Canada": "Canadá",
 };
+// Estados de EE. UU.: el USGS usa el nombre o la abreviatura («Ridgecrest, CA»).
+const ESTADOS = { AL: "Alabama", AK: "Alaska", AZ: "Arizona", AR: "Arkansas", CA: "California", CO: "Colorado", CT: "Connecticut", DE: "Delaware", FL: "Florida", GA: "Georgia", HI: "Hawaii", ID: "Idaho", IL: "Illinois", IN: "Indiana", IA: "Iowa", KS: "Kansas", KY: "Kentucky", LA: "Louisiana", ME: "Maine", MD: "Maryland", MA: "Massachusetts", MI: "Michigan", MN: "Minnesota", MS: "Mississippi", MO: "Missouri", MT: "Montana", NE: "Nebraska", NV: "Nevada", NH: "New Hampshire", NJ: "New Jersey", NM: "New Mexico", NY: "New York", NC: "North Carolina", ND: "North Dakota", OH: "Ohio", OK: "Oklahoma", OR: "Oregon", PA: "Pennsylvania", RI: "Rhode Island", SC: "South Carolina", SD: "South Dakota", TN: "Tennessee", TX: "Texas", UT: "Utah", VT: "Vermont", VA: "Virginia", WA: "Washington", WV: "West Virginia", WI: "Wisconsin", WY: "Wyoming" };
+const ESTADO_ES = { Hawaii: "Hawái", Louisiana: "Luisiana", Michigan: "Míchigan", Mississippi: "Misisipi", Missouri: "Misuri", "New Hampshire": "Nuevo Hampshire", "New Jersey": "Nueva Jersey", "New Mexico": "Nuevo México", "New York": "Nueva York", "North Carolina": "Carolina del Norte", "North Dakota": "Dakota del Norte", Oregon: "Oregón", Pennsylvania: "Pensilvania", "South Carolina": "Carolina del Sur", "South Dakota": "Dakota del Sur", "West Virginia": "Virginia Occidental" };
+const EEUU = "Estados Unidos";
+const estadoUSA = (t) => { const n = ESTADOS[t] || Object.values(ESTADOS).find((e) => e.toLowerCase() === String(t).toLowerCase()); return n ? ESTADO_ES[n] || n : null; };
 const ZONAS = [
   [/^Puerto Rico region$/i, "región de Puerto Rico", "Puerto Rico"],
   [/^Dominican Republic region$/i, "región de República Dominicana", "República Dominicana"],
@@ -52,6 +61,10 @@ export function traducirLugar(place) {
   const coma = resto.lastIndexOf(",");
   const paisEn = coma >= 0 ? resto.slice(coma + 1).trim() : resto;
   const ciudad = coma >= 0 ? resto.slice(0, coma).trim() : "";
+  const estado = estadoUSA(paisEn);
+  if (estado) return { lugar: m ? `a ${m[1]} km al ${RUMBOS[m[2].toUpperCase()] || m[2]} de ${ciudad ? `${ciudad}, ` : ""}${estado}` : `${ciudad ? `${ciudad}, ` : ""}${estado}`, pais: EEUU };
+  // Sin ciudad ni distancia el USGS da el nombre de la región («Haiti region», «off the coast of Oregon»).
+  if (!m && coma < 0 && !PAISES[paisEn]) return traducirRegion(texto);
   const pais = PAISES[paisEn] || paisEn;
   const sitio = ciudad ? `${ciudad}, ${pais}` : pais;
   if (m) return { lugar: `a ${m[1]} km al ${RUMBOS[m[2].toUpperCase()] || m[2]} de ${sitio}`, pais };
@@ -75,28 +88,38 @@ const REDES = {
 };
 export const red = (codigo) => REDES[codigo] || codigo;
 
-export function urlEMSC(ahora = Date.now(), dias = 30) {
+export function urlEMSC(ahora = Date.now(), dias = 30, area = AREA) {
   const inicio = new Date(ahora - dias * 86400000).toISOString().slice(0, 10);
-  const q = new URLSearchParams({ format: "json", starttime: inicio, minmagnitude: MAG_MIN, orderby: "time", limit: 2000, ...AREA });
+  const q = new URLSearchParams({ format: "json", starttime: inicio, minmagnitude: MAG_MIN, orderby: "time", limit: 2000, ...area });
   return `https://www.seismicportal.eu/fdsnws/event/1/query?${q}`;
 }
 
 const FLYNN_PAIS = Object.fromEntries(Object.entries(PAISES).map(([en, es]) => [en.toUpperCase(), es]));
 Object.assign(FLYNN_PAIS, { "PANAMA": "Panamá", "MEXICO": "México", "HAITI": "Haití", "BELIZE": "Belice", "CENTRAL AMERICA": "Centroamérica", "DOMINICAN REPUBLIC": "República Dominicana", "VIRGIN ISLANDS": "Islas Vírgenes", "CAYMAN ISLANDS": "Islas Caimán", "NORTHERN COLOMBIA": "norte de Colombia", "NEAR NORTH COAST OF COLOMBIA": "costa norte de Colombia", "NEAR COAST OF VENEZUELA": "costa de Venezuela", "ST. MARTIN": "San Martín", "ISLA SAONA": "Isla Saona", "FALCON": "Falcón", "ANTIGUA AND BARBUDA": "Antigua y Barbuda", "SAINT KITTS AND NEVIS": "San Cristóbal y Nieves", "GRENADA": "Granada", "MARTINIQUE": "Martinica", "ANGUILLA": "Anguila" });
-const paisFlynn = (t) => FLYNN_PAIS[t] || t.toLowerCase().replace(/(^|[\s-])\p{L}/gu, (m) => m.toUpperCase());
+Object.assign(FLYNN_PAIS, { "MICHOACAN": "Michoacán", "NUEVO LEON": "Nuevo León", "SAN LUIS POTOSI": "San Luis Potosí", "YUCATAN": "Yucatán", "QUERETARO": "Querétaro", "BAJA CALIF.": "Baja California", "ESTADO DE MEXICO": "Estado de México", "MEXICO CITY": "Ciudad de México", "ST. LUCIA": "Santa Lucía", "ST. VINCENT": "San Vicente y las Granadinas" });
+const PARTE = { NORTHERN: "norte", SOUTHERN: "sur", CENTRAL: "centro", WESTERN: "oeste", EASTERN: "este" };
+const paisFlynn = (t) => FLYNN_PAIS[t] || estadoUSA(t) || t.toLowerCase().replace(/(^|[\s-])\p{L}/gu, (m) => m.toUpperCase());
 
 // Regiones de Flinn-Engdahl (EMSC) al español.
 export function traducirRegion(region) {
-  const t = String(region || "").trim().toUpperCase();
+  const t = String(region || "").trim().toUpperCase().replace(/(?<!BAJA )CALIF\.$/, "CALIFORNIA");
   const fijas = { "CARIBBEAN SEA": ["mar Caribe", "Mar Caribe"], "LEEWARD ISLANDS": ["Islas de Sotavento", "Antillas Menores"], "WINDWARD ISLANDS": ["Islas de Barlovento", "Antillas Menores"], "MONA PASSAGE, PUERTO RICO": ["Canal de la Mona", "Puerto Rico"], "MONA PASSAGE, DOMINICAN REPUBLIC": ["Canal de la Mona", "República Dominicana"], "OFF COAST OF CENTRAL AMERICA": ["frente a la costa de Centroamérica", "Centroamérica"], "GULF OF HONDURAS": ["golfo de Honduras", "Honduras"], "NORTH OF PANAMA": ["al norte de Panamá", "Panamá"], "SOUTH OF PANAMA": ["al sur de Panamá", "Panamá"] };
+  Object.assign(fijas, { "GULF OF CALIFORNIA": ["golfo de California", "México"], "REVILLA GIGEDO ISLANDS REGION": ["islas Revillagigedo", "México"], "GALAPAGOS ISLANDS REGION": ["islas Galápagos", "Ecuador"], "GALAPAGOS ISLANDS": ["islas Galápagos", "Ecuador"], "CALIFORNIA-BAJA CALIFORNIA BORDER REGION": ["frontera entre California y Baja California", "México"], "CALIF.-BAJA CALIF. BORDER REGION": ["frontera entre California y Baja California", "México"] });
   if (fijas[t]) return { lugar: fijas[t][0], pais: fijas[t][1] };
   let m;
+  const deUSA = (x) => (estadoUSA(x) ? EEUU : paisFlynn(x));
+  // «SOUTHERN PERU», «NEAR COAST OF CENTRAL PERU», «OFFSHORE NORTHERN CALIFORNIA»
+  if ((m = t.match(/^(OFFSHORE |OFF (?:THE )?COAST OF |NEAR (?:THE )?COAST OF )?(NORTHERN|SOUTHERN|CENTRAL|WESTERN|EASTERN) (.+?)(?: REGION)?$/)) && (estadoUSA(m[3]) || ["PERU", "ECUADOR", "COLOMBIA", "CHILE", "BOLIVIA", "BRAZIL", "MEXICO"].includes(m[3]))) {
+    const parte = m[2] === "CENTRAL" && m[1] ? "central" : PARTE[m[2]];
+    return { lugar: `${m[1] ? "frente a la costa " : ""}${parte} de ${paisFlynn(m[3])}`, pais: deUSA(m[3]) };
+  }
+  if ((m = t.match(/^(OFFSHORE |OFF (?:THE )?COAST OF |NEAR (?:THE )?COAST OF )?(?:.+, )?(.+?)(?: REGION)?$/)) && estadoUSA(m[2])) return { lugar: `${m[1] ? "frente a la costa de " : ""}${paisFlynn(m[2])}`, pais: EEUU };
   if ((m = t.match(/^(.+?) REGION, (?:LEEWARD|WINDWARD) ISL(?:ANDS|\.)$/))) return traducirRegion(`${m[1]} REGION`);
   if ((m = t.match(/^(.+?), (?:LEEWARD|WINDWARD) ISL(?:ANDS|\.)$/))) return traducirRegion(m[1]);
-  if ((m = t.match(/^OFFSHORE (.+), (.+)$/))) return { lugar: `frente a la costa de ${paisFlynn(m[1])}, ${paisFlynn(m[2])}`, pais: paisFlynn(m[2]) };
+  if ((m = t.match(/^(?:OFFSHORE|OFF (?:THE )?COAST OF|NEAR (?:THE )?COAST OF) (.+), (.+)$/))) return { lugar: `frente a la costa de ${paisFlynn(m[1])}, ${paisFlynn(m[2])}`, pais: paisFlynn(m[2]) };
   if ((m = t.match(/^(.+), (.+)$/))) return { lugar: `${paisFlynn(m[1])}, ${paisFlynn(m[2])}`, pais: paisFlynn(m[2]) };
-  if ((m = t.match(/^(.+?)-(.+?) BORDER REGION$/))) return { lugar: `frontera entre ${paisFlynn(m[1])} y ${paisFlynn(m[2])}`, pais: paisFlynn(m[1]) };
-  if ((m = t.match(/^(?:OFFSHORE|OFF COAST OF|OFF THE COAST OF|NEAR COAST OF) (.+)$/))) return { lugar: `frente a la costa de ${paisFlynn(m[1])}`, pais: paisFlynn(m[1]) };
+  if ((m = t.match(/^(.+?)-(.+?) BORDER REGION$/))) return { lugar: `frontera entre ${paisFlynn(m[1])} y ${paisFlynn(m[2])}`, pais: deUSA(m[1]) };
+  if ((m = t.match(/^(?:OFFSHORE|OFF (?:THE )?COAST OF|NEAR (?:THE )?COAST OF) (.+)$/))) return { lugar: `frente a la costa de ${paisFlynn(m[1])}`, pais: paisFlynn(m[1]) };
   if ((m = t.match(/^(NORTH|SOUTH|EAST|WEST) OF (.+)$/))) return { lugar: `al ${RUMBOS[m[1][0]]} de ${paisFlynn(m[2])}`, pais: paisFlynn(m[2]) };
   if ((m = t.match(/^(.+) REGION$/))) return { lugar: `región de ${paisFlynn(m[1])}`, pais: paisFlynn(m[1]) };
   return { lugar: paisFlynn(t), pais: paisFlynn(t) };
@@ -145,7 +168,7 @@ export function normalizar(datos) {
 }
 
 // Descarga los dos catálogos; si uno falla se usa el otro. Devuelve null si fallan ambos.
-export async function cargarSismos(ahora = Date.now(), opciones = {}) {
+export async function cargarSismos(ahora = Date.now(), opciones = {}, { dias = 30, area = AREA } = {}) {
   // El EMSC a veces responde 500 de forma pasajera: hasta 3 intentos.
   const pedir = async (u) => {
     for (let i = 0; ; i++) {
@@ -157,7 +180,7 @@ export async function cargarSismos(ahora = Date.now(), opciones = {}) {
       await new Promise((ok) => setTimeout(ok, 1500 * (i + 1)));
     }
   };
-  const [u, e] = await Promise.allSettled([pedir(urlUSGS(ahora)), pedir(urlEMSC(ahora))]);
+  const [u, e] = await Promise.allSettled([pedir(urlUSGS(ahora, dias, area)), pedir(urlEMSC(ahora, dias, area))]);
   if (u.status === "rejected" && e.status === "rejected") return null;
   return { eventos: combinar(u.value, e.value), catalogos: { USGS: u.status === "fulfilled", EMSC: e.status === "fulfilled" } };
 }

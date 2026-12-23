@@ -5,6 +5,13 @@
 .hoy h2 { margin: 0; font-size: 1.6rem; font-weight: 600; color: #b8c6e8; }
 .hoy p { margin: 0; font-size: 1.7rem; line-height: 1.55; color: #dfe6f7; }
 .hoy .hoy__si { margin: .4rem 0 .8rem; font-size: clamp(3rem, 6vw, 4rem); font-weight: 800; line-height: 1.1; color: #fff; }
+.hoy__par--tres { grid-template-columns: repeat(auto-fit, minmax(24rem, 1fr)); margin-top: 1.6rem; }
+.hoy__par--tres .hoy__si { font-size: clamp(2.4rem, 4vw, 2.8rem); } .hoy__par--tres .hoy p:last-child { font-size: 1.55rem; }
+.leyenda { display: flex; flex-wrap: wrap; gap: .4rem 2rem; margin: -1rem 0 2.4rem; font-size: 1.4rem; color: #b9c3da; }
+.chico__t { margin: 0 0 1.4rem; font-size: 2.1rem; color: #fff; }
+.semana + .semana, .chico__t + .semana + .semana { margin-top: 4.4rem; }
+.semana h3.chico__t { font-size: 2.1rem; } .chico .sismos__act { margin: -1rem 0 1.4rem; }
+.chico { min-width: 0; } .semana .chico figure { margin-bottom: 1.8rem; }
 .sismos__act { margin: 1.4rem 0 0; font-size: 1.4rem; line-height: 1.55; color: #a9b2c9; }
 .bloque { margin-top: 5.6rem; }
 .bloque > h2 { margin: 0 0 2rem; font-size: clamp(2.4rem, 4vw, 3rem); line-height: 1.2; color: #fff; }
@@ -42,9 +49,12 @@
 .sismos-pagina .region-list { margin-top: 5.6rem; }
 .sismos-pagina #sala-articles > li:nth-child(n+4) { display: none; }
 @media (min-width: 1000px) { .semana { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); align-items: start; } }
+.semana.semana--tres { grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr)); gap: 4.4rem 2.4rem; align-items: start; }
+.semana--tres .pais { font-size: 40px; stroke-width: 7px; } .semana--tres .num { font-size: 46px; stroke-width: 10px; }
+.semana--tres .sismo { padding-right: 1rem; gap: 1.2rem; }
 @media (max-width: 640px) {
   .hoy { padding: 2rem; } .bloque { margin-top: 4.4rem; }
-  .semana .pais { font-size: 32px; } .semana .pais--menor { display: none; } .semana .num { font-size: 36px; stroke-width: 8px; }
+    .semana:not(.semana--tres) .pais { font-size: 32px; } .semana .pais--menor { display: none; } .semana:not(.semana--tres) .num { font-size: 36px; stroke-width: 8px; }
   .semana svg { margin-inline: -.6rem; width: calc(100% + 1.2rem); }
   .sismo { gap: 1.2rem; padding: 1.2rem 1.2rem 1.2rem 3.8rem; } .sismo::before { left: 1.4rem; } .sismo__mag { flex-basis: 5.8rem; font-size: 2rem; }
 }

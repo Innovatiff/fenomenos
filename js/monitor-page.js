@@ -1,10 +1,10 @@
 // Actualiza en vivo los monitores que la publicación dejó ya escritos en el HTML.
 import { renderSismos, renderResumenSismos, renderAnalisisSismos, cargarSismos } from "./monitores/sismos.js";
-import { renderSismosPublico } from "./monitores/sismos-publico.js";
+import { renderSismosPublico, cargarPublico } from "./monitores/sismos-publico.js";
 import { renderCiclones, renderResumenCiclones, extraerCDATA } from "./monitores/ciclones.js";
 
 const cajas = (tipo) => [...document.querySelectorAll(`[data-monitor="${tipo}"]`)];
-const RENDER = { sismos: renderSismos, "resumen-sismos": renderResumenSismos, "analisis-sismos": renderAnalisisSismos, "sismos-publico": renderSismosPublico };
+const RENDER = { sismos: renderSismos, "resumen-sismos": renderResumenSismos, "analisis-sismos": renderAnalisisSismos };
 
 async function sismos() {
   try {
@@ -34,6 +34,14 @@ async function ciclones() {
 
 if (Object.keys(RENDER).some((t) => cajas(t).length) || document.querySelector("[data-mapa-sismos]")) { sismos(); setInterval(sismos, 5 * 60000); }
 if (cajas("ciclones").length || cajas("resumen-ciclones").length) { ciclones(); setInterval(ciclones, 30 * 60000); }
+
+async function sismosPublico() {
+  try {
+    const g = await cargarPublico();
+    if (g) for (const box of cajas("sismos-publico")) box.innerHTML = renderSismosPublico(g);
+  } catch (_) { /* se queda la última versión publicada */ }
+}
+if (cajas("sismos-publico").length) { sismosPublico(); setInterval(sismosPublico, 5 * 60000); }
 
 const mapaCiclones = document.querySelector("[data-mapa-ciclones]");
 if (mapaCiclones) import("./mapa-ciclones.js?v=8").then((m) => m.iniciarMapaCiclones(mapaCiclones)).catch(() => {});

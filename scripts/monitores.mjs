@@ -6,7 +6,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { renderResumenSismos, cargarSismos } from "../js/monitores/sismos.js";
-import { renderSismosPublico } from "../js/monitores/sismos-publico.js";
+import { renderSismosPublico, cargarPublico } from "../js/monitores/sismos-publico.js";
 import { renderResumenCiclones, renderTemporada } from "../js/monitores/ciclones.js";
 import { cargarTropico, renderSituacion, renderTextosTWO } from "../js/monitores/tropico.js";
 import { generarEstaciones } from "./estaciones.mjs";
@@ -30,9 +30,10 @@ async function inyectar(archivo, clave, html) {
 const tareas = [
   ["temporada", async () => inyectar("laboratorio-huracanes.html", "temporada", renderTemporada(JSON.parse(await readFile(path.join(ROOT, "data/temporada-2026-atlantico.json"), "utf8"))))],
   ["sismos", async () => {
-    const g = await cargarSismos(Date.now(), { signal: AbortSignal.timeout(25000), headers: { "User-Agent": "FenomenosMedia-build (fenomenosmedia.org)" } });
-    if (!g) throw new Error("USGS y EMSC sin respuesta");
-    await inyectar("laboratorio-terremotos.html", "sismos-publico", renderSismosPublico(g));
+    const opciones = { signal: AbortSignal.timeout(25000), headers: { "User-Agent": "FenomenosMedia-build (fenomenosmedia.org)" } };
+    const [g, amplio] = await Promise.all([cargarSismos(Date.now(), opciones), cargarPublico(Date.now(), opciones)]);
+    if (!g || !amplio) throw new Error("USGS y EMSC sin respuesta");
+    await inyectar("laboratorio-terremotos.html", "sismos-publico", renderSismosPublico(amplio));
     await inyectar("terremotos-caribe.html", "resumen-sismos", renderResumenSismos(g));
   }],
   ["ciclones", async () => {

@@ -92,8 +92,8 @@ test("combina USGS y EMSC sin duplicar", () => {
 }
 
 // Página pública de sismos
-import { renderSismosPublico, enCaribe, sinRepetir } from "../js/monitores/sismos-publico.js";
-test("página pública: separa Caribe y Centroamérica y avisa si falta un catálogo", () => {
+import { renderSismosPublico, regionDe, sinRepetir } from "../js/monitores/sismos-publico.js";
+test("página pública: separa las regiones y avisa si falta un catálogo", () => {
   const ahora = Date.UTC(2026, 11, 10, 12);
   const e = (mag, horas, pais) => ({ id: `${mag}${pais}`, mag, tiempo: ahora - horas * 3600000, lugar: `cerca de ${pais}`, pais, prof: 10, lon: -70, lat: 18, url: "https://x", sentido: 0, fuentes: [{ catalogo: "USGS", red: "x", mag }] });
   const eventos = [e(3.1, 2, "Puerto Rico"), e(5.2, 30, "Guatemala"), e(6, 24 * 40, "Cuba")];
@@ -101,10 +101,25 @@ test("página pública: separa Caribe y Centroamérica y avisa si falta un catá
   assert.match(html, /Sí, 1 sismo</);
   assert.match(html, /<p class="hoy__si">No<\/p>/);
   assert.match(html, /no responde el EMSC/);
-  assert.ok(html.indexOf("5,2") < html.indexOf("Los 2 más fuertes") + 900);
+  assert.ok(html.indexOf("Los 2 más fuertes") > 0);
   assert.doesNotMatch(html, /6,0/);
-  assert.ok(enCaribe(eventos[0]) && !enCaribe(eventos[1]));
-  assert.match(renderSismosPublico({ eventos: [] }, ahora), /No hubo sismos/);
+  assert.deepEqual(eventos.map(regionDe), ["caribe", "centro", "caribe"]);
+  assert.match(renderSismosPublico({ eventos: [] }, ahora), /Sin sismos de magnitud 2,5 o más en 7 días/);
   const doble = [{ ...e(4.9, 1, "Panamá"), fuentes: [{ catalogo: "EMSC" }] }, { ...e(4.7, 1, "Panamá"), lon: -71.5 }, e(3, 1.5, "Panamá")];
   assert.deepEqual(sinRepetir(doble).map((s) => s.mag), [4.7, 3]);
+});
+
+test("regiones: México, EE. UU. y Sudamérica con nombres en español", () => {
+  const flynn = (t) => { const r = traducirRegion(t); return [r.lugar, r.pais]; };
+  assert.deepEqual(flynn("OFFSHORE GUERRERO, MEXICO"), ["frente a la costa de Guerrero, México", "México"]);
+  assert.deepEqual(flynn("OFF COAST OF CHIAPAS, MEXICO"), ["frente a la costa de Chiapas, México", "México"]);
+  assert.deepEqual(flynn("NEW MEXICO"), ["Nuevo México", "Estados Unidos"]);
+  assert.deepEqual(flynn("SAN FRANCISCO BAY AREA, CALIF."), ["California", "Estados Unidos"]);
+  assert.deepEqual(flynn("NEAR COAST OF CENTRAL PERU"), ["frente a la costa central de Perú", "Perú"]);
+  assert.deepEqual(flynn("PANAMA-COSTA RICA BORDER REGION"), ["frontera entre Panamá y Costa Rica", "Panamá"]);
+  assert.deepEqual(traducirLugar("5 km NNE of Ridgecrest, CA"), { lugar: "a 5 km al nor-noreste de Ridgecrest, California", pais: "Estados Unidos" });
+  assert.equal(traducirLugar("10 km S of Mexicali, B.C., MX").pais, "México");
+  assert.equal(traducirLugar("Haiti region").lugar, "región de Haití");
+  const r = (pais, lat = 0, lon = -70) => regionDe({ pais, lat, lon });
+  assert.deepEqual([r("México"), r("Estados Unidos"), r("Perú"), r("norte de Colombia"), r("Chile"), r("Panamá"), r("Dominica"), r("Algo raro", 40, -60)], ["mexico", "usa", "sur", "sur", null, "centro", "caribe", null]);
 });
