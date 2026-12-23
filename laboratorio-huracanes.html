@@ -43,7 +43,9 @@
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
 <link rel="canonical" href="https://fenomenosmedia.org/laboratorio-huracanes" />
 <link rel="stylesheet" href="/css/monitor.css?v=mapas-1" />
-<script type="module" src="/js/monitor-page.js?v=15"></script>
+<link rel="stylesheet" href="/css/sismos-publico.css?v=2" />
+<link rel="stylesheet" href="/css/huracanes-publico.css?v=1" />
+<script type="module" src="/js/monitor-page.js?v=18"></script>
 <link rel="stylesheet" href="/css/brand.css" />
 </head>
 
@@ -261,78 +263,35 @@
 
     <div class="read-progress" id="read-progress" aria-hidden="true"></div>
 
-    <main id="contenido" class="post-page sala">
+    <main id="contenido" class="post-page sala sismos-pagina">
       <div class="post-shell">
         <header class="post__head">
-          <p class="sala__eyebrow">Laboratorio</p>
-          <h1 class="heading__primary post__title">Huracanes Caribe</h1>
-          <p class="post__excerpt">Ciclones tropicales en el Caribe y el Atlántico. La temporada va del 1 de junio al 30 de noviembre, con el pico entre agosto y octubre.</p>
+          <p class="sala__eyebrow">Huracanes Caribe</p>
+          <h1 class="heading__primary post__title">¿Hay huracanes hoy?</h1>
+          <p class="post__excerpt">Los ciclones activos y los que se pueden formar, explicados en claro.</p>
         </header>
 
-        <section class="monitor mapa" id="mapa-ciclones" aria-labelledby="mapa-ciclones-title" data-mapa-ciclones>
-          <h2 class="monitor__title" id="mapa-ciclones-title">Mapa tropical en vivo</h2>
-          <p class="monitor__intro" data-mapa-estado>Ciclones activos, conos, avisos, radios de viento, bajas e invests («L») y zonas de posible formación del Centro Nacional de Huracanes. Toca cualquier sistema para ver su ficha.</p>
-          <div class="mapa__controles mapa__controles--arriba" role="group" aria-label="Ejemplos del archivo">
-            <div class="mapa__grupo"><span>Momento</span><button type="button" data-momento="ahora" aria-pressed="true">Ahora</button><button type="button" data-momento="ep96-2026" aria-pressed="false">Ejemplo: baja EP96 (8 nov 2026)</button><button type="button" data-momento="al98-2025" aria-pressed="false">Ejemplo: invest AL98 (21 oct 2025)</button><button type="button" data-momento="melissa-2025" aria-pressed="false">Ejemplo: huracán Melissa (28 oct 2025)</button></div>
-          </div>
-          <p class="mapa__archivo" data-mapa-archivo hidden></p>
-          <div class="mapa__lienzo" role="region" aria-label="Mapa interactivo del trópico"><noscript><p>El mapa necesita JavaScript. La situación y el texto del NHC están más abajo.</p></noscript></div>
-          <div class="mapa__pie"><span class="mapa__leyenda" data-mapa-leyenda></span></div>
-          <div class="mapa__controles" role="group" aria-label="Opciones del mapa">
-            <div class="mapa__grupo"><span>Zona</span><button type="button" data-mapa="vista:atlantico" aria-pressed="true">Atlántico</button><button type="button" data-mapa="vista:caribe" aria-pressed="false">Caribe</button><button type="button" data-mapa="vista:pacifico" aria-pressed="false">Pacífico oriental</button></div>
-            <div class="mapa__grupo"><span>Capas</span><button type="button" data-capa="zonas" aria-pressed="true">Formación (TWO)</button><button type="button" data-capa="ciclones" aria-pressed="true">Ciclones y avisos</button><button type="button" data-capa="radios" aria-pressed="true">Radios de viento</button><button type="button" data-capa="temporada" aria-pressed="true">Temporada 2026</button></div>
-          </div>
-        </section>
-        <section class="monitor" id="situacion-tropical" aria-labelledby="situacion-tropical-title">
-          <h2 class="monitor__title" id="situacion-tropical-title">¿Hay huracanes activos? La situación ahora</h2>
-          <div class="monitor__body" data-tropico aria-live="polite"><!-- monitor:tropico -->
-<p class="monitor__answer"><strong>Todo tranquilo.</strong> No hay ciclones activos ni zonas de posible formación en el Atlántico ni en el Pacífico oriental para los próximos 7 días.</p>
+        <div data-monitor="huracanes-publico"><!-- monitor:huracanes-publico -->
+<div class="hoy__par"><div class="hoy"><h2>Atlántico, Caribe y golfo</h2><p class="hoy__si">No</p><p>El NHC tampoco vigila ninguna zona donde se pueda formar uno.</p></div><div class="hoy"><h2>Pacífico</h2><p class="hoy__si">No</p><p>El NHC tampoco vigila ninguna zona donde se pueda formar uno.</p></div></div>
+<p class="sismos__act">Actualizado el mié 23 dic, 5:08 p. m., hora de RD y Puerto Rico. La temporada 2027 del Atlántico empieza el 1 de junio, dentro de 160 días.</p>
 
-<!-- /monitor:tropico --></div>
-        </section>
-        <section class="monitor" id="two" aria-labelledby="two-title">
-          <h2 class="monitor__title" id="two-title">Perspectiva tropical del NHC (TWO), próximos 7 días</h2>
-          <p class="monitor__intro">El TWO es el boletín con el que el Centro Nacional de Huracanes dice dónde podría formarse un ciclón: la ✕ marca la perturbación y el área sombreada, dónde podría formarse. Sale cada 6 horas en temporada.</p>
-          <div class="monitor__body" data-two-textos><!-- monitor:two -->
-<details class="two__texto" open><summary>Atlántico, mar Caribe y golfo · 700 PM EST lunes 30 de noviembre de 2026</summary><div class="monitor__quote"><p>Para el Atlántico Norte...Mar Caribe y el Golfo de América</p><p>No se espera la formación de ciclones tropicales durante los próximos 7 días.</p><p>Esta es la última Perspectiva de Tiempo Tropical regularmente programada de la Temporada de Huracanes del Atlántico 2026. La emisión de rutina de la Perspectiva de Tiempo Tropical se reanudará el 15 de mayo de 2027. Durante la baja temporada, se emitirán Perspectivas de Tiempo Tropical cuando las condiciones lo justifiquen.</p></div></details><details class="two__texto"><summary>Pacífico oriental · 1000 PM PST lunes 30 de noviembre de 2026</summary><div class="monitor__quote"><p>Para el Pacífico Norte oriental y central al este de 180 longitud</p><p>No se espera la formación de ciclones tropicales durante los próximos 7 días.</p><p>Esta es la última Perspectiva de Tiempo Tropical regularmente programada de la Temporada de Huracanes 2026. La emisión de rutina de la Perspectiva de Tiempo Tropical se reanudará el 15 de mayo de 2027. Durante la baja temporada, se emitirán Perspectivas de Tiempo Tropical cuando las condiciones lo justifiquen.</p></div></details><p class="monitor__note">Texto oficial del NHC en español, traducido automáticamente por el propio NHC; ante cualquier duda manda la versión en inglés.</p>
-<!-- /monitor:two --></div>
-        </section>
-        <section class="monitor analisis" id="como-leer" aria-labelledby="como-leer-title">
-          <h2 class="monitor__title" id="como-leer-title">Cómo leer el mapa</h2>
-          <dl class="leer">
-            <div><dt>✕ y área sombreada</dt><dd>Perturbación vigilada y zona donde podría formarse un ciclón. Amarillo: probabilidad baja (menos de 40 %); naranja: media (40–60 %); rojo: alta (más de 60 %). La flecha indica hacia dónde se movería.</dd></div>
-            <div><dt>Invest (AL90 a AL99)</dt><dd>Número que el NHC da a una perturbación para correr modelos especiales sobre ella. No es un ciclón todavía; puede formarse o deshacerse.</dd></div>
-            <div><dt>Símbolo del ciclón</dt><dd>Posición actual; el color y la letra o número indican la fuerza (D depresión, T tormenta, 1 a 5 categoría de huracán). La línea de colores detrás es por dónde pasó.</dd></div>
-            <div><dt>Cono blanco</dt><dd>Por dónde puede pasar el centro en 5 días (acierta en dos de cada tres casos). Los vientos, la lluvia y el oleaje llegan también fuera del cono.</dd></div>
-            <div><dt>Radios de viento</dt><dd>Áreas con vientos de tormenta (63 km/h o más, amarillo), de 93 km/h o más (naranja) y de huracán (119 km/h o más, rojo) ahora mismo.</dd></div>
-            <div><dt>Costas en color</dt><dd>Avisos y vigilancias vigentes. Un aviso significa que esas condiciones se esperan; una vigilancia, que son posibles. Los emite cada país: sigue siempre a tu servicio meteorológico y a protección civil.</dd></div>
-          </dl>
-        </section>
-        <section class="monitor analisis" id="temporada-ciclones" aria-labelledby="temporada-ciclones-title">
-          <h2 class="monitor__title" id="temporada-ciclones-title">Balance de la temporada 2026</h2>
-          <div class="monitor__body"><!-- monitor:temporada -->
-<ul class="monitor__counts monitor__counts--fila"><li><strong>10</strong> tormentas con nombre</li><li><strong>1</strong> huracán</li><li><strong>1</strong> huracán mayor</li></ul>
-<p class="monitor__answer">La temporada 2026 del Atlántico fue más tranquila que el promedio (14 tormentas, 7 huracanes y 3 mayores en 1991-2020). El ciclón más fuerte fue <strong>Isaías</strong>, con vientos de 195 km/h (huracán categoría 3).</p>
-<div class="monitor__table-wrap"><table class="monitor__table"><thead><tr><th scope="col">Nombre</th><th scope="col">Fechas</th><th scope="col">Máximo</th><th scope="col">Viento</th><th scope="col">Presión mín.</th></tr></thead><tbody>
-<tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Arthur</th><td>15 jun – 18 jun</td><td>Tormenta tropical</td><td>75 km/h</td><td>999 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Bertha</th><td>17 jul – 24 jul</td><td>Tormenta tropical</td><td>95 km/h</td><td>995 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Cristóbal</th><td>10 ago – 13 ago</td><td>Tormenta tropical</td><td>75 km/h</td><td>1008 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Dolly</th><td>24 ago – 31 ago</td><td>Tormenta tropical</td><td>65 km/h</td><td>1007 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Edouard</th><td>28 ago – 3 sep</td><td>Tormenta tropical</td><td>95 km/h</td><td>998 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Fay</th><td>17 sep – 29 sep</td><td>Tormenta tropical</td><td>110 km/h</td><td>995 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Gonzalo</th><td>22 sep – 26 sep</td><td>Tormenta tropical</td><td>85 km/h</td><td>1000 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Hanna</th><td>26 sep – 30 sep</td><td>Tormenta tropical</td><td>75 km/h</td><td>1002 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#ef4444"></span>Isaías</th><td>4 oct – 11 oct</td><td>Huracán categoría 3</td><td>195 km/h</td><td>959 hPa</td></tr><tr><th scope="row"><span class="ciclon__punto" style="--c:#22c55e"></span>Josephine</th><td>18 oct – 22 oct</td><td>Tormenta tropical</td><td>100 km/h</td><td>988 hPa</td></tr>
-</tbody></table></div>
-<p class="monitor__note">Mejor trayectoria provisional del NHC, publicada en IBTrACS (NOAA). Los datos finales llegan con los informes de cada ciclón.</p>
-<!-- /monitor:temporada --></div>
-        </section>
-        <!-- Pronósticos finales (imágenes de Muse). Se muestra cuando exista el
-             flujo de publicación de imágenes; mientras tanto queda oculto. -->
-        <section class="sala-forecast" id="sala-pronosticos" aria-labelledby="sala-pronosticos-title" hidden>
-          <h2 class="region-list__title" id="sala-pronosticos-title">Pronósticos vigentes</h2>
-          <div class="sala-forecast__grid" id="sala-forecast-grid"></div>
+<!-- /monitor:huracanes-publico --></div>
+
+        <section class="bloque" aria-labelledby="h-viene"><h2 id="h-viene">Si viene uno</h2>
+          <ol class="pasos"><li><strong>Prepárate antes</strong>Agua, comida, medicinas y documentos listos antes de que haya aviso. <a href="/articulos/kit-de-emergencia-para-huracanes-guia-completa-de-preparacion/">Qué guardar en el kit</a>.</li><li><strong>Vigilancia o aviso</strong>Vigilancia: el huracán es posible en unas 48 horas. Aviso: se espera en unas 36 horas. Con un aviso, haz lo que diga protección civil.</li><li><strong>No mires solo el cono</strong>El cono marca por dónde puede pasar el centro. La lluvia, el viento y la marejada también llegan fuera de él.</li></ol>
+          <p class="nota">Es huracán desde 119 km/h de viento. Con 63 km/h o más es tormenta tropical, y también puede causar inundaciones graves.</p>
         </section>
 
-        <!-- Guía breve de la región. -->
-        <article class="post sala-guide">
-          <div class="post__body">
-            <h2 class="post__heading">Lo básico</h2><ul class="post__list"><li><strong>Tormenta tropical:</strong> vientos de 63 km/h o más. <strong>Huracán:</strong> desde 119 km/h.</li><li><strong>Cono:</strong> muestra por dónde puede pasar el centro, no el tamaño de la tormenta. Los impactos llegan fuera del cono.</li><li><strong>Vigilancia:</strong> condiciones de huracán posibles en unas 48 horas. <strong>Aviso:</strong> esperadas en unas 36 horas.</li><li>La lluvia y la marejada ciclónica suelen causar más daño que el viento.</li></ul><h2 class="post__heading">Fuentes oficiales</h2><ul class="post__list"><li><a href="https://www.nhc.noaa.gov/?lang=es" rel="noopener" target="_blank">Centro Nacional de Huracanes (NHC)</a>.</li><li>El servicio meteorológico y la protección civil de tu país.</li></ul>
-          </div>
-          <p class="sala-guide__note">Esta guía no sustituye los avisos oficiales de tu país.</p>
-        </article>
+        <!-- monitor:temporada-publico -->
+<section class="bloque" aria-labelledby="h-temporada"><h2 id="h-temporada">Así fue la temporada 2026</h2>
+<ul class="cuentas"><li><strong>10</strong>tormentas con nombre</li><li><strong>1</strong>llegó a huracán</li><li><strong>1</strong>fue huracán mayor</li></ul>
+<p class="nota" style="margin:0 0 2rem">Lo normal son 14 tormentas, 7 huracanes y 3 mayores. El más fuerte fue <strong>Isaías</strong>, huracán categoría 3, con vientos de 195 km/h.</p>
+<figure class="trop__fig"><svg class="trop trop--amplio" viewBox="417.2 296.0 1715.9 857.9" style="--u:1.716" role="img" aria-label="Recorrido de los ciclones de la temporada 2026"><image href="/img/mapa-tropico-base.svg" width="2537" height="1300"/><path class="ruta-t" d="M2041.0 980.0L2033.5 980.0L2027.9 980.0L2022.2 980.0L2014.7 980.0L2009.1 980.0L2001.5 980.0L1994.0 978.0L1986.5 976.0L1975.2 970.0L1962.1 964.0L1948.9 960.0L1935.8 954.0L1920.7 948.0L1905.7 942.0L1896.3 938.0L1885.0 934.0L1866.2 932.0L1843.7 930.0L1823.0 930.0L1804.2 930.0L1785.4 934.0L1766.6 936.0L1747.8 936.0L1727.2 936.0L1706.5 934.0L1685.8 932.0L1665.1 930.0L1644.5 930.0L1625.7 930.0L1606.9 928.0L1590.0 926.0L1571.2 924.0L1550.5 920.0L1527.9 914.0L1509.1 910.0L1488.5 904.0L1462.2 896.0L1435.9 888.0L1413.3 882.0L1390.7 880.0L1366.3 876.0L1343.8 874.0L1321.2 872.0L1300.5 868.0L1279.9 866.0L1262.9 862.0L1249.8 860.0L1234.8 856.0L1212.2 854.0L1187.8 850.0L1165.2 846.0L1144.5 842.0L1122.0 836.0L1103.2 832.0L1090.0 830.0L1076.9 826.0L1061.9 820.0L1046.8 812.0L1033.7 806.0L1022.4 800.0" stroke="#22c55e"/><path class="ruta-t" d="M464.2 730.0L462.3 722.0L460.4 714.0L456.7 706.0L454.8 700.0L456.7 692.0L460.4 686.0L464.2 680.0L469.8 674.0L477.4 670.0L484.9 666.0L494.3 664.0L501.8 662.0L507.4 660.0L511.2 658.0L515.0 654.0L520.6 650.0L520.6 648.0L524.3 646.0L533.7 640.0L543.1 632.0L545.0 628.0L548.8 622.0L556.3 618.0L567.6 612.0" stroke="#22c55e"/><path class="ruta-t" d="M1155.8 472.0L1176.5 470.0L1197.2 466.0L1219.7 462.0L1244.2 460.0L1270.5 460.0L1296.8 460.0L1325.0 460.0L1353.2 460.0L1383.2 460.0L1415.2 460.0L1445.2 460.0L1473.4 460.0L1499.7 462.0L1524.2 464.0L1544.9 464.0L1563.6 462.0L1580.6 460.0L1593.7 454.0L1606.9 446.0L1620.0 438.0L1633.2 430.0L1646.3 422.0" stroke="#22c55e"/><path class="ruta-t" d="M1253.5 650.0L1255.4 636.0L1255.4 618.0L1257.3 598.0L1259.2 576.0L1264.8 558.0L1272.3 542.0L1283.6 526.0L1294.9 512.0L1304.3 498.0L1315.6 486.0L1332.5 478.0L1351.3 474.0L1368.2 468.0L1385.1 466.0L1402.0 466.0L1417.1 468.0L1430.2 472.0L1441.5 478.0L1456.5 484.0L1469.7 490.0L1481.0 496.0L1490.4 502.0L1497.9 510.0L1505.4 516.0L1514.8 522.0L1520.4 524.0L1520.4 526.0L1518.5 526.0L1520.4 528.0L1526.1 532.0" stroke="#22c55e"/><path class="ruta-t" d="M2095.5 1040.0L2093.6 1040.0L2086.1 1040.0L2073.0 1036.0L2057.9 1030.0L2046.7 1022.0L2039.1 1014.0L2033.5 1008.0L2026.0 1000.0L2009.1 990.0L1992.1 980.0L1979.0 974.0L1969.6 970.0L1964.0 966.0L1958.3 962.0L1952.7 958.0L1947.0 952.0L1941.4 948.0L1935.8 942.0L1932.0 934.0L1930.1 926.0L1926.4 918.0L1924.5 908.0L1924.5 896.0L1924.5 886.0L1926.4 878.0L1926.4 870.0L1922.6 864.0L1918.9 856.0L1918.9 846.0L1920.7 834.0L1917.0 826.0L1913.2 820.0" stroke="#22c55e"/><path class="ruta-t" d="M779.9 688.0L778.1 686.0L778.1 684.0L778.1 682.0L776.2 680.0L772.4 678.0L770.5 676.0L770.5 672.0L770.5 666.0L770.5 660.0L768.7 654.0L764.9 650.0L759.3 646.0L751.8 644.0L746.1 644.0L744.2 642.0L746.1 642.0L749.9 646.0L751.8 650.0L751.8 650.0L751.8 646.0L749.9 638.0L746.1 632.0L744.2 632.0L742.4 632.0L740.5 630.0L738.6 626.0L734.8 628.0L733.0 630.0L731.1 630.0L731.1 630.0L731.1 628.0L729.2 624.0L723.6 618.0L717.9 614.0L712.3 612.0L706.6 612.0L701.0 612.0L697.3 612.0L691.6 610.0L686.0 608.0L680.3 604.0L672.8 602.0L661.5 606.0L648.4 612.0L637.1 618.0L625.8 622.0L618.3 618.0L608.9 610.0L597.6 606.0L584.5 604.0L573.2 602.0L560.1 600.0" stroke="#22c55e"/><path class="ruta-t" d="M708.5 608.0L710.4 610.0L708.5 612.0L704.8 616.0L701.0 620.0L701.0 622.0L704.8 624.0L708.5 624.0L710.4 624.0L704.8 628.0L697.3 634.0L689.7 638.0L682.2 640.0L676.6 642.0L670.9 642.0L669.1 644.0L667.2 646.0L665.3 648.0L661.5 650.0L655.9 654.0L652.1 654.0L650.3 648.0L646.5 644.0L642.7 640.0L639.0 638.0L633.4 636.0L627.7 632.0L620.2 628.0L612.7 622.0L607.0 618.0L601.4 614.0L595.8 610.0L590.1 606.0L584.5 602.0L578.9 596.0L571.3 592.0L565.7 588.0L561.9 582.0L561.9 576.0L561.9 574.0L561.9 572.0L560.1 566.0L554.4 560.0L546.9 556.0L539.4 552.0" stroke="#22c55e"/><path class="ruta-t" d="M1007.4 580.0L1011.1 572.0L1014.9 564.0L1016.7 558.0L1016.7 552.0L1016.7 548.0L1018.6 542.0L1020.5 534.0L1022.4 524.0L1018.6 508.0L1016.7 494.0L1020.5 492.0L1024.3 494.0L1026.1 492.0L1029.9 488.0L1037.4 480.0L1044.9 474.0L1046.8 470.0L1044.9 468.0L1044.9 466.0L1044.9 464.0L1044.9 462.0L1043.1 462.0L1041.2 460.0L1041.2 458.0L1041.2 454.0L1043.1 450.0L1046.8 442.0L1054.3 434.0L1061.9 428.0L1071.2 422.0L1082.5 416.0L1093.8 410.0" stroke="#22c55e"/><path class="ruta-t" d="M1710.2 558.0L1708.4 554.0L1706.5 552.0L1706.5 550.0L1706.5 548.0L1706.5 546.0L1706.5 544.0L1706.5 542.0L1708.4 542.0L1710.2 542.0L1710.2 544.0L1710.2 546.0L1712.1 548.0L1715.9 548.0L1717.8 548.0L1717.8 550.0L1717.8 550.0L1717.8 548.0L1719.6 546.0L1721.5 542.0L1723.4 538.0L1725.3 534.0L1725.3 530.0L1725.3 524.0L1727.2 520.0L1729.0 516.0L1732.8 514.0L1740.3 514.0L1745.9 516.0L1747.8 518.0L1747.8 520.0L1749.7 524.0L1749.7 530.0L1749.7 532.0L1745.9 534.0L1740.3 540.0L1734.7 548.0L1729.0 554.0L1721.5 558.0L1714.0 566.0L1708.4 572.0L1702.7 576.0L1695.2 580.0L1687.7 582.0L1678.3 584.0L1667.0 586.0L1657.6 586.0L1648.2 588.0L1638.8 590.0L1629.4 594.0L1620.0 598.0L1612.5 602.0L1605.0 604.0L1599.4 604.0L1593.7 604.0L1588.1 604.0L1582.4 604.0L1576.8 604.0L1571.2 602.0L1567.4 602.0L1561.8 602.0L1556.1 602.0L1552.4 602.0L1554.3 600.0L1554.3 598.0L1550.5 600.0L1544.9 604.0L1541.1 602.0L1539.2 600.0L1535.5 600.0L1531.7 602.0L1527.9 604.0L1526.1 606.0L1524.2 604.0L1524.2 602.0L1524.2 602.0L1524.2 604.0L1524.2 606.0L1524.2 608.0L1524.2 610.0L1524.2 610.0L1524.2 614.0L1524.2 618.0L1526.1 622.0L1527.9 626.0L1527.9 630.0L1526.1 636.0L1522.3 644.0L1516.7 652.0L1511.0 658.0L1505.4 662.0L1499.7 668.0L1494.1 674.0L1486.6 684.0L1479.1 694.0L1473.4 702.0L1467.8 710.0L1460.3 716.0L1452.8 722.0" stroke="#22c55e"/><path class="ruta-t" d="M535.6 760.0L535.6 760.0L535.6 760.0L535.6 760.0L535.6 760.0L535.6 760.0L535.6 760.0L537.5 758.0L539.4 756.0L541.3 754.0L543.1 754.0L545.0 754.0L545.0 756.0L545.0 758.0L545.0 760.0L546.9 760.0L550.7 762.0L552.5 762.0L558.2 764.0L563.8 764.0L571.3 764.0L578.9 762.0L584.5 758.0L590.1 754.0L595.8 750.0L605.2 748.0L614.6 746.0L622.1 742.0L627.7 738.0L637.1 736.0L646.5 732.0L654.0 728.0L661.5 720.0L670.9 714.0L678.5 704.0L684.1 694.0L687.9 684.0L695.4 672.0L702.9 660.0L708.5 646.0L712.3 630.0L717.9 612.0L721.7 596.0L723.6 582.0L723.6 572.0L721.7 562.0L719.8 554.0L716.0 548.0L712.3 538.0L712.3 524.0L714.2 512.0L712.3 510.0L716.0 504.0L731.1 484.0L755.5 454.0" stroke="#ef4444"/><text class="nombre nombre--t" x="548.8" y="598.0">Arthur</text><text class="nombre nombre--t" x="729.2" y="685.8">Bertha</text><text class="nombre nombre--t" x="1524.2" y="440.0">Cristóbal</text><text class="nombre nombre--t" x="1644.5" y="906.0">Dolly</text><text class="nombre nombre--t" x="554.4" y="536.0">Edouard</text><text class="nombre nombre--t" x="1745.9" y="492.0">Fay</text><text class="nombre nombre--t" x="1924.5" y="884.0">Gonzalo</text><text class="nombre nombre--t" x="1385.1" y="527.8">Hanna</text><text class="nombre nombre--t" x="684.1" y="755.8">Isaías</text><text class="nombre nombre--t" x="1041.2" y="434.0">Josephine</text></svg><figcaption><span style="--c:#22c55e">Tormenta tropical</span><span style="--c:#ef4444">Huracán categoría 3</span><span class="sin">El color es la fuerza máxima de cada uno</span></figcaption></figure></section>
+<!-- /monitor:temporada-publico -->
+
+        <section class="bloque" aria-labelledby="h-fuentes"><h2 id="h-fuentes">De dónde salen los datos</h2>
+          <p class="nota" style="margin-top:0">Del <a href="https://www.nhc.noaa.gov/?lang=es" rel="noopener" target="_blank">Centro Nacional de Huracanes de Estados Unidos (NHC)</a>. Los avisos de cada país los da su servicio meteorológico: síguelo siempre, junto con protección civil. Esta página no los sustituye.</p>
+        </section>
 
         <section class="region-list" aria-labelledby="sala-articles-title">
           <h2 class="region-list__title" id="sala-articles-title">Últimos artículos de Huracanes Caribe</h2>

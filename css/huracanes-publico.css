@@ -1,0 +1,41 @@
+/* Página pública de huracanes (laboratorio-huracanes.html); usa también sismos-publico.css */
+.hoy a { color: #b8caff; text-decoration: underline; }
+.trop__fig { margin: 0; min-width: 0; }
+.trop { display: block; width: 100%; height: auto; border-radius: 1.6rem; background: #0d2a47; }
+.trop > text { font-family: system-ui, sans-serif; paint-order: stroke; stroke: #0d2a47; stroke-width: calc(var(--u) * 5px); stroke-linejoin: round; }
+.trop .pais { fill: #c9d6ee; font-size: calc(var(--u) * 20px); font-weight: 600; text-anchor: middle; }
+.trop--amplio .pais--menor { display: none; }
+.trop .zona { fill: var(--c); fill-opacity: .38; stroke: var(--c); stroke-width: calc(var(--u) * 4px); stroke-linejoin: round; }
+.trop .cono { fill: #fff; fill-opacity: .2; stroke: #fff; stroke-width: calc(var(--u) * 2.5px); }
+.trop .costa { fill: none; stroke-width: calc(var(--u) * 8px); stroke-linecap: round; stroke-linejoin: round; }
+.trop .ruta { fill: none; stroke: #0b1430; stroke-width: calc(var(--u) * 4px); stroke-dasharray: calc(var(--u) * 10px) calc(var(--u) * 7px); }
+.trop .ruta-t { fill: none; stroke-width: calc(var(--u) * 5px); stroke-linecap: round; stroke-linejoin: round; }
+.trop .paso { stroke: #0b1430; stroke-width: calc(var(--u) * 2.5px); }
+.trop .dia { fill: #fff; font-size: calc(var(--u) * 21px); font-weight: 700; }
+.trop .nombre { fill: #fff; font-size: calc(var(--u) * 30px); font-weight: 800; text-anchor: middle; }
+.trop .nombre--t { font-size: calc(var(--u) * 21px); text-anchor: middle; }
+.trop__fig figcaption { display: flex; flex-wrap: wrap; gap: .5rem 2rem; margin-top: 1rem; font-size: 1.4rem; color: #b9c3da; }
+.trop__fig figcaption span:not(.sin)::before { content: ""; display: inline-block; width: 1.1rem; height: 1.1rem; margin-right: .7rem; border-radius: 50%; background: var(--c); vertical-align: -1px; }
+.actividad { display: grid; gap: 2.4rem; }
+.ciclones { display: grid; gap: 1.4rem; align-content: start; }
+.ciclon { padding: 2rem; border-radius: 1.6rem; background: #0f1a3a; border: 1px solid #2c3b5d; border-top: 4px solid var(--c); }
+.ciclon header { display: flex; align-items: center; gap: 1.4rem; }
+.ciclon header svg { flex: none; }
+.ciclon header span { font-size: 1.5rem; color: #b8c6e8; }
+.ciclon h3 { margin: 0; font-size: 2.6rem; line-height: 1.15; color: #fff; }
+.ciclon dl { display: grid; gap: 1rem; margin: 1.6rem 0 0; }
+.ciclon dl div { display: grid; grid-template-columns: 10.5rem 1fr; gap: 1rem; font-size: 1.6rem; line-height: 1.5; }
+.ciclon dt { color: #a9b2c9; } .ciclon dd { margin: 0; color: #fff; }
+.ciclon p { margin: 1.4rem 0 0; font-size: 1.4rem; line-height: 1.55; color: #a9b2c9; }
+.ciclon p a, .pasos a { color: #b8caff; text-decoration: underline; }
+.cuentas { list-style: none; margin: 0 0 1.6rem; padding: 0; display: flex; flex-wrap: wrap; gap: 1rem 4rem; }
+.cuentas li { font-size: 1.6rem; color: #c6cfe4; }
+.cuentas strong { display: block; font-size: 4rem; line-height: 1.1; color: #fff; }
+.nota strong { color: #fff; }
+@media (min-width: 1000px) { .actividad { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); align-items: start; } }
+@media (max-width: 640px) {
+  .trop__fig .trop { margin-inline: -.6rem; width: calc(100% + 1.2rem); }
+  .trop .pais { font-size: calc(var(--u) * 34px); } .trop .pais--menor { display: none; }
+  .trop .dia { font-size: calc(var(--u) * 35px); } .trop .nombre { font-size: calc(var(--u) * 46px); } .trop .nombre--t { font-size: calc(var(--u) * 34px); }
+  .cuentas { gap: 1rem 2.4rem; } .cuentas li { flex: 1 1 8rem; font-size: 1.45rem; }
+}

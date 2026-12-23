@@ -43,5 +43,15 @@ async function sismosPublico() {
 }
 if (cajas("sismos-publico").length) { sismosPublico(); setInterval(sismosPublico, 5 * 60000); }
 
+// Página pública de huracanes: si el NHC no responde lo dice, en vez de dejar un «No» viejo.
+async function huracanes() {
+  try {
+    const [{ cargarTropico }, { renderHuracanesPublico }] = await Promise.all([import("./monitores/tropico.js"), import("./monitores/huracanes-publico.js")]);
+    const s = await cargarTropico();
+    for (const box of cajas("huracanes-publico")) box.innerHTML = renderHuracanesPublico(s);
+  } catch (_) { /* se queda la última versión publicada, con su hora */ }
+}
+if (cajas("huracanes-publico").length) { huracanes(); setInterval(huracanes, 15 * 60000); }
+
 const mapaCiclones = document.querySelector("[data-mapa-ciclones]");
 if (mapaCiclones) import("./mapa-ciclones.js?v=8").then((m) => m.iniciarMapaCiclones(mapaCiclones)).catch(() => {});

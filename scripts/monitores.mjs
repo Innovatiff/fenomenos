@@ -7,8 +7,9 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { renderResumenSismos, cargarSismos } from "../js/monitores/sismos.js";
 import { renderSismosPublico, cargarPublico } from "../js/monitores/sismos-publico.js";
-import { renderResumenCiclones, renderTemporada } from "../js/monitores/ciclones.js";
-import { cargarTropico, renderSituacion, renderTextosTWO } from "../js/monitores/tropico.js";
+import { renderResumenCiclones } from "../js/monitores/ciclones.js";
+import { cargarTropico } from "../js/monitores/tropico.js";
+import { renderHuracanesPublico, renderTemporadaPublico } from "../js/monitores/huracanes-publico.js";
 import { generarEstaciones } from "./estaciones.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -28,7 +29,7 @@ async function inyectar(archivo, clave, html) {
 }
 
 const tareas = [
-  ["temporada", async () => inyectar("laboratorio-huracanes.html", "temporada", renderTemporada(JSON.parse(await readFile(path.join(ROOT, "data/temporada-2026-atlantico.json"), "utf8"))))],
+  ["temporada", async () => inyectar("laboratorio-huracanes.html", "temporada-publico", renderTemporadaPublico(JSON.parse(await readFile(path.join(ROOT, "data/temporada-2026-atlantico.json"), "utf8"))))],
   ["sismos", async () => {
     const opciones = { signal: AbortSignal.timeout(25000), headers: { "User-Agent": "FenomenosMedia-build (fenomenosmedia.org)" } };
     const [g, amplio] = await Promise.all([cargarSismos(Date.now(), opciones), cargarPublico(Date.now(), opciones)]);
@@ -41,9 +42,8 @@ const tareas = [
     const directo = (u, o) => fetch(u.replace("/datos-nhc/atcf/", "https://ftp.nhc.noaa.gov/atcf/").replace(/^\/datos-nhc\//, "https://www.nhc.noaa.gov/"),
       { signal: AbortSignal.timeout(25000), headers: { "User-Agent": "FenomenosMedia-build (fenomenosmedia.org)" }, ...o });
     const s = await cargarTropico(directo);
-    if (s.incompleto) throw new Error("el servidor de mapas del NHC no respondió");
-    await inyectar("laboratorio-huracanes.html", "tropico", renderSituacion(s));
-    await inyectar("laboratorio-huracanes.html", "two", renderTextosTWO(s.textos));
+    if (s.incompleto || s.sinLista) throw new Error("el NHC no respondió");
+    await inyectar("laboratorio-huracanes.html", "huracanes-publico", renderHuracanesPublico(s));
     const storms = await get("https://www.nhc.noaa.gov/CurrentStorms.json");
     await inyectar("huracanes-caribe.html", "resumen-ciclones", renderResumenCiclones({ storms }));
   }],

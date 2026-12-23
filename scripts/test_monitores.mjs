@@ -123,3 +123,27 @@ test("regiones: México, EE. UU. y Sudamérica con nombres en español", () => {
   const r = (pais, lat = 0, lon = -70) => regionDe({ pais, lat, lon });
   assert.deepEqual([r("México"), r("Estados Unidos"), r("Perú"), r("norte de Colombia"), r("Chile"), r("Panamá"), r("Dominica"), r("Algo raro", 40, -60)], ["mexico", "usa", "sur", "sur", null, "centro", "caribe", null]);
 });
+
+// Página pública de huracanes
+import { renderHuracanesPublico, renderTemporadaPublico } from "../js/monitores/huracanes-publico.js";
+import { readFileSync } from "node:fs";
+test("página pública de huracanes: calma, huracán, formación y NHC sin respuesta", () => {
+  const { ejemplos } = JSON.parse(readFileSync(new URL("../data/tropico-ejemplos.json", import.meta.url)));
+  const ej = (c) => ejemplos.find((e) => e.clave === c), dic = Date.UTC(2026, 11, 23, 12), oct = Date.UTC(2025, 9, 28, 12);
+  const calma = renderHuracanesPublico({ ciclones: [], zonas: [] }, dic);
+  assert.equal(calma.match(/hoy__si">No</g).length, 2);
+  assert.match(calma, /temporada 2027 del Atlántico empieza el 1 de junio/);
+  assert.doesNotMatch(calma, /<svg/);
+  const mel = renderHuracanesPublico(ej("melissa-2025"), oct);
+  assert.match(mel, /Sí, huracán Melissa/);
+  assert.match(mel, /aviso de huracán/);
+  assert.match(mel, /mié 29/);
+  assert.match(renderHuracanesPublico(ej("al98-2025"), oct), /probabilidad alta \(90 %\)/);
+  const sin = renderHuracanesPublico({ ciclones: [], zonas: [], sinLista: true, incompleto: true }, oct);
+  assert.doesNotMatch(sin, /hoy__si">No</);
+  assert.match(sin, /Sin datos ahora/);
+  for (const h of [calma, mel, sin]) assert.doesNotMatch(h, /NaN|undefined|Infinity/);
+  const t = JSON.parse(readFileSync(new URL("../data/temporada-2026-atlantico.json", import.meta.url)));
+  assert.match(renderTemporadaPublico(t, dic), /Isaías/);
+  assert.equal(renderTemporadaPublico(t, Date.UTC(2027, 5, 2)), "");
+});

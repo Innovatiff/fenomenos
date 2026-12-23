@@ -157,19 +157,19 @@ async function investsVivo(f) {
 
 export async function cargarTropico(f = fetch) {
   const [storms, areas, puntos, lineas, at, ep] = await Promise.all([
-    f("/datos-nhc/CurrentStorms.json").then((r) => (r.ok ? r.json() : { activeStorms: [] })).catch(() => ({ activeStorms: [] })),
+    f("/datos-nhc/CurrentStorms.json").then((r) => (r.ok ? r.json() : null)).catch(() => null),
     consulta(3, f).catch(() => null), consulta(2, f).catch(() => []), consulta(398, f).catch(() => []),
     f("/datos-nhc/xml/TWOSAT.xml").then((r) => (r.ok ? r.text() : "")).catch(() => ""),
     f("/datos-nhc/xml/TWOSEP.xml").then((r) => (r.ok ? r.text() : "")).catch(() => ""),
   ]);
-  const activos = (storms.activeStorms || []).filter((s) => /^(al|ep|cp)/.test(s.id) && s.binNumber);
+  const activos = (storms?.activeStorms || []).filter((s) => /^(al|ep|cp)/.test(s.id) && s.binNumber);
   const textos = { AL: textoPerspectiva(cdata(at)), EP: textoPerspectiva(cdata(ep)) };
   const atcf = await investsVivo(f).catch(() => []);
   const nombrados = investsEnTexto(textos);
   const invests = [...atcf.map((i) => ({ ...i, zona: nombrados.find((n) => n.id === i.id)?.zona })), ...nombrados.filter((n) => !atcf.some((i) => i.id === n.id))];
   const ciclones = (await Promise.all(activos.map((s) => cicloneVivo(s, f).catch(() => null)))).filter(Boolean);
   // Si el servidor de mapas del NHC no respondió, se avisa en vez de decir «todo tranquilo».
-  return { vivo: true, fecha: new Date().toISOString(), incompleto: areas === null, zonas: zonasDesdeCapas(areas || [], puntos, lineas), ciclones, invests, textos };
+  return { vivo: true, fecha: new Date().toISOString(), incompleto: areas === null, sinLista: storms === null, zonas: zonasDesdeCapas(areas || [], puntos, lineas), ciclones, invests, textos };
 }
 
 // ---- Textos para la página ----
