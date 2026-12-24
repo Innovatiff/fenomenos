@@ -41,8 +41,8 @@ const METODO = { lluvia: "perspectiva-lluvias-significativas.html", viento: "per
   calor: "perspectiva-calor-significativo.html", frio: "perspectiva-frio-significativo.html", tormentas: "perspectiva-tormentas-significativas.html" };
 const QUE = {
   lluvia: [
-    "Ningún escenario del superensamble deja 25 mm o más en 24 horas en una parte apreciable del territorio.",
-    "Algún escenario deja 25 mm o más, pero es poco probable o poco intenso.",
+    "La probabilidad de 25 mm o más en 24 horas no llega al 5 % en una parte apreciable del territorio.",
+    "Hay al menos un 5 % de probabilidad de 25 mm o más, pero es poco probable o poco intenso.",
     "Lluvia significativa posible en puntos concretos.",
     "Lluvia significativa probable en varias zonas o intensa en algunas.",
     "Lluvias fuertes probables y extendidas.",
