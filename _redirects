@@ -17,6 +17,9 @@
 /datos-lab/viento/* https://150.230.24.24/severe-weather/viento/:splat 200
 /datos-lab/calor/* https://150.230.24.24/severe-weather/calor/:splat 200
 /datos-lab/frio/* https://150.230.24.24/severe-weather/frio/:splat 200
+# Reportes de tiempo severo: datos y envío de la gente (el servidor los deja en revisión).
+/enviar-reporte https://150.230.24.24/severe-weather/reportes/enviar 200
+/datos-lab/reportes/* https://150.230.24.24/severe-weather/reportes/:splat 200
 /datos-lab/tormentas/* https://150.230.24.24/severe-weather/tormentas/:splat 200
 /datos-lab/nieve/* https://150.230.24.24/severe-weather/nieve/:splat 200
 /datos-lab/hielo/* https://150.230.24.24/severe-weather/hielo/:splat 200

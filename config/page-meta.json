@@ -89,5 +89,13 @@
   "fenomenos-sudamerica.html": {
     "title": "Pronóstico del tiempo en Venezuela, Colombia, Ecuador y Perú | Fenómenos Sudamérica",
     "description": "Riesgo por estado, departamento y municipio para los próximos días en Venezuela, Colombia, Ecuador y Perú: lluvias, tormentas, viento, calor y frío del Laboratorio meteorológico de Fenómenos Media."
+  },
+  "reportes-tiempo-severo.html": {
+    "title": "Reportes de granizo, vientos fuertes y tornados | Fenómenos Media",
+    "description": "Mapa de reportes de granizo, vientos fuertes y tornados en el Caribe, México, Centroamérica, Sudamérica y Estados Unidos. Consulta los casos o envía el tuyo."
+  },
+  "reportar.html": {
+    "title": "Enviar un reporte de granizo, viento o tornado | Fenómenos Media",
+    "description": "¿Viste granizo, viento fuerte o un tornado? Envía tu reporte con el lugar, la fecha y la fuente. Lo revisamos antes de publicarlo."
   }
 }

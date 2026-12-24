@@ -451,3 +451,14 @@ a.nivel:hover,a.nivel:focus-visible{transform:scale(1.12);box-shadow:0 0 0 2px v
 .banner__pie span{letter-spacing:.1em;text-transform:uppercase;font-size:1rem}
 .banner__pie a{color:var(--text-3);text-decoration:underline;text-underline-offset:.2em}
 .banner__pie a:hover{color:var(--text)}
+/* Invitación a reportar: franja ancha encima de las herramientas */
+.herr-grid li:has(.herr-card--reportes){grid-column:1/-1}
+.herr-card--reportes{flex-direction:row;align-items:center;border-color:#ffd21f88}
+.herr-card--reportes .herr-card__thumb{flex:0 0 16rem;background:linear-gradient(135deg,#13254a,#070d1d)}
+.herr-card--reportes .herr-card__body strong{font-size:1.9rem}
+.herr-card--reportes .herr-card__body span{font-size:1.45rem}
+@media (max-width:520px){.herr-card--reportes .herr-card__thumb{flex-basis:11rem;height:8.4rem}.herr-card--reportes .herr-card__body strong{font-size:1.65rem}}
+.herr-card--reportes .herr-card__zonas{display:flex;flex-wrap:wrap;gap:.5rem;margin:.3rem 0}
+.herr-card--reportes .herr-card__zonas i{font-style:normal;font-size:1.25rem;line-height:1;padding:.55rem .9rem;border:.1rem solid var(--line-2);border-radius:99rem;color:var(--text)}
+.herr-card--reportes .herr-card__ir{color:#ffd21f;font-weight:600}
+@media (max-width:520px){.herr-card--reportes{align-items:stretch}.herr-card--reportes .herr-card__thumb{flex-basis:8rem;height:auto}.herr-card--reportes .herr-card__zonas i{font-size:1.15rem;padding:.45rem .7rem}}
