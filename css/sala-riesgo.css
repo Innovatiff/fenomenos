@@ -22,6 +22,7 @@
 .riesgo__svg { display: block; width: 100%; height: auto; }
 .riesgo__mar { fill: #123a5c; }
 .riesgo__svg .riesgo__agua { fill: #123a5c; stroke: none; pointer-events: none; }
+.riesgo__svg:not(.con-contornos) .es-sobre-contornos { display: none; }
 .riesgo__contexto path { fill: #c9c2b4; stroke: #123a5c; stroke-width: .6; }
 .riesgo__divisiones path { stroke: #ffffff; stroke-width: .7; stroke-linejoin: round; cursor: pointer; transition: opacity .15s, filter .15s; }
 .riesgo__divisiones path:hover { filter: brightness(1.08); stroke: #10243a; stroke-width: 1.4; }
@@ -256,7 +257,7 @@
 .riesgo__fina-borde.es-seleccionada { stroke: #10243a; stroke-width: 2.4; }
 .riesgo__svg.es-detalle .riesgo__fina, .riesgo__svg.es-detalle .riesgo__fina-bordes { display: none; }
 .riesgo__divisiones path.tiene-fina { fill-opacity: 0; stroke-opacity: 0; }
-.riesgo__svg.es-cerca .riesgo__divisiones path.tiene-fina { fill-opacity: 1; stroke-opacity: 1; }
+.riesgo__svg.es-cerca:not(.es-detalle) .riesgo__divisiones path.tiene-fina { fill-opacity: 1; stroke-opacity: 1; }
 /* Debajo de las zonas de Puerto Rico la isla va neutra: su color asomaba por la costa como una sombra (12 dic 2026). */
 .riesgo__svg.es-cerca .riesgo__divisiones path.tiene-fina[data-id="PRI-5260"] { fill: #f5f0e6 !important; }
 .riesgo__subdiv path[data-zona] { cursor: pointer; }
@@ -273,10 +274,11 @@
 svg.con-contornos .riesgo__fina path.es-atenuada, svg.con-contornos .riesgo__zoom-contexto path[data-id] { opacity: 1 !important; }
 /* Con contornos, los colores de municipios y divisiones se atenúan para que manden las zonas del cálculo. */
 /* Se aclaran hacia el crema (relleno semitransparente sobre un fondo crema), sin agrisar: el amarillo no vira a verde. */
-svg.con-contornos .riesgo__divisiones path.tiene-fina { fill: #f5f0e6 !important; fill-opacity: 1 !important; opacity: 1 !important; }
-/* municipios con contornos: el JS mezcla su color con el crema (sin transparencia, que se veía gris sobre el agua) */
-svg.con-contornos .riesgo__subdiv path { fill-opacity: .45; }
-svg.con-contornos .riesgo__divisiones path:not(.tiene-fina), svg.con-contornos .riesgo__zoom-contexto path[data-id] { fill-opacity: .55; }
+/* La silueta simple de la división no se ve: su costa no coincide con la de los municipios y asomaba en la orilla. */
+svg.con-contornos .riesgo__divisiones path.tiene-fina { fill: #f5f0e6 !important; }   /* mientras carga el zoom detallado */
+svg.con-contornos:not(.es-cerca) .riesgo__divisiones path.tiene-fina,
+svg.con-contornos.es-detalle .riesgo__divisiones path { fill-opacity: 0 !important; stroke-opacity: 0 !important; }
+/* municipios, divisiones e islas con contornos: el JS mezcla su color con el crema (sin transparencia, que se veía gris sobre el agua) */
 /* «Solo contornos»: municipios, divisiones y vecinos en crema neutro; el color lo ponen solo los contornos. */
 svg.con-contornos.solo-contornos .riesgo__fina path, svg.con-contornos.solo-contornos .riesgo__subdiv path,
 svg.con-contornos.solo-contornos .riesgo__divisiones path:not(.tiene-fina),
@@ -366,4 +368,25 @@ svg.con-contornos.solo-contornos .riesgo__subdiv path { stroke: rgba(16, 36, 58,
   .riesgo__flechas:not([hidden]) { position: static; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 7px 6px; }
   .riesgo__flechas .riesgo__flecha { position: static; transform: none; min-height: 30px; gap: 4px; padding: 3px 10px 3px 8px; font-size: 12px; font-weight: 600; box-shadow: none; }
   .riesgo__flecha-icono { font-size: 15px; }
+}
+/* Teléfonos (24 dic 2026): las líneas no encogen con el mapa, que es casi 4 veces más pequeño, y tapaban los colores.
+   Mapa completo: sin líneas de municipio (vuelven al acercar) y provincias y países más finos; con zoom, algo más finas. */
+@media (max-width: 560px) {
+  .riesgo__fina-lineas { stroke-width: .25; }
+  .riesgo__svg:not(.es-cerca):not(.es-a-mano) .riesgo__fina-lineas { display: none; }
+  .riesgo__fina-halo { stroke-width: .8; stroke: rgba(255, 255, 255, .6); }
+  .riesgo__fina-borde { stroke-width: .4; }
+  .riesgo__fina-pais-halo { stroke-width: 2; }
+  .riesgo__fina-pais { stroke-width: 1; }
+  .riesgo__frontera-halo { stroke-width: 1.2; }
+  .riesgo__frontera { stroke-width: .6; }
+  .riesgo__divisiones path { stroke-width: .35; }
+  .riesgo__divisiones path.es-seleccionada, .riesgo__fina-borde.es-seleccionada { stroke-width: 1.4; }
+  .riesgo__subdiv path { stroke-width: .35; }
+  .riesgo__subdiv path[data-id], .riesgo__zoom-contexto path { stroke-width: .5; }
+  .riesgo__subdiv path.es-seleccionada, .riesgo__subdiv path[data-zona].es-seleccionada { stroke-width: 1.6; }
+  .riesgo__zoom-borde { stroke-width: 1.6; }
+  .riesgo__svg.es-cerca .riesgo__fina-borde { stroke-width: .6; }
+  .riesgo__contorno, .riesgo__contorno.es-linea { stroke-width: 1; }
+  .riesgo__contorno.es-unido { stroke-width: 2; }   /* se ve la mitad de fuera */
 }

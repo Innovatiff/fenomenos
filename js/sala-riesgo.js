@@ -291,17 +291,33 @@ function montar(root, { geo, datos, aviso }) {
   const capaContornos = document.createElementNS(SVG, "g"); capaContornos.setAttribute("class", "riesgo__contornos");
   capaContornos.setAttribute("aria-hidden", "true");
   // Como en el mapa del Laboratorio: las zonas siguen por el mar y aquí se cortan en la costa, sin línea a lo largo de ella.
-  const recorteTierra = document.createElementNS(SVG, "clipPath"), tierraD = document.createElementNS(SVG, "path");
+  // La costa del recorte es la misma que se ve debajo (municipios o zoom detallado): con la costa simple de las divisiones
+  // quedaban manchas claras sin contorno en la orilla (24 dic 2026).
+  const recorteTierra = document.createElementNS(SVG, "clipPath");
   recorteTierra.id = `riesgo-tierra-${Math.random().toString(36).slice(2, 8)}`;
-  tierraD.setAttribute("d", geo.divisiones.map(d => d.d).join("")); recorteTierra.append(tierraD);
   capaContornos.setAttribute("clip-path", `url(#${recorteTierra.id})`);
   svg.append(recorteTierra, capaContornos);
-  let conContornos = false;
+  let conContornos = false, costaDe = null;
+  function recortarACosta() {
+    const grupo = svg.classList.contains("es-detalle") ? capaZoom.dataset.grupo : "", clave = `${grupo}|${fina ? 1 : 0}|${svg.classList.contains("vecinos-finos")}`;
+    if (clave === costaDe) return;
+    costaDe = clave;
+    const estados = new Map((fina?.estados || []).map(e => [e.id, e.d])), g = grupo ? listos.geo.get(grupo) : null;
+    let ds;
+    if (g) {
+      const finos = svg.classList.contains("vecinos-finos"), vecinos = [...zoomCtx.children].filter(p => p.dataset.id);
+      ds = [...(g.contorno ? [g.contorno] : g.subdivisiones.map(x => x.d)),
+        ...vecinos.map(p => (finos && estados.get(p.dataset.id)) || p.getAttribute("d"))];
+    } else ds = geo.divisiones.map(dv => estados.get(dv.id) || dv.d);
+    // Un solo trazo: con una pieza por estado el navegador tarda el triple en pintarlo.
+    const p = document.createElementNS(SVG, "path"); p.setAttribute("d", ds.join("")); recorteTierra.replaceChildren(p);
+  }
   const hayContornos = Object.keys(datos?.contornos || {}).length > 0;
   function pintarContornos() {
     capaContornos.replaceChildren();
     svg.classList.toggle("con-contornos", conContornos);
     if (!conContornos || !datos) return;
+    recortarACosta();
     if (peligroSel === "todos") return contornosUnidos();
     const ids = [peligroSel];
     for (const pid of ids) {
@@ -343,7 +359,8 @@ function montar(root, { geo, datos, aviso }) {
     ks.forEach(k => rellenos.append(...zonas(k, COLOR[k])));
     capaContornos.append(rellenos);
     const defs = nuevo("defs"); capaContornos.append(defs);
-    const vb = svg.viewBox.baseVal, caja = { x: vb.x - vb.width, y: vb.y - vb.height, width: vb.width * 3, height: vb.height * 3 };
+    // Marco fijo de todo el mapa: con el de la vista del momento, al saltar de un zoom a otro las líneas quedaban tapadas.
+    const caja = { x: -geo.ancho, y: -geo.alto, width: geo.ancho * 3, height: geo.alto * 3 };
     ks.forEach(k => {
       const id = `contorno-mascara-${k}-${Math.random().toString(36).slice(2, 8)}`;
       const m = nuevo("mask", { id, maskUnits: "userSpaceOnUse", ...caja });
@@ -401,6 +418,9 @@ function montar(root, { geo, datos, aviso }) {
   // Tronadas (solo con el peligro Tormentas elegido): división sin nivel pero con tronadas.
   const tronDiv = (id, d = diaSel) => peligroSel === "tormentas" && !!peligrosDe(crudo(id, d)).tormentas?.tronadas;
   const tinte = (n, tron) => (n ? COLOR[n] : tron ? TRONADAS : COLOR[0]);
+  // Con contornos el color de debajo se aclara mezclándolo con el crema: con transparencia, las islas salían grises.
+  const tinteFondo = (n, tron) => mezclar(tinte(n, tron), conContornos ? .55 : 0);
+  const pintarDivisiones = () => formas.forEach(({ p }, id) => { p.style.fill = tinteFondo(registro(id).v.n, tronDiv(id)); });
   function registro(id, d = diaSel) {
     const ps = peligrosDe(crudo(id, d));
     if (peligroSel === "todos") return peor(ps) || { id: null, x: null, v: { n: 0, pct: 0 } };
@@ -583,21 +603,21 @@ function montar(root, { geo, datos, aviso }) {
     [...zoomCtx.children].forEach(p => {
       if (p.dataset.miembros) { const ms = p.dataset.miembros.split(" ").filter(m => formas.has(m));
         if (ms.length) p.dataset.id = ms.reduce((a, m) => (registro(m).v.n > registro(a).v.n ? m : a)); }
-      if (p.dataset.id) p.style.fill = tinte(registro(p.dataset.id).v.n, tronDiv(p.dataset.id));
+      if (p.dataset.id) p.style.fill = tinteFondo(registro(p.dataset.id).v.n, tronDiv(p.dataset.id));
     });
     const porPais = !tieneSub(selec);
     // Isla pequeña: una sola pieza con el peor nivel de sus parroquias; tocarla abre la ficha de esa parroquia.
     if (g.miembros) {
       const peor1 = g.miembros.filter(m => formas.has(m)).reduce((a, m) => (registro(m).v.n > registro(a).v.n ? m : a), selec);
       [...capaSub.children].forEach(p => {
-        p.style.fill = tinte(registro(peor1).v.n, tronDiv(peor1)); p.dataset.id = peor1; p.dataset.isla = "1";
+        p.style.fill = tinteFondo(registro(peor1).v.n, tronDiv(peor1)); p.dataset.id = peor1; p.dataset.isla = "1";
         const dv = formas.get(peor1).dv; p.setAttribute("aria-label", g.miembros.length > 1 ? PAIS[dv.pais] || dv.pais : dv.nombre);
       });
       return;
     }
     [...capaSub.children].forEach(p => {
       const n = porPais ? registro(p.dataset.sub).v.n : nivelSub(p.dataset.sub, diaSel, selec).n;
-      p.style.fill = tinte(n, porPais ? tronDiv(p.dataset.sub) : tronDe(p.dataset.sub, diaSel, selec));
+      p.style.fill = tinteFondo(n, porPais ? tronDiv(p.dataset.sub) : tronDe(p.dataset.sub, diaSel, selec));
       p.classList.toggle("es-seleccionada", porPais ? p.dataset.sub === selec : p.dataset.sub === subSel);
       if (!porPais && subElegible()) { p.dataset.zona = "1"; p.setAttribute("tabindex", "0"); p.setAttribute("role", "button"); }
     });
@@ -663,8 +683,8 @@ function montar(root, { geo, datos, aviso }) {
     lineas.setAttribute("d", g.municipios.map(m => m.d).join("")); capaFinaBordes.append(lineas);
     // Lagunas y bahías que los municipios incluyen como si fueran tierra (Términos, Chetumal, Tamiahua…): se pintan de
     // agua, también en el zoom. No captan el ratón: el municipio sigue respondiendo.
-    if (g.agua) for (const [destino, antes] of [[capaFinaBordes, null], [capaZoom, zoomBorde]]) {
-      const w = document.createElementNS(SVG, "path"); w.setAttribute("d", g.agua); w.setAttribute("class", "riesgo__agua"); destino.insertBefore(w, antes);
+    if (g.agua) for (const [destino, antes] of [[capaFinaBordes, null], [capaZoom, zoomBorde], [svg, capaContornos.nextSibling]]) {
+      const w = document.createElementNS(SVG, "path"); w.setAttribute("d", g.agua); w.setAttribute("class", "riesgo__agua" + (destino === svg ? " es-sobre-contornos" : "")); destino.insertBefore(w, antes);
     }
     for (const cls of ["riesgo__fina-halo", "riesgo__fina-borde"])
       g.estados.forEach(e => { const p = document.createElementNS(SVG, "path"); p.setAttribute("d", e.d); p.dataset.e = e.id; p.setAttribute("class", cls); capaFinaBordes.append(p); });
@@ -688,8 +708,8 @@ function montar(root, { geo, datos, aviso }) {
   }
 
   function pintar() {
-    pintarContornos();
     pintarSub();
+    pintarContornos();
     pintarFina();
     if (zoomDe !== grupoDe(selec)) { zoomDe = grupoDe(selec); marcarMano(false); animar(cajaDe(zoomDe ? selec : null)); }
     svg.classList.toggle("es-cerca", !!zoomDe);
@@ -698,7 +718,7 @@ function montar(root, { geo, datos, aviso }) {
     formas.forEach(({ dv, p }, id) => {
       const { id: pid, v } = registro(id);
       // Con subdivisiones a la vista, la división de fondo queda neutra: los huecos no deben parecer un nivel.
-      p.style.fill = tinte(v.n, tronDiv(id));
+      p.style.fill = tinteFondo(v.n, tronDiv(id));
       p.classList.toggle("es-atenuada", selec != null && selec !== id);
       p.classList.toggle("es-seleccionada", selec === id);
       p.setAttribute("aria-label", `${dv.nombre}, ${PAIS[dv.pais] || dv.pais}: ${NIVELES[v.n]}` +
@@ -1095,7 +1115,7 @@ function montar(root, { geo, datos, aviso }) {
     t.addEventListener("click", () => {
       conContornos = !conContornos; t.setAttribute("aria-pressed", String(conContornos)); sinFondo.hidden = !conContornos;
       if (!conContornos) { sinFondo.setAttribute("aria-pressed", "false"); svg.classList.remove("solo-contornos"); }
-      pintarContornos(); pintarFina();
+      pintarSub(); pintarContornos(); pintarFina(); pintarDivisiones();
     });
     const capas = el("div", "riesgo__capas"); capas.setAttribute("role", "group"); capas.setAttribute("aria-label", "Capas del mapa");
     capas.append(t, sinFondo); mapa.append(capas);
