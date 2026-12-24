@@ -326,7 +326,9 @@ function montar(root, { geo, datos, aviso }) {
   /* «Todos»: los contornos de todos los peligros unidos, tomando el nivel más alto. Relleno: un grupo con opacidad
      común y rellenos opacos de menor a mayor nivel (el más alto tapa al de debajo; no se suman). Línea: el borde de la
      unión de cada nivel, con el truco de la máscara (trazo doble de ancho, tapado por el interior de todas las zonas
-     de ese nivel: solo queda la mitad de fuera, y las líneas internas entre peligros desaparecen). */
+     de ese nivel o más: solo queda la mitad de fuera, y las líneas internas entre peligros desaparecen).
+     Cada zona va en su propio trazo: juntas en uno solo, las trazadas en sentidos opuestos se restaban al cruzarse
+     (franjas del nivel de abajo dentro del más alto; corregido el 24 dic 2026). */
   function contornosUnidos() {
     const porNivel = {};
     for (const pid of Object.keys(datos.contornos)) {
@@ -337,14 +339,15 @@ function montar(root, { geo, datos, aviso }) {
     if (!ks.length) return;
     const ns = SVG, nuevo = (t, at = {}) => { const e = document.createElementNS(ns, t); for (const [k, v] of Object.entries(at)) e.setAttribute(k, v); return e; };
     const rellenos = nuevo("g", { class: "riesgo__contorno-unido" });
-    ks.forEach(k => rellenos.append(nuevo("path", { d: porNivel[k].join(""), fill: COLOR[k], "fill-rule": "nonzero" })));
+    const zonas = (k, fill) => porNivel[k].map(d => nuevo("path", { d, fill, "fill-rule": "evenodd" }));
+    ks.forEach(k => rellenos.append(...zonas(k, COLOR[k])));
     capaContornos.append(rellenos);
     const defs = nuevo("defs"); capaContornos.append(defs);
     const vb = svg.viewBox.baseVal, caja = { x: vb.x - vb.width, y: vb.y - vb.height, width: vb.width * 3, height: vb.height * 3 };
     ks.forEach(k => {
       const id = `contorno-mascara-${k}-${Math.random().toString(36).slice(2, 8)}`;
       const m = nuevo("mask", { id, maskUnits: "userSpaceOnUse", ...caja });
-      m.append(nuevo("rect", { ...caja, fill: "#fff" }), nuevo("path", { d: porNivel[k].join(""), fill: "#000", "fill-rule": "nonzero" }));
+      m.append(nuevo("rect", { ...caja, fill: "#fff" }), ...ks.filter(j => j >= k).flatMap(j => zonas(j, "#000")));
       defs.append(m);
       const g = nuevo("g", { mask: `url(#${id})` });
       const linea = nuevo("path", { d: porNivel[k].join(""), class: "riesgo__contorno es-unido" });
@@ -634,7 +637,7 @@ function montar(root, { geo, datos, aviso }) {
     pintar();
   }
   async function cargarFina() {
-    const g = await json(`data/subdiv/${geo.sala}/_nacional.json?v=1`).catch(() => null);
+    const g = await json(`data/subdiv/${geo.sala}/_nacional.json?v=2`).catch(() => null);
     if (!g) return geo.sala.startsWith("sudamerica") || geo.sala === "centroamerica" || geo.sala === "caribe" ? maxSubSudamerica() : undefined;
     await Promise.all(datos.peligros.map(pid => cargarSubNiv(pid).then(v => listos.niv.set(pid, v))));
     // Nivel del estado = el más alto de sus municipios (decisión del usuario, 10 dic): se guarda en cada registro.
@@ -658,6 +661,11 @@ function montar(root, { geo, datos, aviso }) {
     // Líneas finas de los municipios en un único trazado (barato de dibujar), debajo de las fronteras de estado.
     const lineas = document.createElementNS(SVG, "path"); lineas.setAttribute("class", "riesgo__fina-lineas");
     lineas.setAttribute("d", g.municipios.map(m => m.d).join("")); capaFinaBordes.append(lineas);
+    // Lagunas y bahías que los municipios incluyen como si fueran tierra (Términos, Chetumal, Tamiahua…): se pintan de
+    // agua, también en el zoom. No captan el ratón: el municipio sigue respondiendo.
+    if (g.agua) for (const [destino, antes] of [[capaFinaBordes, null], [capaZoom, zoomBorde]]) {
+      const w = document.createElementNS(SVG, "path"); w.setAttribute("d", g.agua); w.setAttribute("class", "riesgo__agua"); destino.insertBefore(w, antes);
+    }
     for (const cls of ["riesgo__fina-halo", "riesgo__fina-borde"])
       g.estados.forEach(e => { const p = document.createElementNS(SVG, "path"); p.setAttribute("d", e.d); p.dataset.e = e.id; p.setAttribute("class", cls); capaFinaBordes.append(p); });
     // Fronteras de país (Sudamérica, 20 dic 2026): de los mismos municipios y solo en tierra, más gruesas que las de

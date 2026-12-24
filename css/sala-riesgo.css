@@ -21,6 +21,7 @@
 .riesgo__mapa { position: relative; margin: 0; border-radius: 1.4rem; overflow: hidden; border: 1px solid rgba(255,255,255,.12); background: #123a5c; }
 .riesgo__svg { display: block; width: 100%; height: auto; }
 .riesgo__mar { fill: #123a5c; }
+.riesgo__svg .riesgo__agua { fill: #123a5c; stroke: none; pointer-events: none; }
 .riesgo__contexto path { fill: #c9c2b4; stroke: #123a5c; stroke-width: .6; }
 .riesgo__divisiones path { stroke: #ffffff; stroke-width: .7; stroke-linejoin: round; cursor: pointer; transition: opacity .15s, filter .15s; }
 .riesgo__divisiones path:hover { filter: brightness(1.08); stroke: #10243a; stroke-width: 1.4; }
@@ -347,11 +348,11 @@ svg.con-contornos.solo-contornos .riesgo__subdiv path { stroke: rgba(16, 36, 58,
 
 /* Flechas a las regiones vecinas (solo con el mapa completo) */
 .riesgo__flechas { position: absolute; inset: 0; pointer-events: none; z-index: 2; }
-.riesgo__flecha { position: absolute; pointer-events: auto; display: inline-flex; align-items: center; gap: .35rem;
-  padding: .35rem .75rem; border-radius: 999px; background: rgba(16, 36, 58, .82); color: #fff; border: 1px solid rgba(255, 255, 255, .45);
-  font-size: .78rem; font-weight: 600; text-decoration: none; line-height: 1.1; white-space: nowrap; box-shadow: 0 2px 6px rgba(0, 0, 0, .25); }
+.riesgo__flecha { position: absolute; pointer-events: auto; display: inline-flex; align-items: center; gap: 9px;
+  min-height: 48px; box-sizing: border-box; padding: 6px 18px 6px 14px; border-radius: 999px; background: rgba(16, 36, 58, .88); color: #fff; border: 1px solid rgba(255, 255, 255, .45);
+  font-size: 17px; font-weight: 700; text-decoration: none; line-height: 1.1; white-space: nowrap; box-shadow: 0 2px 8px rgba(0, 0, 0, .25); }
 .riesgo__flecha:hover, .riesgo__flecha:focus-visible { background: #f2c14e; color: #10243a; outline: none; }
-.riesgo__flecha-icono { font-size: 1.05rem; line-height: 1; }
+.riesgo__flecha-icono { font-size: 28px; line-height: 1; }
 .riesgo__flecha.es-n { top: 8px; left: 50%; transform: translateX(-50%); }
 .riesgo__flecha.es-s { bottom: 8px; left: 50%; transform: translateX(-50%); }
 .riesgo__flecha.es-e { right: 8px; top: 50%; transform: translateY(-50%); }
@@ -360,4 +361,9 @@ svg.con-contornos.solo-contornos .riesgo__subdiv path { stroke: rgba(16, 36, 58,
 .riesgo__flecha.es-nw { top: 8px; left: 8px; }
 .riesgo__flecha.es-se { bottom: 8px; right: 8px; }
 .riesgo__flecha.es-sw { bottom: 8px; left: 8px; }
-@media (max-width: 560px) { .riesgo__flecha { padding: .3rem .5rem; font-size: .68rem; } .riesgo__flecha-texto { max-width: 7.5rem; overflow: hidden; text-overflow: ellipsis; } }
+/* Teléfonos: pequeñas y en fila debajo del mapa, para no tapar países ni chocar entre sí. */
+@media (max-width: 560px) {
+  .riesgo__flechas:not([hidden]) { position: static; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; padding: 7px 6px; }
+  .riesgo__flechas .riesgo__flecha { position: static; transform: none; min-height: 30px; gap: 4px; padding: 3px 10px 3px 8px; font-size: 12px; font-weight: 600; box-shadow: none; }
+  .riesgo__flecha-icono { font-size: 15px; }
+}
