@@ -123,7 +123,9 @@ function visible(x) {
   return visibleArea(x, acum);
 }
 function visibleArea(x, acum) {
-  for (let n = 6; n >= 1; n--) if (acum[n] > UMBRAL || (x?.celdas && (acum[n] * x.celdas) / 100 >= MIN_CELDAS - 1e-6)) return { n, pct: acum[n] };
+  // Islas y divisiones muy pequeñas (tormentas): se juzgan con su entorno y su propio corte, `corte` (25 %).
+  const corte = x?.corte;
+  for (let n = 6; n >= 1; n--) if (corte ? acum[n] > corte : acum[n] > UMBRAL || (x?.celdas && (acum[n] * x.celdas) / 100 >= MIN_CELDAS - 1e-6)) return { n, pct: acum[n] };
   return { n: 0, pct: 0 };
 }
 // Cerca del 10 % (la regla del mapa) se da un decimal: «9,6 %» y no «10 %», que parecería contradecir la regla.
