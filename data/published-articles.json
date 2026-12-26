@@ -1,5 +1,251 @@
 [
   {
+    "title": "Kinshasa: 115 muertos por cuatro días de lluvias e inundaciones en la capital del Congo",
+    "titleHtml": "Kinshasa: 115 muertos por cuatro días de lluvias e inundaciones en la capital del Congo",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "Al menos 115 personas murieron y 12 siguen desaparecidas por las inundaciones del 21 al 24 de diciembre en Kinshasa, capital de la RD del Congo.",
+    "excerptHtml": "Al menos 115 personas murieron y 12 siguen desaparecidas por las inundaciones del 21 al 24 de diciembre en Kinshasa, capital de la RD del Congo.",
+    "cover": "/img/articulos/58e7da2767adc2be1a98.jpg",
+    "footer": "Ilustración editorial de las lluvias torrenciales que inundaron Kinshasa, República Democrática del Congo. Fuente: Fenómenos Media, con datos del Gobierno congoleño, 26 de diciembre de 2026.",
+    "footerHtml": "Ilustración editorial de las lluvias torrenciales que inundaron Kinshasa, República Democrática del Congo. Fuente: Fenómenos Media, con datos del Gobierno congoleño, 26 de diciembre de 2026.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Gobierno de la República Democrática del Congo, comunicado del 24 de diciembre de 2026 vía Agencia Congoleña de Prensa — 115 fallecidos y 12 desaparecidos entre el 21 y el 24 de diciembre.",
+      "Daniel Bumba, gobernador de Kinshasa, rueda de prensa del 24 de diciembre de 2026 — causas principales: derrumbe de muros, deslizamientos y desbordamiento de ríos; balance provisional.",
+      "División Provincial de Salud de Kinshasa, informe citado por Reuters y Associated Press — 34 muertes el 21–22 y 81 el 23–24, más de 5.600 hogares afectados, más de 7.000 personas perjudicadas, más de 2.800 letrinas desbordadas y al menos diez centros de salud dañados.",
+      "Mettelsat, advertencia del 9 de diciembre de 2026 — precipitaciones superiores a lo habitual entre diciembre de 2026 y febrero de 2027.",
+      "Portada: ilustración editorial de Fenómenos Media, con datos del Gobierno congoleño, 26 de diciembre de 2026. Contexto general: antecedentes de diciembre de 2022 y abril de 2025 y mecanismo de inundación urbana."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Al menos 115 personas murieron y 12 siguen desaparecidas por las lluvias torrenciales e inundaciones que golpearon Kinshasa, capital de la República Democrática del Congo, entre el 21 y el 24 de diciembre. Es el balance oficial acumulado dado a conocer el jueves 24 por el Gobierno y el gobernador de la ciudad, Daniel Bumba, y las propias autoridades lo presentan como provisional: la búsqueda de desaparecidos continuaba en Navidad y la evaluación de daños sigue en curso.<br><br>El reparto de las víctimas muestra dos episodios dentro de la misma semana. Según el informe de la División Provincial de Salud, 34 personas murieron durante las lluvias del lunes 21 y el martes 22, y 81 más entre el miércoles 23 y el jueves 24, la noche más letal. Sumados, dan los 115 fallecidos. Las cifras de desaparecidos varían según la fuente —12 en el informe sanitario y el comunicado del Gobierno, 15 en la versión de las cifras del gobernador recogida por Radio Okapi—, una discrepancia que declaramos tal cual, sin promediarla."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/930bbca4e5cbaaca9697.jpg",
+        "caption": "Balance provisional oficial: 115 fallecidos entre el 21 y el 24 de diciembre, con 81 muertes concentradas el 23–24. Fuente: Fenómenos Media, con datos del Gobierno y la División Provincial de Salud, 26 de diciembre de 2026.",
+        "captionHtml": "<b>Balance provisional oficial: 115 fallecidos entre el 21 y el 24 de diciembre, con 81 muertes concentradas el 23–24. Fuente: Fenómenos Media, con datos del Gobierno y la División Provincial de Salud, 26 de diciembre de 2026.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Ríos desbordados, derrumbes y barrios bajo el agua",
+        "size": "md",
+        "html": "<b>Ríos desbordados, derrumbes y barrios bajo el agua</b>"
+      },
+      {
+        "type": "text",
+        "html": "Las precipitaciones desbordaron al mismo tiempo tres ríos que atraviesan la ciudad: el N'djili, el Funa y el Lukunga, con inundaciones graves en al menos diez zonas sanitarias. El gobernador Bumba atribuyó las muertes principalmente al derrumbe de muros y viviendas, los deslizamientos de tierra y el desbordamiento de los cauces. Las zonas más golpeadas están en el oeste de la capital: Ngaliema —con Binza Météo y Binza Ozone, donde se buscaba a los desaparecidos—, Mont-Ngafula, Selembao y, en menor medida, Bandalungwa. El epicentro del primer episodio se situó en el barrio de Matadi Mabala.<br><br>El informe sanitario registra más de 5.600 hogares afectados y más de 7.000 personas directamente perjudicadas, entre ellas más de 1.000 menores de cinco años y unas 40 mujeres embarazadas. Solo en Matete, la crecida del N'djili afectó a 1.843 hogares, equivalentes a 7.132 residentes, según ese informe. Al menos diez centros de salud sufrieron daños estructurales, junto con pozos de agua y sistemas de saneamiento."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/fb806398596c149468a7.jpg",
+        "caption": "Daños del balance provisional: más de 5.600 hogares afectados y más de 2.800 letrinas desbordadas, con riesgo sanitario. Fuente: Fenómenos Media, con datos de la División Provincial de Salud, 26 de diciembre de 2026.",
+        "captionHtml": "<b>Daños del balance provisional: más de 5.600 hogares afectados y más de 2.800 letrinas desbordadas, con riesgo sanitario. Fuente: Fenómenos Media, con datos de la División Provincial de Salud, 26 de diciembre de 2026.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "El riesgo que viene después del agua",
+        "size": "md",
+        "html": "<b>El riesgo que viene después del agua</b>"
+      },
+      {
+        "type": "text",
+        "html": "El peligro no termina cuando baja el nivel de los ríos. Más de 2.800 letrinas se desbordaron, lo que llevó a las autoridades sanitarias a advertir sobre el riesgo de un brote de cólera, una enfermedad diarreica grave que se transmite por agua contaminada. Con pozos dañados, centros de salud afectados y miles de familias desplazadas o viviendo entre escombros húmedos, la emergencia sanitaria puede durar semanas más que la inundación misma.<br><br>La primera ministra, Judith Suminwa Tuluka, convocó una reunión interministerial de urgencia y presidió el consejo gubernamental de gestión de riesgos de desastres para coordinar la respuesta: continuación de búsquedas y rescates, asistencia a las familias damnificadas, reubicación de residentes en riesgo y refuerzo de la prevención sanitaria. El Gobierno anunció además que acelerará un plan de contingencia frente a inundaciones, erosión y emergencias sanitarias."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/a9478dbd862abcabef88.jpg",
+        "caption": "Esquema editorial: lluvia de varios días, tres ríos desbordados a la vez, drenaje deficiente y laderas que ceden. Ilustración de Fenómenos Media; no es salida de un modelo.",
+        "captionHtml": "<b>Esquema editorial: lluvia de varios días, tres ríos desbordados a la vez, drenaje deficiente y laderas que ceden. Ilustración de Fenómenos Media; no es salida de un modelo.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué Kinshasa repite esta tragedia",
+        "size": "md",
+        "html": "<b>Por qué Kinshasa repite esta tragedia</b>"
+      },
+      {
+        "type": "text",
+        "html": "Kinshasa, una ciudad de más de 15 millones de habitantes a orillas del río Congo, ya sufrió episodios similares: en diciembre de 2022 las inundaciones dejaron al menos 120 muertos y en abril de 2025, otras 30. Como contexto general, la combinación que se repite es conocida: lluvias torrenciales de la temporada, ríos urbanos que se desbordan, un drenaje insuficiente para evacuar el agua y viviendas levantadas en laderas inestables o junto a los cauces, donde un muro saturado o una ladera empapada cede sin aviso.<br><br>La agencia meteorológica nacional, Mettelsat, había advertido el 9 de diciembre sobre posibles precipitaciones superiores a lo habitual entre diciembre de 2026 y febrero de 2027, y ha señalado que las lluvias intensas probablemente persistirán al menos hasta febrero. Es decir, la temporada que produjo esta tragedia todavía no termina, y con los suelos saturados y la infraestructura de drenaje dañada, nuevos episodios de lluvia fuerte encontrarán la ciudad más vulnerable que antes.<br><br>Para la población de las zonas afectadas, las recomendaciones generales son las de siempre en una inundación urbana: no cruzar calles con corriente, no tocar cables caídos, consumir solo agua hervida o tratada mientras dure la alerta sanitaria, y alejarse de muros agrietados y laderas con señales de desplazamiento. Las autoridades locales son la fuente válida para órdenes de evacuación y puntos de asistencia.<br><br>Fenómenos Media seguirá el balance oficial congoleño y actualizará si la cifra de fallecidos o desaparecidos cambia, o si se confirma un brote sanitario. Si quieres recibir estas actualizaciones, sigue a Fenómenos en Facebook y activa las notificaciones. Seguimos vigilando."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-26T15:57:53.545Z",
+    "publishedAt": "2026-12-26T15:57:53.545Z",
+    "updatedAt": "2026-12-26T15:57:53.545Z",
+    "id": "9GrYbwFWCetuMHlksOnm",
+    "slug": "kinshasa-115-muertos-por-cuatro-dias-de-lluvias-e-inundaciones-en-la-capital-del-congo"
+  },
+  {
+    "title": "Ecuador: 17 muertos por deslizamientos en Esmeraldas y Atacames tras las lluvias de Navidad",
+    "titleHtml": "Ecuador: 17 muertos por deslizamientos en Esmeraldas y Atacames tras las lluvias de Navidad",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "Al menos 17 personas murieron por deslizamientos en Esmeraldas y Atacames, Ecuador, tras las lluvias de Nochebuena y Navidad, confirmó el COE Nacional.",
+    "excerptHtml": "Al menos 17 personas murieron por deslizamientos en Esmeraldas y Atacames, Ecuador, tras las lluvias de Nochebuena y Navidad, confirmó el COE Nacional.",
+    "cover": "/img/articulos/e5aeb7c04c9437076014.jpg",
+    "footer": "Ilustración editorial de las lluvias que provocaron los deslizamientos en Esmeraldas, Ecuador. Fuente: Fenómenos Media, con datos del COE Nacional, 26 de diciembre de 2026.",
+    "footerHtml": "Ilustración editorial de las lluvias que provocaron los deslizamientos en Esmeraldas, Ecuador. Fuente: Fenómenos Media, con datos del COE Nacional, 26 de diciembre de 2026.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Roberto Luque, ministro de Infraestructura y Transporte y presidente del COE Nacional, balance de la noche del 25 de diciembre de 2026 — 17 fallecidos por deslizamientos en los cantones Esmeraldas y Atacames; visita a Esmeraldas el sábado 26.",
+      "Secretaría Nacional de Gestión de Riesgos (SNGR) y ECU 911, reportes del 25 de diciembre de 2026 — ocho víctimas al mediodía, afectaciones en Esmeraldas, Atacames, Muisne y Rioverde, tres alojamientos temporales.",
+      "Inamhi, alerta por lluvias fuertes en Esmeraldas, Manabí, Los Ríos, Guayas, Santa Elena, El Oro, Azuay y Loja.",
+      "SNGR, SitRep 163 — acumulado previo de 89 fallecidos y 357.798 impactados; resumen de prensa ecuatoriana del 26 de diciembre de 2026 con balance de 101 fallecidos y 372.017 impactados, pendiente de consolidación oficial.",
+      "Portada: ilustración editorial de Fenómenos Media, con datos del COE Nacional, 26 de diciembre de 2026. Contexto general: mecanismo de deslizamientos en laderas saturadas y emergencia nacional por El Niño."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Al menos 17 personas murieron por deslizamientos de tierra en la provincia costera de Esmeraldas, en el norte de Ecuador, después de que las lluvias intensas de la Nochebuena y el día de Navidad hicieran caer laderas saturadas sobre viviendas. La cifra la confirmó la noche del viernes 25 de diciembre el ministro de Infraestructura y Transporte y presidente del Comité de Operaciones de Emergencia (COE) Nacional, Roberto Luque, quien precisó que las muertes se registraron en los cantones de Esmeraldas y Atacames y anunció que viajaría este sábado a la provincia para supervisar la respuesta y la asistencia a las familias damnificadas.<br><br>La cifra debe leerse como un mínimo, no como un saldo final. Al mediodía del 25, el ECU 911 confirmaba ocho víctimas mortales en distintas zonas; para la noche, el balance oficial ya era de 17, con las labores de búsqueda y rescate todavía en curso entre el barro y los restos de viviendas. Cuando un balance se duplica en horas, lo prudente es esperar nuevas actualizaciones oficiales antes de darlo por cerrado."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/468f934e0cf5f1d68725.jpg",
+        "caption": "Balance confirmado la noche del 25 de diciembre: 17 fallecidos, tres alojamientos temporales y afectaciones en cuatro cantones de Esmeraldas. Fuente: Fenómenos Media, con datos del COE Nacional y la SNGR, 26 de diciembre de 2026.",
+        "captionHtml": "<b>Balance confirmado la noche del 25 de diciembre: 17 fallecidos, tres alojamientos temporales y afectaciones en cuatro cantones de Esmeraldas. Fuente: Fenómenos Media, con datos del COE Nacional y la SNGR, 26 de diciembre de 2026.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué pasó en Esmeraldas y Atacames",
+        "size": "md",
+        "html": "<b>Qué pasó en Esmeraldas y Atacames</b>"
+      },
+      {
+        "type": "text",
+        "html": "La lluvia cayó entre la noche del jueves 24 y la madrugada del viernes 25, en plena Navidad. En el cantón Esmeraldas —donde la prensa local situó la mayoría de las víctimas, en sectores como Las Orquídeas, Embudo, San Pedro y Colinas Hermosas— los deslizamientos destruyeron casas, cortaron carreteras, inundaron barrios enteros y dejaron al río Teaone con un caudal torrentoso. Un plantel educativo privado quedó destruido, según la evaluación preliminar citada por la Secretaría Nacional de Gestión de Riesgos (SNGR).<br><br>En Atacames, la vía que conecta con Same quedó cerrada, un deslizamiento en el barrio Nueva Esperanza y otro que destruyó gran parte de un hotel figuran entre los daños reportados, junto con deslizamientos en Buen Samaritano, el recinto Same y el barrio Nuevo Amanecer, en Tonchigüe, el cierre de la vía E15 en Flor de Azalea y el desbordamiento del río Atacames, que inundó el barrio 18 de Febrero y varios sectores de Súa. La SNGR reportó afectaciones en cuatro cantones —Esmeraldas, Atacames, Muisne y Rioverde— y la habilitación de tres alojamientos temporales: dos en Esmeraldas y uno en Atacames. La secretaria nacional de Gestión de Riesgos, Carolina Lozano, indicó que se evalúan los servicios básicos, el agua y la energía eléctrica, y que se garantiza la atención de salud a los afectados.<br><br>El temporal de Nochebuena no fue solo un problema de Esmeraldas: afectó a ocho provincias ecuatorianas, y el Instituto Nacional de Meteorología e Hidrología (Inamhi) había emitido alerta por lluvias fuertes en Esmeraldas, Manabí, Los Ríos, Guayas, Santa Elena, El Oro, Azuay y Loja."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/9619ccb4bba78659176b.jpg",
+        "caption": "Cronología: lluvia de Nochebuena, deslizamientos en la madrugada de Navidad y balance oficial de 17 fallecidos la noche del 25. Fuente: Fenómenos Media, con datos del COE Nacional y el ECU 911, 26 de diciembre de 2026.",
+        "captionHtml": "<b>Cronología: lluvia de Nochebuena, deslizamientos en la madrugada de Navidad y balance oficial de 17 fallecidos la noche del 25. Fuente: Fenómenos Media, con datos del COE Nacional y el ECU 911, 26 de diciembre de 2026.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "El acumulado nacional: cifras que no se suman a la ligera",
+        "size": "md",
+        "html": "<b>El acumulado nacional: cifras que no se suman a la ligera</b>"
+      },
+      {
+        "type": "text",
+        "html": "Ecuador permanece bajo alerta roja nacional por El Niño y una emergencia nacional de 90 días declarada a mediados de diciembre ante la intensificación de las precipitaciones. El balance acumulado que citaba la SNGR antes de Navidad era de 89 fallecidos y unos 357.798 impactados, según el SitRep 163. Este sábado, un resumen de prensa ecuatoriana citó un balance nacional actualizado de 101 fallecidos y 372.017 personas impactadas entre el 29 de agosto y el 25 de diciembre, con 3.564 emergencias en 24 provincias.<br><br>Esas dos cifras no cuadran de forma simple con los 17 muertos de Esmeraldas —89 más 17 no da 101—, lo que sugiere cortes de información distintos o una consolidación parcial. Por eso en Fenómenos Media no sumamos los 17 al acumulado anterior como si fuera un total oficial: el total nacional válido será el que publique la SNGR en su próximo SitRep consolidado. Lo confirmado hoy, con nombre y hora, es el balance de Navidad: 17 fallecidos en Esmeraldas y Atacames, confirmado por el presidente del COE Nacional la noche del 25."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/746d9327ff660fddee74.jpg",
+        "caption": "Esquema editorial: con el suelo saturado tras semanas de lluvia, el agua añade peso y presión hasta que la ladera cede. Ilustración de Fenómenos Media; no es salida de un modelo.",
+        "captionHtml": "<b>Esquema editorial: con el suelo saturado tras semanas de lluvia, el agua añade peso y presión hasta que la ladera cede. Ilustración de Fenómenos Media; no es salida de un modelo.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué las laderas ceden después de semanas de lluvia",
+        "size": "md",
+        "html": "<b>Por qué las laderas ceden después de semanas de lluvia</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, un deslizamiento como los de Esmeraldas rara vez es culpa de un solo aguacero. El suelo de una ladera se sostiene por la fricción entre sus partículas. Cuando llueve durante semanas, el agua llena los poros del terreno, añade peso y ejerce presión desde dentro, reduciendo esa fricción. Llega un punto en que una lluvia adicional —aunque no sea récord— basta para que la ladera se desplace de golpe, en segundos, con barro y escombros sobre lo que haya al pie: viviendas, vías, cultivos.<br><br>Esa es la situación de fondo en la costa ecuatoriana bajo El Niño: meses de lluvia han dejado los suelos saturados, de modo que cada nuevo episodio encuentra el terreno sin capacidad de absorber. Y el peligro no termina cuando escampa: con la ladera empapada, nuevos deslizamientos pueden ocurrir horas o días después, por eso las autoridades mantienen la vigilancia y los alojamientos temporales aunque la lluvia afloje.<br><br>Quienes vivan al pie de laderas en las zonas afectadas deben estar atentos a señales de aviso —grietas nuevas en el suelo o las paredes, árboles o postes inclinados, ruidos de tierra cayendo, agua turbia brotando donde antes no— y alejarse de inmediato hacia zonas altas y firmes si aparecen, avisando a las autoridades locales. No se debe cruzar vías con escombros ni intentar remover material de un deslizamiento reciente, porque la ladera puede volver a ceder.<br><br>Fenómenos Media seguirá el próximo SitRep de la SNGR y la visita del ministro Luque a Esmeraldas, y actualizará el balance nacional solo cuando la consolidación oficial lo confirme. Si quieres recibir estas actualizaciones, sigue a Fenómenos en Facebook y activa las notificaciones. Seguimos vigilando."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-26T15:51:12.990Z",
+    "publishedAt": "2026-12-26T15:51:12.990Z",
+    "updatedAt": "2026-12-26T15:51:12.990Z",
+    "id": "G3bIfhZQDCdVKWBVH0Vn",
+    "slug": "ecuador-17-muertos-por-deslizamientos-en-esmeraldas-y-atacames-tras-las-lluvias-de-navidad"
+  },
+  {
+    "title": "Honduras: Atlántida en alerta amarilla tras el frente frío de Navidad, con más de 11.000 afectados",
+    "titleHtml": "Honduras: Atlántida en alerta amarilla tras el frente frío de Navidad, con más de 11.000 afectados",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos Centroamérica"
+    ],
+    "tag": "",
+    "excerpt": "Atlántida, Honduras, sigue en alerta amarilla por el frente frío de Navidad: más de 11.000 afectados, ríos desbordados y comunidades incomunicadas.",
+    "excerptHtml": "Atlántida, Honduras, sigue en alerta amarilla por el frente frío de Navidad: más de 11.000 afectados, ríos desbordados y comunidades incomunicadas.",
+    "cover": "/img/articulos/293f7c072a594a365a5f.jpg",
+    "footer": "Ilustración editorial de las lluvias del frente frío en Atlántida, Honduras. Fuente: Fenómenos Media, con datos de COPECO, 26 de diciembre de 2026.",
+    "footerHtml": "Ilustración editorial de las lluvias del frente frío en Atlántida, Honduras. Fuente: Fenómenos Media, con datos de COPECO, 26 de diciembre de 2026.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "COPECO — Secretaría de Gestión de Riesgos y Contingencias Nacionales, elevación a alerta amarilla en Atlántida por 24 horas desde las 6—00 p. m. del 25 de diciembre de 2026, con alerta verde en el resto del norte y por oleaje en el litoral Caribe; balance preliminar de más de 11.000 afectados.",
+      "CENAOS, pronóstico citado por COPECO — acumulados de 100 a 150 mm en 24 horas en las zonas más expuestas, rachas de hasta 45 km/h y oleaje de cuatro a seis pies.",
+      "Reportes de prensa hondureña del 25–26 de diciembre de 2026 sobre comunidades incomunicadas en Esparta y la cuenca del Cangrejal, inundaciones en La Ceiba, Jutiapa, Sonaguera, Puerto Cortés y Omoa, y la evacuación en San Francisco.",
+      "Portada: ilustración editorial de Fenómenos Media, con datos de COPECO, 26 de diciembre de 2026. Contexto general: mecanismo de lluvias por frente frío en la costa caribeña de Honduras."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "El departamento de Atlántida, en el Caribe de Honduras, amaneció este sábado 26 de diciembre bajo alerta amarilla después de que el frente frío que ingresó en Navidad desbordara ríos, inundara calles y viviendas y dejara comunidades incomunicadas. El balance preliminar de la Secretaría de Gestión de Riesgos y Contingencias Nacionales (COPECO) supera las 11.000 personas afectadas —unas 11.400 según el recuento recogido la noche del 25— y la propia institución advierte que la cifra puede aumentar, porque los equipos siguen levantando información en la zona.<br><br>La alerta amarilla rige por 24 horas desde las 6:00 p. m. del viernes 25 de diciembre. No es un aviso de rutina: COPECO la elevó por las lluvias, los daños ya registrados y el fuerte oleaje que deja el desplazamiento de un frente frío débil sobre el territorio hondureño. El resto del norte permanece en alerta verde: Islas de la Bahía y Colón; Omoa, Puerto Cortés y Choloma, en Cortés; Quimistán, en Santa Bárbara; y El Progreso, Morazán, El Negrito y Olanchito, en Yoro. También continúa la alerta verde por alto oleaje en todo el litoral Caribe, desde la Barra Motagua hasta el cabo de Gracias a Dios."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/6bdf46203045ad19313c.jpg",
+        "caption": "Balance preliminar de COPECO en Atlántida: unas 11.400 personas afectadas, con Ceibita Way (Esparta) como la comunidad más golpeada. Fuente: Fenómenos Media, con datos de COPECO, 25–26 de diciembre de 2026.",
+        "captionHtml": "<b>Balance preliminar de COPECO en Atlántida: unas 11.400 personas afectadas, con Ceibita Way (Esparta) como la comunidad más golpeada. Fuente: Fenómenos Media, con datos de COPECO, 25–26 de diciembre de 2026.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Dónde golpeó más fuerte",
+        "size": "md",
+        "html": "<b>Dónde golpeó más fuerte</b>"
+      },
+      {
+        "type": "text",
+        "html": "El golpe se concentró en Atlántida. En Esparta, nueve comunidades quedaron incomunicadas y Ceibita Way es la más afectada, con unas 707 familias. En la cuenca del río Cangrejal, el desbordamiento del río Viejo mantiene aisladas a ocho comunidades; los reportes de la mañana de Navidad contaron unas 15 aldeas sin acceso por el cruce entre Río Viejo y Yaruca, entre ellas Yaruca, San Antonio, Nueva Suyapa, Los Pirineos, La Lucha, Toncontín, El Paraíso, Quebrada Bonita, Japón, Camelias, Urraco, San Luis, Los Limpios y Colombia. Las cifras de aldeas aisladas varían entre reportes preliminares, algo normal mientras el acceso sigue cortado, y conviene leerlas como recuentos en curso, no como un saldo cerrado.<br><br>En La Ceiba y Jutiapa se registraron anegamientos en áreas residenciales y calles, con vehículos varados, y varias familias dejaron sus viviendas para refugiarse con vecinos o parientes. La carretera CA-13, que conecta Tela con La Ceiba, sufrió dificultades de circulación a la altura de Caracas, en El Porvenir, tras desbordarse el río Perla. En San Francisco, el Cuerpo de Bomberos evacuó a una familia de siete personas —tres menores y cuatro adultos— atrapada por la crecida del río.<br><br>El agua también golpeó fuera de Atlántida. En Colón, desde las 3:30 a. m. del 25, el desbordamiento del río Churrusquera en Sonaguera impidió el paso vehicular y peatonal y dejó prácticamente incomunicadas a La Hilaria, El Limón, El Guayabal, La Ceiba y parte de Churrusquera. En Cortés, Puerto Cortés y Omoa registraron inundaciones en calles y daños. COPECO activó el Comité de Emergencia Regional para coordinar la asistencia."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/5fcb560efe34fea92785.jpg",
+        "caption": "Cronología: alerta verde en Nochebuena, desbordamientos en la madrugada de Navidad y alerta amarilla en Atlántida desde la tarde del 25. Fuente: Fenómenos Media, con datos de COPECO y CENAOS, 26 de diciembre de 2026.",
+        "captionHtml": "<b>Cronología: alerta verde en Nochebuena, desbordamientos en la madrugada de Navidad y alerta amarilla en Atlántida desde la tarde del 25. Fuente: Fenómenos Media, con datos de COPECO y CENAOS, 26 de diciembre de 2026.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué un frente frío inunda el norte de Honduras",
+        "size": "md",
+        "html": "<b>Por qué un frente frío inunda el norte de Honduras</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, el norte de Honduras es de los lugares del Caribe donde un frente frío más lluvia puede dejar. El aire frío que baja desde el norte llega cargado sobre un mar Caribe cálido, recoge humedad y, al chocar con la costa, se ve obligado a subir por las laderas de la Sierra de Nombre de Dios y la Sierra de Omoa. Ese ascenso forzado condensa la humedad y descarga lluvias persistentes sobre una franja estrecha de costa y montaña.<br><br>En este episodio, el Centro de Estudios Atmosféricos, Oceanográficos y Sísmicos (CENAOS) previó acumulados de 100 a 150 milímetros en 24 horas en las zonas más expuestas —el norte de Cortés, municipios de Yoro, Atlántida e Islas de la Bahía—, con rachas de viento de hasta 45 kilómetros por hora y descenso de temperaturas. COPECO advirtió además que los ríos que nacen en las montañas del noroccidente y el norte, con pendientes pronunciadas, pueden experimentar crecidas repentinas e inundaciones urbanas, y que el oleaje en el litoral Caribe alcanzaría entre cuatro y seis pies, especialmente en el golfo de Honduras y al norte de Islas de la Bahía."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/cbb20f8dbbc8f26e700d.jpg",
+        "caption": "Esquema editorial del mecanismo: aire frío, ascenso forzado por las sierras costeras y ríos cortos de pendiente fuerte. Ilustración de Fenómenos Media; no es salida de un modelo.",
+        "captionHtml": "<b>Esquema editorial del mecanismo: aire frío, ascenso forzado por las sierras costeras y ríos cortos de pendiente fuerte. Ilustración de Fenómenos Media; no es salida de un modelo.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué viene ahora",
+        "size": "md",
+        "html": "<b>Qué viene ahora</b>"
+      },
+      {
+        "type": "text",
+        "html": "La buena noticia es de corto plazo: las lluvias disminuirán de forma considerable este sábado y el domingo. La mala es que el alivio dura poco. Para el lunes se espera una vaguada asociada a un nuevo frente frío, con lluvias fuertes en el norte y el noroccidente hasta el martes. Con los suelos ya saturados y los ríos altos, ese segundo episodio puede reactivar crecidas con menos lluvia que la primera vez, porque el terreno ya no absorbe igual.<br><br>Mientras tanto, las recomendaciones de COPECO son claras: no cruzar ríos, quebradas ni vados crecidos; atender las órdenes de evacuación si se vive en zonas bajas; mantener limpios techos, cunetas y tragantes; y ante una emergencia, llamar al 911. Quienes vivan cerca de ríos de montaña deben vigilar el nivel del agua aunque la lluvia afloje, porque las crecidas pueden llegar horas después del aguacero más fuerte.<br><br>Fenómenos Media seguirá el balance oficial de COPECO y el comportamiento del nuevo frente del lunes, y actualizará si la alerta cambia de nivel o el número de afectados sube. Si quieres recibir estas actualizaciones, sigue a Fenómenos en Facebook y activa las notificaciones. Seguimos vigilando."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-26T15:44:28.932Z",
+    "publishedAt": "2026-12-26T15:44:28.932Z",
+    "updatedAt": "2026-12-26T15:44:28.932Z",
+    "id": "0UFwv4NNxkyFyEXSOW6a",
+    "slug": "honduras-atlantida-en-alerta-amarilla-tras-el-frente-frio-de-navidad-con-mas-de-11-000-afectados"
+  },
+  {
     "title": "Posible ciclón bomba en el noreste de Estados Unidos: lluvia, viento y nieve entre el domingo y el martes",
     "titleHtml": "Posible ciclón bomba en el noreste de Estados Unidos: lluvia, viento y nieve entre el domingo y el martes",
     "tags": [],
