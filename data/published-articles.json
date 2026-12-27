@@ -1,5 +1,386 @@
 [
   {
+    "title": "Estados Unidos: un nor'easter se forma esta noche con riesgo leve de inundación repentina en Carolina del Norte y el Atlántico medio",
+    "titleHtml": "Estados Unidos: un nor'easter se forma esta noche con riesgo leve de inundación repentina en Carolina del Norte y el Atlántico medio",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "El WPC mantiene riesgo leve de inundación repentina hoy en Carolina del Norte y el Atlántico medio por un nor'easter que se profundiza esta noche.",
+    "excerptHtml": "El WPC mantiene riesgo leve de inundación repentina hoy en Carolina del Norte y el Atlántico medio por un nor'easter que se profundiza esta noche.",
+    "cover": "/img/articulos/4cd9d7eb1c219b5313ee.jpg",
+    "footer": "Ilustración editorial de un ciclón extratropical costero, no un huracán. Fuente: Fenómenos Media, con datos del Weather Prediction Center (WPC), 27 de diciembre de 2026.",
+    "footerHtml": "Ilustración editorial de un ciclón extratropical costero, no un huracán. Fuente: Fenómenos Media, con datos del Weather Prediction Center (WPC), 27 de diciembre de 2026.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Weather Prediction Center (WPC), discusión de lluvia excesiva de las 02—44 EST del domingo 27 de diciembre de 2026 — riesgo leve hoy en el Atlántico medio y el centro/este de Carolina del Norte, tasas de más de 1 pulgada por hora, MUCAPE de 500 a 1.000 J/kg, riesgo leve del lunes hacia Nueva Inglaterra.",
+      "Weather Prediction Center (WPC), discusión de corto plazo de las 03—27 EST del 27 de diciembre y discusión del 26 de diciembre — nor'easter de domingo noche a martes, profundización de cerca de 1.010 a 990 milibares, lluvia de 1 a 3 pulgadas con cantidades locales mayores, viento, inundación costera y nieve en los Apalaches.",
+      "Storm Prediction Center (SPC) vía oficina del NWS en Newport/Morehead City, discusión de las 01—28 EST del 27 de diciembre — riesgo marginal de tormentas al este de la carretera 17 en Carolina del Norte, mejor inestabilidad sobre la corriente del Golfo.",
+      "Contexto general — qué es un nor'easter, ciclogénesis rápida y escala de riesgo de lluvia excesiva del WPC."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Un<b>&nbsp;nor'easter</b>&nbsp;fuerte afectará el Atlántico medio y Nueva Inglaterra, en<b>&nbsp;Estados Unidos</b>, desde esta noche de domingo hasta el martes, con lluvia fuerte, viento costero, áreas de inundación costera y nieve intensa en las zonas altas de los Apalaches, según el Weather Prediction Center (WPC). El centro de baja presión se profundizará rápidamente esta noche junto a la costa de<b>&nbsp;Carolina del Norte</b>&nbsp;y luego se moverá sobre las aguas cálidas del Atlántico occidental, un escenario de intensificación explosiva que el WPC viene vigilando desde el sábado."
+      },
+      {
+        "type": "text",
+        "html": "Para hoy y esta noche, el WPC mantiene un<b>&nbsp;riesgo leve (Slight, nivel 2 de 4) de lluvia excesiva</b>&nbsp;para partes del<b>&nbsp;Atlántico medio y el centro y este de Carolina del Norte</b>, válido desde las 7:00 a. m. EST de hoy domingo hasta las 7:00 a. m. EST del lunes. Se esperan acumulados generales de<b>&nbsp;1 a 2,5 pulgadas</b>, con cantidades locales de<b>&nbsp;más de 3 pulgadas</b>, y tasas de lluvia de<b>&nbsp;más de 1 pulgada por hora</b>&nbsp;cerca de la costa de Carolina del Norte. A eso se suma un<b>&nbsp;riesgo marginal (nivel 1 de 5) de tormentas</b>&nbsp;del Storm Prediction Center (SPC) para la costa de Carolina del Norte, al este de la carretera 17."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/7f768bee21dbc1522186.jpg",
+        "caption": "Acumulados previstos en pulgadas y tasa horaria máxima. Esquema editorial de Fenómenos Media con datos del WPC; no es salida de un modelo.",
+        "captionHtml": "Acumulados previstos en pulgadas y tasa horaria máxima. Esquema editorial de Fenómenos Media con datos del WPC; no es salida de un modelo."
+      },
+      {
+        "type": "heading",
+        "text": "Dónde y cuándo lloverá más",
+        "size": "md",
+        "html": "<b>Dónde y cuándo lloverá más</b>"
+      },
+      {
+        "type": "text",
+        "html": "El riesgo leve de hoy cubre una franja que incluye el área de<b>&nbsp;Washington D. C. y Baltimore, Richmond y Raleigh</b>, y se extiende hacia el sur por el este de Carolina del Norte. La mejor combinación de humedad e inestabilidad estará sobre<b>&nbsp;Carolina del Norte y el sureste de Virginia</b>, donde las tormentas incrustadas en la banda de lluvia pueden producir las tasas más altas, de más de 1 pulgada por hora. Más al norte y al oeste, incluido el centro de Carolina del Norte, la lluvia será impulsada por el ascenso fuerte del aire al noroeste de la baja: tasas menores, pero de mayor duración."
+      },
+      {
+        "type": "text",
+        "html": "El factor que convierte esa lluvia en amenaza de inundación es el estado del terreno. Los suelos están mojados y los arroyos y ríos vienen crecidos tras la tormenta que golpeó la región justo antes de Navidad, de modo que el agua nueva escurre en vez de infiltrarse. El WPC mantiene el riesgo leve precisamente por esa combinación: suelo saturado, guía de inundación repentina baja y lluvia que continúa hacia el lunes."
+      },
+      {
+        "type": "text",
+        "html": "Mañana el foco se desplaza al norte. Para el lunes y hasta la mañana del martes rige otro<b>&nbsp;riesgo leve</b>&nbsp;desde el<b>&nbsp;norte del Atlántico medio hasta la costa de Nueva Inglaterra</b>, con la mayor confianza de inundación repentina desde<b>&nbsp;Rhode Island y el este de Massachusetts hasta la costa de New Hampshire y el sur de Maine</b>, donde pueden caer<b>&nbsp;2 a 3 pulgadas, localmente 4</b>, sobre suelos saturados y arroyos crecidos. El WPC aclara que tasas o totales algo mayores elevarían la amenaza, pero que el carácter progresivo de la lluvia más fuerte impide por ahora un riesgo moderado."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/c6a0bbd510832599e118.jpg",
+        "caption": "Evolución prevista del sistema de hoy al martes. Esquema editorial de Fenómenos Media con datos del WPC; no es salida de un modelo.",
+        "captionHtml": "Evolución prevista del sistema de hoy al martes. Esquema editorial de Fenómenos Media con datos del WPC; no es salida de un modelo."
+      },
+      {
+        "type": "heading",
+        "text": "Qué es un nor'easter y por qué este se profundiza tan rápido",
+        "size": "md",
+        "html": "<b>Qué es un nor'easter y por qué este se profundiza tan rápido</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, un nor'easter es un ciclón extratropical costero: una baja presión de latitudes medias, alimentada por el contraste entre aire frío continental y aire cálido y húmedo del Atlántico, cuyo viento sopla desde el noreste sobre la costa. No es un huracán ni tiene ojo tropical; su energía viene de los frentes y de la corriente en chorro en altura."
+      },
+      {
+        "type": "text",
+        "html": "En este caso, una vaguada en altura que se amplifica y se inclina negativamente —la configuración clásica de ciclogénesis rápida— se cerrará sobre el Atlántico medio esta noche. La baja en superficie pasaría de unos<b>&nbsp;1.010 milibares el domingo en la noche a cerca de 990 milibares</b>&nbsp;junto a la costa este de Virginia hacia las 7:00 a. m. EST del lunes: una caída de unos 20 milibares en menos de un día. Un chorro de niveles bajos del este, con vientos de<b>&nbsp;40 nudos a 850 milibares</b>, arrastrará humedad anómalamente alta desde el Atlántico y la corriente del Golfo hacia la costa y tierra adentro. Cerca de la costa de Carolina del Norte, la energía disponible para tormentas (MUCAPE de 500 a 1.000 J/kg) basta para incrustar convección en la lluvia y disparar las tasas horarias. La mejor inestabilidad, según la oficina del Servicio Nacional de Meteorología en Newport/Morehead City, estará sobre las aguas de la corriente del Golfo, y por eso el riesgo marginal de tormentas del SPC se limita a la franja costera."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/2cad9a4cc8e137683b22.jpg",
+        "caption": "Escala del pronóstico de lluvia excesiva (ERO) del WPC. Esquema editorial de Fenómenos Media con la escala oficial del WPC; no es salida de un modelo.",
+        "captionHtml": "Escala del pronóstico de lluvia excesiva (ERO) del WPC. Esquema editorial de Fenómenos Media con la escala oficial del WPC; no es salida de un modelo."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa el riesgo leve y qué hacer esta noche",
+        "size": "md",
+        "html": "<b>Qué significa el riesgo leve y qué hacer esta noche</b>"
+      },
+      {
+        "type": "text",
+        "html": "En la escala del pronóstico de lluvia excesiva del WPC, el riesgo leve (nivel 2 de 4) equivale a una probabilidad cercana al<b>&nbsp;15 %</b>&nbsp;de que la lluvia supere la guía de inundación repentina a 25 millas de un punto; el marginal (1 de 4) es al menos 5 %, el moderado (3 de 4) ronda el 40 % y el alto (4 de 4) el 70 %. No es una garantía de inundación en un lugar concreto, sino la señal de que el ambiente está preparado para producirla donde la banda más fuerte se estacione."
+      },
+      {
+        "type": "text",
+        "html": "La recomendación práctica para esta noche y el lunes es la de siempre ante inundación repentina: no cruzar calles ni pasos inundados en vehículo ni a pie —bastan pocas pulgadas de agua en movimiento para arrastrar un auto—, alejarse de arroyos crecidos, y atender las vigilancias y avisos de inundación de la oficina local del Servicio Nacional de Meteorología. Quienes vivan en la costa deben contar además con viento fuerte e inundación costera, y quienes viajen por los Apalaches altos, con nieve intensa. Fenómenos Media seguirá el sistema hasta el martes con las actualizaciones del WPC y el SPC. Si quieres seguir el nor'easter en tiempo real, sigue a Fenómenos en Facebook y activa las notificaciones. Seguimos vigilando."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Weather Prediction Center (WPC), discusión de lluvia excesiva de las 02—44 EST del domingo 27 de diciembre de 2026 — riesgo leve hoy en el Atlántico medio y el centro/este de Carolina del Norte, tasas de más de 1 pulgada por hora, MUCAPE de 500 a 1.000 J/kg, riesgo leve del lunes hacia Nueva Inglaterra.",
+          "Weather Prediction Center (WPC), discusión de corto plazo de las 03—27 EST del 27 de diciembre y discusión del 26 de diciembre — nor'easter de domingo noche a martes, profundización de cerca de 1.010 a 990 milibares, lluvia de 1 a 3 pulgadas con cantidades locales mayores, viento, inundación costera y nieve en los Apalaches.",
+          "Storm Prediction Center (SPC) vía oficina del NWS en Newport/Morehead City, discusión de las 01—28 EST del 27 de diciembre — riesgo marginal de tormentas al este de la carretera 17 en Carolina del Norte, mejor inestabilidad sobre la corriente del Golfo.",
+          "Contexto general — qué es un nor'easter, ciclogénesis rápida y escala de riesgo de lluvia excesiva del WPC."
+        ],
+        "itemsHtml": [
+          "Weather Prediction Center (WPC), discusión de lluvia excesiva de las 02—44 EST del domingo 27 de diciembre de 2026 — riesgo leve hoy en el Atlántico medio y el centro/este de Carolina del Norte, tasas de más de 1 pulgada por hora, MUCAPE de 500 a 1.000 J/kg, riesgo leve del lunes hacia Nueva Inglaterra.",
+          "Weather Prediction Center (WPC), discusión de corto plazo de las 03—27 EST del 27 de diciembre y discusión del 26 de diciembre — nor'easter de domingo noche a martes, profundización de cerca de 1.010 a 990 milibares, lluvia de 1 a 3 pulgadas con cantidades locales mayores, viento, inundación costera y nieve en los Apalaches.",
+          "Storm Prediction Center (SPC) vía oficina del NWS en Newport/Morehead City, discusión de las 01—28 EST del 27 de diciembre — riesgo marginal de tormentas al este de la carretera 17 en Carolina del Norte, mejor inestabilidad sobre la corriente del Golfo.",
+          "Contexto general — qué es un nor'easter, ciclogénesis rápida y escala de riesgo de lluvia excesiva del WPC."
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-27T16:27:21.542Z",
+    "publishedAt": "2026-12-27T16:27:21.542Z",
+    "updatedAt": "2026-12-27T16:27:21.542Z",
+    "id": "W6fjqAquvQDeD6GMt3mZ",
+    "slug": "estados-unidos-un-nor-easter-se-forma-esta-noche-con-riesgo-leve-de-inundacion-repentina-en-carolina-del-norte-y-el-atlantico-medio"
+  },
+  {
+    "title": "México: hoy domingo es el día pico del frente frío 15, con lluvias de hasta 150 mm y Norte de 120 km/h",
+    "titleHtml": "México: hoy domingo es el día pico del frente frío 15, con lluvias de hasta 150 mm y Norte de 120 km/h",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos México"
+    ],
+    "tag": "",
+    "excerpt": "Hoy es el día pico del frente frío 15 en México: lluvias de 75 a 150 mm, Norte de 120 km/h en Tehuantepec y heladas de -15 °C, según el SMN.",
+    "excerptHtml": "Hoy es el día pico del frente frío 15 en México: lluvias de 75 a 150 mm, Norte de 120 km/h en Tehuantepec y heladas de -15 °C, según el SMN.",
+    "cover": "/img/articulos/76f56c72ad6ef66d3594.jpg",
+    "footer": "Ilustración editorial de las lluvias del frente frío 15 en el sureste de México. Fuente: Fenómenos Media, con datos del Servicio Meteorológico Nacional (SMN), 27 de diciembre de 2026.",
+    "footerHtml": "Ilustración editorial de las lluvias del frente frío 15 en el sureste de México. Fuente: Fenómenos Media, con datos del Servicio Meteorológico Nacional (SMN), 27 de diciembre de 2026.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Servicio Meteorológico Nacional (SMN), pronóstico general de las 06—00 del domingo 27 de diciembre de 2026 — lluvias de hoy por estado, evento de Norte por zona con oleaje, heladas y siguiente aviso a las 18—00.",
+      "Servicio Meteorológico Nacional (SMN), pronóstico para el lunes 28 — Norte en Tehuantepec con rachas de 80 a 100 km/h y oleaje de 3,5 a 4,5 m; paso del frente sobre Yucatán y estacionamiento el martes al oriente de la península.",
+      "Contexto general — mecanismo de frentes fríos y masas de aire polar, lluvia orográfica en la vertiente del golfo de México y canalización del viento en el istmo de Tehuantepec."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Hoy<b>&nbsp;domingo 27 de diciembre</b>&nbsp;es el día pico del<b>&nbsp;frente frío 15</b>&nbsp;en<b>&nbsp;México</b>. El sistema se desplaza sobre la vertiente del golfo de México y dejará<b>&nbsp;lluvias muy fuertes con puntuales intensas de 75 a 150 milímetros</b>&nbsp;en el sur de Veracruz, el este de Oaxaca, el norte de Chiapas y el oeste y sur de Tabasco, según el pronóstico de las 6:00 a. m. del Servicio Meteorológico Nacional (SMN). Al mismo tiempo se establece un<b>&nbsp;evento de Norte</b>&nbsp;con rachas de<b>&nbsp;100 a 120 km/h</b>&nbsp;en el istmo y el golfo de Tehuantepec, y la masa de aire frío asociada bajará las temperaturas en el norte, noreste, centro y oriente del país, con heladas de hasta<b>&nbsp;-15 °C</b>&nbsp;en las sierras de Chihuahua y Durango."
+      },
+      {
+        "type": "text",
+        "html": "Es la jornada que anticipamos ayer, con un ajuste importante: el SMN<b>&nbsp;subió el viento previsto para Tamaulipas y Veracruz</b>&nbsp;a rachas de<b>&nbsp;70 a 90 km/h</b>, por encima de los 60 a 80 km/h del aviso anterior. El frente no se agota hoy: el lunes cruzará la península de Yucatán y el martes perderá movilidad, quedando estacionario al oriente de la península y prolongando la inestabilidad en el sureste."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/0ffd1314080de81fb84d.jpg",
+        "caption": "Acumulados de lluvia previstos para hoy domingo 27 de diciembre por zona. Esquema editorial de Fenómenos Media con datos del SMN; no es salida de un modelo.",
+        "captionHtml": "Acumulados de lluvia previstos para hoy domingo 27 de diciembre por zona. Esquema editorial de Fenómenos Media con datos del SMN; no es salida de un modelo."
+      },
+      {
+        "type": "heading",
+        "text": "La lluvia de hoy, estado por estado",
+        "size": "md",
+        "html": "<b>La lluvia de hoy, estado por estado</b>"
+      },
+      {
+        "type": "text",
+        "html": "La franja de mayor acumulado estará en el sureste:<b>&nbsp;75 a 150 mm</b>&nbsp;en el<b>&nbsp;sur de Veracruz, el este de Oaxaca, el norte de Chiapas y el oeste y sur de Tabasco</b>. Para dimensionarlo, 100 milímetros equivalen a 100 litros de agua por metro cuadrado en un día, suficiente para hacer crecer ríos y arroyos en cuestión de horas, sobre todo donde el suelo ya viene húmedo de los frentes anteriores."
+      },
+      {
+        "type": "text",
+        "html": "En la península de Yucatán el impacto será menor pero significativo:<b>&nbsp;lluvias fuertes con puntuales muy fuertes de 50 a 75 mm</b>&nbsp;en el<b>&nbsp;sur de Quintana Roo</b>&nbsp;y<b>&nbsp;chubascos con puntuales fuertes de 25 a 50 mm</b>&nbsp;en el<b>&nbsp;suroeste de Campeche y el este de Yucatán</b>. Más al centro,<b>&nbsp;Puebla</b>&nbsp;registrará intervalos de chubascos de<b>&nbsp;5 a 25 mm</b>&nbsp;y<b>&nbsp;Guerrero</b>&nbsp;lluvias aisladas de 0,1 a 5 mm. En el resto del país prevalecerá cielo despejado a parcialmente nublado, sin probabilidad de lluvia. El SMN advierte que las lluvias fuertes a intensas pueden acompañarse de<b>&nbsp;descargas eléctricas</b>&nbsp;y provocar incremento en los niveles de ríos y arroyos,<b>&nbsp;deslaves</b>, encharcamientos e inundaciones en zonas bajas."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/5bc5eb19bf63cd4e5e00.jpg",
+        "caption": "Rachas del evento de Norte de hoy domingo 27 por zona. Esquema editorial de Fenómenos Media con datos del SMN; no es salida de un modelo.",
+        "captionHtml": "Rachas del evento de Norte de hoy domingo 27 por zona. Esquema editorial de Fenómenos Media con datos del SMN; no es salida de un modelo."
+      },
+      {
+        "type": "heading",
+        "text": "El Norte de hoy: Tehuantepec, el punto extremo",
+        "size": "md",
+        "html": "<b>El Norte de hoy: Tehuantepec, el punto extremo</b>"
+      },
+      {
+        "type": "text",
+        "html": "El evento de Norte se sentirá en todo el litoral del Golfo, con intensidades muy distintas según la zona. En el<b>&nbsp;istmo y el golfo de Tehuantepec</b>&nbsp;el viento sostenido será de<b>&nbsp;80 a 90 km/h con rachas de 100 a 120 km/h</b>&nbsp;y oleaje de<b>&nbsp;4,0 a 5,0 metros</b>: condiciones peligrosas para la navegación menor y para cualquier actividad en la costa. En<b>&nbsp;Tamaulipas y Veracruz</b>, viento de 50 a 60 km/h con rachas de<b>&nbsp;70 a 90 km/h</b>. En<b>&nbsp;Tabasco, Campeche, Yucatán y Quintana Roo</b>, de 20 a 30 km/h con rachas de 40 a 60 km/h. El oleaje en esas costas será de<b>&nbsp;2,0 a 3,0 metros</b>. El SMN alerta que las rachas pueden derribar árboles y anuncios publicitarios, y recomienda atender las indicaciones de las capitanías de puerto."
+      },
+      {
+        "type": "text",
+        "html": "Conviene distinguir dos cifras que suelen confundirse: el<b>&nbsp;viento sostenido</b>&nbsp;es la velocidad promedio del aire durante un periodo; la<b>&nbsp;racha</b>&nbsp;es el golpe breve y más fuerte dentro de ese flujo. Los daños —árboles caídos, láminas desprendidas— suelen causarlos las rachas, no el promedio."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué llueve más en la vertiente del Golfo y por qué Tehuantepec acelera el viento",
+        "size": "md",
+        "html": "<b>Por qué llueve más en la vertiente del Golfo y por qué Tehuantepec acelera el viento</b>"
+      },
+      {
+        "type": "text",
+        "html": "Un frente frío es, en esencia, el borde delantero de una<b>&nbsp;masa de aire polar</b>: aire frío y denso que desciende desde latitudes altas desplazando al aire cálido que encuentra. Al avanzar sobre México, ese aire frío choca con el aire húmedo que el golfo de México mantiene sobre la costa. El aire cálido y húmedo, más ligero, es obligado a subir sobre la cuña fría; al ascender se enfría, su vapor de agua se condensa y llueve."
+      },
+      {
+        "type": "text",
+        "html": "En la vertiente del Golfo ese mecanismo se refuerza con la geografía. Las sierras que bordean la costa actúan como una rampa: el flujo húmedo del Golfo, empujado contra la montaña, no tiene más salida que subir, y al subir descarga su agua sobre las laderas orientales. Por eso los acumulados más altos de estos sistemas casi siempre caen en el sur de Veracruz, el norte de Chiapas, Tabasco y el este de Oaxaca, mientras el interior, a sotavento de la sierra, recibe mucho menos. Tehuantepec es el caso extremo del viento por una razón parecida: el istmo es un paso bajo y estrecho entre dos cordilleras, una puerta por donde todo el aire polar que presiona desde el Golfo hacia el Pacífico busca salir; al comprimirse en el paso se acelera, igual que el agua de una manguera sale más rápido cuando se aprieta la boquilla."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/3dc78d08e57dde6bd254.jpg",
+        "caption": "Evolución prevista del frente frío 15 de hoy al martes. Esquema editorial de Fenómenos Media con datos del SMN; no es salida de un modelo.",
+        "captionHtml": "Evolución prevista del frente frío 15 de hoy al martes. Esquema editorial de Fenómenos Media con datos del SMN; no es salida de un modelo."
+      },
+      {
+        "type": "heading",
+        "text": "El lunes no termina: lluvia persistente, Norte y heladas",
+        "size": "md",
+        "html": "<b>El lunes no termina: lluvia persistente, Norte y heladas</b>"
+      },
+      {
+        "type": "text",
+        "html": "El lunes 28 el frente cruzará la península de Yucatán y la lluvia persistirá en el sureste, mientras el Norte en Tehuantepec bajará a rachas de<b>&nbsp;80 a 100 km/h</b>&nbsp;con oleaje de 3,5 a 4,5 metros, todavía peligroso. Con dos días seguidos de lluvia sobre las mismas cuencas, el riesgo de crecidas y deslaves del lunes puede ser igual o mayor que el de hoy, porque el suelo ya estará saturado. El martes el frente quedará estacionario al oriente de la península, prolongando el periodo de inestabilidad en los estados del sureste."
+      },
+      {
+        "type": "text",
+        "html": "La otra cara del sistema es el frío. Para las zonas serranas de<b>&nbsp;Chihuahua y Durango</b>&nbsp;se prevén mínimas de<b>&nbsp;-15 a -10 °C con heladas</b>, y de<b>&nbsp;-10 a -5 °C</b>&nbsp;en las sierras de<b>&nbsp;Sonora y Coahuila</b>. Es el sello clásico de una masa polar: lluvia y Norte en la vertiente del Golfo, frío severo en las montañas del norte y el centro."
+      },
+      {
+        "type": "text",
+        "html": "La recomendación práctica de hoy es sencilla: evitar cruzar ríos, arroyos o calles inundadas; alejarse de laderas con grietas o tierra suelta; asegurar objetos que el viento pueda lanzar, sobre todo en Tehuantepec y en la costa veracruzana; y atender los avisos de Protección Civil de cada estado, que es la autoridad que puede ordenar evacuaciones o cierres. El SMN emitirá su siguiente pronóstico general a las 6:00 p. m. de hoy, o antes si ocurre un cambio significativo, y Fenómenos Media actualizará esta cobertura con ese aviso. Si quieres seguir la evolución del frente frío 15 en tiempo real, sigue a Fenómenos en Facebook y activa las notificaciones. Seguimos vigilando."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Servicio Meteorológico Nacional (SMN), pronóstico general de las 06—00 del domingo 27 de diciembre de 2026 — lluvias de hoy por estado, evento de Norte por zona con oleaje, heladas y siguiente aviso a las 18—00.",
+          "Servicio Meteorológico Nacional (SMN), pronóstico para el lunes 28 — Norte en Tehuantepec con rachas de 80 a 100 km/h y oleaje de 3,5 a 4,5 m; paso del frente sobre Yucatán y estacionamiento el martes al oriente de la península.",
+          "Contexto general — mecanismo de frentes fríos y masas de aire polar, lluvia orográfica en la vertiente del golfo de México y canalización del viento en el istmo de Tehuantepec."
+        ],
+        "itemsHtml": [
+          "Servicio Meteorológico Nacional (SMN), pronóstico general de las 06—00 del domingo 27 de diciembre de 2026 — lluvias de hoy por estado, evento de Norte por zona con oleaje, heladas y siguiente aviso a las 18—00.",
+          "Servicio Meteorológico Nacional (SMN), pronóstico para el lunes 28 — Norte en Tehuantepec con rachas de 80 a 100 km/h y oleaje de 3,5 a 4,5 m; paso del frente sobre Yucatán y estacionamiento el martes al oriente de la península.",
+          "Contexto general — mecanismo de frentes fríos y masas de aire polar, lluvia orográfica en la vertiente del golfo de México y canalización del viento en el istmo de Tehuantepec."
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-27T16:16:23.159Z",
+    "publishedAt": "2026-12-27T16:16:23.159Z",
+    "updatedAt": "2026-12-27T16:16:23.159Z",
+    "id": "nM73qbiySsEfDxZgHjr1",
+    "slug": "mexico-hoy-domingo-es-el-dia-pico-del-frente-frio-15-con-lluvias-de-hasta-150-mm-y-norte-de-120-km-h"
+  },
+  {
+    "title": "Ecuador: las lluvias de El Niño ya dejan 108 muertos y 373.815 personas impactadas",
+    "titleHtml": "Ecuador: las lluvias de El Niño ya dejan 108 muertos y 373.815 personas impactadas",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "Ecuador eleva a 108 los muertos por las lluvias de El Niño desde agosto, con 373.815 impactados y evacuación obligatoria en Esmeraldas, según la SNGR.",
+    "excerptHtml": "Ecuador eleva a 108 los muertos por las lluvias de El Niño desde agosto, con 373.815 impactados y evacuación obligatoria en Esmeraldas, según la SNGR.",
+    "cover": "/img/articulos/4034a12cd0422e512663.jpg",
+    "footer": "Ilustración editorial de la emergencia por lluvias en Ecuador. Fuente: Fenómenos Media, con datos de la Secretaría Nacional de Gestión de Riesgos (SNGR), SitRep 168, 26 de diciembre de 2026.",
+    "footerHtml": "Ilustración editorial de la emergencia por lluvias en Ecuador. Fuente: Fenómenos Media, con datos de la Secretaría Nacional de Gestión de Riesgos (SNGR), SitRep 168, 26 de diciembre de 2026.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Secretaría Nacional de Gestión de Riesgos (SNGR), SitRep 168, corte 26 de diciembre de 2026, 16—56 hora de Ecuador — 108 fallecidos, 90 heridos, 2 extraviados, 373.815 impactados (187.452 afectados y 186.363 damnificados), 3.590 eventos, 24 provincias, provincias más impactadas, 20 ríos desbordados y 24 con tendencia a subir.",
+      "COE provincial de Esmeraldas, resolución 012-COE-P-ESM-2026 — evacuación inmediata y obligatoria de zonas de riesgo alto y muy alto, áreas inundables y riberas.",
+      "Servicio Integrado de Seguridad y reportes del sábado 26 — desbordamiento de los ríos Tigre y Atacames, sectores inundados en Esmeraldas y Atacames, 18 muertos de Navidad (14 en Esmeraldas y 4 en Atacames).",
+      "Petroecuador y CAF — refinería de Esmeraldas en fuerza mayor con operaciones suspendidas; paquete financiero de 185 millones de dólares.",
+      "Contexto general — mecanismo de El Niño en la costa ecuatoriana, saturación de suelos y mecánica de los deslizamientos."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "El balance nacional de la emergencia por lluvias en<b>&nbsp;Ecuador</b>&nbsp;subió a<b>&nbsp;108 personas fallecidas, 90 heridas y 2 extraviadas</b>, con<b>&nbsp;373.815 personas impactadas</b>&nbsp;desde el 29 de agosto, según el informe de situación 168 de la Secretaría Nacional de Gestión de Riesgos (SNGR), con corte al sábado 26 de diciembre a las 4:56 p. m., hora de Ecuador. Es un acumulado de cuatro meses de emergencia asociada a<b>&nbsp;El Niño</b>, no la cifra de un solo día, y conviene leerlo así: lo nuevo de este fin de semana es que los deslizamientos de Navidad en la provincia de<b>&nbsp;Esmeraldas</b>&nbsp;elevaron su saldo a<b>&nbsp;18 muertos</b>&nbsp;—14 en el cantón Esmeraldas y 4 en Atacames— y empujaron el total nacional por encima de los cien."
+      },
+      {
+        "type": "text",
+        "html": "El Comité de Operaciones de Emergencia (COE) provincial de Esmeraldas ordenó el sábado la<b>&nbsp;evacuación inmediata y obligatoria</b>&nbsp;de quienes viven en zonas de riesgo alto y muy alto, áreas inundables y riberas de ríos. La medida llega mientras la lluvia no da tregua: el sábado se desbordaron los ríos<b>&nbsp;Tigre y Atacames</b>, con nuevas inundaciones en al menos cuatro sectores de las ciudades de Esmeraldas y Atacames y personas atrapadas en sus viviendas, según el Servicio Integrado de Seguridad."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/89b3d3e06ef230009c41.jpg",
+        "caption": "Balance nacional acumulado desde el 29 de agosto. Esquema editorial de Fenómenos Media con datos de la SNGR, SitRep 168; no es salida de un modelo.",
+        "captionHtml": "Balance nacional acumulado desde el 29 de agosto. Esquema editorial de Fenómenos Media con datos de la SNGR, SitRep 168; no es salida de un modelo."
+      },
+      {
+        "type": "heading",
+        "text": "Qué dice exactamente el SitRep 168",
+        "size": "md",
+        "html": "<b>Qué dice exactamente el SitRep 168</b>"
+      },
+      {
+        "type": "text",
+        "html": "El informe registra<b>&nbsp;3.590 eventos adversos</b>&nbsp;—inundaciones, deslizamientos, aluviones y otros incidentes— en las<b>&nbsp;24 provincias</b>&nbsp;del país, 192 cantones y 731 parroquias. De las 373.815 personas impactadas,<b>&nbsp;187.452 están afectadas y 186.363 damnificadas</b>, una distinción importante: la persona damnificada es la que perdió vivienda o medios de vida y necesita asistencia directa, mientras la afectada sufrió el impacto sin llegar a ese extremo. Que casi la mitad del total esté en la categoría más grave dice mucho de la profundidad de esta emergencia."
+      },
+      {
+        "type": "text",
+        "html": "Las provincias con más personas impactadas son<b>&nbsp;Los Ríos, con 117.449</b>&nbsp;en 381 eventos;<b>&nbsp;Guayas, con 78.608</b>&nbsp;en 848 eventos;<b>&nbsp;Manabí, con 70.746</b>&nbsp;en 411 eventos; y<b>&nbsp;Esmeraldas, con 52.061</b>&nbsp;en 292 eventos. A eso se suman<b>&nbsp;20 ríos desbordados y 24 cuerpos hídricos con tendencia a subir</b>, principalmente en Guayas, Los Ríos, Esmeraldas y Santa Elena. En infraestructura, el balance reporta<b>&nbsp;92.449 viviendas con daños y 369 destruidas</b>. El país mantiene activo el<b>&nbsp;estado de emergencia nacional por 90 días</b>, declarado el 13 de diciembre, y la<b>&nbsp;alerta roja nacional</b>."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/a91344f665abd24dffb8.jpg",
+        "caption": "Personas impactadas por provincia según el SitRep 168. Esquema editorial de Fenómenos Media con datos de la SNGR; no es salida de un modelo.",
+        "captionHtml": "Personas impactadas por provincia según el SitRep 168. Esquema editorial de Fenómenos Media con datos de la SNGR; no es salida de un modelo."
+      },
+      {
+        "type": "heading",
+        "text": "Esmeraldas: evacuación, ríos crecidos y la refinería suspendida",
+        "size": "md",
+        "html": "<b>Esmeraldas: evacuación, ríos crecidos y la refinería suspendida</b>"
+      },
+      {
+        "type": "text",
+        "html": "Esmeraldas concentra la fase más aguda. Los cinco deslizamientos del 25 de diciembre ocurrieron sobre laderas ya saturadas por semanas de lluvia, y el sábado la búsqueda continuaba: un cuerpo más fue hallado en la provincia y otro en<b>&nbsp;Playas, Guayas</b>, donde una persona murió en una inundación. En el municipio de<b>&nbsp;Rioverde</b>, el colapso de un puente dejó<b>&nbsp;17 comunidades incomunicadas</b>, complicando el abastecimiento. Más de<b>&nbsp;2.300 efectivos</b>&nbsp;permanecen desplegados en la provincia, con refuerzos de búsqueda y rescate."
+      },
+      {
+        "type": "text",
+        "html": "La emergencia también golpeó la infraestructura energética: la<b>&nbsp;Refinería de Esmeraldas</b>, la principal del país, fue declarada en<b>&nbsp;fuerza mayor</b>&nbsp;por Petroecuador después de que el agua ingresara a sus instalaciones, y sus operaciones quedaron suspendidas temporalmente. En el frente financiero, el Banco de Desarrollo de América Latina y el Caribe (<b>CAF</b>) anunció un paquete de respaldo de<b>&nbsp;185 millones de dólares</b>&nbsp;para Ecuador, con fondos disponibles en un plazo de 30 días."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/6cf3b66855cff3c02927.jpg",
+        "caption": "Frentes activos de la emergencia en Esmeraldas este fin de semana. Esquema editorial de Fenómenos Media con datos de la SNGR y el COE provincial; no es salida de un modelo.",
+        "captionHtml": "Frentes activos de la emergencia en Esmeraldas este fin de semana. Esquema editorial de Fenómenos Media con datos de la SNGR y el COE provincial; no es salida de un modelo."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué El Niño castiga así la costa ecuatoriana",
+        "size": "md",
+        "html": "<b>Por qué El Niño castiga así la costa ecuatoriana</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, El Niño es el calentamiento anómalo de las aguas del Pacífico ecuatorial oriental, frente a las costas de Ecuador y Perú. Ese mar más cálido evapora más agua y calienta el aire sobre él, lo que favorece la formación de nubes de tormenta persistentes sobre la costa. El resultado típico en Ecuador es una temporada de lluvias más intensa y prolongada de lo normal, con ríos que se mantienen altos durante meses en vez de bajar entre aguaceros."
+      },
+      {
+        "type": "text",
+        "html": "El peligro se multiplica por el efecto acumulativo. Un suelo que lleva semanas recibiendo lluvia ya no puede absorber más: cada nuevo aguacero corre por la superficie, hincha los ríos en horas y añade peso y presión de agua dentro de las laderas. Ahí está la mecánica del deslizamiento: el agua entre los granos del suelo empuja hacia afuera y reduce la fricción que mantiene la ladera en su sitio, hasta que el conjunto cede de golpe. Por eso los deslizamientos mortales pueden ocurrir incluso cuando la lluvia del momento no parece extraordinaria, y por eso la evacuación preventiva de zonas de riesgo, como la ordenada en Esmeraldas, es la medida que más vidas salva en esta fase."
+      },
+      {
+        "type": "text",
+        "html": "La recomendación práctica para las zonas bajo alerta es directa: acatar la evacuación donde fue ordenada, no cruzar ríos ni calles inundadas, alejarse de laderas con grietas, árboles inclinados o ruidos de tierra en movimiento, y seguir únicamente los balances oficiales de la SNGR y los COE, porque las cifras se consolidan por horas y los balances locales no deben sumarse de nuevo al total nacional. Fenómenos Media seguirá actualizando esta cobertura con cada nuevo informe de situación. Si quieres seguir la emergencia en tiempo real, sigue a Fenómenos en Facebook y activa las notificaciones. Seguimos vigilando."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Secretaría Nacional de Gestión de Riesgos (SNGR), SitRep 168, corte 26 de diciembre de 2026, 16—56 hora de Ecuador — 108 fallecidos, 90 heridos, 2 extraviados, 373.815 impactados (187.452 afectados y 186.363 damnificados), 3.590 eventos, 24 provincias, provincias más impactadas, 20 ríos desbordados y 24 con tendencia a subir.",
+          "COE provincial de Esmeraldas, resolución 012-COE-P-ESM-2026 — evacuación inmediata y obligatoria de zonas de riesgo alto y muy alto, áreas inundables y riberas.",
+          "Servicio Integrado de Seguridad y reportes del sábado 26 — desbordamiento de los ríos Tigre y Atacames, sectores inundados en Esmeraldas y Atacames, 18 muertos de Navidad (14 en Esmeraldas y 4 en Atacames).",
+          "Petroecuador y CAF — refinería de Esmeraldas en fuerza mayor con operaciones suspendidas; paquete financiero de 185 millones de dólares.",
+          "Contexto general — mecanismo de El Niño en la costa ecuatoriana, saturación de suelos y mecánica de los deslizamientos."
+        ],
+        "itemsHtml": [
+          "Secretaría Nacional de Gestión de Riesgos (SNGR), SitRep 168, corte 26 de diciembre de 2026, 16—56 hora de Ecuador — 108 fallecidos, 90 heridos, 2 extraviados, 373.815 impactados (187.452 afectados y 186.363 damnificados), 3.590 eventos, 24 provincias, provincias más impactadas, 20 ríos desbordados y 24 con tendencia a subir.",
+          "COE provincial de Esmeraldas, resolución 012-COE-P-ESM-2026 — evacuación inmediata y obligatoria de zonas de riesgo alto y muy alto, áreas inundables y riberas.",
+          "Servicio Integrado de Seguridad y reportes del sábado 26 — desbordamiento de los ríos Tigre y Atacames, sectores inundados en Esmeraldas y Atacames, 18 muertos de Navidad (14 en Esmeraldas y 4 en Atacames).",
+          "Petroecuador y CAF — refinería de Esmeraldas en fuerza mayor con operaciones suspendidas; paquete financiero de 185 millones de dólares.",
+          "Contexto general — mecanismo de El Niño en la costa ecuatoriana, saturación de suelos y mecánica de los deslizamientos."
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-27T15:57:27.572Z",
+    "publishedAt": "2026-12-27T15:57:27.572Z",
+    "updatedAt": "2026-12-27T15:57:27.572Z",
+    "id": "vMb7Ir7kfnUw2pPuEZBk",
+    "slug": "ecuador-las-lluvias-de-el-nino-ya-dejan-108-muertos-y-373-815-personas-impactadas"
+  },
+  {
     "title": "México: el domingo será el día pico del frente frío 15, con lluvias de hasta 150 mm y Norte de 120 km/h",
     "titleHtml": "México: el domingo será el día pico del frente frío 15, con lluvias de hasta 150 mm y Norte de 120 km/h",
     "tags": [],
