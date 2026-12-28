@@ -1,5 +1,450 @@
 [
   {
+    "title": "Puerto Rico: riesgo alto de corrientes de resaca y una nueva marejada con rompientes de hasta 16 pies",
+    "titleHtml": "Puerto Rico: riesgo alto de corrientes de resaca y una nueva marejada con rompientes de hasta 16 pies",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos del Caribe"
+    ],
+    "tag": "",
+    "excerpt": "Puerto Rico: riesgo alto de corrientes de resaca hasta el martes y marejada con rompientes de 10 a 16 pies. Zonas afectadas y seguridad.",
+    "excerptHtml": "Puerto Rico: riesgo alto de corrientes de resaca hasta el martes y marejada con rompientes de 10 a 16 pies. Zonas afectadas y seguridad.",
+    "cover": "/img/articulos/474a6fbf6fb5f2f4e4b7.jpg",
+    "footer": "Ilustración editorial de la marejada en la costa norte de Puerto Rico. Fuente: Fenómenos Media, con datos del NWS San Juan, 28 de diciembre de 2026.",
+    "footerHtml": "Ilustración editorial de la marejada en la costa norte de Puerto Rico. Fuente: Fenómenos Media, con datos del NWS San Juan, 28 de diciembre de 2026.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "NWS San Juan, declaración de corrientes de resaca, 28 de diciembre de 2026: https://www.coquilist.com/alertas",
+      "Noticia del 28 de diciembre de 2026 sobre potencial de lluvia: https://nelpr.com/2026/12/28/anticipan-un-70-de-potencial-de-lluvia-y-posibles-tronadas-para-hoy/",
+      "Contexto general de seguridad del NWS."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Puerto Rico entra en dos días de mar peligroso. El Servicio Nacional de Meteorología (NWS) en San Juan emitió este lunes 28 de diciembre, a las 3:59 a. m. AST —y la renovó a las 9:57 a. m.—, una declaración de riesgo alto de corrientes de resaca, vigente hasta el martes 29 de diciembre a las 6:00 p. m. AST. El mensaje es directo: hay corrientes potencialmente mortales en las playas orientadas al norte y al este de la isla, y el peligro no termina ahí, porque una nueva marejada llega la noche de este lunes y dejará rompientes de 10 a 16 pies en las playas expuestas al Atlántico durante el martes y el miércoles."
+      },
+      {
+        "type": "text",
+        "html": "Las zonas bajo riesgo alto incluyen San Juan y alrededores, el noreste, el norte central, el noroeste, Mayagüez y alrededores, Culebra, Vieques y las Islas Vírgenes estadounidenses. Es decir, buena parte de la costa que mira al Atlántico, además de las islas municipio. Quien pensaba aprovechar estos días de fiesta para ir a la playa en esa franja debe replantearlo: el NWS no habla de un mar simplemente picado, sino de corrientes capaces de arrastrar mar adentro incluso a nadadores con experiencia."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/d0ae6a6fb199c2a20fcc.jpg",
+        "caption": "Oleaje de 7 a 9 pies, ocasionalmente 11 pies, en aguas del Atlántico, y rompientes de 10 a 16 pies en playas expuestas con la nueva marejada. Fuente: Fenómenos Media, con datos del NWS San Juan, 28 de diciembre de 2026.",
+        "captionHtml": "<b>Oleaje de 7 a 9 pies, ocasionalmente 11 pies, en aguas del Atlántico, y rompientes de 10 a 16 pies en playas expuestas con la nueva marejada. Fuente: Fenómenos Media, con datos del NWS San Juan, 28 de diciembre de 2026.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué está pasando en el mar",
+        "size": "md",
+        "html": "<b>Qué está pasando en el mar</b>"
+      },
+      {
+        "type": "text",
+        "html": "Las condiciones marítimas ya son peligrosas este lunes: el oleaje en aguas del Atlántico se mueve entre 7 y 9 pies, y ocasionalmente alcanza los 11 pies. Sobre ese mar ya agitado llega, la noche del lunes, una nueva marejada. Con ella, las rompientes en las playas expuestas al Atlántico subirán a entre 10 y 16 pies el martes y el miércoles. El NWS advierte además de posibles inundaciones costeras menores, erosión de playa y corrientes peligrosas asociadas a ese oleaje. La mejoría sería gradual a partir del jueves."
+      },
+      {
+        "type": "text",
+        "html": "Para la navegación, hay dos advertencias de embarcaciones pequeñas. La primera rige hasta el martes 29 a las 6:00 p. m. AST, con mares de 4 a 7 pies. La segunda se extiende hasta el miércoles 30 a la 1:00 p. m. AST, con vientos del este de 12 a 23 mph, rachas de hasta 29 mph y mares de 6 a 9 pies. En la práctica: embarcaciones pequeñas, y en especial las que operan con poca experiencia o poca potencia, deben quedarse en puerto o buscar aguas protegidas hasta que el panorama mejore."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/dfb06e9e3525cc5e74c2.jpg",
+        "caption": "Cronología: declaración de riesgo alto el lunes, nueva marejada la noche del lunes, rompientes máximas martes y miércoles, y mejoría gradual desde el jueves. Fuente: Fenómenos Media, con datos del NWS San Juan, 28 de diciembre de 2026.",
+        "captionHtml": "<b>Cronología: declaración de riesgo alto el lunes, nueva marejada la noche del lunes, rompientes máximas martes y miércoles, y mejoría gradual desde el jueves. Fuente: Fenómenos Media, con datos del NWS San Juan, 28 de diciembre de 2026.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué es una corriente de resaca y por qué esta marejada engaña",
+        "size": "md",
+        "html": "<b>Qué es una corriente de resaca y por qué esta marejada engaña</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general del NWS, una corriente de resaca es un canal estrecho y rápido de agua que fluye desde la orilla hacia mar abierto. Se forma cuando las olas empujan agua hacia la costa y esa agua busca regresar por el camino de menor resistencia, a menudo por una abertura entre bancos de arena o cerca de estructuras como muelles y rompeolas. La corriente no te hunde: te aleja de la orilla. El peligro está en la reacción de pánico y en intentar nadar directamente contra ella, porque ni un nadador fuerte sostiene ese ritmo por mucho tiempo."
+      },
+      {
+        "type": "text",
+        "html": "La marejada de estos días tiene una trampa adicional: es oleaje de mar abierto, generado lejos de Puerto Rico, que viaja hasta la costa sin que exista una tormenta local que lo anuncie. Por eso el cielo puede verse tranquilo, el viento en la playa puede sentirse manejable y, aun así, el mar puede estar rompiendo con fuerza inusual. Las olas de una marejada lejana llegan en series: puede haber varios minutos de calma aparente y luego un grupo de olas mucho más grandes que las anteriores. Esa calma engañosa es la que atrapa a bañistas que se meten al agua confiados, a personas que caminan sobre rocas o malecones, y a quienes se acercan a mirar el oleaje desde zonas bajas de la costa. Con rompientes de 10 a 16 pies, una sola ola de la serie puede barrer una zona que segundos antes parecía segura."
+      },
+      {
+        "type": "text",
+        "html": "También conviene entender que el riesgo alto no significa que cada metro de playa tenga una corriente activa todo el tiempo. Significa que las condiciones —oleaje grande, periodo largo y orientación de la costa— favorecen que las corrientes se formen, se muevan y aparezcan donde ayer no estaban. Por eso la recomendación oficial en riesgo alto es sencilla: no entrar al agua en las playas señaladas."
+      },
+      {
+        "type": "heading",
+        "text": "Y en tierra: lluvia hoy, alivio desde esta noche",
+        "size": "md",
+        "html": "<b>Y en tierra: lluvia hoy, alivio desde esta noche</b>"
+      },
+      {
+        "type": "text",
+        "html": "El mar no es el único protagonista del lunes. La humedad abundante sobre la isla deja un 70 % de potencial de lluvia, con aguaceros y tronadas aisladas. Donde la lluvia persista sobre un mismo lugar, pueden ocurrir inundaciones localizadas. El patrón esperado mueve la actividad: en la mañana, sobre el sur y el sureste; en la tarde, hacia el interior y el oeste."
+      },
+      {
+        "type": "text",
+        "html": "Desde la noche del lunes entra una masa de aire más seca. Con ella disminuye la lluvia el martes y el miércoles, y el ambiente se sentirá algo más fresco. Es un contraste importante para planificar la semana: en tierra, el tiempo mejora; en el mar, el peligro alcanza su punto máximo precisamente el martes y el miércoles con la marejada. Que deje de llover no significa que la playa sea segura."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/da6a16ffe5010019436a.jpg",
+        "caption": "Seguridad NWS ante una corriente de resaca: no nadar contra la corriente, flotar, pedir ayuda y nadar paralelo a la costa. Fuente: Fenómenos Media, con contexto general de seguridad del NWS.",
+        "captionHtml": "<b>Seguridad NWS ante una corriente de resaca: no nadar contra la corriente, flotar, pedir ayuda y nadar paralelo a la costa. Fuente: Fenómenos Media, con contexto general de seguridad del NWS.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer si una corriente te atrapa",
+        "size": "md",
+        "html": "<b>Qué hacer si una corriente te atrapa</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>La guía de seguridad del NWS, como contexto general, se resume en no pelear contra el agua. Si una corriente de resaca te arrastra mar adentro:</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "No nades contra la corriente hacia la orilla: agota y no avanzas.",
+          "Flota y mantén la calma; la corriente pierde fuerza mar adentro y no te lleva al fondo.",
+          "Pide ayuda: grita y agita los brazos hacia la orilla.",
+          "Si puedes nadar, hazlo paralelo a la costa para salir del canal de la corriente, y luego dirígete a la orilla con las olas a tu favor."
+        ],
+        "itemsHtml": [
+          "No nades contra la corriente hacia la orilla: agota y no avanzas.",
+          "Flota y mantén la calma; la corriente pierde fuerza mar adentro y no te lleva al fondo.",
+          "Pide ayuda: grita y agita los brazos hacia la orilla.",
+          "Si puedes nadar, hazlo paralelo a la costa para salir del canal de la corriente, y luego dirígete a la orilla con las olas a tu favor."
+        ]
+      },
+      {
+        "type": "text",
+        "html": "Si ves a otra persona atrapada, no te lances a rescatarla sin equipo de flotación: llama al 911 y, si hay un salvavidas o algo que flote, lánzalo hacia la persona mientras llega ayuda. Y la medida más eficaz sigue siendo la preventiva: respeta las banderas y los rótulos, nada solo donde haya salvavidas y, en días de riesgo alto como este lunes y martes, quédate fuera del agua en las playas del norte y el este."
+      },
+      {
+        "type": "text",
+        "html": "Fenómenos Media seguirá las actualizaciones del NWS San Juan y avisará si la declaración de riesgo alto se extiende más allá del martes o si la marejada cambia de intensidad. Si quieres recibir estas actualizaciones, sigue a Fenómenos en Facebook y activa las notificaciones. Seguimos vigilando."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "NWS San Juan, declaración de corrientes de resaca emitida el lunes 28 de diciembre de 2026 (3:59 a. m. AST, renovada 9:57 a. m.), vigente hasta el martes 29 a las 6:00 p. m. AST; condiciones marítimas, nueva marejada, advertencias de embarcaciones pequeñas y pronóstico de lluvia. Texto oficial recogido en https://www.coquilist.com/alertas",
+          "Noticia del 28 de diciembre de 2026 sobre el 70 % de potencial de lluvia y posibles tronadas: https://nelpr.com/2026/12/28/anticipan-un-70-de-potencial-de-lluvia-y-posibles-tronadas-para-hoy/",
+          "Contexto general: explicación de corrientes de resaca, marejada de mar abierto y guía de seguridad del NWS."
+        ],
+        "itemsHtml": [
+          "NWS San Juan, declaración de corrientes de resaca emitida el lunes 28 de diciembre de 2026 (3:59 a. m. AST, renovada 9:57 a. m.), vigente hasta el martes 29 a las 6:00 p. m. AST; condiciones marítimas, nueva marejada, advertencias de embarcaciones pequeñas y pronóstico de lluvia. Texto oficial recogido en https://www.coquilist.com/alertas",
+          "Noticia del 28 de diciembre de 2026 sobre el 70 % de potencial de lluvia y posibles tronadas: https://nelpr.com/2026/12/28/anticipan-un-70-de-potencial-de-lluvia-y-posibles-tronadas-para-hoy/",
+          "Contexto general: explicación de corrientes de resaca, marejada de mar abierto y guía de seguridad del NWS."
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-28T16:05:58.539Z",
+    "publishedAt": "2026-12-28T16:05:58.539Z",
+    "updatedAt": "2026-12-28T16:05:58.539Z",
+    "id": "ERAmwNjx6qVfmb4BAV9p",
+    "slug": "puerto-rico-riesgo-alto-de-corrientes-de-resaca-y-una-nueva-marejada-con-rompientes-de-hasta-16-pies"
+  },
+  {
+    "title": "Ecuador: seis fallecidos y tres desaparecidos en un naufragio frente a Rioverde, Esmeraldas",
+    "titleHtml": "Ecuador: seis fallecidos y tres desaparecidos en un naufragio frente a Rioverde, Esmeraldas",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos Sudamérica"
+    ],
+    "tag": "",
+    "excerpt": "Naufragio frente a Rioverde, Esmeraldas, Ecuador: seis fallecidos, dos sobrevivientes y tres desaparecidos. Viajaban por mar con la vía E15 cerrada.",
+    "excerptHtml": "Naufragio frente a Rioverde, Esmeraldas, Ecuador: seis fallecidos, dos sobrevivientes y tres desaparecidos. Viajaban por mar con la vía E15 cerrada.",
+    "cover": "/img/articulos/01f8a3e1f49560b23524.jpg",
+    "footer": "Ilustración editorial de la costa de Esmeraldas, Ecuador, donde naufragó una embarcación frente a Rioverde. Fuente: Fenómenos Media.",
+    "footerHtml": "Ilustración editorial de la costa de Esmeraldas, Ecuador, donde naufragó una embarcación frente a Rioverde. Fuente: Fenómenos Media.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Ecuador Inmediato: https://www.ecuadorinmediato.com/noticias/naufragio-en-esmeraldas-deja-seis-fallecidos-y-tres-personas-sin-localizar",
+      "Diario del Pueblo, 28 de diciembre de 2026: http://spanish.peopledaily.com.cn/n3/2026/1228/c31617-20533476.html",
+      "El Comercio, El Universo y Primicias, 27–28 de diciembre de 2026.",
+      "ECU 911; SNGR, SitRep 168, 26 de diciembre de 2026."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Seis personas fallecieron, dos sobrevivieron y tres permanecen desaparecidas tras el naufragio de una embarcación con once ocupantes frente a la costa de Rioverde, en la provincia de Esmeraldas, Ecuador, la noche del sábado 26 de diciembre. El balance es preliminar, según la Policía Nacional, y las labores de búsqueda continuaban este lunes 28 sin un parte oficial nuevo que cerrara la cifra. Entre las personas desaparecidas hay una adolescente y dos tripulantes de la embarcación."
+      },
+      {
+        "type": "text",
+        "html": "El hecho ocurrió alrededor de las 7:00 p. m. hora local, frente a Peña Blanca —citada también como Peñas Blancas en algunos reportes—, en la parroquia Palestina, cantón Rioverde. No se trata de un accidente aislado de la temporada: quienes viajaban en esa embarcación lo hacían por mar porque la carretera estaba cortada. La vía E15 permanecía cerrada por un deslizamiento en el sector de Camarones, consecuencia de las lluvias asociadas a El Niño que han golpeado la costa ecuatoriana desde finales de agosto. Cuando la ruta terrestre se cierra, el mar se convierte en la única salida, también de noche y con oleaje fuerte."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/376afcc7e6b3ea2bc313.jpg",
+        "caption": "Balance preliminar de la Policía Nacional: once personas a bordo, seis fallecidos, dos sobrevivientes y tres desaparecidos. Fuente: Fenómenos Media, con datos de la Policía Nacional de Ecuador, 27–28 de diciembre de 2026.",
+        "captionHtml": "<b>Balance preliminar de la Policía Nacional: once personas a bordo, seis fallecidos, dos sobrevivientes y tres desaparecidos. Fuente: Fenómenos Media, con datos de la Policía Nacional de Ecuador, 27–28 de diciembre de 2026.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Lo que se sabe del naufragio",
+        "size": "md",
+        "html": "<b>Lo que se sabe del naufragio</b>"
+      },
+      {
+        "type": "text",
+        "html": "El servicio ECU 911 recibió la alerta a las 7:47 p. m. del sábado y coordinó la respuesta con la Policía Nacional y las Fuerzas Armadas. Las dos personas sobrevivientes atribuyeron el naufragio al oleaje fuerte, pero esa es, por ahora, una versión de los sobrevivientes: la causa oficial sigue pendiente del informe de la Armada, y conviene no darla por establecida hasta que ese informe exista."
+      },
+      {
+        "type": "text",
+        "html": "Entre las personas fallecidas hay mujeres embarazadas y menores de edad, según declaró el alcalde electo de Rioverde, Elvis Mendoza. Los sepelios se realizaron el domingo 27 en Rioverde; una fuente reportó que cinco de las víctimas pertenecían a una misma familia. Fenómenos Media no publica nombres de las víctimas mientras las autoridades no los confirmen en un parte oficial."
+      },
+      {
+        "type": "text",
+        "html": "Sobre la ruta que seguía la embarcación, los reportes no coinciden, y esa discrepancia debe quedar declarada. El Comercio y El Universo describieron un trayecto entre Las Piedras o Camarones y Rioverde. Primicias, citando al alcalde electo, habló en cambio de una ruta Tachina–Rioverde. Hasta que una fuente oficial fije el recorrido, lo honesto es presentar ambas versiones como lo que son: reportes preliminares que difieren entre sí."
+      },
+      {
+        "type": "text",
+        "html": "Esa misma noche hubo un segundo incidente en la zona. Otra embarcación sufrió un daño en el motor y sus cuatro ocupantes fueron rescatados por militares, según reportaron Primicias y el ECU 911. Ese rescate, a diferencia del naufragio principal, terminó sin víctimas reportadas."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/e9ff02619ad053992883.jpg",
+        "caption": "Cronología: cierre de la vía E15 por deslizamiento en Camarones, naufragio cerca de las 7:00 p. m. del 26, alerta al ECU 911 a las 7:47 p. m. y búsqueda en curso. Fuente: Fenómenos Media, con datos del ECU 911 y reportes de prensa, 26–28 de diciembre de 2026.",
+        "captionHtml": "Cronología: cierre de la vía E15 por deslizamiento en Camarones, naufragio cerca de las 7:00 p. m. del 26, alerta al ECU 911 a las 7:47 p. m. y búsqueda en curso. Fuente: Fenómenos Media, con datos del ECU 911 y reportes de prensa, 26–28 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "Una costa bajo emergencia desde agosto",
+        "size": "md",
+        "html": "<b>Una costa bajo emergencia desde agosto</b>"
+      },
+      {
+        "type": "text",
+        "html": "El naufragio de Rioverde ocurrió dentro de una emergencia mayor. El informe de situación 168 de la Secretaría Nacional de Gestión de Riesgos (SNGR), con corte al sábado 26 de diciembre a las 4:56 p. m. —es decir, antes del naufragio—, contaba 108 personas muertas en la temporada de lluvias desde finales de agosto y 373.815 personas impactadas en el país. Al lunes 28 no se había publicado un informe nuevo, por lo que no consta si las víctimas de Rioverde entrarán en esa cuenta o se sumarán a ella en la próxima actualización."
+      },
+      {
+        "type": "text",
+        "html": "Esmeraldas ya cargaba su propio duelo antes del sábado. En el cantón Atacames, los deslizamientos de Navidad dejaron al menos 17 personas muertas según el Comité de Operaciones de Emergencia (COE), citado por Roberto Luque; otro reporte elevó la cifra a 18. Ese rango —17 a 18— es lo que puede afirmarse hoy sin inventar precisión. El patrón se repite en toda la costa: lluvia intensa, suelos saturados, laderas que ceden sobre carreteras y viviendas, y comunidades que quedan incomunicadas justo cuando más necesitan salir."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué El Niño golpea la costa ecuatoriana",
+        "size": "md",
+        "html": "<b>Por qué El Niño golpea la costa ecuatoriana</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, El Niño es el calentamiento anómalo de las aguas del Pacífico ecuatorial frente a las costas de Ecuador y Perú. Ese mar más cálido evapora más agua y carga la atmósfera de humedad; cuando esa humedad se encuentra con la costa y las primeras elevaciones, se condensa y descarga lluvias intensas y persistentes sobre una franja donde, en años normales, la temporada lluviosa es mucho más moderada."
+      },
+      {
+        "type": "text",
+        "html": "El daño no viene solo de la cantidad de lluvia de un día, sino de la acumulación. Semana tras semana de aguaceros saturan los suelos: la tierra pierde capacidad de absorber agua y de sostenerse, los ríos crecen, y las laderas —sobre todo donde la carretera corta la montaña, como en la vía E15— se vuelven inestables. Por eso un deslizamiento puede cerrar una vía principal en plena Navidad y empujar a las familias a rutas alternativas más riesgosas, incluido el mar abierto de noche. El naufragio de Rioverde es, en ese sentido, una consecuencia indirecta de la misma emergencia que ya había dejado más de cien muertos en tierra."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/a1ae699e473a5ebb2d52.jpg",
+        "caption": "Contexto: 108 muertos y 373.815 impactados en la temporada de lluvias según el SitRep 168 de la SNGR, con corte previo al naufragio. Fuente: Fenómenos Media, con datos de la SNGR, 26 de diciembre de 2026.",
+        "captionHtml": "<b>Contexto: 108 muertos y 373.815 impactados en la temporada de lluvias según el SitRep 168 de la SNGR, con corte previo al naufragio. Fuente: Fenómenos Media, con datos de la SNGR, 26 de diciembre de 2026.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Qué falta por confirmar",
+        "size": "md",
+        "html": "<b>Qué falta por confirmar</b>"
+      },
+      {
+        "type": "text",
+        "html": "Tres preguntas siguen abiertas. La primera es el paradero de las tres personas desaparecidas, mientras la búsqueda continúa. La segunda es la causa oficial del naufragio, que depende del informe de la Armada. La tercera es el balance nacional actualizado: sin un nuevo informe de la SNGR, ni la cifra de 108 muertos ni la de impactados pueden darse por cerradas, y tampoco puede afirmarse dónde quedarán contabilizadas las víctimas de Rioverde."
+      },
+      {
+        "type": "text",
+        "html": "Fenómenos Media actualizará esta nota cuando la Policía Nacional, la Armada o la SNGR publiquen información nueva verificable. A las familias de Rioverde y de toda Esmeraldas, nuestro respeto en días de duelo. Si quieres seguir la evolución de la emergencia en Ecuador y del resto de la región, sigue a Fenómenos en Facebook y activa las notificaciones. Seguimos vigilando."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Ecuador Inmediato — naufragio en Esmeraldas: seis fallecidos y tres personas sin localizar, balance preliminar de la Policía Nacional. https://www.ecuadorinmediato.com/noticias/naufragio-en-esmeraldas-deja-seis-fallecidos-y-tres-personas-sin-localizar",
+          "Diario del Pueblo (edición en español) — reporte del 28 de diciembre de 2026 sobre el naufragio frente a Rioverde. http://spanish.peopledaily.com.cn/n3/2026/1228/c31617-20533476.html",
+          "Reportes de El Comercio, El Universo y Primicias citados en la cobertura del 27–28 de diciembre de 2026: ruta de la embarcación (con discrepancia entre fuentes), declaraciones del alcalde electo de Rioverde, Elvis Mendoza, y rescate de la segunda embarcación.",
+          "ECU 911 — alerta recibida a las 7:47 p. m. del 26 de diciembre y coordinación con Policía Nacional y Fuerzas Armadas.",
+          "Secretaría Nacional de Gestión de Riesgos (SNGR), SitRep 168, corte del 26 de diciembre de 2026 a las 4:56 p. m.: 108 muertos y 373.815 impactados en la temporada de lluvias desde finales de agosto.",
+          "Contexto general: mecanismo de El Niño sobre la costa ecuatoriana (mar más cálido, mayor humedad, lluvias intensas, suelos saturados y deslizamientos)."
+        ],
+        "itemsHtml": [
+          "Ecuador Inmediato — naufragio en Esmeraldas: seis fallecidos y tres personas sin localizar, balance preliminar de la Policía Nacional. https://www.ecuadorinmediato.com/noticias/naufragio-en-esmeraldas-deja-seis-fallecidos-y-tres-personas-sin-localizar",
+          "Diario del Pueblo (edición en español) — reporte del 28 de diciembre de 2026 sobre el naufragio frente a Rioverde. http://spanish.peopledaily.com.cn/n3/2026/1228/c31617-20533476.html",
+          "Reportes de El Comercio, El Universo y Primicias citados en la cobertura del 27–28 de diciembre de 2026: ruta de la embarcación (con discrepancia entre fuentes), declaraciones del alcalde electo de Rioverde, Elvis Mendoza, y rescate de la segunda embarcación.",
+          "ECU 911 — alerta recibida a las 7:47 p. m. del 26 de diciembre y coordinación con Policía Nacional y Fuerzas Armadas.",
+          "Secretaría Nacional de Gestión de Riesgos (SNGR), SitRep 168, corte del 26 de diciembre de 2026 a las 4:56 p. m.: 108 muertos y 373.815 impactados en la temporada de lluvias desde finales de agosto.",
+          "Contexto general: mecanismo de El Niño sobre la costa ecuatoriana (mar más cálido, mayor humedad, lluvias intensas, suelos saturados y deslizamientos)."
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-28T15:56:46.484Z",
+    "publishedAt": "2026-12-28T15:56:46.484Z",
+    "updatedAt": "2026-12-28T15:56:46.484Z",
+    "id": "c0s3Adbay8miUp6yEDIx",
+    "slug": "ecuador-seis-fallecidos-y-tres-desaparecidos-en-un-naufragio-frente-a-rioverde-esmeraldas"
+  },
+  {
+    "title": "Honduras: COPECO devuelve Atlántida a alerta amarilla ante un nuevo frente frío",
+    "titleHtml": "Honduras: COPECO devuelve Atlántida a alerta amarilla ante un nuevo frente frío",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos Centroamérica"
+    ],
+    "tag": "",
+    "excerpt": "COPECO sube Atlántida a alerta amarilla por 72 horas ante un nuevo frente frío con más de 150 mm diarios de lluvia en el norte de Honduras.",
+    "excerptHtml": "COPECO sube Atlántida a alerta amarilla por 72 horas ante un nuevo frente frío con más de 150 mm diarios de lluvia en el norte de Honduras.",
+    "cover": "/img/articulos/eb6b0a97f3d760f3746a.jpg",
+    "footer": "Ilustración editorial del nuevo frente frío sobre el Caribe de Honduras. Fuente: Fenómenos Media, con datos de COPECO.",
+    "footerHtml": "Ilustración editorial del nuevo frente frío sobre el Caribe de Honduras. Fuente: Fenómenos Media, con datos de COPECO.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "COPECO, boletín 057-2026: https://dnh.gob.hn/diario/copeco-eleva-a-alerta-amarilla-a-atlantida-y-cuatro-municipios-de-cortes",
+      "Hondudiario, 27 de diciembre de 2026: https://www.hondudiario.com/2026/12/27/copeco-eleva-a-alerta-amarilla-a-atlantida-y-cuatro-municipios-por-nuevo-frente-frio/"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "El departamento de Atlántida, en el Caribe de Honduras, volvió a alerta amarilla. La Secretaría de Gestión de Riesgos y Contingencias Nacionales (COPECO), en su boletín 057-2026, elevó el nivel para todo Atlántida y para cuatro municipios de Cortés —San Pedro Sula, Puerto Cortés, Omoa y Choloma— por 72 horas, desde el domingo 27 de diciembre a las 6:00 p. m. hasta el miércoles 30 de diciembre a las 6:00 p. m."
+      },
+      {
+        "type": "text",
+        "html": "Es una subida, y conviene leerla como tal. El domingo, Atlántida había bajado a alerta verde tras el frente frío de Navidad. Horas después, la llegada de un nuevo frente frío obligó a COPECO a devolverla a amarilla y a sumar municipios de Cortés que no estaban en ese nivel. Cuando una alerta baja y vuelve a subir en el mismo día, el mensaje es claro: el alivio fue breve y el riesgo de inundaciones regresa sobre una zona que todavía no se recupera del episodio anterior."
+      },
+      {
+        "type": "heading",
+        "text": "Qué zonas están en cada nivel",
+        "size": "md",
+        "html": "<b>Qué zonas están en cada nivel</b>"
+      },
+      {
+        "type": "text",
+        "html": "La alerta amarilla cubre el departamento completo de Atlántida y, en Cortés, San Pedro Sula, Puerto Cortés, Omoa y Choloma. En alerta verde quedan Islas de la Bahía y Colón; Quimistán, en Santa Bárbara; y El Progreso, Morazán, El Negrito y Olanchito, en Yoro. Todo el litoral Caribe, desde la Barra Motagua hasta Gracias a Dios, permanece además en alerta verde por oleaje de 3 a 5 pies."
+      },
+      {
+        "type": "text",
+        "html": "La diferencia entre niveles no es un detalle administrativo. La alerta verde es vigilancia: las autoridades observan y la población debe mantenerse informada. La amarilla implica que el fenómeno ya puede producir daños y que los comités de emergencia deben estar listos para actuar, incluida la evacuación preventiva en zonas bajas si los ríos suben. Que COPECO haya extendido la amarilla a cuatro municipios de Cortés indica que el nuevo frente no se espera solo sobre Atlántida, sino sobre buena parte del norte y el noroccidente del país."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/83f82e111f1f3697a9c5.jpg",
+        "caption": "Acumulados diarios esperados por CENAOS para lunes y martes en el norte y noroccidente de Honduras: más de 150 mm en zonas bajas y más de 180 mm en zonas altas. Fuente: Fenómenos Media, con datos de COPECO y CENAOS.",
+        "captionHtml": "<b>Acumulados diarios esperados por CENAOS para lunes y martes en el norte y noroccidente de Honduras: más de 150 mm en zonas bajas y más de 180 mm en zonas altas. Fuente: Fenómenos Media, con datos de COPECO y CENAOS.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Cuánta lluvia se espera",
+        "size": "md",
+        "html": "<b>Cuánta lluvia se espera</b>"
+      },
+      {
+        "type": "text",
+        "html": "Según el Centro de Estudios Atmosféricos, Oceanográficos y Sísmicos (CENAOS), una masa de aire frío ingresa en la madrugada de este lunes 28 de diciembre y refuerza la que ya está sobre el territorio. Para el lunes y el martes se prevén acumulados diarios superiores a 150 milímetros en zonas bajas y superiores a 180 milímetros en zonas altas del norte y el noroccidente. A eso se suman rachas de viento de hasta 45 kilómetros por hora, descenso de temperatura y actividad eléctrica."
+      },
+      {
+        "type": "text",
+        "html": "Para dimensionar esas cifras: 150 milímetros en un día equivalen a 150 litros de agua por cada metro cuadrado. En una cuenca pequeña y empinada, esa cantidad no se infiltra ni se reparte con calma; baja rápido hacia los ríos y quebradas. Y este no es un terreno seco. El frente de Navidad dejó suelos saturados, ríos altos y comunidades afectadas en Atlántida, de modo que el suelo tiene mucha menos capacidad de absorber la nueva lluvia. Con el terreno ya empapado, una mayor proporción del agua corre por la superficie y llega antes a los cauces, lo que eleva el riesgo de crecidas repentinas e inundaciones urbanas aunque los acumulados no superen a los del episodio anterior."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/7abb7549455a7363b62a.jpg",
+        "caption": "Alerta amarilla en Atlántida y cuatro municipios de Cortés por 72 horas desde el domingo 27 de diciembre a las 6:00 p. m.; alerta verde en Islas de la Bahía, Colón y municipios de Santa Bárbara y Yoro, y en el litoral Caribe por oleaje de 3 a 5 pies. Fuente: Fenómenos Media, con datos de COPECO, boletín 057-2026.",
+        "captionHtml": "Alerta amarilla en Atlántida y cuatro municipios de Cortés por 72 horas desde el domingo 27 de diciembre a las 6:00 p. m.; alerta verde en Islas de la Bahía, Colón y municipios de Santa Bárbara y Yoro, y en el litoral Caribe por oleaje de 3 a 5 pies. Fuente: Fenómenos Media, con datos de COPECO, boletín 057-2026."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué el norte de Honduras se inunda con los frentes fríos",
+        "size": "md",
+        "html": "<b>Por qué el norte de Honduras se inunda con los frentes fríos</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, el norte hondureño reúne varias condiciones que convierten un frente frío en un productor eficiente de lluvia. El aire frío que desciende desde el norte viaja sobre un mar Caribe cálido, del que recoge humedad. Al llegar a la costa, ese aire húmedo choca con las sierras costeras y se ve obligado a ascender. Al subir, se enfría, la humedad se condensa y la lluvia cae de forma persistente sobre una franja estrecha entre el mar y la montaña. Es el mismo mecanismo que hace que las zonas altas reciban más acumulados que las bajas, como anticipa CENAOS para este episodio."
+      },
+      {
+        "type": "text",
+        "html": "La segunda parte del problema está en los ríos. Los que bajan de las sierras del norte son cortos y de pendiente fuerte: recorren poca distancia entre la montaña y el mar, así que el agua de las lluvias en la parte alta llega a las comunidades costeras en cuestión de horas. Eso acorta el tiempo de reacción y explica por qué las crecidas pueden aparecer de madrugada, cuando la lluvia más intensa ya pasó en la costa pero el agua de la montaña viene bajando. Si a eso se suma el suelo saturado tras las lluvias de Navidad, el resultado es un sistema con muy poco margen: cada milímetro adicional cuenta más que en un episodio sobre terreno seco."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/2fa257e56b7352f5219b.jpg",
+        "caption": "Esquema editorial del mecanismo: aire frío sobre el Caribe cálido, ascenso forzado por las sierras costeras y ríos cortos y empinados sobre suelo saturado. Ilustración de Fenómenos Media; no es salida de un modelo.",
+        "captionHtml": "<b>Esquema editorial del mecanismo: aire frío sobre el Caribe cálido, ascenso forzado por las sierras costeras y ríos cortos y empinados sobre suelo saturado. Ilustración de Fenómenos Media; no es salida de un modelo.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "El balance previo, sin actualizar",
+        "size": "md",
+        "html": "<b>El balance previo, sin actualizar</b>"
+      },
+      {
+        "type": "text",
+        "html": "El nuevo frente llega cuando el balance del episodio de Navidad aún no se cierra. La cifra disponible sigue siendo la del corte del 26 de diciembre: 13.426 personas afectadas, 26 comunidades y 0 muertos, sin actualización posterior publicada. Conviene tomarla como un piso, no como un saldo final: es el recuento anterior a esta nueva subida de alerta, y cualquier daño adicional del lunes y el martes se sumará sobre comunidades que ya venían golpeadas."
+      },
+      {
+        "type": "text",
+        "html": "Ese dato también explica la prudencia de COPECO. Subir la alerta antes de que la lluvia fuerte comience, y no después de los primeros desbordamientos, es la forma de ganar horas en una región donde los ríos responden rápido. La vigencia de 72 horas, hasta el miércoles 30 a las 6:00 p. m., cubre el ingreso de la masa de aire frío, los dos días de mayores acumulados y el tiempo que los ríos pueden tardar en bajar una vez que la lluvia afloje."
+      },
+      {
+        "type": "heading",
+        "text": "Recomendaciones de COPECO",
+        "size": "md",
+        "html": "<b>Recomendaciones de COPECO</b>"
+      },
+      {
+        "type": "text",
+        "html": "COPECO pide a la población de las zonas en alerta evitar cruzar ríos, quebradas y pasos inundados, limpiar desagües y cunetas solo si es seguro hacerlo, seguir las indicaciones de los comités de emergencia locales y llamar al 911 ante cualquier emergencia. La institución también sugirió a la Marina Mercante restringir la navegación de embarcaciones de pequeño y mediano calado, en línea con el oleaje de 3 a 5 pies previsto en el litoral Caribe."
+      },
+      {
+        "type": "text",
+        "html": "La recomendación de no cruzar cauces merece énfasis. En crecidas repentinas, el agua puede subir en minutos y una corriente que parece baja puede arrastrar a una persona o un vehículo. La mayoría de las muertes en inundaciones ocurren precisamente en cruces que parecían seguros. Si vive cerca de un río o quebrada de montaña, vigile el nivel del agua aunque la lluvia disminuya en su comunidad, y esté listo para moverse a un lugar alto si el comité de emergencia lo indica."
+      },
+      {
+        "type": "text",
+        "html": "Fenómenos Media seguirá los boletines de COPECO y CENAOS durante la vigencia de esta alerta y actualizará si el nivel cambia, si la alerta se extiende a más municipios o si el balance de afectados se actualiza. Si quieres recibir estas actualizaciones, sigue a Fenómenos en Facebook y activa las notificaciones. Seguimos vigilando."
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "COPECO, boletín 057-2026 — elevación a alerta amarilla en Atlántida y cuatro municipios de Cortés por 72 horas desde el domingo 27 de diciembre de 2026 a las 6:00 p. m., con pronóstico de CENAOS y recomendaciones a la población: https://dnh.gob.hn/diario/copeco-eleva-a-alerta-amarilla-a-atlantida-y-cuatro-municipios-de-cortes",
+          "Hondudiario, 27 de diciembre de 2026 — COPECO eleva a alerta amarilla a Atlántida y cuatro municipios por nuevo frente frío: https://www.hondudiario.com/2026/12/27/copeco-eleva-a-alerta-amarilla-a-atlantida-y-cuatro-municipios-por-nuevo-frente-frio/",
+          "Contexto general: mecanismo de lluvias por frente frío en la costa caribeña de Honduras (aire frío sobre el Caribe cálido, ascenso orográfico y ríos cortos de pendiente fuerte)."
+        ],
+        "itemsHtml": [
+          "COPECO, boletín 057-2026 — elevación a alerta amarilla en Atlántida y cuatro municipios de Cortés por 72 horas desde el domingo 27 de diciembre de 2026 a las 6:00 p. m., con pronóstico de CENAOS y recomendaciones a la población: https://dnh.gob.hn/diario/copeco-eleva-a-alerta-amarilla-a-atlantida-y-cuatro-municipios-de-cortes",
+          "Hondudiario, 27 de diciembre de 2026 — COPECO eleva a alerta amarilla a Atlántida y cuatro municipios por nuevo frente frío: https://www.hondudiario.com/2026/12/27/copeco-eleva-a-alerta-amarilla-a-atlantida-y-cuatro-municipios-por-nuevo-frente-frio/",
+          "Contexto general: mecanismo de lluvias por frente frío en la costa caribeña de Honduras (aire frío sobre el Caribe cálido, ascenso orográfico y ríos cortos de pendiente fuerte)."
+        ]
+      }
+    ],
+    "createdAt": "2026-12-28T15:47:15.929Z",
+    "publishedAt": "2026-12-28T15:48:07.512Z",
+    "status": "published",
+    "updatedAt": "2026-12-28T15:48:07.512Z",
+    "id": "m85CCurKNyo87K6oUfER",
+    "slug": "honduras-copeco-devuelve-atlantida-a-alerta-amarilla-ante-un-nuevo-frente-frio"
+  },
+  {
     "title": "Honduras: Atlántida baja de alerta amarilla a verde y COPECO extiende la verde 72 horas hasta el martes",
     "titleHtml": "Honduras: Atlántida baja de alerta amarilla a verde y COPECO extiende la verde 72 horas hasta el martes",
     "tags": [],
