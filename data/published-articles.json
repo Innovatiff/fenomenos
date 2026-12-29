@@ -1,5 +1,581 @@
 [
   {
+    "title": "Bahamas: lluvia fuerte este miércoles en Isla Cat, Eleuthera y Nasáu",
+    "titleHtml": "Bahamas: lluvia fuerte este miércoles en Isla Cat, Eleuthera y Nasáu",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos del Caribe"
+    ],
+    "tag": "",
+    "excerpt": "Lluvia fuerte este miércoles 30 en Bahamas: más de 50 mm previstos en Isla Cat y Eleuthera y unos 27 mm en Nasáu, según la perspectiva de Fenómenos Media.",
+    "excerptHtml": "Lluvia fuerte este miércoles 30 en Bahamas: más de 50 mm previstos en Isla Cat y Eleuthera y unos 27 mm en Nasáu, según la perspectiva de Fenómenos Media.",
+    "cover": "/img/articulos/aeaea27d518e5141497e.jpg",
+    "footer": "Ilustración editorial de una tormenta con lluvia intensa sobre las Bahamas. Fuente: Fenómenos Media.",
+    "footerHtml": "Ilustración editorial de una tormenta con lluvia intensa sobre las Bahamas. Fuente: Fenómenos Media.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Fenómenos Media, laboratorio de perspectivas de lluvia, corridas del 29 de diciembre de 2026 (mañana y mediodía, hora del Este) — producto experimental semicalibrado",
+      "Met Office, Nasáu — https://weather.metoffice.gov.uk/forecast/dk2yt0hnf?new-design=false",
+      "Met Office, Rock Sound — https://weather.metoffice.gov.uk/forecast/dk3vehvm0?new-design=false",
+      "Weather.com, Nasáu — https://weather.com/bs/new-providence/city/nassau/tenday"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Las Bahamas se preparan para un miércoles 30 de diciembre pasado por agua. La perspectiva de lluvia de Fenómenos Media, un producto experimental y semicalibrado de nuestro laboratorio, clasifica el día en nivel Leve, el segundo de nuestra escala, para 20 distritos del archipiélago, con los mayores acumulados concentrados en Isla Cat y Eleuthera, donde el valor de referencia supera los 50 milímetros en 24 horas, y con Nasáu, en Nueva Providencia, también dentro de la zona de lluvia. Hoy martes, en cambio, no hay señal de lluvia en la perspectiva: el episodio es de mañana, y llega justo en la víspera de fin de año, con el país lleno de visitantes y de planes al aire libre."
+      },
+      {
+        "type": "text",
+        "html": "Conviene decir desde el principio qué es y qué no es este nivel. Leve es nuestra clasificación interna, construida con ensambles de modelos y todavía en calibración contra eventos reales; no es un aviso oficial del Departamento de Meteorología de Bahamas, que es la autoridad que emite alertas para el país. Lo que sí podemos afirmar es que la señal se mantuvo y se concentró entre la mañana y el mediodía de este martes, y que pronósticos internacionales independientes también pintan un miércoles muy lluvioso en el archipiélago central."
+      },
+      {
+        "type": "heading",
+        "text": "Los números distrito por distrito",
+        "size": "md",
+        "html": "<b>Los números distrito por distrito</b>"
+      },
+      {
+        "type": "text",
+        "html": "En la corrida de la mañana, 23 distritos aparecían en nivel Leve para el miércoles, con un valor p25 máximo de 53,0 milímetros en Isla Cat, 49,4 en Eleuthera Central, 45,1 en Eleuthera Sur, 40,2 en Eleuthera Norte y 14,6 en Nueva Providencia, donde está Nasáu. El p25 es el percentil 25 del ensamble: dicho en lenguaje llano, es un valor conservador dentro del abanico de escenarios del modelo, no el máximo posible. Si el escenario central se cumple, puede llover más que eso."
+      },
+      {
+        "type": "text",
+        "html": "En la corrida del mediodía, la señal se concentró: bajó a 20 distritos en Leve, pero los valores subieron donde importa. Isla Cat pasó a 60,4 milímetros de p25, Eleuthera Central a 56,7, Eleuthera Sur a 54,3, Eleuthera Norte a 51,2 y Nueva Providencia a 26,8. Que el número de distritos baje mientras los acumulados suben en el núcleo es típico de un sistema que los modelos van ubicando mejor: menos dispersión, más confianza en dónde caerá el agua. Para Nasáu, pasar de 14,6 a 26,8 milímetros entre la mañana y el mediodía es la diferencia entre un día de chubascos molestos y un día con encharcamientos serios en las zonas bajas de la capital."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/7032a5bb90ec739b355c.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "Pie de foto: Lluvia prevista para el miércoles 30 de diciembre en Bahamas, valor p25 del ensamble: Isla Cat 60,4 milímetros, Eleuthera Central 56,7, Eleuthera Sur 54,3, Eleuthera Norte 51,2 y Nueva Providencia/Nasáu 26,8. Nivel Leve de la perspectiva experimental de Fenómenos Media. Fuente: Fenómenos Media, laboratorio, corrida del 29 de diciembre."
+      },
+      {
+        "type": "heading",
+        "text": "El contraste con otros pronósticos",
+        "size": "md",
+        "html": "<b>El contraste con otros pronósticos</b>"
+      },
+      {
+        "type": "text",
+        "html": "Los pronósticos internacionales consultados este martes cuentan una historia parecida para el miércoles. El servicio meteorológico del Reino Unido, Met Office, da para Nasáu probabilidades de precipitación que suben durante el día hasta el 80 y 90 % en la tarde y la noche, y para Rock Sound, en Eleuthera Sur, probabilidades de 90 % o más desde media mañana. Pronósticos comerciales para Nasáu describen tormentas en la tarde del miércoles y lluvia fuerte en la noche, con acumulados de varias decenas de milímetros entre el día y la noche, y para Eleuthera Central, lluvia intensa con probabilidad del 100 %."
+      },
+      {
+        "type": "text",
+        "html": "Esa coincidencia entre nuestro ensamble y fuentes independientes no convierte la perspectiva en un aviso oficial, pero sí eleva la confianza en el mensaje práctico: el miércoles será un día de lluvia frecuente e intensa por ratos en el centro de las Bahamas, con tronadas posibles, y quien tenga vuelos entre islas, salidas en bote o eventos al aire libre debería revisar los avisos locales y tener un plan B. El jueves 31, en cambio, la señal de lluvia baja y lo que aparece en el laboratorio es viento sostenido de 41 a 48 kilómetros por hora en nivel automático, sin probabilidad de ráfagas de 65 kilómetros por hora o más, por lo que no firmamos nivel de viento: nuestro criterio cuenta el viento desde ráfagas de 65, y este episodio no llega ahí."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/0e4f45e46e66a85a5e05.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "Pie de foto: Evolución de la señal: 23 distritos en Leve en la mañana del martes con Nasáu en 14,6 milímetros, concentración a 20 distritos al mediodía con Nasáu en 26,8, y el miércoles 30 como día de la lluvia, con Isla Cat y Eleuthera sobre 50 milímetros. Fuente: Fenómenos Media, laboratorio."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué 50 milímetros importan en islas bajas",
+        "size": "md",
+        "html": "<b>Por qué 50 milímetros importan en islas bajas</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, las Bahamas son islas bajas y planas, de roca caliza, sin ríos que evacúen el agua y con drenajes urbanos que en muchas zonas son limitados. En ese terreno, 50 milímetros en un día no necesitan caer en una hora para inundar: basta que caigan en aguaceros repetidos sobre suelo ya mojado para que las calles bajas, los estacionamientos y los patios acumulen agua que tarda horas en bajar. Y si una tronada descarga 20 o 30 milímetros en menos de una hora sobre Nasáu, el encharcamiento es inmediato, con riesgo para quien maneja por calles donde el agua oculta el pavimento y las tapas de drenaje desplazadas."
+      },
+      {
+        "type": "text",
+        "html": "El otro peligro de un día así son los rayos. Con tronadas previstas en la tarde, la regla de seguridad es simple: si se escucha el trueno, hay que entrar a un edificio o a un vehículo cerrado y esperar 30 minutos después del último trueno para volver afuera. En playas y botes, esa regla salva vidas cada año en el Caribe."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/ef883f7fdb303639a2c5.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "Pie de foto: Recomendaciones: no manejar por calles inundadas, entrar a un edificio si hay tronadas y esperar 30 minutos tras el último trueno, revisar drenajes y seguir los avisos del Departamento de Meteorología de Bahamas. Fuente: Fenómenos Media, con contexto general del NWS."
+      },
+      {
+        "type": "text",
+        "html": "<b>Actualizaremos esta perspectiva con la corrida de la noche y mañana temprano, antes de que empiece la lluvia. Para seguir el tiempo del Caribe en tiempo real, sigue a Fenómenos Media en Facebook.</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguimos vigilando.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Fenómenos Media, laboratorio de perspectivas de lluvia, corridas del 29 de diciembre de 2026 (mañana y mediodía, hora del Este) — producto experimental semicalibrado",
+          "Met Office, Nasáu: https://weather.metoffice.gov.uk/forecast/dk2yt0hnf?new-design=false",
+          "Met Office, Rock Sound: https://weather.metoffice.gov.uk/forecast/dk3vehvm0?new-design=false",
+          "Weather.com, Nasáu: https://weather.com/bs/new-providence/city/nassau/tenday"
+        ],
+        "itemsHtml": [
+          "Fenómenos Media, laboratorio de perspectivas de lluvia, corridas del 29 de diciembre de 2026 (mañana y mediodía, hora del Este) — producto experimental semicalibrado",
+          "Met Office, Nasáu: https://weather.metoffice.gov.uk/forecast/dk2yt0hnf?new-design=false",
+          "Met Office, Rock Sound: https://weather.metoffice.gov.uk/forecast/dk3vehvm0?new-design=false",
+          "Weather.com, Nasáu: https://weather.com/bs/new-providence/city/nassau/tenday"
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-29T20:25:38.428Z",
+    "publishedAt": "2026-12-29T20:25:38.428Z",
+    "updatedAt": "2026-12-29T20:25:38.428Z",
+    "id": "0LhkdPl6PJFCNhl6e9aw",
+    "slug": "bahamas-lluvia-fuerte-este-miercoles-en-isla-cat-eleuthera-y-nasau"
+  },
+  {
+    "title": "El Salvador: sismo de magnitud 5,4 frente a Sonsonate, sin daños ni alerta de tsunami",
+    "titleHtml": "El Salvador: sismo de magnitud 5,4 frente a Sonsonate, sin daños ni alerta de tsunami",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos Centroamérica"
+    ],
+    "tag": "",
+    "excerpt": "Sismo de magnitud 5,4 frente a Sonsonate, El Salvador, el lunes 28 a la 1:48 p. m.: sin daños ni alerta de tsunami, con otro de 4,0 en la noche.",
+    "excerptHtml": "Sismo de magnitud 5,4 frente a Sonsonate, El Salvador, el lunes 28 a la 1:48 p. m.: sin daños ni alerta de tsunami, con otro de 4,0 en la noche.",
+    "cover": "/img/articulos/592e0ff0264208329bc4.jpg",
+    "footer": "Ilustración editorial de un sismograma y capas de tierra por el sismo frente a Sonsonate, El Salvador. Fuente: Fenómenos Media, con datos del MARN y el USGS.",
+    "footerHtml": "Ilustración editorial de un sismograma y capas de tierra por el sismo frente a Sonsonate, El Salvador. Fuente: Fenómenos Media, con datos del MARN y el USGS.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "MARN, boletines del sismo del 28 de diciembre de 2026 frente a Sonsonate, difundidos por la Secretaría de Prensa de la Presidencia de El Salvador",
+      "Panorama Político — https://panoramapolitico.com.ar/noticia/rss-0f91ea3ba520d11dbc4d688cada4/",
+      "Qué Pasa Today — https://quepasatoday.com/noticia/2026-12-28/sismo-magnitud-5-4-frente-costa-sonsonate-28-diciembre/",
+      "Radio Samuel — https://radiosamuel.com/noticias/sismo-magnitud-54-sonsonate-el-salvador-28-diciembre-2026/"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Un sismo de magnitud 5,4 sacudió la costa de El Salvador la tarde del lunes 28 de diciembre de 2026, a la 1:48 p. m. hora local (19:48 UTC), frente al departamento de Sonsonate. El Ministerio de Medio Ambiente y Recursos Naturales (MARN) ubicó el epicentro en el océano Pacífico, a unos 90 kilómetros al suroeste de la playa Los Cóbanos, a 148 kilómetros al suroeste de San Salvador y Santa Ana, con una profundidad de 13,17 kilómetros. El movimiento se atribuyó al proceso de subducción en el Pacífico, fue sentido sobre todo en los departamentos del occidente y, al cierre de los reportes oficiales, no dejó daños ni personas lesionadas. El MARN descartó alerta de tsunami por las características del evento."
+      },
+      {
+        "type": "text",
+        "html": "Horas después, a las 7:38 p. m., un segundo sismo de magnitud 4,0 ocurrió frente a la misma costa, a 78 kilómetros al suroeste de Los Cóbanos y 25 kilómetros de profundidad, según los datos revisados del MARN. Este martes 29 no se había reportado una réplica nueva de magnitud 4,5 o mayor en la zona, y el evento permanece en monitoreo."
+      },
+      {
+        "type": "heading",
+        "text": "Dos agencias, dos cifras: por qué no coinciden exactamente",
+        "size": "md",
+        "html": "<b>Dos agencias, dos cifras: por qué no coinciden exactamente</b>"
+      },
+      {
+        "type": "text",
+        "html": "El Servicio Geológico de Estados Unidos (USGS) registró el mismo sismo con magnitud 5,3 y una profundidad de unos 26 kilómetros, con epicentro a 86 kilómetros al sur-suroeste de Acajutla. La diferencia con el MARN (5,4 y 13,17 km) no es un error de nadie: cada red usa estaciones distintas, modelos de velocidad distintos y, en los primeros minutos, datos preliminares que luego se revisan. El primer boletín del MARN, de hecho, dio una magnitud preliminar de 5,2 que la revisión subió a 5,4; el segundo sismo también pasó de 3,9 preliminar a 4,0 revisado."
+      },
+      {
+        "type": "text",
+        "html": "La lección práctica es leer el boletín de la autoridad local cuando uno está en esa costa, porque es la red con estaciones más cercanas al epicentro, y tratar la cifra de cualquier aplicación extranjera como una estimación. Para la población, lo que importa no es si fue 5,3 o 5,4, sino dónde fue, qué tan profundo y si las autoridades descartan tsunami y daños, tres cosas que el MARN respondió el mismo lunes."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/edab4bc406b886be7f5e.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "Pie de foto: El sismo del lunes 28 de diciembre de 2026 a la 1:48 p. m. hora local: magnitud 5,4 según el MARN y 5,3 según el USGS, epicentro a 90 kilómetros al suroeste de Los Cóbanos, y un segundo sismo de magnitud 4,0 a las 7:38 p. m. Fuente: Fenómenos Media, con datos del MARN y el USGS."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué tiembla frente a la costa salvadoreña",
+        "size": "md",
+        "html": "<b>Por qué tiembla frente a la costa salvadoreña</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, frente a El Salvador la placa de Cocos, que forma el fondo del Pacífico, se hunde bajo la placa del Caribe en la fosa mesoamericana. Ese hundimiento, llamado subducción, no es suave: la interfaz entre ambas placas se traba por fricción durante años mientras las placas siguen empujando, y la energía acumulada se libera de golpe en un sismo. Es el mismo mecanismo que produjo los grandes terremotos de subducción de la región, incluido el de enero de 2001 en El Salvador, mucho mayor que el de este lunes."
+      },
+      {
+        "type": "text",
+        "html": "El de este lunes fue un evento moderado y mar adentro, a 90 kilómetros de la playa más cercana. Esa distancia es la que explica el resultado: la energía se reparte y se atenúa antes de llegar a las ciudades, de modo que un 5,4 a esa distancia se siente, asusta y mueve lámparas, pero rara vez daña estructuras. Los sismos que más daño han hecho en ciudades salvadoreñas han sido o eventos de subducción mucho mayores, o sismos menores pero muy superficiales bajo la propia capital, en la cadena volcánica, como el de 1986. Un 5,4 sentido mar adentro es un recordatorio de dónde vivimos, no una emergencia, y tratarlo así, sin alarma y sin indiferencia, es la respuesta correcta."
+      },
+      {
+        "type": "text",
+        "html": "Tampoco hubo tsunami porque un sismo de esta magnitud, con el desplazamiento que implica, no levanta el fondo marino lo suficiente para generar una ola peligrosa. Los tsunamis destructivos de subducción requieren magnitudes mucho mayores, típicamente por encima de 7, con ruptura extensa del fondo. Aun así, la regla de seguridad en la costa no cambia: si un sismo se siente fuerte y largo en la playa, hay que alejarse del mar y buscar terreno alto sin esperar ningún aviso, porque el aviso puede tardar más que la ola en eventos cercanos."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/aa45cbacfa64b5e029a5.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "Pie de foto: La placa de Cocos se hunde bajo la placa del Caribe frente a El Salvador; la fricción acumula energía que se libera en sismos como el del lunes. El MARN descartó alerta de tsunami y pueden seguir réplicas menores. Fuente: Fenómenos Media, con contexto general del MARN y el USGS."
+      },
+      {
+        "type": "heading",
+        "text": "Réplicas y qué esperar esta semana",
+        "size": "md",
+        "html": "<b>Réplicas y qué esperar esta semana</b>"
+      },
+      {
+        "type": "text",
+        "html": "Tras un sismo de magnitud 5,4 es normal que sigan sismos menores en la misma zona durante días, como el de 4,0 de la noche del lunes. La mayoría serán imperceptibles o apenas sentidos en la costa occidental. Lo que las autoridades vigilan es que no aparezca un evento mayor que el principal, algo poco frecuente pero posible, y que la secuencia se vaya apagando, que es lo habitual."
+      },
+      {
+        "type": "text",
+        "html": "El Salvador es un país sísmico todo el año: el MARN contabiliza miles de sismos anuales en la región, la mayoría frente a la costa del Pacífico. Esa frecuencia es justamente la razón para tener el plan hecho antes: saber dónde cubrirse en casa y en el trabajo, tener una mochila de emergencia, acordar un punto de encuentro familiar y revisar que muebles altos estén anclados. Nada de eso requiere un sismo grande para valer la pena; el de este lunes, sin daños, es el mejor momento para hacerlo, con la memoria fresca y sin prisa."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/bb37a760b9bf554551ad.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "Pie de foto: Recomendaciones de seguridad sísmica: agacharse, cubrirse y agarrarse; no correr durante el temblor; en la costa, alejarse del mar tras un sismo fuerte y largo; y revisar gas y electricidad después. Fuente: Fenómenos Media, con contexto general del USGS y Protección Civil."
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguiremos en monitoreo de la secuencia frente a Sonsonate y actualizaremos si el MARN reporta una réplica mayor. Para seguir la actividad sísmica de Centroamérica en tiempo real, sigue a Fenómenos Media en Facebook.</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguimos vigilando.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "MARN, boletines del sismo del 28 de diciembre de 2026 frente a Sonsonate, difundidos por la Secretaría de Prensa de la Presidencia de El Salvador",
+          "Panorama Político: https://panoramapolitico.com.ar/noticia/rss-0f91ea3ba520d11dbc4d688cada4/",
+          "Qué Pasa Today: https://quepasatoday.com/noticia/2026-12-28/sismo-magnitud-5-4-frente-costa-sonsonate-28-diciembre/",
+          "Radio Samuel: https://radiosamuel.com/noticias/sismo-magnitud-54-sonsonate-el-salvador-28-diciembre-2026/"
+        ],
+        "itemsHtml": [
+          "MARN, boletines del sismo del 28 de diciembre de 2026 frente a Sonsonate, difundidos por la Secretaría de Prensa de la Presidencia de El Salvador",
+          "Panorama Político: https://panoramapolitico.com.ar/noticia/rss-0f91ea3ba520d11dbc4d688cada4/",
+          "Qué Pasa Today: https://quepasatoday.com/noticia/2026-12-28/sismo-magnitud-5-4-frente-costa-sonsonate-28-diciembre/",
+          "Radio Samuel: https://radiosamuel.com/noticias/sismo-magnitud-54-sonsonate-el-salvador-28-diciembre-2026/"
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-29T20:20:26.776Z",
+    "publishedAt": "2026-12-29T20:20:26.776Z",
+    "updatedAt": "2026-12-29T20:20:26.776Z",
+    "id": "OPaNMMNMlNr1gl4SfJjh",
+    "slug": "el-salvador-sismo-de-magnitud-5-4-frente-a-sonsonate-sin-danos-ni-alerta-de-tsunami"
+  },
+  {
+    "title": "México: masa polar tras el frente frío 15, con heladas de −15 °C, lluvia en el sureste y Norte en Tehuantepec",
+    "titleHtml": "México: masa polar tras el frente frío 15, con heladas de −15 °C, lluvia en el sureste y Norte en Tehuantepec",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos México"
+    ],
+    "tag": "",
+    "excerpt": "Masa polar sobre México este martes 29: heladas de −15 a −10 °C en sierras de Chihuahua y Durango, lluvia en el sureste y Norte de 100 km/h.",
+    "excerptHtml": "Masa polar sobre México este martes 29: heladas de −15 a −10 °C en sierras de Chihuahua y Durango, lluvia en el sureste y Norte de 100 km/h.",
+    "cover": "/img/articulos/1cfd1024d9cdd240541d.jpg",
+    "footer": "Ilustración editorial de un frente frío sobre México, con mapa sutil del país. Fuente: Fenómenos Media, con datos del Servicio Meteorológico Nacional.",
+    "footerHtml": "Ilustración editorial de un frente frío sobre México, con mapa sutil del país. Fuente: Fenómenos Media, con datos del Servicio Meteorológico Nacional.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "Servicio Meteorológico Nacional, pronóstico general para el martes 29 de diciembre de 2026 — https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas",
+      "Lado.mx — https://lado.mx/noticia/22661740/",
+      "Lado.mx — https://lado.mx/noticia/22663062/",
+      "El Simplicio — https://elsimplicio.mx/clima-martes-29-diciembre-2026-masa-polar-lluvias-sureste-heladas-smn/"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "El frente frío número 15 ya se extendió sobre el mar Caribe y dejó de afectar directamente a México, pero el país no salió del frío: una nueva masa de aire polar cubre este martes 29 de diciembre gran parte del territorio y mantiene el ambiente de muy frío a frío, con heladas al amanecer en el noroeste, el noreste, la Mesa del Norte y la Mesa Central, y ambiente gélido en las sierras de Chihuahua y Durango. Así lo prevé el Servicio Meteorológico Nacional (SMN), que además espera lluvias fuertes en el sureste, chubascos en la península de Yucatán, bancos de niebla y viento de componente norte en el istmo y golfo de Tehuantepec."
+      },
+      {
+        "type": "text",
+        "html": "Es el patrón clásico de fin de diciembre en México: el frente pasa, pero la masa de aire que lo empujaba se queda, se refuerza con aire polar nuevo y reparte el país en tres climas a la vez. Este martes conviven mínimas de −15 °C en la sierra norte, lluvia de hasta 50 milímetros en el sureste y máximas de 35 a 40 °C en la costa del Pacífico. Entender el mapa completo evita el error de leer solo el termómetro de una ciudad."
+      },
+      {
+        "type": "heading",
+        "text": "La lluvia de hoy: el sureste carga con el agua",
+        "size": "md",
+        "html": "<b>La lluvia de hoy: el sureste carga con el agua</b>"
+      },
+      {
+        "type": "text",
+        "html": "El pronóstico de lluvias del SMN para este martes marca chubascos con lluvias puntuales fuertes, de 25 a 50 milímetros, en el sur de Veracruz, el este de Oaxaca, el oeste de Tabasco y el norte de Chiapas. Durante la noche del lunes y la madrugada de este martes, el aviso previo del SMN elevaba la expectativa a lluvias muy fuertes, de 50 a 75 milímetros, en el oeste de Tabasco, el norte de Chiapas y el sur de Quintana Roo, con lluvias fuertes en el sur de Veracruz, el este de Oaxaca y el suroeste de Campeche, y chubascos en Puebla y Yucatán."
+      },
+      {
+        "type": "text",
+        "html": "El propio SMN advierte que estas lluvias pueden originar incremento en los niveles de ríos y arroyos, deslaves, encharcamientos e inundaciones en las zonas bajas del sureste. Veracruz, Tabasco y Chiapas llegan a este episodio con el suelo trabajado por los frentes de diciembre, así que el riesgo no depende solo de lo que caiga hoy, sino de lo que ya cayó. También se prevén bancos de niebla en zonas de Tabasco, Chiapas y Quintana Roo, un peligro adicional en carretera durante la madrugada y las primeras horas."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/3897903cc9d62aab66d4.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "Pie de foto: Lluvia prevista por el SMN para el martes 29 de diciembre: 25 a 50 milímetros en el sur de Veracruz, este de Oaxaca, oeste de Tabasco y norte de Chiapas, tras una noche con 50 a 75 milímetros en Tabasco, Chiapas y el sur de Quintana Roo. Fuente: Fenómenos Media, con datos del SMN."
+      },
+      {
+        "type": "heading",
+        "text": "El frío: heladas de −15 °C y medio país bajo cero en la sierra",
+        "size": "md",
+        "html": "<b>El frío: heladas de −15 °C y medio país bajo cero en la sierra</b>"
+      },
+      {
+        "type": "text",
+        "html": "Las temperaturas mínimas de este martes llegan a −15 a −10 °C con heladas en zonas serranas de Chihuahua y Durango. De −5 a 0 °C con heladas se esperan en sierras de Baja California, Sonora, Coahuila, Nuevo León, San Luis Potosí, Zacatecas, Aguascalientes, Jalisco, Michoacán, Guanajuato, Querétaro, Estado de México, Hidalgo, Tlaxcala, Puebla, Veracruz y Oaxaca. Y de 0 a 5 °C con posibles heladas, en zonas serranas de Tamaulipas, la Ciudad de México y Morelos."
+      },
+      {
+        "type": "text",
+        "html": "Conviene leer estas cifras como lo que son: mínimas de madrugada en zonas altas, no la temperatura del mediodía en las capitales. Aun así, una helada de −10 °C en la sierra daña cultivos, revienta tuberías expuestas y castiga a quien duerme en vivienda mal aislada. El SMN prevé que al final del día la masa de aire comience a cambiar sus características térmicas y deje de afectar al país, lo que apunta a una recuperación gradual de las temperaturas hacia el miércoles, sin que eso elimine las heladas de la próxima madrugada en las zonas más altas."
+      },
+      {
+        "type": "text",
+        "html": "En el otro extremo, las máximas de 35 a 40 °C se esperan en Jalisco, Colima, Michoacán, Guerrero y las costas de Oaxaca y Chiapas. México cierra el año con una amplitud térmica enorme entre la sierra y la costa, algo normal cuando una masa polar se instala sobre la Mesa y el Pacífico sigue cálido."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/24ad852a895445566225.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "Pie de foto: El contraste del martes 29 en México: heladas de −15 a −10 °C en sierras de Chihuahua y Durango, −5 a 0 °C en 17 entidades, viento Norte con rachas de 80 a 100 km/h en Tehuantepec y máximas de 35 a 40 °C en la costa del Pacífico. Fuente: Fenómenos Media, con datos del SMN."
+      },
+      {
+        "type": "heading",
+        "text": "El viento Norte y por qué Tehuantepec lo acelera",
+        "size": "md",
+        "html": "<b>El viento Norte y por qué Tehuantepec lo acelera</b>"
+      },
+      {
+        "type": "text",
+        "html": "En el istmo y golfo de Tehuantepec, el viento de componente norte sopla de 60 a 70 kilómetros por hora con rachas de 80 a 100, y el oleaje alcanza de 2,0 a 3,0 metros. También hay viento de 30 a 40 km/h con rachas de 50 a 70 y posibles tolvaneras en Sonora, Chihuahua y Coahuila, y rachas de 30 a 50 km/h en una franja larga de estados del norte, centro y sureste. La prensa mexicana reportó cierre de puertos en la zona de Tehuantepec desde el lunes por este evento."
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, el Norte de Tehuantepec es un efecto de embudo: el aire frío y denso que cubre el golfo de México busca salir hacia el Pacífico y encuentra en el istmo la única brecha baja de la Sierra Madre. Al comprimirse por ese paso estrecho, el viento se acelera como el agua en la boca de una manguera, y sale al golfo de Tehuantepec en rachas que pueden volcar tráileres ligeros en la carretera y levantar oleaje peligroso para embarcaciones menores. Por eso el mismo sistema que deja heladas en Durango puede cerrar puertos en Oaxaca el mismo día."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/40fbb070a876afb972a1.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "Pie de foto: Recomendaciones: proteger tuberías y mascotas ante las heladas, asegurar láminas y objetos sueltos por las rachas de 80 a 100 km/h en Tehuantepec, precaución con niebla en carretera y no cruzar arroyos crecidos en el sureste. Fuente: Fenómenos Media, con contexto general del SMN y el NWS."
+      },
+      {
+        "type": "heading",
+        "text": "Qué sigue hacia el fin de año",
+        "size": "md",
+        "html": "<b>Qué sigue hacia el fin de año</b>"
+      },
+      {
+        "type": "text",
+        "html": "El frente 15 ya está sobre el Caribe, donde seguirá interactuando con la humedad tropical y puede dejar lluvia en el occidente caribeño en los próximos días. En México, la masa polar empieza a modificarse al final de este martes, según el SMN, pero diciembre todavía puede traer otro frente antes de que cierre el año: la temporada de frentes fríos en México va de septiembre a mayo y el promedio nacional supera los 50 sistemas por temporada, como contexto general. La recomendación práctica es revisar el aviso diario del SMN cada mañana de esta semana, porque con suelo saturado en el sureste y heladas en la sierra, el riesgo cambia rápido de un día a otro."
+      },
+      {
+        "type": "text",
+        "html": "<b>Para seguir los frentes fríos y el tiempo significativo de México en tiempo real, sigue a Fenómenos Media en Facebook.</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguimos vigilando.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Servicio Meteorológico Nacional, pronóstico general para el martes 29 de diciembre de 2026: https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas",
+          "Lado.mx: https://lado.mx/noticia/22661740/",
+          "Lado.mx: https://lado.mx/noticia/22663062/",
+          "El Simplicio: https://elsimplicio.mx/clima-martes-29-diciembre-2026-masa-polar-lluvias-sureste-heladas-smn/"
+        ],
+        "itemsHtml": [
+          "Servicio Meteorológico Nacional, pronóstico general para el martes 29 de diciembre de 2026: https://smn.conagua.gob.mx/es/pronosticos/pronosticossubmenu/pronostico-extendido-a-96-horas",
+          "Lado.mx: https://lado.mx/noticia/22661740/",
+          "Lado.mx: https://lado.mx/noticia/22663062/",
+          "El Simplicio: https://elsimplicio.mx/clima-martes-29-diciembre-2026-masa-polar-lluvias-sureste-heladas-smn/"
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-29T20:14:03.763Z",
+    "publishedAt": "2026-12-29T20:14:03.763Z",
+    "updatedAt": "2026-12-29T20:14:03.763Z",
+    "id": "8fOOWOJzsNTYOj5HDsCV",
+    "slug": "mexico-masa-polar-tras-el-frente-frio-15-con-heladas-de-15-c-lluvia-en-el-sureste-y-norte-en-tehuantepec"
+  },
+  {
+    "title": "Ecuador: la refinería de Esmeraldas sigue sin procesar y el reinicio se espera entre el 30 y el 31",
+    "titleHtml": "Ecuador: la refinería de Esmeraldas sigue sin procesar y el reinicio se espera entre el 30 y el 31",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos Sudamérica"
+    ],
+    "tag": "",
+    "excerpt": "Ecuador suma 108 muertos en la temporada de lluvias; la refinería de Esmeraldas despacha combustible pero aún no procesa, con reinicio previsto el 30–31.",
+    "excerptHtml": "Ecuador suma 108 muertos en la temporada de lluvias; la refinería de Esmeraldas despacha combustible pero aún no procesa, con reinicio previsto el 30–31.",
+    "cover": "/img/articulos/e94ea6a8e9c0573da3e7.jpg",
+    "footer": "Ilustración editorial de un río crecido en Esmeraldas, Ecuador, con mapa sutil del país. Fuente: Fenómenos Media, con datos de la SNGR y Petroecuador.",
+    "footerHtml": "Ilustración editorial de un río crecido en Esmeraldas, Ecuador, con mapa sutil del país. Fuente: Fenómenos Media, con datos de la SNGR y Petroecuador.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "SNGR, Informe de Situación n.º 170 — Lluvias con incidencia del evento El Niño, corte 27 dic 2026 19:30, vía gestionderiesgos.gob.ec",
+      "The Energy Post — https://www.theenergypost.com/ecuador-reanuda-las-exportaciones-de-petroleo-y-el-despacho-de-combustibles-tras-la-emergencia-en-la-refineria-de-esmeraldas/",
+      "Ecotel Press — https://ecotelpress.com/a/refineria-esmeraldas-retomaria-operaciones-30-31-diciembre",
+      "Camino Libre — https://camino-libre.jp/articles/es/latam-ecuador-el-nino-108-muertos-esmeraldas-caf-2026"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Ecuador cierra el año con dos emergencias entrelazadas: una temporada de lluvias asociada a El Niño que ya deja 108 fallecidos, y su refinería más grande, la de Esmeraldas, todavía fuera de procesamiento tras las inundaciones de Navidad. Este martes 29 de diciembre no había un parte oficial nuevo de la Secretaría Nacional de Gestión de Riesgos (SNGR), y el dato operativo clave sigue siendo el mismo que corrigió el propio Gobierno el lunes: lo que se reanudó fue el despacho de combustibles y las exportaciones de crudo, no la refinación. El arranque de las plantas de procesamiento se espera entre el miércoles 30 y el jueves 31 de diciembre, según estimó el ministro de Ambiente y Energía, Juan Carlos Blum, y aún no se ha confirmado."
+      },
+      {
+        "type": "text",
+        "html": "La distinción importa, porque durante el fin de semana circularon titulares que daban la refinería por reactivada. Despachar combustible almacenado o importado y exportar crudo por el Terminal Marítimo de Balao es logística; procesar es otra cosa: significa que las unidades que convierten el crudo en gasolina, diésel y gas vuelven a operar. Eso, al corte del lunes, no había ocurrido: el parte operativo de Petroecuador de las 6:00 a. m. del 28 de diciembre, recogido por la prensa ecuatoriana, situaba todas las plantas de procesamiento fuera de servicio, con reenergización progresiva y pruebas en curso."
+      },
+      {
+        "type": "heading",
+        "text": "El balance humano de la temporada",
+        "size": "md",
+        "html": "<b>El balance humano de la temporada</b>"
+      },
+      {
+        "type": "text",
+        "html": "El Informe de Situación número 170 de la SNGR, con corte a las 7:30 p. m. del 27 de diciembre, registra 108 fallecidos y 2 desaparecidos desde el 29 de agosto, cuando se declaró la presencia inminente de El Niño. Los heridos confirmados por la ONU y ReliefWeb son 90. La cifra de afectados y damnificados supera las 380.000 personas, y la propia SNGR advierte que está reemplazando las estimaciones iniciales basadas en el censo por cifras confirmadas en evaluaciones de campo, por lo que los totales pueden moverse en los próximos partes sin que eso signifique eventos nuevos."
+      },
+      {
+        "type": "text",
+        "html": "El golpe más reciente fue en la madrugada del 25 de diciembre, cuando varios deslizamientos en la provincia norteña de Esmeraldas causaron 18 muertes. Después de Navidad, los ríos Tigre y Atacames se desbordaron e inundaron sectores de las ciudades de Esmeraldas y Atacames, según el Servicio Integrado de Seguridad. El Gobierno declaró el estado de emergencia por 90 días en todo el territorio, y el 26 de diciembre el banco de desarrollo CAF anunció 185 millones de dólares de financiamiento para Ecuador en un plazo menor a 30 días."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/c0f83e1df5178444540b.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "Pie de foto: Balance oficial de la temporada de lluvias en Ecuador: 108 fallecidos y 2 desaparecidos según la SNGR con corte al 27 de diciembre, 90 heridos confirmados por la ONU y ReliefWeb, y 18 muertes en Esmeraldas en la madrugada del 25 de diciembre. Fuente: Fenómenos Media, con datos de la SNGR y la ONU/ReliefWeb."
+      },
+      {
+        "type": "heading",
+        "text": "Qué pasó en la refinería y en el río Teaone",
+        "size": "md",
+        "html": "<b>Qué pasó en la refinería y en el río Teaone</b>"
+      },
+      {
+        "type": "text",
+        "html": "La Refinería Esmeraldas, la más grande del país, suspendió operaciones de forma preventiva el 25 de diciembre, después de que el agua de las inundaciones entrara a sus instalaciones durante la madrugada del 24. Petroecuador declaró fuerza mayor. Un deslizamiento provocó el colapso de las piscinas que almacenan residuos oleosos, y parte de esos residuos llegó al río Teaone, que desemboca en el río Esmeraldas. Vecinos publicaron fotos y videos de una mancha oscura sobre el agua."
+      },
+      {
+        "type": "text",
+        "html": "La empresa informó que instaló barreras de contención y diques, que el derrame quedó contenido y que recuperó unos 36.000 galones de residuos oleosos, sin precisar el volumen total vertido. Esa última cifra es la que falta para dimensionar el daño ambiental: recuperar 36.000 galones significa poco si se derramaron 40.000 y mucho menos si fueron varios cientos de miles. Mientras tanto, la planta de agua de la zona operaba al 50 %, según los reportes del fin de semana, y el servicio Copernicus de gestión de emergencias de la Unión Europea se activó el lunes 29 en la madrugada UTC para apoyar con cartografía satelital, según registró GDACS."
+      },
+      {
+        "type": "text",
+        "html": "En el frente del abastecimiento, Petroecuador programó el despacho de 13,8 millones de galones de combustibles entre el 26 y el 28 de diciembre, por autotanques y por el poliducto, y el ministro Blum aseguró que existe stock suficiente para la demanda de cierre de año. La meta declarada por la empresa es tener la refinería a plena capacidad antes de que termine el año, una meta que depende de que el arranque del 30 o el 31 se cumpla y de que las pruebas de las unidades no encuentren daños mayores."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/75ddfb0e0ad94c154bf3.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "Pie de foto: Cronología: balance nacional desde el 29 de agosto, deslizamientos de Esmeraldas el 25 de diciembre, reanudación del despacho el 27 y reinicio del procesamiento previsto entre el 30 y el 31 de diciembre. Fuente: Fenómenos Media, con datos de la SNGR y Petroecuador."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué llueve así: El Niño sobre la costa ecuatoriana",
+        "size": "md",
+        "html": "<b>Por qué llueve así: El Niño sobre la costa ecuatoriana</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, El Niño calienta las aguas del Pacífico oriental frente a Ecuador y Perú, y ese océano más cálido evapora más y alimenta nubes de lluvia sobre la costa, justo en la estación en que el litoral ya recibe sus precipitaciones normales. El resultado es una temporada más larga y más intensa, con suelos que dejan de absorber: tras meses de lluvia, cada aguacero nuevo corre por la superficie, eleva los ríos en horas y desestabiliza laderas que ya están saturadas. Por eso los deslizamientos de Esmeraldas ocurrieron de madrugada, con la lluvia de la noche sobre terreno cargado desde agosto."
+      },
+      {
+        "type": "text",
+        "html": "El instituto meteorológico INAMHI mantiene una advertencia de lluvias fuertes en el Litoral y la Amazonía desde la tarde del 28 de diciembre hasta el 1 de enero. Es decir, el reinicio de la refinería se intentará con lluvia todavía en el pronóstico, y las comunidades ribereñas del Teaone y el Esmeraldas seguirán bajo riesgo de crecidas durante el cambio de año."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/277de9fa8d3acfe5d979.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "Pie de foto: Recomendaciones de seguridad: alejarse de laderas saturadas, no cruzar ríos crecidos, evitar el agua con residuos oleosos del río Teaone y atender los avisos del INAMHI, que prevé lluvias fuertes hasta el 1 de enero. Fuente: Fenómenos Media, con contexto general de la SNGR, el INAMHI y el NWS."
+      },
+      {
+        "type": "heading",
+        "text": "Qué vigilar en los próximos días",
+        "size": "md",
+        "html": "<b>Qué vigilar en los próximos días</b>"
+      },
+      {
+        "type": "text",
+        "html": "Tres cosas definirán la semana: si la SNGR publica un SitRep nuevo que mueva el balance de 108 fallecidos; si Petroecuador confirma el arranque del procesamiento entre el 30 y el 31, con qué unidades y a qué capacidad; y si se conoce el volumen total del derrame en el Teaone y los resultados del monitoreo de calidad del agua. Hasta entonces, lo honesto es decir lo que hay: despacho sí, procesamiento todavía no."
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguiremos actualizando esta emergencia de Ecuador en cuanto haya parte oficial nuevo. Para seguir este y otros fenómenos de Sudamérica en tiempo real, sigue a Fenómenos Media en Facebook.</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguimos vigilando.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "list",
+        "items": [
+          "SNGR, Informe de Situación n.º 170 — Lluvias con incidencia del evento El Niño, corte 27 dic 2026 19:30, vía gestionderiesgos.gob.ec",
+          "The Energy Post: https://www.theenergypost.com/ecuador-reanuda-las-exportaciones-de-petroleo-y-el-despacho-de-combustibles-tras-la-emergencia-en-la-refineria-de-esmeraldas/",
+          "Ecotel Press: https://ecotelpress.com/a/refineria-esmeraldas-retomaria-operaciones-30-31-diciembre",
+          "Camino Libre: https://camino-libre.jp/articles/es/latam-ecuador-el-nino-108-muertos-esmeraldas-caf-2026"
+        ],
+        "itemsHtml": [
+          "SNGR, Informe de Situación n.º 170 — Lluvias con incidencia del evento El Niño, corte 27 dic 2026 19:30, vía gestionderiesgos.gob.ec",
+          "The Energy Post: https://www.theenergypost.com/ecuador-reanuda-las-exportaciones-de-petroleo-y-el-despacho-de-combustibles-tras-la-emergencia-en-la-refineria-de-esmeraldas/",
+          "Ecotel Press: https://ecotelpress.com/a/refineria-esmeraldas-retomaria-operaciones-30-31-diciembre",
+          "Camino Libre: https://camino-libre.jp/articles/es/latam-ecuador-el-nino-108-muertos-esmeraldas-caf-2026"
+        ]
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-29T20:06:02.825Z",
+    "publishedAt": "2026-12-29T20:06:02.825Z",
+    "updatedAt": "2026-12-29T20:07:39.444Z",
+    "id": "mO9T2J18sOOQqqYaih2y",
+    "slug": "ecuador-la-refineria-de-esmeraldas-sigue-sin-procesar-y-el-reinicio-se-espera-entre-el-30-y-el-31"
+  },
+  {
     "title": "Puerto Rico: mar peligroso con rompientes de 8 a 13 pies y riesgo alto de corrientes de resaca",
     "titleHtml": "Puerto Rico: mar peligroso con rompientes de 8 a 13 pies y riesgo alto de corrientes de resaca",
     "tags": [],
