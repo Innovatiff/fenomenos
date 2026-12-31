@@ -1,5 +1,712 @@
 [
   {
+    "title": "California: sube el riesgo de tornado sobre la inundación de Año Nuevo",
+    "titleHtml": "California: sube el riesgo de tornado sobre la inundación de Año Nuevo",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "El SPC subió el riesgo de tornado en California de 2 a 5 % para el 1 de enero, sobre el riesgo Alto de inundación del WPC.",
+    "excerptHtml": "El SPC subió el riesgo de tornado en California de 2 a 5 % para el 1 de enero, sobre el riesgo Alto de inundación del WPC.",
+    "cover": "/img/articulos/ada15c638a2a8fd441a6.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Sofia Bennett",
+    "sources": [
+      "SPC, perspectiva de tormentas severas Día 2 para el 1 de enero de 2027, actualización del 31 de diciembre de 2026 — 17:28 UTC, tornado de 2 a 5 %. WPC, perspectiva de lluvia excesiva con riesgo Alto 4 de 4 para el 1 de enero de 2027, recogida el 31 de diciembre de 2026 — mediodía."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "La subida es el titular. El Centro de Predicción de Tormentas de Estados Unidos, el SPC, elevó este jueves 31 de diciembre la probabilidad de tornado para el viernes 1 de enero en la costa sur de California de 2 % a 5 %, en su actualización de las 17:28 UTC. La perspectiva de tormentas severas del Día 2 se mantiene en riesgo Leve, 2 de 5, pero el ingrediente tornado, que en la emisión anterior estaba en el nivel más bajo, ahora marca 5 %. Y todo esto ocurre encima de otro peligro ya confirmado: el Centro de Predicción Meteorológica, el WPC, mantiene el riesgo Alto, 4 de 4, de lluvia excesiva para el viernes desde Los Ángeles hasta San Diego. California recibe el año con inundación y tornado en la misma conversación."
+      },
+      {
+        "type": "text",
+        "html": "Esta es una actualización de un episodio que ya veníamos siguiendo. Esta mañana contamos que el WPC extendió el riesgo Alto hasta San Diego. Lo nuevo de la tarde es el componente severo: cuando una probabilidad de tornado se más que duplica en una actualización, el mensaje de los pronosticadores es que el ambiente se ve más favorable para rotación de lo que se veía horas antes. En una región donde los tornados son poco frecuentes, ese cambio merece atención propia."
+      },
+      {
+        "type": "heading",
+        "text": "Qué cambió exactamente en la actualización del SPC",
+        "size": "md",
+        "html": "<b>Qué cambió exactamente en la actualización del SPC</b>"
+      },
+      {
+        "type": "text",
+        "html": "Antes de la actualización, la probabilidad de tornado del Día 2 estaba en 2 %. Después, quedó en 5 %. Como contexto general, en las perspectivas del SPC esos porcentajes representan la probabilidad de que un tornado ocurra dentro de un radio de unas 25 millas de cualquier punto dado del área señalada. Un 5 % puede sonar pequeño, pero en la escala del SPC es un salto real, y en el sur de California, donde el riesgo de tornado rara vez se dibuja, indica que los ingredientes de rotación están presentes de una forma poco habitual. Para hoy, Día 1, el SPC mantiene riesgo Marginal en la costa sur, con tornado en 2 % y viento dañino en 5 %, así que la señal severa ya está presente esta noche y crece mañana."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/52c00e75a3d9ab42ca81.jpg",
+        "caption": "Diagrama propio de Fenómenos Media con la actualización del SPC, probabilidad de tornado del viernes 1 de enero subida de 2 a 5 %, riesgo Leve 2 de 5 en el Día 2 y Marginal hoy en la costa sur, sobre el riesgo Alto de inundación del WPC. Fuente: SPC, 31 de diciembre de 2026.",
+        "captionHtml": "Diagrama propio de Fenómenos Media con la actualización del SPC, probabilidad de tornado del viernes 1 de enero subida de 2 a 5 %, riesgo Leve 2 de 5 en el Día 2 y Marginal hoy en la costa sur, sobre el riesgo Alto de inundación del WPC. Fuente: SPC, 31 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "Debajo del tornado, la inundación: Alto 4 de 4 y hasta 12 pulgadas",
+        "size": "md",
+        "html": "<b>Debajo del tornado, la inundación: Alto 4 de 4 y hasta 12 pulgadas</b>"
+      },
+      {
+        "type": "text",
+        "html": "El peligro principal sigue siendo el agua. El WPC mantiene el riesgo Alto, el nivel 4 de 4 de su perspectiva de lluvia excesiva, para el viernes 1 de enero desde Los Ángeles hasta San Diego. Los totales previstos son de 3 a 7 pulgadas en dos días en Los Ángeles y Ventura, con picos locales de 6 a 12 pulgadas en terreno favorable. En Estados Unidos la lluvia se expresa en pulgadas, y conviene dimensionar: 7 pulgadas en dos días sobre una ciudad ya mojada es una cantidad enorme de agua buscando salida por calles, canales y pasos bajos, y 12 pulgadas en montaña es el combustible de deslizamientos y flujos de escombros, sobre todo donde el suelo quedó quemado por incendios recientes."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/5995bbf40f8a67f65ec9.jpg",
+        "caption": "Diagrama propio de Fenómenos Media con los totales previstos en pulgadas, de 3 a 7 pulgadas en dos días en Los Ángeles y Ventura, picos locales de 6 a 12 pulgadas y riesgo Alto 4 de 4 de lluvia excesiva el viernes. Fuente: WPC, 31 de diciembre de 2026.",
+        "captionHtml": "Diagrama propio de Fenómenos Media con los totales previstos en pulgadas, de 3 a 7 pulgadas en dos días en Los Ángeles y Ventura, picos locales de 6 a 12 pulgadas y riesgo Alto 4 de 4 de lluvia excesiva el viernes. Fuente: WPC, 31 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "Evacuaciones y celebraciones suspendidas",
+        "size": "md",
+        "html": "<b>Evacuaciones y celebraciones suspendidas</b>"
+      },
+      {
+        "type": "text",
+        "html": "El episodio ya tiene consecuencias concretas antes de que llegue el viernes. Más de 400 propiedades están bajo orden o advertencia de evacuación en zonas quemadas, donde el suelo repelente al agua suelta lodo y escombros con mucha menos lluvia de la habitual. El Rose Parade, el desfile tradicional de Año Nuevo, fue pospuesto por primera vez, y las celebraciones de Año Nuevo en el centro fueron suspendidas. Cuando una ciudad pospone por primera vez en su historia un evento de ese tamaño, está leyendo el mismo pronóstico que leemos nosotros: lluvia extrema, suelos saturados y ahora, además, una señal de tornado en aumento."
+      },
+      {
+        "type": "heading",
+        "text": "La meteorología detrás, en lenguaje claro",
+        "size": "md",
+        "html": "<b>La meteorología detrás, en lenguaje claro</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, los tornados del sur de California no se parecen a los de las Grandes Llanuras. Suelen formarse en líneas de tronadas asociadas a frentes fríos que llegan desde el Pacífico, donde el viento cambia de dirección y velocidad con la altura cerca de la costa y crea rotación en niveles bajos. Si una tronada intensa aprovecha esa rotación, puede producir un tornado breve, a veces con poca antelación. Por eso el SPC vigila estos episodios con probabilidades que en el centro del país parecerían modestas: aquí, un 5 % ya es una señal que no se ve todos los inviernos."
+      },
+      {
+        "type": "text",
+        "html": "La combinación con la inundación es lo que hace peligroso el viernes. Como contexto general, las tronadas incrustadas en la lluvia concentran el agua en aguaceros intensos en vez de repartirla pareja, y eso eleva la inundación repentina en puntos concretos. A la vez, esas mismas tronadas son las que pueden rotar. Es decir, el mismo ingrediente que agrava la inundación es el que crea la posibilidad de tornado, y por eso los dos centros, WPC y SPC, están hablando del mismo viernes desde ángulos distintos."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer si estás en la costa sur",
+        "size": "md",
+        "html": "<b>Qué hacer si estás en la costa sur</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general de seguridad del Servicio Meteorológico Nacional, si se emite un aviso de tornado, la acción es inmediata: cuarto interior sin ventanas, en el piso más bajo, lejos de vidrios, cubriéndose la cabeza. Para la inundación, la regla de siempre: nunca cruzar agua en movimiento, porque solo 6 pulgadas pueden tumbar a una persona y 12 pulgadas pueden arrastrar un auto. Quien viva cerca de una cicatriz de quema y esté bajo orden o advertencia de evacuación debe salir temprano, sin esperar a ver el lodo bajar. Y con las celebraciones suspendidas, el mejor plan de Año Nuevo en la costa sur es quedarse en casa y seguir los avisos oficiales."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/79f5ca4fd8cace00b7be.jpg",
+        "caption": "Recomendaciones generales de seguridad del NWS ante tornado e inundación a la vez, refugiarse en cuarto interior sin ventanas, nunca cruzar agua en movimiento, salir temprano de zonas quemadas y atender las celebraciones suspendidas. Fuente: Fenómenos Media, con contexto general del NWS, SPC y WPC.",
+        "captionHtml": "Recomendaciones generales de seguridad del NWS ante tornado e inundación a la vez, refugiarse en cuarto interior sin ventanas, nunca cruzar agua en movimiento, salir temprano de zonas quemadas y atender las celebraciones suspendidas. Fuente: Fenómenos Media, con contexto general del NWS, SPC y WPC."
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguiremos actualizando esta perspectiva con cada emisión del SPC y del WPC durante la noche y el viernes. Para seguir el tiempo significativo en tiempo real, sigue a Fenómenos Media en Facebook.</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguimos vigilando.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-31T20:29:00.485Z",
+    "publishedAt": "2026-12-31T20:29:00.485Z",
+    "updatedAt": "2026-12-31T20:29:00.485Z",
+    "id": "YurzBQ1WpzOvJ0xTtV0v",
+    "slug": "california-sube-el-riesgo-de-tornado-sobre-la-inundacion-de-ano-nuevo"
+  },
+  {
+    "title": "Honduras: la alerta amarilla vence esta tarde tras días de lluvia en el norte",
+    "titleHtml": "Honduras: la alerta amarilla vence esta tarde tras días de lluvia en el norte",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos Centroamérica"
+    ],
+    "tag": "",
+    "excerpt": "La alerta amarilla de COPECO en Atlántida, Colón e Islas de la Bahía vence hoy a las 6 p. m., con 50 a 80 mm previstos en La Ceiba.",
+    "excerptHtml": "La alerta amarilla de COPECO en Atlántida, Colón e Islas de la Bahía vence hoy a las 6 p. m., con 50 a 80 mm previstos en La Ceiba.",
+    "cover": "/img/articulos/31b34055493083f576e8.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Sofia Bennett",
+    "sources": [
+      "COPECO, alerta amarilla en Atlántida, Colón e Islas de la Bahía y verde en Cortés y Olanchito, vigente hasta el 31 de diciembre de 2026 — 6:00 p. m. hora local. Cenaos, pronóstico de precipitaciones para La Ceiba del 31 de diciembre de 2026 — mañana, de 50 a 80 milímetros con máximo de 120 milímetros."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Este jueves 31 de diciembre a las 6:00 p. m. hora local vence la alerta amarilla que la Comisión Permanente de Contingencias, COPECO, mantiene sobre Atlántida, Colón e Islas de la Bahía, en el norte de Honduras. Junto a ella sigue la alerta verde en Cortés y Olanchito. El vencimiento llega después de varios días de lluvia que dejaron más de 13.000 personas afectadas en la región, según el balance recogido en los barridos anteriores. Que una alerta venza no significa que el agua haya bajado en todas partes: significa que la autoridad revisará si las condiciones justifican renovarla, bajarla o dejarla expirar, y esa decisión se toma con los ríos todavía altos."
+      },
+      {
+        "type": "text",
+        "html": "El dato de hoy viene del Centro de Estudios Atmosféricos, Oceanográficos y Sísmicos, Cenaos, el brazo técnico de COPECO. Para La Ceiba, en Atlántida, Cenaos prevé hoy precipitaciones de 50 a 80 milímetros, con máximos posibles de 120 milímetros. En el norte y nororiente del país se esperaban precipitaciones moderadas a fuertes en la mañana, aunque con una intensidad menor que en las jornadas previas. Esa frase, intensidad menor, es la señal de que el episodio empieza a aflojar, pero 50 a 80 milímetros en un día sobre suelos ya saturados sigue siendo mucha agua."
+      },
+      {
+        "type": "heading",
+        "text": "La alerta, departamento por departamento",
+        "size": "md",
+        "html": "<b>La alerta, departamento por departamento</b>"
+      },
+      {
+        "type": "text",
+        "html": "La amarilla cubre Atlántida, Colón e Islas de la Bahía hasta hoy a las 6:00 p. m. hora local. La verde cubre Cortés y Olanchito. Como contexto general, en el sistema hondureño la alerta amarilla indica que la amenaza está en desarrollo y que las comunidades deben prepararse y estar listas para actuar, incluida una posible evacuación, mientras la verde es de vigilancia preventiva. La geografía de la alerta cuenta la historia del episodio: la franja caribeña del norte, donde la lluvia ha golpeado con más persistencia, concentra la amarilla, y las zonas vecinas quedan en vigilancia."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/6969f67ed6ab42164412.jpg",
+        "caption": "Diagrama propio de Fenómenos Media con la alerta de COPECO en Honduras, amarilla en Atlántida, Colón e Islas de la Bahía hasta hoy a las 6 de la tarde, verde en Cortés y Olanchito, intensidad menor que días previos y más de 13.000 afectados. Fuente: COPECO y Cenaos, 31 de diciembre de 2026.",
+        "captionHtml": "Diagrama propio de Fenómenos Media con la alerta de COPECO en Honduras, amarilla en Atlántida, Colón e Islas de la Bahía hasta hoy a las 6 de la tarde, verde en Cortés y Olanchito, intensidad menor que días previos y más de 13.000 afectados. Fuente: COPECO y Cenaos, 31 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "Cuánta lluvia es 50 a 80 milímetros, con máximo de 120",
+        "size": "md",
+        "html": "<b>Cuánta lluvia es 50 a 80 milímetros, con máximo de 120</b>"
+      },
+      {
+        "type": "text",
+        "html": "Conviene dimensionar las cifras de Cenaos para La Ceiba. Como contexto general, un milímetro de lluvia equivale a un litro de agua por metro cuadrado. Cincuenta milímetros son 50 litros cayendo sobre cada metro cuadrado en el día, y 80 milímetros son 80 litros. El máximo posible de 120 milímetros sería el equivalente a vaciar 120 litros sobre cada metro cuadrado. Sobre terreno seco, parte de esa agua se infiltra. Sobre el norte de Honduras, después de días de lluvia y con más de 13.000 afectados, el suelo ya no absorbe como al principio: el agua corre por la superficie, baja a quebradas y ríos, y llega rápido a las zonas bajas donde vive la gente."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/844bf92133c4403c7950.jpg",
+        "caption": "Diagrama propio de Fenómenos Media con la lluvia prevista hoy en La Ceiba según Cenaos, de 50 a 80 milímetros con máximo posible de 120 milímetros. Fuente: Cenaos, 31 de diciembre de 2026.",
+        "captionHtml": "<b>Diagrama propio de Fenómenos Media con la lluvia prevista hoy en La Ceiba según Cenaos, de 50 a 80 milímetros con máximo posible de 120 milímetros. Fuente: Cenaos, 31 de diciembre de 2026.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "La meteorología detrás, en lenguaje claro",
+        "size": "md",
+        "html": "<b>La meteorología detrás, en lenguaje claro</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, el norte de Honduras es una de las zonas más lluviosas de Centroamérica por su geografía. Los vientos que llegan desde el mar Caribe traen aire cálido y cargado de humedad, y al encontrarse con la cordillera que corre cerca de la costa, ese aire se ve obligado a subir. Al subir se enfría, el vapor se condensa y llueve, a veces durante horas seguidas sobre las mismas cuencas. Cuando ese patrón se mantiene varios días, como ha ocurrido en este episodio, los ríos de respuesta rápida de la vertiente caribeña suben una y otra vez, y cada jornada nueva de lluvia encuentra las cuencas más llenas que la anterior."
+      },
+      {
+        "type": "text",
+        "html": "Esa es también la razón por la que el vencimiento de la alerta se maneja con cautela. Como contexto general, el peligro de inundación no termina cuando la lluvia afloja: el agua que cayó en la montaña tarda horas en bajar, las laderas saturadas pueden deslizarse incluso con lluvia menor, y los vados y puentes bajos siguen siendo puntos críticos mientras el caudal no baje. La intensidad menor de hoy es una buena noticia, pero el balance de más de 13.000 afectados recuerda que la región llega a este jueves con la emergencia ya encima, no empezando."
+      },
+      {
+        "type": "heading",
+        "text": "Qué vigilar esta tarde y esta noche",
+        "size": "md",
+        "html": "<b>Qué vigilar esta tarde y esta noche</b>"
+      },
+      {
+        "type": "text",
+        "html": "El momento clave es hoy a las 6:00 p. m. hora local, cuando vence la amarilla en Atlántida, Colón e Islas de la Bahía. COPECO puede renovarla si los ríos y la lluvia lo justifican, modificarla o dejarla expirar, y cualquier cambio se anunciará por los canales oficiales. Mientras tanto, como contexto general de seguridad, nadie debe cruzar vados, puentes bajos ni calles con agua en movimiento, porque la corriente puede arrastrar personas y vehículos en segundos. Quien viva en zona baja junto a un río o quebrada debe estar listo para moverse a terreno alto si el agua sube, sin esperar a que entre a la vivienda, y hay que extremar la precaución en laderas saturadas, donde un deslave puede ocurrir incluso cuando la lluvia ya aflojó."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/136b1f1dc181bd92ff16.jpg",
+        "caption": "Recomendaciones generales de seguridad ante ríos y quebradas crecidas, no cruzar vados ni puentes bajos, salir de zonas bajas si el agua sube, cuidado con deslaves y seguir a COPECO. Fuente: Fenómenos Media, con contexto general de COPECO.",
+        "captionHtml": "<b>Recomendaciones generales de seguridad ante ríos y quebradas crecidas, no cruzar vados ni puentes bajos, salir de zonas bajas si el agua sube, cuidado con deslaves y seguir a COPECO. Fuente: Fenómenos Media, con contexto general de COPECO.</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguiremos atentos a la decisión de COPECO al vencimiento de la alerta y a cualquier balance nuevo de afectados en el norte de Honduras. Para seguir el tiempo significativo de Centroamérica en tiempo real, sigue a Fenómenos Media en Facebook.</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguimos vigilando.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-31T20:23:06.249Z",
+    "publishedAt": "2026-12-31T20:23:06.249Z",
+    "updatedAt": "2026-12-31T20:23:06.249Z",
+    "id": "ULNmKm20UFQlMmTcjdza",
+    "slug": "honduras-la-alerta-amarilla-vence-esta-tarde-tras-dias-de-lluvia-en-el-norte"
+  },
+  {
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos del Caribe"
+    ],
+    "tag": "",
+    "excerpt": "Corrientes de alto riesgo hoy en Puerto Rico hasta las 6 p. m. AST y frente el 1 de enero con lluvia e inundación urbana posible.",
+    "excerptHtml": "Corrientes de alto riesgo hoy en Puerto Rico hasta las 6 p. m. AST y frente el 1 de enero con lluvia e inundación urbana posible.",
+    "cover": "/img/articulos/f38893e8eb9acc326696.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Sofia Bennett",
+    "sources": [
+      "NWS San Juan, alto riesgo de corrientes de resaca reemitido el 31 de diciembre de 2026 — 10:48 a. m. AST, vigente hasta las 6:00 p. m. AST. NWS San Juan vía prensa local, frente del 1 de enero de 2027 con lluvia e inundación urbana posible, recogido el 31 de diciembre de 2026 — mediodía."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Puerto Rico despide el año con dos peligros encadenados. El primero está en el mar: el Servicio Meteorológico Nacional en San Juan, el NWS San Juan, reemitió este jueves 31 de diciembre a las 10:48 a. m. AST el alto riesgo de corrientes de resaca para las playas del norte y el este de la isla, incluidas Vieques y Culebra, vigente hoy hasta las 6:00 p. m. AST. El segundo llega mañana: un frente el viernes 1 de enero trae lluvia con 80 % de probabilidad en la tarde e inundación urbana y de riachuelos posible en el interior, el este y el noreste, incluida el área metropolitana de San Juan. Es decir, hoy el cuidado es en la playa y mañana el cuidado es en la calle."
+      },
+      {
+        "type": "text",
+        "html": "La reemisión de las 10:48 a. m. importa porque confirma que el peligro no bajó durante la mañana. Cuando una oficina del NWS reemite un producto así a media mañana, está diciendo que las condiciones observadas y previstas siguen justificando el nivel más alto de riesgo de corrientes. Y hay un aviso adicional: una nueva marejada llega esta noche y podría prolongar el peligro en el mar hasta el viernes. El vencimiento de hoy a las 6:00 p. m. AST no es, por tanto, una garantía de playa segura mañana."
+      },
+      {
+        "type": "heading",
+        "text": "Hoy hasta las 6 de la tarde: corrientes de alto riesgo",
+        "size": "md",
+        "html": "<b>Hoy hasta las 6 de la tarde: corrientes de alto riesgo</b>"
+      },
+      {
+        "type": "text",
+        "html": "El alto riesgo cubre las playas del norte y el este, incluidas Vieques y Culebra. Como contexto general, una corriente de resaca es un canal estrecho de agua que se mueve rápido desde la orilla hacia mar adentro. No tira de nadie hacia el fondo: arrastra hacia afuera, y el peligro real es el agotamiento de quien intenta nadar de vuelta contra la corriente. Por eso el NWS insiste en que las corrientes de resaca pueden arrastrar incluso a nadadores experimentados, y por eso el nivel alto significa que la formación de estas corrientes es probable y que el riesgo para bañistas es serio en las playas señaladas."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/92de1be261e3de91c357.jpg",
+        "caption": "Diagrama propio de Fenómenos Media con el alto riesgo de corrientes de resaca en Puerto Rico, vigente hoy hasta las 6 de la tarde AST en playas del norte y el este, incluidas Vieques y Culebra, con nueva marejada esta noche que podría prolongarlo al viernes. Fuente: NWS San Juan, 31 de diciembre de 2026.",
+        "captionHtml": "Diagrama propio de Fenómenos Media con el alto riesgo de corrientes de resaca en Puerto Rico, vigente hoy hasta las 6 de la tarde AST en playas del norte y el este, incluidas Vieques y Culebra, con nueva marejada esta noche que podría prolongarlo al viernes. Fuente: NWS San Juan, 31 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "Esta noche: una marejada nueva que puede extender el peligro",
+        "size": "md",
+        "html": "<b>Esta noche: una marejada nueva que puede extender el peligro</b>"
+      },
+      {
+        "type": "text",
+        "html": "El detalle que cambia el plan de Año Nuevo es la marejada que llega esta noche. Según el panorama del NWS San Juan recogido al mediodía, esa nueva marejada podría prolongar el peligro en el mar hasta el viernes 1 de enero. Como contexto general, el oleaje que llega desde lejos, generado por sistemas distantes, viaja por el océano y rompe en la costa con energía aunque el cielo local esté despejado. Esa energía extra en la rompiente alimenta corrientes de resaca más fuertes y olas que alcanzan más arriba en la arena. Por eso un día soleado puede seguir siendo un día de mar peligroso, y por eso la decisión de entrar al agua no se toma mirando el cielo, sino el producto oficial vigente."
+      },
+      {
+        "type": "heading",
+        "text": "Mañana: el frente, lluvia en la tarde e inundación urbana posible",
+        "size": "md",
+        "html": "<b>Mañana: el frente, lluvia en la tarde e inundación urbana posible</b>"
+      },
+      {
+        "type": "text",
+        "html": "El viernes 1 de enero cambia el escenario. Un frente llega a Puerto Rico con lluvia de 80 % de probabilidad en la tarde, según el NWS San Juan vía prensa local, y con inundación urbana y de riachuelos posible en el interior, el este y el noreste, incluida el área metropolitana de San Juan. Que el área metropolitana aparezca nombrada es relevante: la inundación urbana no necesita un río grande, le basta con aguaceros fuertes sobre pavimento, drenajes saturados y pasos bajos. Como contexto general, cuando la lluvia cae más rápido de lo que la ciudad puede drenarla, el agua se acumula en calles y estacionamientos en minutos, y los riachuelos urbanos suben con la misma rapidez."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/bd423f68fbd177251ef4.jpg",
+        "caption": "Diagrama propio de Fenómenos Media con el frente del viernes 1 de enero en Puerto Rico, lluvia con 80 % de probabilidad en la tarde e inundación urbana y de riachuelos posible en el interior, este y noreste, incluida el área metropolitana de San Juan. Fuente: NWS San Juan, 31 de diciembre de 2026.",
+        "captionHtml": "Diagrama propio de Fenómenos Media con el frente del viernes 1 de enero en Puerto Rico, lluvia con 80 % de probabilidad en la tarde e inundación urbana y de riachuelos posible en el interior, este y noreste, incluida el área metropolitana de San Juan. Fuente: NWS San Juan, 31 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "La meteorología detrás, en lenguaje claro",
+        "size": "md",
+        "html": "<b>La meteorología detrás, en lenguaje claro</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, un frente es el borde delantero de una masa de aire distinta que avanza. Al llegar a una isla tropical como Puerto Rico, ese borde levanta el aire cálido y húmedo que encuentra, y el aire levantado se enfría, condensa y produce nubes de lluvia. Si el frente se mueve despacio o si los aguaceros se repiten sobre las mismas zonas, la lluvia se concentra y aparece la inundación urbana. El interior montañoso añade su propio empuje: el aire que sube por las laderas se enfría más y suelta más agua, y esa agua baja luego hacia las zonas costeras y metropolitanas por quebradas y ríos cortos."
+      },
+      {
+        "type": "text",
+        "html": "La combinación de esta semana tiene una lógica completa. Primero el mar agitado por la marejada, con corrientes peligrosas en la costa norte y este. Después el frente, con la lluvia de la tarde del viernes. Son dos mecanismos distintos, uno oceánico y uno atmosférico, pero para la gente el resultado práctico es uno solo: el fin de año y el primer día del año nuevo piden prudencia en la playa hoy y en la carretera mañana."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer hoy y mañana",
+        "size": "md",
+        "html": "<b>Qué hacer hoy y mañana</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general de seguridad del NWS, hoy la regla es nadar solo donde haya salvavidas y respetar las banderas y avisos de la playa. Si una corriente te atrapa, no nades contra ella: flota, pide ayuda y nada en paralelo a la costa hasta salir del canal. Mañana, con el frente, la regla cambia a la de la inundación: nunca cruces una calle inundada, porque el agua en movimiento puede tumbar a una persona y arrastrar un vehículo, y evita ríos y quebradas crecidas, que pueden subir rápido con los aguaceros. La autoridad oficial para Puerto Rico, Vieques y Culebra es el NWS San Juan, y sus productos actualizados mandan sobre cualquier pronóstico general."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/e6b6367c92cd8b885bff.jpg",
+        "caption": "Recomendaciones generales de seguridad para Puerto Rico, nadar solo donde haya salvavidas, no cruzar calles inundadas, evitar ríos y quebradas crecidas y seguir al NWS San Juan. Fuente: Fenómenos Media, con contexto general del NWS.",
+        "captionHtml": "<b>Recomendaciones generales de seguridad para Puerto Rico, nadar solo donde haya salvavidas, no cruzar calles inundadas, evitar ríos y quebradas crecidas y seguir al NWS San Juan. Fuente: Fenómenos Media, con contexto general del NWS.</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguiremos actualizando este panorama con cada emisión del NWS San Juan, en especial si la marejada de esta noche extiende el alto riesgo al viernes. Para seguir el tiempo significativo en tiempo real, sigue a Fenómenos Media en Facebook.</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguimos vigilando.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-31T20:16:04.256Z",
+    "publishedAt": "2026-12-31T20:16:04.256Z",
+    "title": "Puerto Rico: mar peligroso hoy y un frente con lluvia para recibir el año",
+    "titleHtml": "Puerto Rico: mar peligroso hoy y un frente con lluvia para recibir el año",
+    "updatedAt": "2026-12-31T20:16:56.935Z",
+    "id": "uikYjoAoMmHl8nJvXNa1",
+    "slug": "puerto-rico-mar-peligroso-hoy-y-un-frente-con-lluvia-para-recibir-el-ano"
+  },
+  {
+    "title": "Bahamas: el riesgo Alto de tormentas se expandió de dos a cinco distritos",
+    "titleHtml": "Bahamas: el riesgo Alto de tormentas se expandió de dos a cinco distritos",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos del Caribe"
+    ],
+    "tag": "",
+    "excerpt": "El riesgo Alto de tormentas en Bahamas se expandió a cinco distritos, con probabilidades severas de 52 a 60 % hasta el 1 de enero.",
+    "excerptHtml": "El riesgo Alto de tormentas en Bahamas se expandió a cinco distritos, con probabilidades severas de 52 a 60 % hasta el 1 de enero.",
+    "cover": "/img/articulos/d2840659ebb10fcb4e64.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Sofia Bennett",
+    "sources": [
+      "Laboratorio de Fenómenos Media, perspectiva de tormentas para Bahamas, ventana del 31 de diciembre de 2026 — 12Z al 1 de enero de 2027 — 12Z, producto experimental y semicalibrado. Contexto general de seguridad ante rayos y tormentas severas del Servicio Meteorológico Nacional de Estados Unidos, NWS."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "La expansión es la noticia. Al mediodía de este jueves 31 de diciembre, el laboratorio de Fenómenos Media amplió el riesgo Alto de tormentas en Bahamas de dos a cinco distritos para la ventana que va del 31 de diciembre a las 12Z al 1 de enero a las 12Z, es decir, de las 7 de la mañana de hoy a las 7 de la mañana de mañana en hora local. Los cinco distritos en nivel Alto son Cayo Rum, Isla Cat, Isla Larga, Crooked y San Salvador, en el centro y sur del archipiélago. En la mañana la señal era más estrecha; al mediodía, con una edición nueva de los datos, el área de mayor probabilidad creció. Cuando un riesgo se expande, el mensaje cambia: más comunidades quedan bajo la misma amenaza en la misma ventana de 24 horas."
+      },
+      {
+        "type": "text",
+        "html": "Conviene decirlo con claridad desde el principio. Estos niveles Alto y Elevado son del producto experimental y semicalibrado de Fenómenos Media, no de un servicio oficial. Son probabilidades estimadas, en calibración contra eventos reales, y no constituyen un aviso oficial. Lo que sí hacen es ordenar dónde mirar: qué distritos concentran la mayor probabilidad de tormentas severas y cuáles quedan un peldaño por debajo."
+      },
+      {
+        "type": "heading",
+        "text": "Los cinco distritos en Alto, con sus cifras",
+        "size": "md",
+        "html": "<b>Los cinco distritos en Alto, con sus cifras</b>"
+      },
+      {
+        "type": "text",
+        "html": "Las probabilidades estimadas de tormentas severas en los cinco distritos en Alto se mueven en una banda estrecha y alta. San Salvador encabeza con 58 a 60 %, seguido de Isla Cat con 56 %, Cayo Rum con 55 %, Isla Larga con 54 % y Crooked con 52 %. Dicho en lenguaje llano, en cada uno de esos distritos la probabilidad estimada supera el 50 %, es decir, es más probable que ocurra tormenta severa en algún punto del distrito durante la ventana de 24 horas que lo contrario. No significa que todo el distrito vaya a recibir una tormenta, ni que la tormenta dure todo el día: significa que el ambiente está cargado y que las tronadas que se formen tienen una probabilidad alta de alcanzar intensidad severa."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/075897fc999d1dd12af3.jpg",
+        "caption": "Diagrama propio de Fenómenos Media con la probabilidad estimada de tormentas severas por distrito en nivel Alto, ventana del 31 de diciembre 12Z al 1 de enero 12Z. Producto experimental y semicalibrado, no un aviso oficial. Fuente: laboratorio de Fenómenos Media, 31 de diciembre de 2026.",
+        "captionHtml": "Diagrama propio de Fenómenos Media con la probabilidad estimada de tormentas severas por distrito en nivel Alto, ventana del 31 de diciembre 12Z al 1 de enero 12Z. Producto experimental y semicalibrado, no un aviso oficial. Fuente: laboratorio de Fenómenos Media, 31 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "Elevado en el resto del centro y el sur, incluido Eleuthera",
+        "size": "md",
+        "html": "<b>Elevado en el resto del centro y el sur, incluido Eleuthera</b>"
+      },
+      {
+        "type": "text",
+        "html": "Un peldaño por debajo, en nivel Elevado, quedan Acklins, Exuma, Inagua, Mayaguana, Ragged y Black Point, además de los tres distritos de Eleuthera y los seis distritos de Turcas y Caicos. Eleuthera merece una mención aparte porque su historia cambió entre la mañana y el mediodía: venía de una ventana de lluvia en nivel Alto que cerró hoy a las 12Z, y en la ventana nueva su señal principal ya no es la lluvia acumulada, sino las tormentas en nivel Elevado. Es un cambio de tipo de peligro, no una desaparición del peligro: menos énfasis en cuánta agua cae en total y más énfasis en la intensidad de las tronadas que se formen."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/704d0086d1186b3034cc.jpg",
+        "caption": "Diagrama propio de Fenómenos Media con los cambios del mediodía en Bahamas, el Alto expandido a cinco distritos, el Elevado en Eleuthera y Turcas y Caicos, la lluvia bajando a Leve y Nasáu saliendo de la señal. Producto experimental y semicalibrado. Fuente: laboratorio de Fenómenos Media, 31 de diciembre de 2026.",
+        "captionHtml": "Diagrama propio de Fenómenos Media con los cambios del mediodía en Bahamas, el Alto expandido a cinco distritos, el Elevado en Eleuthera y Turcas y Caicos, la lluvia bajando a Leve y Nasáu saliendo de la señal. Producto experimental y semicalibrado. Fuente: laboratorio de Fenómenos Media, 31 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "La lluvia baja y Nasáu sale de la señal",
+        "size": "md",
+        "html": "<b>La lluvia baja y Nasáu sale de la señal</b>"
+      },
+      {
+        "type": "text",
+        "html": "La otra mitad del cambio es a la baja. La ventana anterior, con lluvia en nivel Alto en Eleuthera y Elevado en Nasáu, cerró hoy a las 12Z. En la ventana nueva, la lluvia queda solo en nivel Leve en Eleuthera, en sus distritos Central, Norte y Sur, además de Harbour Island y Spanish Wells. Y Nasáu, la capital, sale por completo de la señal de lluvia y de tormentas en esta ventana. Para quien está en Nasáu celebrando el fin de año, el panorama de esta noche es distinto al de las islas del centro y el sur. Al mediodía no se reportaba inundación localizada en el archipiélago, un dato importante para no confundir el riesgo de tormentas severas con una emergencia de inundación ya en curso."
+      },
+      {
+        "type": "heading",
+        "text": "La meteorología detrás, en lenguaje claro",
+        "size": "md",
+        "html": "<b>La meteorología detrás, en lenguaje claro</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, una tormenta severa necesita tres ingredientes trabajando juntos. Primero, aire cálido y húmedo cerca de la superficie, que es el combustible. Segundo, inestabilidad, es decir, que ese aire quiera subir con fuerza cuando algo lo empuja. Y tercero, un mecanismo de levantamiento que dispare la subida, como una vaguada, un frente débil o la convergencia de vientos sobre las islas. Cuando esos ingredientes se combinan sobre un archipiélago, las tronadas pueden organizarse en líneas o grupos y producir ráfagas fuertes, lluvia intensa en poco tiempo, rayos frecuentes y, en los casos más intensos, granizo."
+      },
+      {
+        "type": "text",
+        "html": "También hay que entender qué mide una probabilidad por distrito. Como contexto general, el nivel no promete una tormenta sobre una casa en particular: resume la probabilidad de que el fenómeno ocurra en algún lugar del distrito dentro de la ventana. Por eso dos distritos vecinos pueden tener niveles distintos y por eso la cifra puede subir o bajar entre ediciones, como ocurrió hoy entre la mañana y el mediodía. La expansión de dos a cinco distritos indica que el área con ambiente favorable se hizo más ancha en los datos nuevos, no que una tormenta ya esté encima de los cinco distritos a la vez."
+      },
+      {
+        "type": "heading",
+        "text": "Qué hacer si estás en los distritos señalados",
+        "size": "md",
+        "html": "<b>Qué hacer si estás en los distritos señalados</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general de seguridad del Servicio Meteorológico Nacional de Estados Unidos, la regla de los rayos es simple: si truena, entra. Busca un edificio cerrado y aléjate del agua, de muelles y de árboles solitarios, porque el rayo puede caer antes de que llegue la lluvia. Asegura objetos sueltos ante ráfagas fuertes, mantente lejos de ventanas si el viento aprieta y espera al menos 30 minutos después del último trueno antes de volver a salir. En islas donde mucha gente celebra al aire libre esta noche, tener un lugar cerrado identificado de antemano marca la diferencia."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/ef8bebf1c3648815c256.jpg",
+        "caption": "Recomendaciones generales de seguridad ante tormentas severas, entrar si truena, alejarse del agua y de árboles, cuidado con ráfagas y granizo, y esperar 30 minutos tras el último trueno. Fuente: Fenómenos Media, con contexto general del NWS.",
+        "captionHtml": "<b>Recomendaciones generales de seguridad ante tormentas severas, entrar si truena, alejarse del agua y de árboles, cuidado con ráfagas y granizo, y esperar 30 minutos tras el último trueno. Fuente: Fenómenos Media, con contexto general del NWS.</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguiremos vigilando cada edición nueva del laboratorio y actualizaremos esta perspectiva si el área en Alto vuelve a cambiar. Para seguir el tiempo significativo del Caribe en tiempo real, sigue a Fenómenos Media en Facebook.</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguimos vigilando.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Fuentes",
+        "size": "md",
+        "html": "<b>Fuentes</b>"
+      },
+      {
+        "type": "text",
+        "html": "Laboratorio de Fenómenos Media, perspectiva de tormentas para Bahamas, ventana del 31 de diciembre de 2026 — 12Z al 1 de enero de 2027 — 12Z, producto experimental y semicalibrado. Contexto general de seguridad ante rayos y tormentas severas del Servicio Meteorológico Nacional de Estados Unidos, NWS."
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-31T20:09:23.098Z",
+    "publishedAt": "2026-12-31T20:09:23.098Z",
+    "updatedAt": "2026-12-31T20:09:23.098Z",
+    "id": "JQ8amSvUGHqpWT6tOxgk",
+    "slug": "bahamas-el-riesgo-alto-de-tormentas-se-expandio-de-dos-a-cinco-distritos"
+  },
+  {
+    "title": "México: el frente frío 16 trae la tercera tormenta invernal",
+    "titleHtml": "México: el frente frío 16 trae la tercera tormenta invernal",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos México"
+    ],
+    "tag": "",
+    "excerpt": "El SMN prevé que el frente frío 16 genere la tercera tormenta invernal: 75 a 150 mm en Baja California, nieve en sierras y rachas de 90 km/h.",
+    "excerptHtml": "El SMN prevé que el frente frío 16 genere la tercera tormenta invernal: 75 a 150 mm en Baja California, nieve en sierras y rachas de 90 km/h.",
+    "cover": "/img/articulos/e9f7c17b243bd7b126d6.jpg",
+    "footer": "Ilustración editorial de nieve sobre sierras del noroeste de México, con mapa sutil de México. Fuente: Fenómenos Media.",
+    "footerHtml": "Ilustración editorial de nieve sobre sierras del noroeste de México, con mapa sutil de México. Fuente: Fenómenos Media.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "SMN, aviso de la noche del 30 de diciembre de 2026 sobre el frente frío 16 y la tercera tormenta invernal, citado por La Voz de Delicias: https://lavozdedelicias.com/index.php/2026/12/31/llega-el-frente-frio-16-con-la-tercera-tormenta-invernal-nieve-lluvias-intensas-y-vientos-de-90-km-h-para-recibir-2027/"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "México recibirá el 2027 con un sistema invernal completo. El Servicio Meteorológico Nacional, el SMN, avisó la noche del 30 de diciembre que el frente frío número 16 entrará por el noroeste del país el viernes 1 de enero y, combinado con una vaguada en niveles medios y altos de la atmósfera y con las corrientes en chorro polar y subtropical, dará origen a la tercera tormenta invernal de la temporada. No es solo un frente que baja la temperatura: es un sistema que trae, al mismo tiempo, lluvia intensa, nieve en las sierras y viento fuerte.<br><br>El contraste con el jueves 31 es marcado. Hoy no hay frente sobre el país, pero las sierras ya amanecen con heladas severas: de −15 a −10 °C en zonas serranas de Durango y de −10 a −5 °C en Chihuahua. Es decir, el noroeste llega al viernes con el aire frío ya instalado en altura, y el frente nuevo llega a reforzar ese ambiente y a sumarle humedad y precipitación."
+      },
+      {
+        "type": "heading",
+        "text": "El viernes: lluvia intensa en Baja California",
+        "size": "md",
+        "html": "<b>El viernes: lluvia intensa en Baja California</b>"
+      },
+      {
+        "type": "text",
+        "html": "El golpe principal de lluvia del viernes 1 de enero se espera en el norte y centro de Baja California, con lluvias intensas de 75 a 150 milímetros. Para dimensionar, como contexto general, 75 milímetros en un día ya es un aguacero mayor en zonas áridas o semiáridas, donde el suelo seco y duro absorbe poco y el agua corre rápido hacia arroyos y zonas bajas. Con 150 milímetros, el riesgo de crecidas, deslaves e inundaciones en zonas bajas, que el propio SMN advierte, se vuelve el tema central.<br><br>El noroeste y norte de Sonora recibirían lluvias muy fuertes, de 50 a 75 milímetros, y el norte de Baja California Sur, lluvias fuertes de 25 a 50 milímetros. Además, el viernes se prevé nieve o aguanieve en las sierras de Baja California. La combinación es típica de una tormenta invernal bien organizada: en la costa y los valles llueve fuerte, mientras en la sierra, donde el aire es más frío, la misma humedad cae como nieve."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/3b7227642b6cfdd7cf69.jpg",
+        "caption": "Lluvia prevista por el SMN para el 1 de enero: 75 a 150 mm en el norte y centro de Baja California, 50 a 75 mm en el noroeste y norte de Sonora y 25 a 50 mm en el norte de Baja California Sur, con rachas de 70 a 90 km/h. Fuente: SMN, aviso del 30 de diciembre de 2026.",
+        "captionHtml": "Lluvia prevista por el SMN para el 1 de enero: 75 a 150 mm en el norte y centro de Baja California, 50 a 75 mm en el noroeste y norte de Sonora y 25 a 50 mm en el norte de Baja California Sur, con rachas de 70 a 90 km/h. Fuente: SMN, aviso del 30 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "El sábado: la nieve se extiende y el viento aprieta",
+        "size": "md",
+        "html": "<b>El sábado: la nieve se extiende y el viento aprieta</b>"
+      },
+      {
+        "type": "text",
+        "html": "El sistema no se va el viernes. El sábado 2 de enero la nieve o aguanieve se extendería a las sierras de Sonora, Chihuahua y Durango, mientras las lluvias fuertes a muy fuertes se concentran en el norte y este de Sonora y el oeste de Chihuahua. Es un desplazamiento clásico, como contexto general: el sistema avanza hacia el este, la precipitación se mueve con él y el aire frío detrás del frente convierte en nieve lo que más al oeste cayó como lluvia.<br><br>El viento es el tercer ingrediente. Se prevén rachas de 70 a 90 kilómetros por hora en el golfo de California y en Baja California, Baja California Sur, Sonora, Chihuahua y Durango. Rachas de esa magnitud pueden tumbar ramas y objetos sueltos, complicar la navegación en el golfo y hacer peligroso manejar vehículos altos en carretera abierta, sobre todo si coinciden con lluvia o nieve que reduce la visibilidad."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/a301a2d86c662523fb00.jpg",
+        "caption": "Día por día según el SMN: jueves 31 sin frente pero con heladas serranas, viernes 1 entrada del frente frío 16 con lluvia intensa y nieve en Baja California, y sábado 2 nieve extendida a Sonora, Chihuahua y Durango. Fuente: SMN, aviso del 30 de diciembre de 2026.",
+        "captionHtml": "Día por día según el SMN: jueves 31 sin frente pero con heladas serranas, viernes 1 entrada del frente frío 16 con lluvia intensa y nieve en Baja California, y sábado 2 nieve extendida a Sonora, Chihuahua y Durango. Fuente: SMN, aviso del 30 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "La meteorología detrás, en lenguaje claro",
+        "size": "md",
+        "html": "<b>La meteorología detrás, en lenguaje claro</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, una tormenta invernal se forma cuando varios niveles de la atmósfera trabajan juntos. En superficie, el frente frío es el borde delantero de una masa de aire frío que avanza y obliga al aire más cálido y húmedo a subir. En niveles medios y altos, la vaguada es una zona alargada de baja presión que favorece ese ascenso y organiza las nubes. Y las corrientes en chorro, ríos de viento rápido en altura, aportan energía y ayudan a que el sistema se profundice. Cuando el chorro polar y el subtropical se combinan sobre la misma región, como prevé el SMN, el sistema gana fuerza y la precipitación se intensifica.<br><br>Por eso el SMN no habla solo de frío, sino de un paquete completo de riesgos: crecidas de arroyos, deslaves en laderas saturadas e inundaciones en zonas bajas, además de la nieve en sierra y el viento fuerte. Cada estado lo vivirá distinto: Baja California con el máximo de lluvia el viernes, Sonora con lluvia muy fuerte y luego nieve, y Chihuahua y Durango con el frío más severo y la nieve del sábado.<br><br>Como contexto general de seguridad, no hay que cruzar arroyos crecidos ni manejar por agua acumulada, porque el agua oculta el pavimento y puede arrastrar el vehículo. En sierra, la nieve y el aguanieve exigen manejar despacio y, si la visibilidad cae, detenerse en un lugar seguro. Con heladas de −15 °C, conviene abrigarse por capas, proteger tuberías expuestas y no usar braseros o estufas improvisadas en espacios cerrados sin ventilación."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/fd118c5bfca513f7b5db.jpg",
+        "caption": "Recomendaciones generales: no cruzar arroyos crecidos, manejar despacio en sierra con nieve, abrigarse ante heladas severas y seguir los avisos del SMN. Fuente: Fenómenos Media, con contexto general del SMN.",
+        "captionHtml": "Recomendaciones generales: no cruzar arroyos crecidos, manejar despacio en sierra con nieve, abrigarse ante heladas severas y seguir los avisos del SMN. Fuente: Fenómenos Media, con contexto general del SMN."
+      },
+      {
+        "type": "text",
+        "html": "Seguiremos actualizando este sistema con cada aviso del SMN. Para seguir el tiempo significativo en México y en toda la región, sigue a Fenómenos Media en Facebook.<div><br></div><div>Seguimos vigilando.</div>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-31T16:04:08.175Z",
+    "publishedAt": "2026-12-31T16:04:08.175Z",
+    "updatedAt": "2026-12-31T16:04:08.175Z",
+    "id": "M8RH9hD6El7dHqYtr4Bx",
+    "slug": "mexico-el-frente-frio-16-trae-la-tercera-tormenta-invernal"
+  },
+  {
+    "title": "California: el riesgo Alto se extendió de Los Ángeles hasta San Diego",
+    "titleHtml": "California: el riesgo Alto se extendió de Los Ángeles hasta San Diego",
+    "tags": [],
+    "categories": [
+      "Noticias"
+    ],
+    "tag": "",
+    "excerpt": "El WPC extendió el riesgo Alto, 4 de 4, hasta San Diego para el viernes 1 de enero, con inundación urbana repentina potencialmente catastrófica.",
+    "excerptHtml": "El WPC extendió el riesgo Alto, 4 de 4, hasta San Diego para el viernes 1 de enero, con inundación urbana repentina potencialmente catastrófica.",
+    "cover": "/img/articulos/fb027e9100106d4ddb7b.jpg",
+    "footer": "Ilustración editorial de viento y lluvia en la costa de California. Fuente: Fenómenos Media.",
+    "footerHtml": "Ilustración editorial de viento y lluvia en la costa de California. Fuente: Fenómenos Media.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "WPC, discusión de la perspectiva de lluvia excesiva, 31 de diciembre de 2026 — 03:40 EST: https://www.wpc.ncep.noaa.gov/discussions/qpferd.html"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "La extensión es el titular. El Centro de Predicción Meteorológica de Estados Unidos, el WPC, confirmó en su discusión del 31 de diciembre a las 03:40 EST que el riesgo Alto, el nivel 4 de 4 de su perspectiva de lluvia excesiva, cubrirá el viernes 1 de enero desde la cuenca de Los Ángeles hasta el área metropolitana de San Diego. Ayer el Alto ya existía para Ventura, Los Ángeles y San Bernardino; hoy el corredor urbano completo, de Santa Bárbara a Los Ángeles y hasta San Diego, junto a la cordillera Transversal, queda dentro del nivel máximo. Cuando un riesgo se extiende, el mensaje cambia: más población, más autopistas y más ciudades quedan bajo la misma amenaza.<br><br>El WPC describe impactos considerables y potencialmente localmente catastróficos, con inundación urbana repentina que amenaza la vida, además de deslizamientos y flujos de escombros. La lluvia más fuerte del viernes caería de la madrugada a media tarde. No es un aviso para una calle en particular: es la señal de que el episodio completo, sobre suelos ya mojados por días previos de lluvia, tiene potencial de emergencia en una de las zonas urbanas más pobladas de Estados Unidos."
+      },
+      {
+        "type": "heading",
+        "text": "Hoy: Moderado en la costa y la Sierra",
+        "size": "md",
+        "html": "<b>Hoy: Moderado en la costa y la Sierra</b>"
+      },
+      {
+        "type": "text",
+        "html": "Antes del viernes viene el jueves. Para el Día 1, del 31 de diciembre al 1 de enero, el WPC mantiene riesgo Moderado, 3 de 4, para la costa central y sur de California y las faldas de la Sierra Nevada. El foco de ese riesgo Moderado está en Ventura, Los Ángeles, Orange y el oeste de los condados de San Bernardino y Riverside. Es decir, las mismas comunidades que el viernes pasarán al nivel máximo ya estarán recibiendo lluvia importante hoy, saturando suelos, arroyos y drenajes antes del golpe principal.<br><br>Esa secuencia es clave para entender el viernes. Como contexto general, cuando el suelo ya está saturado, la inundación puede empezar rápido y con tasas de lluvia menores de lo habitual, porque el agua ya no se infiltra: corre por la superficie. Los arroyos bajan altos, los canales de control de inundación llevan caudal y cualquier aguacero intenso encuentra un sistema sin margen. El riesgo Alto no se declara solo por cuánto lloverá el viernes, sino por cuánto habrá llovido antes."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/05a898edf470d4426fcd.jpg",
+        "caption": "Según la discusión del WPC del 31 de diciembre: Día 1 en riesgo Moderado, 3 de 4, en la costa central y sur y faldas de la Sierra; Día 2, viernes 1 de enero, en riesgo Alto, 4 de 4, desde la cuenca de Los Ángeles hasta el área metropolitana de San Diego. Fuente: WPC, 31 de diciembre de 2026.",
+        "captionHtml": "Según la discusión del WPC del 31 de diciembre: Día 1 en riesgo Moderado, 3 de 4, en la costa central y sur y faldas de la Sierra; Día 2, viernes 1 de enero, en riesgo Alto, 4 de 4, desde la cuenca de Los Ángeles hasta el área metropolitana de San Diego. Fuente: WPC, 31 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "El viernes: Alto, con 2 a 4 pulgadas en la costa",
+        "size": "md",
+        "html": "<b>El viernes: Alto, con 2 a 4 pulgadas en la costa</b>"
+      },
+      {
+        "type": "text",
+        "html": "Los totales previstos para el viernes, dados a conocer el 30 de diciembre, son de 2 a 4 pulgadas en la costa y los valles del sur de California, de 4 a 6 pulgadas en las montañas y locales por encima de 7 pulgadas en terreno favorable. En Estados Unidos la lluvia se expresa en pulgadas, y conviene dimensionar: 4 pulgadas en un día sobre una ciudad ya mojada es mucha agua buscando salida por calles, pasos bajos y canales. En las montañas, 6 pulgadas o más sobre laderas empinadas es el combustible de los deslizamientos y flujos de escombros que el propio WPC anticipa.<br><br>A la lluvia se suma otro ingrediente: el Centro de Predicción de Tormentas, el SPC, mantiene riesgo Leve, 2 de 5, de tormentas severas el 1 de enero para la costa sur. Las tronadas incrustadas, como contexto general, concentran la lluvia en aguaceros intensos en vez de repartirla pareja, y eso eleva la probabilidad de inundación repentina en puntos concretos. El WPC espera que la lluvia más fuerte se concentre de la madrugada a media tarde del viernes, justo cuando mucha gente estará en carretera tras las celebraciones de Año Nuevo."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/5c8bd6db568f691b0768.jpg",
+        "caption": "Totales previstos para el viernes en pulgadas: 2 a 4 en costa y valles del sur, 4 a 6 en montañas y locales sobre 7; riesgo Moderado el Día 1 y Alto el Día 2. Fuente: WPC, 30 y 31 de diciembre de 2026.",
+        "captionHtml": "Totales previstos para el viernes en pulgadas: 2 a 4 en costa y valles del sur, 4 a 6 en montañas y locales sobre 7; riesgo Moderado el Día 1 y Alto el Día 2. Fuente: WPC, 30 y 31 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "La meteorología detrás, en lenguaje claro",
+        "size": "md",
+        "html": "<b>La meteorología detrás, en lenguaje claro</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, los episodios de lluvia excesiva en el sur de California suelen combinar tres ingredientes: humedad abundante llegando desde el Pacífico, viento empujando ese aire húmedo contra las montañas orientadas al sur, que lo obligan a subir, enfriarse y soltar su agua sobre las faldas, y suficiente inestabilidad para tronadas que intensifican los aguaceros. La cordillera Transversal, incluida en el área de riesgo Alto, es especialmente eficaz en exprimir humedad del aire que llega del sur. Por eso los totales más altos se esperan en montaña, pero los impactos más peligrosos para la población pueden ocurrir abajo, en la ciudad, donde el agua baja y se acumula.<br><br>También hay que leer bien la escala. El riesgo Alto, 4 de 4, es el nivel máximo de la perspectiva de lluvia excesiva del WPC y se emite con poca frecuencia. En lenguaje llano significa que la probabilidad de que la lluvia supere en pocas horas lo que el terreno y la ciudad pueden absorber es la más alta de la escala, y que los impactos no serían aislados, sino extendidos. El propio WPC usa palabras que no usa a la ligera: impactos considerables y potencialmente localmente catastróficos.<br><br>Como contexto general de seguridad del Servicio Meteorológico Nacional, nunca hay que cruzar agua en movimiento: solo 6 pulgadas pueden tumbar a una persona y 12 pulgadas pueden arrastrar un auto. Quien viva cerca de una cicatriz de quema reciente debe estar listo para salir temprano si las autoridades lo ordenan, porque el suelo quemado repele el agua y suelta lodo y escombros con poca lluvia. Y cualquier aviso de inundación repentina significa peligro inminente: buscar terreno alto de inmediato, sin esperar a ver el agua."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/7e99db9c889f6e9fc69c.jpg",
+        "caption": "Recomendaciones generales del NWS: nunca cruzar agua en movimiento, salir temprano cerca de cicatrices de quema, evitar cañones y pasos bajos, y buscar altura ante un aviso de inundación repentina. Fuente: Fenómenos Media, con contexto general del NWS.",
+        "captionHtml": "Recomendaciones generales del NWS: nunca cruzar agua en movimiento, salir temprano cerca de cicatrices de quema, evitar cañones y pasos bajos, y buscar altura ante un aviso de inundación repentina. Fuente: Fenómenos Media, con contexto general del NWS."
+      },
+      {
+        "type": "text",
+        "html": "Seguiremos actualizando esta perspectiva con cada emisión del WPC. Para seguir el tiempo significativo en tiempo real, sigue a Fenómenos Media en Facebook.<div><br></div><div>Seguimos vigilando.</div>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-31T15:55:51.379Z",
+    "publishedAt": "2026-12-31T15:55:51.379Z",
+    "updatedAt": "2026-12-31T15:55:51.379Z",
+    "id": "Thb4HiEC2yVoNgIkIJQ6",
+    "slug": "california-el-riesgo-alto-se-extendio-de-los-angeles-hasta-san-diego"
+  },
+  {
+    "title": "Uruguay: 2.548 desplazados por los ríos Cuareim y Uruguay desbordados",
+    "titleHtml": "Uruguay: 2.548 desplazados por los ríos Cuareim y Uruguay desbordados",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos Sudamérica"
+    ],
+    "tag": "",
+    "excerpt": "El SINAE reportó 2.548 desplazados en Uruguay, 2.046 en Artigas y dos fallecidos en Salto, con los ríos Cuareim y Uruguay desbordados.",
+    "excerptHtml": "El SINAE reportó 2.548 desplazados en Uruguay, 2.046 en Artigas y dos fallecidos en Salto, con los ríos Cuareim y Uruguay desbordados.",
+    "cover": "/img/articulos/9899c18684e2ca83d8c4.jpg",
+    "footer": "Ilustración editorial de casas con el agua subiendo en Uruguay. Fuente: Fenómenos Media.",
+    "footerHtml": "Ilustración editorial de casas con el agua subiendo en Uruguay. Fuente: Fenómenos Media.",
+    "author": "Fenómenos Media",
+    "sources": [
+      "SINAE, informe de situación de eventos meteorológicos adversos, 30 de diciembre de 2026 — 15:00: https://www.gub.uy/sistema-nacional-emergencias/comunicacion/publicaciones/informe-situacion-eventos-meteorologicos-adversos-30122026-1500-h"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Uruguay cierra el año con una emergencia fluvial en su norte. El Sistema Nacional de Emergencias, el SINAE, informó el 30 de diciembre a las 15:00 que 2.548 personas están desplazadas por los eventos meteorológicos adversos: 496 evacuadas y 2.052 autoevacuadas. La cifra no es un dato suelto de fin de año; es el resultado de varios días de tormentas y lluvias intensas sobre departamentos que ya venían afectados desde el 25 de diciembre, con dos ríos grandes fuera de cauce y cientos de viviendas alcanzadas por el agua.<br><br>El dato más duro del informe es humano: dos personas fallecieron en Salto en la madrugada del 30 de diciembre. El SINAE también reportó 820 viviendas o familias afectadas. Detrás de cada número hay una casa que no se puede habitar, una familia que pasó la noche fuera o que salió por sus propios medios antes de que el agua entrara, y un cierre de año muy distinto al que esas comunidades esperaban."
+      },
+      {
+        "type": "heading",
+        "text": "Artigas concentra la emergencia",
+        "size": "md",
+        "html": "<b>Artigas concentra la emergencia</b>"
+      },
+      {
+        "type": "text",
+        "html": "La geografía del desplazamiento es muy desigual. Artigas concentra 2.046 de los 2.548 desplazados, es decir, la gran mayoría del total nacional. Le sigue Paysandú, con 408 personas desplazadas. Salto registra 94 desplazados, aunque ese dato corresponde al 29 de diciembre, un detalle importante para no comparar cifras de días distintos como si fueran del mismo corte. El informe del SINAE es una foto de las 15:00 del 30 de diciembre, y como toda foto de una emergencia en curso, los números pueden cambiar con cada actualización oficial.<br><br>La distinción entre evacuados y autoevacuados también importa. Los evacuados son las personas trasladadas con apoyo de las autoridades; los autoevacuados salieron por su cuenta, generalmente hacia casas de familiares o lugares más altos. Que los autoevacuados sean 2.052 frente a 496 evacuados muestra que gran parte de la población se movió antes o sin esperar un operativo formal, algo frecuente cuando el río sube de forma visible y la comunidad conoce de memoria qué calles se inundan primero."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/0ad51051159a941f4bf9.jpg",
+        "caption": "Desplazados según el SINAE al 30 de diciembre a las 15:00: Artigas 2.046, Paysandú 408 y Salto 94 (dato de Salto al 29 de diciembre); en el total país, 496 evacuados y 2.052 autoevacuados. Fuente: SINAE, 30 de diciembre de 2026.",
+        "captionHtml": "Desplazados según el SINAE al 30 de diciembre a las 15:00: Artigas 2.046, Paysandú 408 y Salto 94 (dato de Salto al 29 de diciembre); en el total país, 496 evacuados y 2.052 autoevacuados. Fuente: SINAE, 30 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "Dos ríos desbordados y una madrugada decisiva",
+        "size": "md",
+        "html": "<b>Dos ríos desbordados y una madrugada decisiva</b>"
+      },
+      {
+        "type": "text",
+        "html": "Los ríos Cuareim y Uruguay están desbordados. No se trata de arroyos pequeños que crecen y bajan en horas: son cursos de agua grandes, de cuencas amplias, cuyo nivel responde a la lluvia caída en una región extensa y durante varios días. Cuando un río así sale de cauce, el agua avanza sobre la planicie ribereña, que es justamente donde suelen estar los barrios más bajos y vulnerables. Y cuando deja de llover, el río no baja de inmediato: el agua de toda la cuenca sigue llegando.<br><br>El episodio no empezó el 30. Los departamentos afectados venían golpeados desde el 25 de diciembre, y en la madrugada del 30 de diciembre volvieron las tormentas y las lluvias intensas sobre esas mismas zonas. Esa secuencia es la que convierte un evento de lluvia en una emergencia: el suelo ya saturado no absorbe más, los drenajes van llenos y cada nuevo aguacero se suma a un río que ya estaba alto. Es el mismo mecanismo, como contexto general, que hace peligrosos los episodios de varios días en cualquier cuenca del mundo."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/4f404a0daef068411779.jpg",
+        "caption": "Cronología según el SINAE: departamentos afectados desde el 25 de diciembre, ríos Cuareim y Uruguay desbordados, tormentas y lluvias intensas en la madrugada del 30, y balance de 2.548 desplazados con 820 viviendas o familias afectadas. Fuente: SINAE, 30 de diciembre de 2026.",
+        "captionHtml": "Cronología según el SINAE: departamentos afectados desde el 25 de diciembre, ríos Cuareim y Uruguay desbordados, tormentas y lluvias intensas en la madrugada del 30, y balance de 2.548 desplazados con 820 viviendas o familias afectadas. Fuente: SINAE, 30 de diciembre de 2026."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué una inundación fluvial dura más que la lluvia",
+        "size": "md",
+        "html": "<b>Por qué una inundación fluvial dura más que la lluvia</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general meteorológico, vale entender la diferencia entre una inundación repentina urbana y una inundación fluvial. La primera ocurre en minutos u horas, cuando un aguacero supera la capacidad de calles y drenajes. La segunda se construye en días: llueve sobre una cuenca grande, el agua escurre hacia los afluentes, los afluentes alimentan el río principal y el nivel sigue subiendo incluso después de que el cielo se despeja. Por eso el regreso a casa no depende solo de que deje de llover, sino de que el río baje, de que las viviendas sean seguras y de que los servicios básicos vuelvan.<br><br>También por eso las cifras de desplazados pueden seguir moviéndose aunque no caiga una gota más. Si el río continúa subiendo por el agua que viene de aguas arriba, nuevas familias pueden tener que salir; y si empieza a bajar, el retorno suele ser gradual, casa por casa. La referencia para seguir ese proceso en Uruguay es el SINAE, junto a las intendencias departamentales, que son quienes actualizan evacuados, autoevacuados y viviendas afectadas.<br><br>Como contexto general de seguridad, nunca hay que cruzar agua en movimiento, ni a pie ni en vehículo: unos pocos centímetros con corriente pueden tumbar a una persona, y el agua oculta pozos, tapas de drenaje y bordes de pavimento. Tampoco hay que tocar cables caídos ni volver a una vivienda inundada hasta que las autoridades lo indiquen, porque el agua puede haber dañado la instalación eléctrica y la estructura."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/9137112d32c51847c093.jpg",
+        "caption": "Recomendaciones generales: no cruzar agua en movimiento, salir temprano de zonas bajas, no tocar cables caídos y seguir los avisos del SINAE y las intendencias. Fuente: Fenómenos Media, con contexto general del NWS.",
+        "captionHtml": "Recomendaciones generales: no cruzar agua en movimiento, salir temprano de zonas bajas, no tocar cables caídos y seguir los avisos del SINAE y las intendencias. Fuente: Fenómenos Media, con contexto general del NWS."
+      },
+      {
+        "type": "text",
+        "html": "Seguiremos actualizando esta emergencia con cada informe oficial del SINAE. Para seguir el tiempo significativo en Uruguay y en toda la región, sigue a Fenómenos Media en Facebook.<div><br></div><div>Seguimos vigilando.</div>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2026-12-31T15:47:43.922Z",
+    "publishedAt": "2026-12-31T15:47:43.922Z",
+    "updatedAt": "2026-12-31T15:47:43.922Z",
+    "id": "rjjkovoUDhUeCfQ1gE55",
+    "slug": "uruguay-2-548-desplazados-por-los-rios-cuareim-y-uruguay-desbordados"
+  },
+  {
     "title": "Cuba: tormentas con nivel Elevado en el centro de la isla este miércoles",
     "titleHtml": "Cuba: tormentas con nivel Elevado en el centro de la isla este miércoles",
     "tags": [],
