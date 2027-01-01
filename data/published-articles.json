@@ -1,5 +1,559 @@
 [
   {
+    "title": "Uruguay recibe 2027 con 2.879 desplazados por los ríos desbordados",
+    "titleHtml": "Uruguay recibe 2027 con 2.879 desplazados por los ríos desbordados",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos Sudamérica"
+    ],
+    "tag": "",
+    "excerpt": "Uruguay inicia 2027 con 2.879 desplazados por ríos desbordados, según SINAE. Artigas concentra 2.046 personas fuera de sus hogares.",
+    "excerptHtml": "Uruguay inicia 2027 con 2.879 desplazados por ríos desbordados, según SINAE. Artigas concentra 2.046 personas fuera de sus hogares.",
+    "cover": "/img/articulos/f08b4d27a227ca42ed92.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Sofia Bennett",
+    "sources": [
+      "SINAE, informe de situación del 31 de diciembre de 2026 — 15:00 h",
+      "Presidencia y SINAE, despliegue de recursos del 31 de diciembre de 2026"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Uruguay recibió el año 2027 con una emergencia hídrica todavía abierta. El Sistema Nacional de Emergencias, SINAE, informó en su reporte de situación del 31 de diciembre de 2026, con datos departamentales hasta el mediodía, que 2.879 personas permanecían desplazadas de sus hogares por las inundaciones asociadas a ríos desbordados en varias cuencas del país. La cifra no es menor ni estática — subió desde un registro anterior de 2.548 desplazados, lo que muestra que, lejos de cerrarse, el episodio seguía sumando personas fuera de sus casas al terminar el año."
+      },
+      {
+        "type": "text",
+        "html": "Del total, 527 personas fueron evacuadas y 2.352 se autoevacuaron — la gran mayoría salió por sus propios medios ante el avance del agua. El balance recogía además 3.253 personas afectadas y 1.054 viviendas afectadas, cifras que no deben confundirse con los desplazados — una persona puede estar afectada sin haber abandonado su hogar."
+      },
+      {
+        "type": "heading",
+        "text": "Artigas concentra la mayor parte de los desplazados",
+        "size": "md",
+        "html": "<b>Artigas concentra la mayor parte de los desplazados</b>"
+      },
+      {
+        "type": "text",
+        "html": "La geografía del desplazamiento está muy concentrada. Artigas encabeza la lista con 2.046 desplazados, asociados al río Cuareim, es decir, algo más de siete de cada diez personas desplazadas en todo el país. Le siguen Paysandú con 506 desplazados, Durazno con 213, Salto con 98, Soriano con 15 y Río Negro con 1. La suma de esos departamentos reproduce el total nacional de 2.879 y permite ver que no se trata de un impacto uniforme, sino de focos bien definidos en las cuencas que recibieron el agua y en las ciudades ribereñas expuestas a su crecida."
+      },
+      {
+        "type": "text",
+        "html": "En Salto conviene hacer una precisión que evita una lectura equivocada del balance — el departamento registra 472 personas afectadas, pero 98 desplazados. Son dos mediciones distintas del mismo episodio. Los afectados incluyen a quienes sufrieron consecuencias de las tormentas y las inundaciones sin necesariamente dejar su vivienda, mientras los desplazados son quienes efectivamente están fuera de sus hogares, ya sea evacuados o autoevacuados."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/1913d4b121af73900b35.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "<b>Diagrama propio de Fenómenos Media con los desplazados por departamento según el informe del SINAE del 31 de diciembre de 2026 — Artigas 2.046, Paysandú 506, Durazno 213, Salto 98, Soriano 15 y Río Negro 1. Fuente — SINAE.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Cuatro ríos desbordados y una cuenca que no absorbe más",
+        "size": "md",
+        "html": "<b>Cuatro ríos desbordados y una cuenca que no absorbe más</b>"
+      },
+      {
+        "type": "text",
+        "html": "Los ríos señalados como desbordados son el Cuareim, el Uruguay, el Negro y el Yí. Detrás de esa lista hay una secuencia meteorológica clara — tormentas y lluvias intensas durante la madrugada del 30 de diciembre cayeron sobre departamentos que ya venían afectados desde el 25 de diciembre. Como contexto general, cuando una cuenca recibe lluvia tras lluvia en pocos días, el suelo se satura y deja de funcionar como esponja. A partir de ese punto, una proporción mucho mayor de cada nuevo aguacero se convierte en escorrentía directa hacia arroyos y ríos, que suben más rápido y tardan más en bajar."
+      },
+      {
+        "type": "text",
+        "html": "En ríos grandes, además, la crecida tiene memoria. Como contexto general, el agua que cae en la parte alta de una cuenca extensa tarda horas o días en llegar aguas abajo, de modo que el nivel puede seguir subiendo aunque la lluvia local haya cesado. Por eso los desplazamientos pueden aumentar entre un informe y otro, y el retorno debe esperar a que el río baje de forma sostenida y las autoridades lo autoricen."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/2bea6b77294a8d1afab4.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "<b>Diagrama propio de Fenómenos Media con el balance del SINAE — 2.879 desplazados, de ellos 527 evacuados y 2.352 autoevacuados, además de 3.253 afectados y 1.054 viviendas afectadas. Fuente — SINAE, informe de situación del 31 de diciembre de 2026.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Dos muertos en Salto y un balance previo en Colonia",
+        "size": "md",
+        "html": "<b>Dos muertos en Salto y un balance previo en Colonia</b>"
+      },
+      {
+        "type": "text",
+        "html": "El episodio también dejó víctimas mortales. Dos personas murieron en Salto durante la tormenta del miércoles 30 de diciembre, y las causas de esos fallecimientos permanecen bajo investigación, por lo que no corresponde atribuirlas todavía a un mecanismo específico. Por separado, balances previos del episodio recogieron además el fallecimiento de un tripulante en Colonia — esa muerte forma parte de los balances anteriores y no del informe del SINAE del 31 de diciembre que sustenta las cifras de desplazados de este artículo, una distinción que mantenemos para no mezclar fuentes ni momentos del conteo."
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, las tormentas intensas pueden combinar lluvia torrencial, ráfagas y actividad eléctrica en lapsos muy cortos, con el mayor peligro en las primeras horas, cuando el agua sube rápido en zonas bajas y pasos inundables. La recomendación general es no cruzar calles, puentes ni pasos anegados y alejarse de cauces crecidos."
+      },
+      {
+        "type": "heading",
+        "text": "Respuesta del SINAE en 18 departamentos",
+        "size": "md",
+        "html": "<b>Respuesta del SINAE en 18 departamentos</b>"
+      },
+      {
+        "type": "text",
+        "html": "La respuesta institucional ha sido amplia. El SINAE envió recursos a 18 departamentos y priorizó Artigas, Salto, Paysandú, Rivera, Durazno, Treinta y Tres, Río Negro y Rocha. Como contexto general, los recursos se despliegan también donde hay riesgo en evolución o daños por tormenta, no únicamente donde el desplazamiento ya alcanzó su máximo."
+      },
+      {
+        "type": "text",
+        "html": "Hasta el mediodía de este 1 de enero no se había localizado un desarrollo mayor nuevo que modificara sustancialmente el cuadro del informe del 31 de diciembre, por lo que las cifras del SINAE siguen siendo la referencia oficial vigente para dimensionar la emergencia al comenzar 2027. Eso no significa que la situación esté resuelta — con 2.879 personas fuera de sus hogares y ríos todavía desbordados, el trabajo inmediato pasa por sostener la asistencia a evacuados y autoevacuados, vigilar la evolución de los niveles y preparar retornos seguros, vivienda por vivienda, cuando el agua lo permita."
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, el retorno tras una inundación no depende solo de que el agua se retire — hay que verificar la vivienda, la instalación eléctrica, la potabilidad del agua y la presencia de barro y residuos. Por eso el regreso debe hacerse únicamente con autorización, aunque la casa parezca seca desde la vereda."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/7b43164cbf28a3ac24d0.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "<b>Diagrama propio de Fenómenos Media con recomendaciones generales de seguridad durante la crecida y para el retorno autorizado a las viviendas. Es contexto general de prevención, no un pronóstico. Fuente — Fenómenos Media.</b>"
+      },
+      {
+        "type": "text",
+        "html": "Uruguay empieza 2027, en síntesis, con una emergencia concentrada pero profunda — Artigas y el Cuareim como epicentro del desplazamiento, Paysandú, Durazno y Salto como focos secundarios, y una red de ríos que todavía debe terminar de evacuar el agua acumulada desde el 25 de diciembre. En Fenómenos Media seguiremos atentos a los próximos informes del SINAE y a la evolución de los ríos Cuareim, Uruguay, Negro y Yí. Te invitamos a seguir a Fenómenos Media en Facebook para recibir las actualizaciones verificadas de Uruguay y de toda Sudamérica."
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguimos vigilando.</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Portada: ilustración editorial propia de Fenómenos Media, escena de río desbordado; no es fotografía del evento ni salida de un modelo.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2027-01-01T20:43:45.120Z",
+    "publishedAt": "2027-01-01T20:43:45.120Z",
+    "updatedAt": "2027-01-01T20:43:45.120Z",
+    "id": "LUpzZGNegevOgFzDtqDA",
+    "slug": "uruguay-recibe-2027-con-2-879-desplazados-por-los-rios-desbordados"
+  },
+  {
+    "title": "Honduras: COPECO extendió la alerta amarilla y el norte sigue bajo el agua",
+    "titleHtml": "Honduras: COPECO extendió la alerta amarilla y el norte sigue bajo el agua",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos Centroamérica"
+    ],
+    "tag": "",
+    "excerpt": "COPECO extendió la alerta amarilla en Atlántida, Colón e Islas de la Bahía hasta hoy a las 18:00. Hay 16.485 afectados y 35 comunidades incomunicadas.",
+    "excerptHtml": "COPECO extendió la alerta amarilla en Atlántida, Colón e Islas de la Bahía hasta hoy a las 18:00. Hay 16.485 afectados y 35 comunidades incomunicadas.",
+    "cover": "/img/articulos/d8dbc32e1748c2974fde.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Sofia Bennett",
+    "sources": [
+      "COPECO, Boletín de Alerta No. 059-2026 — 31 de diciembre de 2026",
+      "Cenaos, pronóstico para el 1 de enero de 2027 vía prensa nacional"
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Honduras comenzó 2027 con el norte del país todavía en emergencia. La Comisión Permanente de Contingencias, COPECO, extendió por 24 horas más la alerta amarilla para Atlántida, Colón e Islas de la Bahía, una decisión que mantiene en vigilancia reforzada a la franja caribeña hondureña mientras continúa la lluvia asociada a una masa de aire frío. La extensión rige desde el 31 de diciembre a las 18:00, hora local, y vence hoy, viernes 1 de enero, también a las 18:00, momento en el que la institución deberá decidir si renueva, modifica o deja expirar la medida."
+      },
+      {
+        "type": "text",
+        "html": "La corrección es importante — durante la noche del 31 de diciembre no se había localizado una extensión formal, pero esa extensión sí existió y quedó recogida en el Boletín de Alerta No. 059-2026 de COPECO. Honduras, por tanto, no entró al nuevo año con la alerta vencida, sino con una prórroga vigente durante todo el primer día de enero."
+      },
+      {
+        "type": "heading",
+        "text": "Qué zonas están en alerta amarilla y cuáles en verde",
+        "size": "md",
+        "html": "<b>Qué zonas están en alerta amarilla y cuáles en verde</b>"
+      },
+      {
+        "type": "text",
+        "html": "La alerta amarilla cubre tres departamentos del litoral caribeño y su entorno insular — Atlántida, Colón e Islas de la Bahía. Son, además, territorios directamente expuestos a los efectos combinados de la lluvia, la crecida de ríos y el oleaje del mar Caribe. La alerta verde, en cambio, se mantiene para Puerto Cortés, San Pedro Sula, Choloma y Omoa, en el departamento de Cortés, y para Olanchito, en Yoro. Esa diferencia no significa que en las zonas en verde no exista riesgo, sino que la prioridad oficial de vigilancia y respuesta se concentra donde la amenaza y los impactos ya son mayores."
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, el verde suele indicar vigilancia y el amarillo, preparación para actuar y evacuar de forma preventiva si las condiciones locales lo exigen. El color no sustituye la observación inmediata — una quebrada crecida o una ladera agrietada pueden exigir alejarse aunque el mapa general no cambie en ese instante."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/84786632bf098be61182.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "<b>Diagrama propio de Fenómenos Media con la alerta amarilla en Atlántida, Colón e Islas de la Bahía y la alerta verde en los municipios señalados de Cortés y en Olanchito, Yoro, según el Boletín de Alerta No. 059-2026 de COPECO. Fuente — COPECO.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué sigue lloviendo en el norte de Honduras",
+        "size": "md",
+        "html": "<b>Por qué sigue lloviendo en el norte de Honduras</b>"
+      },
+      {
+        "type": "text",
+        "html": "El motor del episodio es una masa de aire frío acompañada por una cuña de alta presión. Como contexto general, cuando aire más frío y denso avanza hacia el Caribe, el viento tiende a soplar desde el norte o noreste y transporta humedad del mar hacia la costa. Al encontrarse con la cordillera costera y las elevaciones cercanas al litoral, ese aire húmedo se ve obligado a ascender, se enfría y condensa, un proceso conocido como levantamiento orográfico que puede concentrar lluvias persistentes sobre las mismas cuencas durante horas."
+      },
+      {
+        "type": "text",
+        "html": "No hace falta un huracán para producir una emergencia por agua — basta una circulación persistente que empuje humedad contra el relieve sobre suelos ya saturados. Cada nuevo aguacero infiltra menos, escurre más rápido hacia quebradas y ríos y eleva el riesgo de inundaciones repentinas y deslaves. El pronóstico de Cenaos para este 1 de enero, recogido por la prensa nacional, mantenía lluvia moderada a fuerte en el norte y el nororiente, con ríos que pueden crecer."
+      },
+      {
+        "type": "heading",
+        "text": "El balance — 16.485 afectados y comunidades incomunicadas",
+        "size": "md",
+        "html": "<b>El balance — 16.485 afectados y comunidades incomunicadas</b>"
+      },
+      {
+        "type": "text",
+        "html": "El balance humano ya es considerable. Las cifras verificadas en los barridos de la mañana y el mediodía de este 1 de enero recogen 16.485 personas afectadas y 35 comunidades incomunicadas. A ello se suman dos personas muertas por un deslave en Roatán, en Islas de la Bahía, un recordatorio de que el riesgo principal no es únicamente el agua que sube en las calles, sino también la tierra que cede cuando una ladera saturada pierde estabilidad."
+      },
+      {
+        "type": "text",
+        "html": "Que haya 35 comunidades incomunicadas multiplica la dificultad de la respuesta. Como contexto general, una comunidad aislada por ríos crecidos o caminos cortados puede quedar sin acceso oportuno a alimentos, medicamentos, agua potable y rescate. Por eso el aislamiento es un indicador tan serio como el conteo de afectados."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/771b23154d9de88ecd85.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "<b>Diagrama propio de Fenómenos Media con el balance verificado de 16.485 afectados, 35 comunidades incomunicadas y dos muertos por un deslave en Roatán. Fuente — datos oficiales recogidos en los barridos del 1 de enero de 2027.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Ríos, deslaves y oleaje — tres peligros a la vez",
+        "size": "md",
+        "html": "<b>Ríos, deslaves y oleaje — tres peligros a la vez</b>"
+      },
+      {
+        "type": "text",
+        "html": "El episodio combina tres peligros que se refuerzan entre sí. El primero es fluvial — los ríos del norte pueden crecer con la lluvia adicional y desbordarse sobre comunidades ribereñas y vías de comunicación. El segundo es geológico — con suelos saturados, un deslave puede ocurrir incluso con lluvia menor que la de días anteriores, porque el terreno ya perdió parte de su capacidad de sostener el agua y su propio peso. El tercero es costero — el oleaje en el Caribe hondureño se estimaba entre 2 y 4 pies, con máximos de 5 pies, una condición que complica la navegación menor y puede golpear zonas bajas del litoral, especialmente en Islas de la Bahía."
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, los deslaves por lluvia pueden anunciar señales previas — grietas nuevas, árboles o postes inclinados, agua turbia brotando donde antes no brotaba y pequeñas caídas de tierra. Ante cualquiera de ellas, la recomendación general es alejarse de la ladera y avisar a las autoridades locales. Tampoco se debe cruzar una calle inundada con corriente, porque el agua puede derribar a una persona o arrastrar un vehículo y oculta huecos y escombros."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/99a07447728e4a69c7b3.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "<b>Diagrama propio de Fenómenos Media con recomendaciones generales de seguridad ante ríos crecidos, deslaves y oleaje. Es contexto general de prevención, no un pronóstico. Fuente — Fenómenos Media.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "La decisión de las 18:00",
+        "size": "md",
+        "html": "<b>La decisión de las 18:00</b>"
+      },
+      {
+        "type": "text",
+        "html": "La hora clave de hoy es las 18:00, cuando vence la extensión vigente. En ese momento, COPECO deberá decidir si renueva la alerta amarilla, la modifica en extensión o nivel, o permite que expire. Esa decisión dependerá de la evolución de la lluvia, del comportamiento de los ríos y de los reportes de campo en Atlántida, Colón, Islas de la Bahía y las zonas en verde de Cortés y Yoro. Hasta que esa determinación se conozca, la lectura correcta es que la alerta sigue vigente y que la noche de este 1 de enero debe revisarse si aparece una nueva extensión."
+      },
+      {
+        "type": "text",
+        "html": "Para la población del norte, el mensaje es de vigilancia activa, no de normalidad. La lluvia puede ceder por momentos sin que el peligro desaparezca, porque los ríos responden con retraso y las laderas saturadas pueden fallar después del aguacero más fuerte. Seguir los boletines de COPECO y evitar ríos, quebradas y laderas inestables sigue siendo la conducta prudente mientras la alerta amarilla permanezca en vigor."
+      },
+      {
+        "type": "text",
+        "html": "En Fenómenos Media seguiremos actualizando esta emergencia conforme COPECO emita su decisión de esta tarde y se conozcan nuevos balances oficiales. Te invitamos a seguir a Fenómenos Media en Facebook para recibir las actualizaciones verificadas de Honduras y de todo el Caribe y Centroamérica."
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguimos vigilando.</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Portada: ilustración editorial propia de Fenómenos Media, escena de inundación; no es fotografía del evento ni salida de un modelo.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2027-01-01T20:32:41.419Z",
+    "publishedAt": "2027-01-01T20:32:41.419Z",
+    "updatedAt": "2027-01-01T20:32:41.419Z",
+    "id": "dYplw11oeG5hocK5BHul",
+    "slug": "honduras-copeco-extendio-la-alerta-amarilla-y-el-norte-sigue-bajo-el-agua"
+  },
+  {
+    "title": "Puerto Rico: el frente llega esta tarde y el mar sigue peligroso hasta el sábado",
+    "titleHtml": "Puerto Rico: el frente llega esta tarde y el mar sigue peligroso hasta el sábado",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos del Caribe"
+    ],
+    "tag": "",
+    "excerpt": "Un frente trae lluvia y tronadas a Puerto Rico desde esta tarde, con corrientes de resaca de alto riesgo hasta el sábado.",
+    "excerptHtml": "Un frente trae lluvia y tronadas a Puerto Rico desde esta tarde, con corrientes de resaca de alto riesgo hasta el sábado.",
+    "cover": "/img/articulos/37e48f6a149b356df3cc.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Sofia Bennett",
+    "sources": [
+      "NWS San Juan, discusión del 1 de enero de 2027 — 3:51 a. m. AST.",
+      "NWS San Juan, actualización del 1 de enero de 2027 — 2:19 p. m. AST."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "Puerto Rico comienza el año con dos riesgos que se refuerzan en el calendario, aunque vengan de lugares distintos: un frente que se acerca esta tarde con lluvia y tronadas, y un mar que sigue peligroso en las playas del norte y el este. El Servicio Nacional de Meteorología en San Juan (NWS San Juan), en su discusión de las 3:51 a. m. AST de este viernes 1 de enero de 2027 y en su actualización de las 2:19 p. m. AST, describe chubascos y tronadas aisladas en aumento durante la tarde, con actividad más extendida desde esta noche hasta el sábado. Al mismo tiempo, el alto riesgo de corrientes de resaca, que vencía hoy a las 6:00 p. m. AST, fue extendido hasta tarde el sábado."
+      },
+      {
+        "type": "text",
+        "html": "La combinación afecta a planes muy distintos: tierra adentro preocupa la lluvia localmente fuerte y la inundación urbana y de riachuelos; en la costa, las corrientes de resaca pueden arrastrar a un bañista mar adentro incluso sin lluvia sobre la playa."
+      },
+      {
+        "type": "heading",
+        "text": "El frente y el aumento de la lluvia",
+        "size": "md",
+        "html": "<b>El frente y el aumento de la lluvia</b>"
+      },
+      {
+        "type": "text",
+        "html": "Según el NWS San Juan, el frente se acerca esta tarde y los chubascos y las tronadas aisladas irán aumentando. La actividad se volverá más extendida entre la tarde y la noche de hoy y continuará hacia el sábado, con el pico entre esta noche y la mañana del sábado. Después de ese máximo, se espera otra ronda de actividad el sábado en la tarde. Es decir, no se trata de una sola banda de lluvia que pasa y termina el episodio, sino de un período húmedo con varios pulsos, en el que una pausa temporal no garantiza que el riesgo haya concluido."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/0a37ee8e06bb367f8619.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "<b>Diagrama propio de Fenómenos Media elaborado a partir de la discusión del NWS San Juan del 1 de enero de 2027. No es un mapa oficial ni una salida de un modelo.</b>"
+      },
+      {
+        "type": "text",
+        "html": "Una de las claves del pronóstico es la humedad. El agua precipitable, que como contexto general es una medida de cuánta agua contiene la columna de aire sobre un lugar, sube de alrededor de 1,2 pulgadas a casi 2,0 pulgadas. En términos sencillos, el aire que llega con el frente trae mucha más agua disponible para convertir en lluvia. Cuando un aguacero se forma en un ambiente así de húmedo, puede descargar con eficiencia: llueve mucho en poco tiempo sobre un mismo punto, y ese es precisamente el patrón que más rápido satura calles, quebradas y riachuelos."
+      },
+      {
+        "type": "heading",
+        "text": "Dónde puede inundar y cuánto puede llover",
+        "size": "md",
+        "html": "<b>Dónde puede inundar y cuánto puede llover</b>"
+      },
+      {
+        "type": "text",
+        "html": "El NWS San Juan advierte que la lluvia localmente fuerte puede producir inundación urbana y de riachuelos, especialmente en el interior, el este, el noreste y el área metropolitana de San Juan. Bajo los aguaceros más fuertes, también es posible una inundación repentina aislada. El riesgo de lluvia excesiva se ubica hoy en el nivel 2 de 4 para el interior central, el este y el noreste, y el sábado ese riesgo se expande a Vieques, Culebra y las Islas Vírgenes. Para San Juan, el barrido del mediodía recogió una expectativa de 1 a 2 pulgadas de lluvia entre hoy y el sábado."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/b0bfdf8cc84fa0a4d024.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "<b>Diagrama propio de Fenómenos Media con recomendaciones generales de seguridad ante inundación urbana y corrientes de resaca. No es un gráfico oficial.</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, la inundación urbana ocurre cuando la lluvia cae más rápido de lo que el drenaje puede evacuarla, algo frecuente en zonas pavimentadas y en pasos bajos. La inundación de riachuelos, en cambio, responde al agua que baja de las zonas altas y se concentra en cauces pequeños, que pueden crecer con rapidez aunque la lluvia fuerte haya caído a cierta distancia. Por eso el mapa de riesgo incluye tanto el área metropolitana como el interior: son mecanismos distintos que pueden activarse durante el mismo episodio, y ambos se agravan cuando los aguaceros se repiten sobre suelos y cauces ya mojados por la ronda anterior."
+      },
+      {
+        "type": "text",
+        "html": "<b>La expansión del riesgo el sábado hacia Vieques, Culebra y las Islas Vírgenes también importa para quienes se mueven entre islas: la humedad y la actividad continúan hacia el este, con otra ronda en la tarde.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "El mar: corrientes de resaca de alto riesgo hasta el sábado",
+        "size": "md",
+        "html": "<b>El mar: corrientes de resaca de alto riesgo hasta el sábado</b>"
+      },
+      {
+        "type": "text",
+        "html": "En la costa, el alto riesgo de corrientes de resaca afecta las playas del norte y el este de Puerto Rico, además de Culebra. La declaración original vencía hoy a las 6:00 p. m. AST, pero la actualización de la tarde lo extiende hasta tarde el sábado en el norte, el este y Culebra, y desde hoy a las 6:00 p. m. AST también incluye la costa oeste. Detrás de este riesgo hay una marejada del noreste, con mares de 4 a 6 pies en aguas del Atlántico. La ampliación hacia el oeste y la extensión hasta el sábado son, en la práctica, el mensaje central para los bañistas: el mar no se calma esta tarde."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/52c64de4d6f6514c6243.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "<b>Diagrama propio de Fenómenos Media basado en la declaración y la actualización del NWS San Juan del 1 de enero de 2027. No es un mapa oficial.</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general, una corriente de resaca es un canal estrecho de agua que fluye desde la orilla hacia mar adentro, formado cuando el oleaje empuja agua hacia la playa y esa agua busca una salida. Puede arrastrar incluso a nadadores con experiencia, y su peligro aumenta cuando la marejada es persistente, como ocurre con una marejada del noreste que mantiene mares de 4 a 6 pies en el Atlántico. La recomendación estándar de seguridad es no entrar al agua en playas bajo alto riesgo, respetar las banderas y los avisos locales, y nunca nadar solo ni de noche en estas condiciones."
+      },
+      {
+        "type": "text",
+        "html": "<b>Como contexto general, el riesgo en la costa y el de lluvia no se cancelan entre sí: menos lluvia sobre una playa del norte no reduce la corriente de resaca si la marejada continúa.</b>"
+      },
+      {
+        "type": "heading",
+        "text": "Cómo leer las próximas horas",
+        "size": "md",
+        "html": "<b>Cómo leer las próximas horas</b>"
+      },
+      {
+        "type": "text",
+        "html": "En resumen: esta tarde aumentan los chubascos y las tronadas aisladas; el pico llega esta noche y la mañana del sábado, con otra ronda el sábado en la tarde. El alto riesgo de corrientes de resaca se mantiene hasta tarde el sábado en el norte, el este y Culebra, sumando el oeste desde esta tarde. En San Juan se esperan de 1 a 2 pulgadas entre hoy y el sábado."
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general de seguridad, ante calles inundadas conviene no cruzar en vehículo ni a pie, porque la profundidad real y el estado del pavimento no se pueden juzgar desde la superficie, y ante riachuelos crecidos lo prudente es mantenerse alejado de las orillas. En la playa, la decisión más segura bajo alto riesgo de corrientes de resaca es quedarse fuera del agua. Son medidas sencillas, pero son las que separan un fin de semana lluvioso de una emergencia evitable."
+      },
+      {
+        "type": "text",
+        "html": "Fenómenos Media continuará siguiendo la evolución del frente y las actualizaciones del NWS San Juan durante el fin de semana. Si estás en Puerto Rico, Vieques, Culebra o las Islas Vírgenes, revisa el pronóstico antes de salir y comparte esta información con familiares y amigos que tengan planes al aire libre. Te invitamos a seguir a Fenómenos Media en Facebook para recibir las próximas actualizaciones."
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguimos vigilando.</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Portada: ilustración editorial propia de Fenómenos Media, no una imagen oficial.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2027-01-01T20:22:07.640Z",
+    "publishedAt": "2027-01-01T20:22:07.640Z",
+    "updatedAt": "2027-01-01T20:22:07.640Z",
+    "id": "Pwg1MTcq3lzSIVqg5NgX",
+    "slug": "puerto-rico-el-frente-llega-esta-tarde-y-el-mar-sigue-peligroso-hasta-el-sabado"
+  },
+  {
+    "title": "República Dominicana: el Indomet sube de siete a nueve las provincias en alerta",
+    "titleHtml": "República Dominicana: el Indomet sube de siete a nueve las provincias en alerta",
+    "tags": [],
+    "categories": [
+      "Noticias",
+      "Fenómenos del Caribe"
+    ],
+    "tag": "",
+    "excerpt": "Indomet amplió de siete a nueve las provincias en alerta por aguaceros y tronadas en República Dominicana hasta el domingo 3 de enero.",
+    "excerptHtml": "Indomet amplió de siete a nueve las provincias en alerta por aguaceros y tronadas en República Dominicana hasta el domingo 3 de enero.",
+    "cover": "/img/articulos/faeacd968f1fa549f64a.jpg",
+    "footer": "",
+    "footerHtml": "",
+    "author": "Sofia Bennett",
+    "sources": [
+      "Indomet, boletín del viernes 1 de enero de 2027 — 1:00 p. m., difundido por la prensa nacional.",
+      "Laboratorio Fenómenos Media, perspectiva de tormentas del 1 de enero de 2027 — producto experimental semicalibrado, no un aviso oficial."
+    ],
+    "sections": [
+      {
+        "type": "text",
+        "html": "La noticia de esta tarde en República Dominicana no es solo que seguirá lloviendo, sino que el área bajo alerta creció. El Instituto Dominicano de Meteorología (Indomet), en su boletín de la 1:00 p. m. de este viernes 1 de enero de 2027, amplió de siete a nueve las provincias en alerta. La ampliación suma a La Altagracia y el norte de San Cristóbal a un grupo que ya incluía provincias del norte y el noroeste del país, y mantiene el riesgo de crecidas de ríos, arroyos y cañadas, además de inundaciones urbanas y rurales en zonas vulnerables. La vigencia indicada llega hasta el domingo 3 de enero a la 1:00 p. m."
+      },
+      {
+        "type": "text",
+        "html": "Ese cambio de siete a nueve importa porque muestra que, a medida que el sistema frontal avanza, la zona expuesta se está ensanchando, no reduciendo. No es una repetición del boletín de la mañana: hay provincias nuevas en el área de atención y una ventana de riesgo que se extiende durante el fin de semana."
+      },
+      {
+        "type": "heading",
+        "text": "Qué cambió en el boletín de la tarde",
+        "size": "md",
+        "html": "<b>Qué cambió en el boletín de la tarde</b>"
+      },
+      {
+        "type": "text",
+        "html": "Las nueve provincias en alerta son Dajabón, Santiago, Espaillat, Santiago Rodríguez, Monte Cristi, Valverde y Puerto Plata, que se mantienen, junto con las dos incorporaciones de esta tarde: La Altagracia y el norte de San Cristóbal. El boletín registra nueve alertas y ningún aviso. Esa precisión es importante para leer el mapa correctamente: el Indomet amplió el área en alerta, pero el producto emitido no incluye avisos, y conviene no presentar la situación con un nivel distinto al que la institución declaró."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/d8c6c58d36cb9c8c182a.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "<b>Diagrama propio de Fenómenos Media elaborado con las provincias nombradas en el boletín del Indomet del 1 de enero de 2027. No es un mapa oficial.</b>"
+      },
+      {
+        "type": "text",
+        "html": "La vigencia hasta el domingo 3 de enero a la 1:00 p. m. también ordena la lectura del fin de semana. Aunque la lluvia más activa de hoy se espera hasta las primeras horas de la noche y disminuiría en la madrugada, la alerta no vence esta noche. El riesgo hidrológico, como contexto general, puede persistir después de que baja la intensidad de la lluvia, porque los ríos y cañadas responden con retraso al agua caída aguas arriba. Por eso una alerta que continúa el sábado y parte del domingo no contradice un pronóstico de lluvias en descenso: habla de la respuesta del terreno y de los cauces, no solo de la nube que está encima en un momento dado."
+      },
+      {
+        "type": "heading",
+        "text": "El sistema frontal y la vaguada detrás de los aguaceros",
+        "size": "md",
+        "html": "<b>El sistema frontal y la vaguada detrás de los aguaceros</b>"
+      },
+      {
+        "type": "text",
+        "html": "Detrás de este episodio hay un sistema frontal sobre el país, desplazándose hacia el este-sureste, con una vaguada asociada. Como contexto general, un frente es el límite entre dos masas de aire de características distintas, y una vaguada es una zona alargada de presión relativamente baja que favorece el ascenso del aire. Cuando el aire asciende, se enfría y el vapor de agua que contiene puede condensarse en nubes de desarrollo vertical, que son las que producen aguaceros fuertes y tronadas. Esa combinación ayuda a explicar por qué la lluvia de hoy no se comporta como un aguacero pasajero y uniforme, sino como episodios localizados que pueden intensificarse en unas provincias mientras otras reciben menos."
+      },
+      {
+        "type": "text",
+        "html": "Durante la mañana, los aguaceros se concentraron en el norte y el Cibao. Para la tarde, el pronóstico se amplía: aguaceros moderados a fuertes de forma aislada, con tronadas y ráfagas de viento, en el norte, noroeste, noreste, sureste y suroeste, además del Gran Santo Domingo. Entre las provincias y zonas mencionadas para esa actividad están Sánchez Ramírez, Monte Plata, Peravia, Azua, San Juan, Barahona, Samaná, Hato Mayor, El Seibo, San Pedro de Macorís, La Romana, La Altagracia y la Cordillera Central. La actividad se extendería hasta las primeras horas de la noche y disminuiría durante la madrugada."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/9769dc19a8ae797fae5b.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "<b>Diagrama propio de Fenómenos Media que resume la ampliación de siete a nueve provincias en alerta declarada por el Indomet. No es una salida de un modelo.</b>"
+      },
+      {
+        "type": "text",
+        "html": "Que una provincia no aparezca en la lista de alertas no significa que quede fuera de toda lluvia, y aparecer en la lista de aguaceros de la tarde no la convierte en provincia en alerta. Son dos lecturas distintas del mismo boletín: dónde se espera actividad y dónde se mantiene la alerta por crecidas e inundaciones."
+      },
+      {
+        "type": "heading",
+        "text": "Lo que señala el laboratorio de Fenómenos",
+        "size": "md",
+        "html": "<b>Lo que señala el laboratorio de Fenómenos</b>"
+      },
+      {
+        "type": "text",
+        "html": "El Laboratorio de Fenómenos Media, en su perspectiva de tormentas de este 1 de enero, coloca el nivel de tormentas en Elevado en 26 provincias de República Dominicana para el período de las 12Z de hoy a las 12Z del 2 de enero. Dentro de ese panorama, las probabilidades de tormentas severas más altas aparecen en María Trinidad Sánchez y Hermanas Mirabal, con hasta 47 %, seguidas por Duarte, con 45 %. Es necesario decirlo con claridad: se trata de un producto experimental semicalibrado de Fenómenos Media, no de un aviso oficial, y sus niveles no sustituyen las alertas del Indomet."
+      },
+      {
+        "type": "text",
+        "html": "La misma perspectiva marca nivel Elevado en cuatro departamentos de Haití: Centro, Noreste, Oeste y Sureste. Ese dato regional recuerda que el sistema no respeta la frontera política: la misma configuración atmosférica que afecta a provincias dominicanas también incide sobre el lado haitiano de la isla. Para la lectura completa del episodio, mirar solo un lado de la frontera daría una imagen parcial de un fenómeno que es, en realidad, de toda la isla."
+      },
+      {
+        "type": "heading",
+        "text": "El sábado cambia el patrón, pero la alerta sigue",
+        "size": "md",
+        "html": "<b>El sábado cambia el patrón, pero la alerta sigue</b>"
+      },
+      {
+        "type": "text",
+        "html": "Para el sábado se espera viento fresco del norte, asociado a una masa de aire fría y seca, con descenso de las lluvias y de las temperaturas. Como contexto general, el aire seco que llega detrás de un frente tiende a limitar el crecimiento de las nubes de tormenta, porque hay menos humedad disponible para alimentar los aguaceros. Eso apunta a una mejoría gradual del tiempo, coherente con la disminución prevista desde la madrugada. Aun así, la alerta del Indomet continúa hasta el domingo a la 1:00 p. m., de modo que el fin de semana combina dos mensajes que deben leerse juntos: menos lluvia nueva, pero cauces todavía sensibles."
+      },
+      {
+        "type": "image",
+        "src": "/img/articulos/24035b72210b513930f8.jpg",
+        "caption": ""
+      },
+      {
+        "type": "text",
+        "html": "<b>Diagrama propio de Fenómenos Media con recomendaciones generales de seguridad ante crecidas e inundaciones. No es un gráfico oficial.</b>"
+      },
+      {
+        "type": "text",
+        "html": "Como contexto general de seguridad, ante crecidas de ríos, arroyos y cañadas conviene no cruzar cauces crecidos ni calles inundadas, alejarse de zonas bajas que se inundan con facilidad y prestar atención a los boletines oficiales antes de desplazarse, especialmente de noche, cuando la profundidad del agua es difícil de juzgar. También es prudente mantener vigilados a niños y adultos mayores cerca de cañadas y asegurar objetos que el viento o el agua puedan arrastrar. Son medidas estándar de prevención que aplican mientras la alerta siga vigente, sin importar que la lluvia del momento parezca haber bajado."
+      },
+      {
+        "type": "text",
+        "html": "Fenómenos Media seguirá actualizando este episodio a medida que el Indomet emita nuevos boletines y que el sistema frontal complete su paso. Si vives en una de las nueve provincias en alerta o en una zona vulnerable a inundaciones, mantente atento a la información oficial y comparte este artículo con quien pueda necesitarlo. Te invitamos a seguir a Fenómenos Media en Facebook para recibir las próximas actualizaciones de este y otros fenómenos del Caribe."
+      },
+      {
+        "type": "text",
+        "html": "<b>Seguimos vigilando.</b>"
+      },
+      {
+        "type": "text",
+        "html": "<b>Portada: ilustración editorial propia de Fenómenos Media, no una imagen oficial.</b>"
+      }
+    ],
+    "status": "published",
+    "createdAt": "2027-01-01T20:11:16.356Z",
+    "publishedAt": "2027-01-01T20:11:16.356Z",
+    "updatedAt": "2027-01-01T20:11:16.356Z",
+    "id": "ozx1KwCWuSQ3ZIiJTGhn",
+    "slug": "republica-dominicana-el-indomet-sube-de-siete-a-nueve-las-provincias-en-alerta"
+  },
+  {
     "title": "República Dominicana: siete provincias en alerta por aguaceros este Año Nuevo",
     "titleHtml": "República Dominicana: siete provincias en alerta por aguaceros este Año Nuevo",
     "tags": [],
